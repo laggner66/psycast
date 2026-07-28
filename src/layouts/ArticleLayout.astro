@@ -167,6 +167,14 @@ const breadcrumbJsonLd = {
       Information gehalten, nicht als Werbeaufruf.
     */}
     <section class="author" aria-labelledby="autor-titel">
+      <img
+        class="a-photo"
+        src="/thomas-laggner-avatar.jpg"
+        alt="Thomas Laggner"
+        width="320"
+        height="320"
+        loading="lazy"
+      />
       <p class="a-kicker">Über den Autor</p>
       <h2 id="autor-titel">Thomas Laggner</h2>
       <p class="a-role">
@@ -308,6 +316,23 @@ const breadcrumbJsonLd = {
     border-left: 4px solid var(--green);
     border-radius: 12px;
     padding: 1.4rem 1.6rem;
+    /* Foto links, Text daneben — auf schmalen Schirmen untereinander. */
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    column-gap: 1.25rem;
+    align-items: start;
+  }
+  .a-photo {
+    grid-row: 1 / 6;
+    width: 92px; height: 92px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 10px rgba(23, 33, 31, 0.14);
+  }
+  @media (max-width: 560px) {
+    .author { grid-template-columns: 1fr; row-gap: 0.9rem; }
+    .a-photo { grid-row: auto; }
   }
   .a-kicker {
     margin: 0 0 0.3rem; font-size: 0.7rem; font-weight: 700;
