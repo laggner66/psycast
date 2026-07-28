@@ -323,7 +323,9 @@ const breadcrumbJsonLd = {
     align-items: start;
   }
   .a-photo {
-    grid-row: 1 / 6;
+    /* Über alle Textzeilen hinweg, sonst rutscht der letzte Absatz
+       unter das Foto in die schmale Spalte. */
+    grid-row: 1 / -1;
     width: 92px; height: 92px;
     border-radius: 50%;
     object-fit: cover;
