@@ -9,31 +9,31 @@ metaDescription: "Die Prävalenz der Bindungsstile ist ein wichtiger Faktor, um 
 publishDate: "2024-12-14T19:43:31.436Z"
 ---
 
-Die Prävalenz der Bindungsstile ist ein wichtiger Faktor, um gesellschaftliche Tendenzen in der Beziehungsgestaltung zu verstehen. Die genannten Schätzungen spiegeln eine typische Verteilung wider, die in westlichen, individualistisch geprägten Gesellschaften häufig beobachtet wird. Dabei eröffnen sich interessante Perspektiven für Forschung, Therapie und soziale Interventionen.
+Die Prävalenz der Bindungsstile ist ein wichtiger Faktor, um gesellschaftliche Tendenzen in der Beziehungsgestaltung zu verstehen. Die folgenden Zahlen stammen aus der bisher größten Metaanalyse zur „Fremden Situation“ bei Kleinkindern (Madigan u. a. 2023, Psychological Bulletin). Für Erwachsene gibt es je nach Messverfahren abweichende Verteilungen; die Größenordnungen sind ähnlich. Dabei eröffnen sich interessante Perspektiven für Forschung, Therapie und soziale Interventionen.
 
 #### **Prävalenz im Detail und Implikationen**
 
 ##### **1. Sicherer Bindungsstil**
 
-- **Häufigkeit:** Mit 50-60 % ist dies der dominierende Stil in westlichen Gesellschaften.
+- **Häufigkeit:** Bei Kleinkindern rund 52 % (weltweite Metaanalyse von rund 20.000 Fremde-Situation-Tests, Madigan u. a. 2023); damit der häufigste Stil.
 - **Implikation:** Der sichere Stil dient als Orientierungspunkt in der Bindungsforschung und Therapie. Er bietet ein Zielbild für Klienten, die an der Verbesserung ihrer Beziehungsmuster arbeiten.
 - **Kultureller Einfluss:** In individualistischen Kulturen werden Selbstständigkeit und emotionale Offenheit gefördert, was die Entwicklung sicherer Bindungsmuster begünstigen kann.
 
 ##### **2. Unsicher-vermeidender Bindungsstil**
 
-- **Häufigkeit:** Etwa 20-25 %.
+- **Häufigkeit:** Bei Kleinkindern rund 15 % (Madigan u. a. 2023); der Anteil ist in den letzten Jahrzehnten gesunken.
 - **Verhalten und Kontext:** Menschen mit vermeidenden Bindungsstilen ziehen sich bei Konflikten häufig zurück, was in individualistischen Kulturen, die Unabhängigkeit betonen, verstärkt werden kann.
 - **Kulturelle Unterschiede:** In kollektivistischen Gesellschaften wird emotionaler Ausdruck oft stärker reguliert, was möglicherweise zu einem höheren Anteil vermeidender Bindungsmuster führt.
 
 ##### **3. Unsicher-ambivalenter Bindungsstil**
 
-- **Häufigkeit:** Etwa 10-15 %.
+- **Häufigkeit:** Bei Kleinkindern rund 10 % (Madigan u. a. 2023).
 - **Verhalten:** Menschen mit diesem Stil zeigen oft stark emotionale Reaktionen und ein ausgeprägtes Bedürfnis nach Bestätigung.
 - **Kultureller Einfluss:** In Kulturen, in denen Beziehungen und Gemeinschaftsgefühle betont werden, könnten ambivalente Tendenzen durch soziale Erwartungen verstärkt werden.
 
 ##### **4. Desorganisierter Bindungsstil**
 
-- **Häufigkeit:** Etwa 5-10 %.
+- **Häufigkeit:** Bei Kleinkindern rund 24 % (Madigan u. a. 2023), in belasteten Lebenslagen deutlich mehr. Frühere Schätzungen von 5 bis 15 % beruhten auf kleineren Stichproben.
 - **Verhaltenshintergrund:** Dieser Stil ist häufig mit Traumata oder Vernachlässigung in der Kindheit verbunden und daher ein Schwerpunkt in der klinischen Therapie.
 - **Kulturelle Unterschiede:** In stark kollektivistischen Gesellschaften könnten die Auswirkungen von Traumata durch gemeinschaftliche Unterstützung teilweise gemildert werden, während in individualistischen Kulturen die Isolation diese Probleme verschärfen kann.
 

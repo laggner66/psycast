@@ -28,7 +28,7 @@ Diese Aktionen sind darauf ausgelegt, dem Opfer ein Gefühl der Ohnmacht und Bed
 
 Laut polizeilichen Daten nimmt Stalking jährlich Tausende Opfer in Anspruch. Im Jahr 2022 wurden in Deutschland beispielsweise etwa 20.000 Fälle von Stalking gemeldet – ein Wert, der nur die Spitze des Eisbergs darstellt. Experten gehen davon aus, dass die Dunkelziffer deutlich höher liegt, da viele Opfer sich aus Angst vor Eskalation oder aus Schamgefühl nicht bei der Polizei melden.
 
-Studien zur Gefährlichkeit von Stalkern zeigen, dass etwa 10–30 % aller Fälle in gewaltsame Übergriffe münden. Der Übergang zu körperlicher Gewalt ist dabei oft fließend und hängt davon ab, wie intensiv die Fixierung des Stalkers auf die Zielperson ist und wie sehr der Stalker sich durch Ignorieren oder Abweisung herausgefordert fühlt.
+Übersichtsarbeiten zeigen, dass es in etwa einem Drittel der Stalking-Fälle zu körperlicher Gewalt kommt (rund 32 % über 82 Studien, Spitzberg & Cupach 2007; 30 bis 50 % je nach Stichprobe, Rosenfeld 2004); schwere Gewalt ist seltener (rund 6 %). Am höchsten ist das Risiko, wenn Täter und Opfer früher eine Paarbeziehung hatten. Der Übergang zu körperlicher Gewalt ist dabei oft fließend und hängt davon ab, wie intensiv die Fixierung des Stalkers auf die Zielperson ist und wie sehr der Stalker sich durch Ignorieren oder Abweisung herausgefordert fühlt.
 
 ##### Anzeichen für eskalierendes Stalking
 

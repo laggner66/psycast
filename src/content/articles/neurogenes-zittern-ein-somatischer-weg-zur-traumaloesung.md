@@ -20,11 +20,13 @@ Beim neurogenen Zittern wird durch spezielle Übungen (meist Dehnungen und Halte
 
 Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch intensiver durchgeführt werden – je nachdem, wie reguliert und bereit das Nervensystem ist.
 
+**Zur Studienlage:** TRE (Tension & Trauma Releasing Exercises) wurde von David Berceli entwickelt. Bisher gibt es nur wenige, meist kleine Studien mit unterschiedlicher Qualität; eine Übersichtsarbeit (Scoping Review, Universität Pretoria 2023) beschreibt mögliche Verbesserungen bei Stimmung, Schlaf und Anspannung, aber keine gesicherten Wirksamkeitsnachweise. Bei Traumafolgestörungen ersetzt TRE keine traumatherapeutische Behandlung.
+
 #### 🎯 Therapeutische Wirkung
 
 - **Stressabbau**: chronische Spannungen, auch durch Alltagsstress, können sich lösen.
-- **Traumaintegration**: unvollständige Kampf-/Fluchtreaktionen werden energetisch "vollendet".
-- **Nervensystem-Regulation**: Vagusaktivierung, bessere Herzfrequenzvariabilität.
+- **Traumaintegration**: Nach dem Erklärungsmodell der Methode werden unvollständige Kampf-/Fluchtreaktionen körperlich „vollendet“ (Modell, nicht nachgewiesen).
+- **Nervensystem-Regulation**: angestrebt werden Entspannung und eine ausgeglichenere Herzfrequenzvariabilität.
 - **Selbstwirksamkeit**: Die Klient:innen erleben sich als aktiv in ihrem Heilungsprozess.
 - **Schlaf und Körperwahrnehmung verbessern sich**: Viele berichten von tieferer Entspannung, emotionaler Stabilität und innerer Ruhe nach der Übung.
 
@@ -33,7 +35,7 @@ Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch inten
 - Im limbischen System, v. a. in der Amygdala und im Hypothalamus, werden traumatische Erfahrungen "geparkt", wenn sie nicht verarbeitet werden können.
 - Das autonome Nervensystem bleibt dadurch oft in einem Übererregungszustand (Hypervigilanz).
 - Das **Zittern** hilft, diesen Zustand zu verlassen – ähnlich wie Tiere, die sich nach Gefahr schütteln, um wieder in die Balance zu kommen.
-- Polyvagal-Theorie nach **Stephen Porges** liefert hier eine gute theoretische Basis.
+- Die Polyvagal-Theorie nach **Stephen Porges** wird oft als Erklärung herangezogen; ihre physiologischen Grundannahmen sind in der Fachwelt allerdings stark umstritten (Grossman 2023 sowie eine internationale Expertenbewertung 2025/26).
 
 #### 🛠️ Einsatz in deiner Praxis
 
@@ -43,7 +45,7 @@ Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch inten
 - **In Gruppensettings** mit Anleitung und Reflexion: Besonders wirkungsvoll und oft auch verbindend.
 - **Körpertherapie light**: Für jene, die sich mit intensiver Körperarbeit (noch) nicht wohlfühlen.
 
-#### ⚠️ Contraindikationen & Vorsicht
+#### ⚠️ Kontraindikationen & Vorsicht
 
 - Bei akut psychotischen Zuständen oder schwerer Dissoziation sollte das Zittern nur unter engmaschiger Begleitung stattfinden.
 - Ebenso bei unregulierten Traumatisierungen: **„Titration statt Überflutung“** ist wichtig!
@@ -60,7 +62,9 @@ Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch inten
 
 ### 🌀 Ablauf therapeutischer Sitzung mit neurogenem Zittern
 
-**Ziel:** Spannungs- und Traumalösung durch Körperwahrnehmung, Selbstregulation und neurogenes Zittern**Dauer:** ca. 60 Minuten**Rahmen:** Einzel- oder Gruppensetting
+**Ziel:** Spannungs- und Traumalösung durch Körperwahrnehmung, Selbstregulation und neurogenes Zittern  
+**Dauer:** ca. 60 Minuten  
+**Rahmen:** Einzel- oder Gruppensetting
 
 #### 1️⃣ Ankommen & Orientierung (5–10 Min)
 
@@ -82,7 +86,7 @@ Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch inten
 
 #### 3️⃣ Aktivierungsübungen (15–20 Min)
 
-**Ziel:** Psoas & tiefe Muskulatur aktivieren, Zittern ermöglichenBeispielabfolge nach TRE® (anpassbar je nach Person):
+**Ziel:** Psoas & tiefe Muskulatur aktivieren, Zittern ermöglichen Beispielabfolge nach TRE® (anpassbar je nach Person):
 
 1. **Wandhaltung** (leichte Kniebeugung an der Wand, 1–2 Minuten)
 1. **Waden- & Oberschenkeldehnung im Stehen**

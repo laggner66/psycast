@@ -17,11 +17,11 @@ Dieses Skript basiert auf den Arbeiten von Joseph Chilton Pearce, insbesondere a
 
 **1.1 Neurowissenschaftliche Erkenntnisse**
 
-• Das Herz ist nicht nur eine Pumpe, sondern ein **zentrales Intelligenzzentrum**.
+• Das Herz ist nicht nur eine Pumpe, sondern ein Organ mit einem **eigenen Nervengeflecht**, das eng mit dem Gehirn verschaltet ist.
 
 • Neurowissenschaftliche Fakten:
 
-• 60–65 % der Herzzellen sind **Neuralzellen**, die ähnlich wie Gehirnzellen funktionieren.
+• Dieses intrinsische kardiale Nervensystem umfasst beim Menschen rund **40.000 Nervenzellen** (Pauza u. a. 2000); zum Vergleich: Das Gehirn hat rund 86 Milliarden. Die allermeisten Herzzellen sind Muskelzellen. „Herzgehirn“ ist daher ein Bild, kein Fachbegriff.
 
 • Das Herz kommuniziert bidirektional mit dem Gehirn über ein Netzwerk von Axonen, Dendriten und Neurotransmittern.
 
@@ -29,9 +29,9 @@ Dieses Skript basiert auf den Arbeiten von Joseph Chilton Pearce, insbesondere a
 
 **1.2 Elektromagnetisches Feld des Herzens**
 
-• Das Herz erzeugt ein **starkes elektromagnetisches Feld**, das den Körper um bis zu 3,65 Meter umgibt.
+• Das Herz erzeugt das stärkste elektrische Feld im Körper (daher lässt sich das EKG ableiten); das HeartMath-Institut gibt an, sein Magnetfeld sei mit empfindlichen Geräten in bis zu etwa drei Metern Abstand messbar.
 
-• Dieses Feld beeinflusst das Gehirn und formt unsere Wahrnehmung der Welt.
+• Dass dieses Feld die Wahrnehmung oder andere Menschen beeinflusst, wird in HeartMath-nahen Veröffentlichungen vertreten, ist aber wissenschaftlich nicht belegt.
 
 • Emotionale Zustände wirken direkt auf dieses Feld ein und verändern es .
 
@@ -49,9 +49,9 @@ Dieses Skript basiert auf den Arbeiten von Joseph Chilton Pearce, insbesondere a
 
 **2.1 Der Neokortex und sein Potenzial**
 
-• Nur etwa **10 % der Großhirnrinde (Neokortex)** werden aktiv genutzt.
+• Die verbreitete Aussage, wir nutzten nur etwa 10 % des Gehirns, ist ein **widerlegter Mythos**: Bildgebende Verfahren zeigen, dass praktisch alle Hirnregionen im Lauf des Tages aktiv sind.
 
-• Die restlichen 90 % könnten durch emotionale Befreiung und Zusammenarbeit mit dem Herzen aktiviert werden.
+• Entwicklungsspielraum liegt nicht in „ungenutztem“ Gewebe, sondern in der Fähigkeit des Gehirns, sich durch Erfahrung und Übung zu verändern (Neuroplastizität).
 
 • Diese Aktivierung ermöglicht die Lösung globaler Probleme und die Entfaltung des individuellen Potenzials .
 
@@ -147,7 +147,7 @@ Herzkohärenz beschreibt einen Zustand, in dem Herz, Gehirn und das autonome Ner
 
 • Neurowissenschaftliche Studien haben gezeigt, dass das Herz über ein eigenes neuronales Netzwerk (das **„Herzgehirn“**) verfügt, das mit dem Gehirn im Schädel kommuniziert.
 
-• Rund 60 % der Herzneuronen sind mit den gleichen Neurotransmittern und Strukturen ausgestattet wie Gehirnzellen. Diese ermöglichen eine direkte Rückkopplung zwischen Herz und Gehirn, die das emotionale und kognitive Erleben beeinflusst.
+• Die Nervenzellen des Herzens arbeiten mit denselben Botenstoffen wie andere Nervenzellen und tauschen über den Vagusnerv und das Rückenmark laufend Signale mit dem Gehirn aus.
 
 **2.2 Elektromagnetisches Feld des Herzens**
 
@@ -157,7 +157,7 @@ Herzkohärenz beschreibt einen Zustand, in dem Herz, Gehirn und das autonome Ner
 
 **2.3 Physiologische und psychologische Effekte**
 
-• **Stressreduktion**: Herzkohärenztraining hat in Studien die Stresshormone Cortisol und Adrenalin signifikant reduziert.
+• **Stressreduktion**: In einer Metaanalyse zu Herzratenvariabilitäts-Biofeedback, der Methode hinter dem Kohärenztraining, verringerten sich selbst berichteter Stress und Angst deutlich (Goessl, Curtiss & Hofmann 2017); Befunde zu Stresshormonen stammen überwiegend aus kleinen, oft HeartMath-nahen Studien.
 
 • **Emotionale Resilienz**: Kohärenz fördert die emotionale Stabilität, indem sie die Regulation des autonomen Nervensystems verbessert.
 
@@ -195,7 +195,7 @@ Herzkohärenz beschreibt einen Zustand, in dem Herz, Gehirn und das autonome Ner
 
 **4.1 Körperliche Gesundheit**
 
-• Verbesserte **Herz-Kreislauf-Gesundheit**: Studien zeigen, dass regelmäßiges Herzkohärenztraining den Blutdruck senken und das Risiko von Herz-Kreislauf-Erkrankungen reduzieren kann.
+• **Herz-Kreislauf-Gesundheit**: Einzelne Studien berichten leicht gesenkten Blutdruck; dass Kohärenztraining das Risiko von Herz-Kreislauf-Erkrankungen senkt, ist bisher nicht nachgewiesen.
 
 • **Immunsystem**: Kohärente Herzrhythmen stärken die Immunabwehr durch die Harmonisierung hormoneller Prozesse.
 
@@ -231,13 +231,13 @@ Herzkohärenz ist ein spannendes und wissenschaftlich fundiertes Konzept, das so
 
 **7. Weiterführende Literatur und Quellen**
 
-1. McCraty, R., Atkinson, M., & Tomasino, D. (2009). *Heart coherence: A new measure of cardiac autonomic function and emotional self-regulation.* Journal of Alternative and Complementary Medicine.
+1. McCraty, R., Atkinson, M., & Tomasino, D. (2009). *Heart coherence: A new measure of cardiac autonomic function and emotional self-regulation.* Journal of Alternative and Complementary Medicine.
 
-2. Thayer, J. F., & Lane, R. D. (2009). *Neurovisceral integration: Implications for health and disease.* Psychosomatic Medicine.
+2. Thayer, J. F., & Lane, R. D. (2009). *Neurovisceral integration: Implications for health and disease.* Psychosomatic Medicine.
 
 3. HeartMath Institute: [heartmath.org](http://heartmath.org)
 
-4. Malik, M. et al. (1996). *Heart rate variability: Standards of measurement, physiological interpretation and clinical use.* European Heart Journal.
+4. Malik, M. et al. (1996). *Heart rate variability: Standards of measurement, physiological interpretation and clinical use.* European Heart Journal.
 
 Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur Herzkohärenz und verwandten Themen, die fundierte Informationen bieten:
 
@@ -249,7 +249,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Dieses Buch beleuchtet, wie unser Gehirn und unser Herz in Wechselwirkung treten und wie emotionale Kohärenz uns stärkt.
 
-**Verlag:** S. Fischer, 2012.
+**Verlag:** S. Fischer, 2012.
 
 2. **Frederic Luskin**:
 
@@ -257,7 +257,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Eine praktische Einführung in die Techniken des Herzkohärenztrainings und deren Anwendung im Alltag.
 
-**Verlag:** Knaur MensSana, 2004.
+**Verlag:** Knaur MensSana, 2004.
 
 3. **Joachim Bauer**:
 
@@ -265,7 +265,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Wissenschaftlich fundierte Erklärungen über die Rolle von Emotionen und Herz-Hirn-Interaktionen.
 
-**Verlag:** Piper, 2012.
+**Verlag:** Piper, 2012.
 
 4. **Rüdiger Dahlke**:
 
@@ -273,7 +273,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Eine umfassende Betrachtung der Herzgesundheit unter Einbeziehung von emotionalen und mentalen Aspekten.
 
-**Verlag:** Gräfe und Unzer, 2011.
+**Verlag:** Gräfe und Unzer, 2011.
 
 **Wissenschaftliche Artikel**
 
@@ -283,7 +283,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Übersicht über die HRV als Indikator für Herzkohärenz und Stressbewältigung.
 
-**Quelle:** Zeitschrift für Sportpsychologie, 2011.
+**Quelle:** Zeitschrift für Sportpsychologie, 2011.
 
 2. **Singer, T., & Bolz, M. (Hrsg.)**
 
@@ -291,7 +291,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Der Zusammenhang zwischen Herzkohärenz und Mitgefühlstraining.
 
-**Verlag:** Fischer, 2013.
+**Verlag:** Fischer, 2013.
 
 3. **HeartMath Deutschland**
 
@@ -299,7 +299,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Überblick über die Wirkmechanismen von Herzkohärenz und aktuelle Forschungsergebnisse.
 
-**Web:** [heartmathdeutschland.de](http://heartmathdeutschland.de)
+**Web:** [heartmathdeutschland.de](http://heartmathdeutschland.de)
 
 **Studien und Berichte**
 
@@ -309,7 +309,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Wissenschaftliche Forschungsergebnisse des HeartMath-Instituts, übersetzt für den deutschsprachigen Raum.
 
-**Quelle:** HeartMath Deutschland, verfügbar auf der Webseite:
+**Quelle:** HeartMath Deutschland, verfügbar auf der Webseite:
 
 [Herzintelligenz – HeartMath](https://www.heartmathdeutschland.de/).
 
@@ -319,7 +319,7 @@ Hier sind deutschsprachige Literaturquellen und wissenschaftliche Artikel zur He
 
 • Ein praxisnaher Bericht über HRV und Herzkohärenz im Kontext von Stressbewältigung.
 
-**Verfügbar unter:** [dgsm.org](http://dgsm.org).
+**Verfügbar unter:** [dgsm.org](http://dgsm.org).
 
 **Empfohlene Webseiten**
 

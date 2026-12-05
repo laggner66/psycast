@@ -76,7 +76,7 @@ publishDate: "2024-10-23T11:35:53.222Z"
 
 ### 10. Praktische Anwendungsgebiete
 
-- **Therapie**: Nutzen Sie NLP als Werkzeug zur Unterstützung von Kurzzeittherapien, zur Bewältigung von Phobien, Suchtverhalten und inneren Konflikten. Unsere praxisnahen Techniken sind darauf ausgerichtet, schnelle und nachhaltige Veränderungen zu fördern.
+- **Beratung und Begleitung**: NLP-Techniken können in Coaching und Beratung als Kommunikationswerkzeug eingesetzt werden. Psychotherapie ersetzen sie nicht; die Behandlung von Phobien, Sucht und anderen psychischen Erkrankungen gehört in die Hände von Psychotherapeut:innen und Ärzt:innen.
 - **Pädagogik**: Nutzung von NLP-Techniken zur Verbesserung der Kommunikation zwischen Lehrern und Schülern sowie zur Förderung des Lernprozesses.
 - **Wirtschaft**: Einsatz von NLP im Bereich Führung, Verhandlungen, Teamentwicklung und zur Steigerung der Verkaufskompetenzen.
 - **Coaching in Österreich**: Coaching erfordert eine Gewerbeberechtigung als Lebens- und Sozialberater (LSB) oder Unternehmensberater. Mentaltraining mit NLP fokussiert sich auf die Förderung der Persönlichkeitsentwicklung, Zielsetzung und Motivation, während Coaching tiefere Veränderungsprozesse begleitet. Coaching betont die kontinuierliche Begleitung von Entwicklungsprozessen, wohingegen Mentaltraining auf konkrete Techniken zur mentalen Stärkung setzt.
@@ -108,4 +108,8 @@ publishDate: "2024-10-23T11:35:53.222Z"
 
 #### 12.4 Zusatzleistungen und Ressourcen
 
-- Neben den üblichen Ressourcen wie Fachliteratur und Online-Materialien bieten wir zusätzliche praxisnahe Übungen und individuelle Supervision an, die Ihnen helfen, das Gelernte in den Alltag zu integrieren und nachhaltige Veränderungen zu erzielen. Unsere praxisnahen Inhalte garantieren eine direkte Anwendbarkeit der NLP-Techniken, damit Sie schnell spürbare Ergebnisse erzielen.
+- Neben den üblichen Ressourcen wie Fachliteratur und Online-Materialien bieten wir zusätzliche praxisnahe Übungen und individuelle Supervision an, die Ihnen helfen, das Gelernte in den Alltag zu integrieren und nachhaltige Veränderungen zu erzielen. Unsere praxisnahen Inhalte sind auf direkte Anwendbarkeit der NLP-Techniken ausgerichtet.
+
+---
+
+**Zur Einordnung:** Eine systematische Übersichtsarbeit fand nur wenige und methodisch schwache Studien zu NLP und gesundheitlichen Ergebnissen; ein Nutzen ist damit nicht belegt, aber auch nicht widerlegt (Sturt u. a. 2012, British Journal of General Practice). NLP wird in diesem Lehrgang als Kommunikations- und Coachingmethode vermittelt, nicht als Heilverfahren.

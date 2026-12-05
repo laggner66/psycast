@@ -26,14 +26,14 @@ Zudem kann Zuckerkonsum zu einer Verringerung der Selbstkontrolle führen. Das l
 
 **Zuckersucht als Teufelskreislauf:**
 
-Zuckerkonsum kann also zu einer Steigerung des Stresslevels und zu einer Verringerung der Selbstkontrolle führen. Dies kann wiederum zu einer Depression führen. Die Depression wiederum kann zu einem noch stärkeren Zuckerkonsum führen, was den Teufelskreislauf weiter verstärkt.
+Zuckerkonsum kann also zu einer Steigerung des Stresslevels und zu einer Verringerung der Selbstkontrolle führen. In großen Beobachtungsstudien gingen hohe Zuckermengen mit einem höheren Depressionsrisiko einher (z. B. Knüppel u. a. 2017, Whitehall-II-Studie); ob Zucker die Ursache ist, lässt sich daraus nicht sicher ableiten. Die Depression wiederum kann zu einem noch stärkeren Zuckerkonsum führen, was den Teufelskreislauf weiter verstärkt.
 
 **Tipps zur Reduzierung des Zuckerkonsums:**
 
 - **Vermeide zuckerhaltige Getränke:** Nicht nur in Softdrinks, sondern auch in vermeintlich gesunden Fruchtsäften ist viel Zucker enthalten. Greife lieber zu Wasser und peppe es mit Zitronen, Limetten oder Minze auf.
 - **Stille deinen Heißhunger auf Süßes mit gesunden Alternativen:** Nach dem Essen brauchst du was Süßes? Versuche es mal mit Obst, einem Stückchen dunkler Schokolade oder getrockneten Früchten an Stelle von Puddings, Weingummi oder süßem Gebäck.
 - **Halte Ausschau nach „verstecktem” Zucker:** Zucker ist nicht nur in Eiscreme und Kuchen enthalten, sondern auch in Produkten, bei denen man es auf den ersten Blick gar nicht erwarten würde – sei es Müsli, Senf oder ein fertiges Salatdressing. Daher ist es ratsam, sich mal genau die Zutatenlisten anzuschauen und generell möglichst auf Fertigprodukte zu verzichten. Achtung: Zucker hat hier viele verschiedene Bezeichnungen, unter anderem Saccharose, Dextrose, Glukose, Fruktosesirup oder Karamellsirup.
-- **Starte langsam und habe Geduld:** Aufgrund der süchtig machenden Eigenschaften kann es anfangs ziemlich schwer sein, auf Zucker zu verzichten. Um unangenehme Entzugserscheinungen wie Kopfschmerzen oder Reizbarkeit zu vermeiden, solltest du seinen Zuckerkonsum schrittweise reduzieren. Habe Geduld und du wirst merken: Je weniger Zucker du isst, desto weniger Verlangen wirst du danach haben.
+- **Starte langsam und habe Geduld:** Ob Zucker im engeren Sinn süchtig macht, ist wissenschaftlich umstritten; viele Menschen erleben aber ein starkes Verlangen. Deshalb kann es anfangs ziemlich schwer sein, auf Zucker zu verzichten. Um unangenehme Entzugserscheinungen wie Kopfschmerzen oder Reizbarkeit zu vermeiden, solltest du seinen Zuckerkonsum schrittweise reduzieren. Habe Geduld und du wirst merken: Je weniger Zucker du isst, desto weniger Verlangen wirst du danach haben.
 
 **Fazit:**
 

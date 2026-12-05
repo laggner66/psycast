@@ -22,13 +22,13 @@ In diesem Artikel fasse ich zentrale Erkenntnisse aus psychologischer Forschung,
 
 Polyamorie bedeutet: **Mehr als eine Liebesbeziehung – mit dem Wissen und Einverständnis aller Beteiligten**. Anders als bei Seitensprüngen oder Swinging geht es hier nicht um heimliche Abenteuer, sondern um **ehrliche, dauerhafte Beziehungen mit mehreren Partner:innen**. Polyamorie kann in vielen Formen gelebt werden: als feste Dreierbeziehung (Triade), als V-Konstellation mit einem verbindenden Menschen oder als Beziehungsnetzwerk (*Polykül*) mit mehreren Liebenden.
 
-Wichtig ist: Polyamorie ist kein Trend, sondern eine Beziehungsrealität. Schätzungsweise **4–5 % der Menschen leben polyamor**, und etwa jede fünfte Person hat laut Studien bereits eine Form von konsensuell nicht-monogamer Beziehung erlebt (Rubel & Burleigh, 2020).
+Wichtig ist: Polyamorie ist kein Trend, sondern eine Beziehungsrealität. Je nach Definition lebten in US-amerikanischen Erhebungen **zwischen etwa 0,6 und 5 % der Befragten aktuell polyamor** (Rubel & Burleigh, 2020), und etwa jede fünfte alleinstehende Person gab an, schon einmal eine Form von einvernehmlich nicht-monogamer Beziehung gelebt zu haben (Haupert u. a., 2017). Für Österreich fehlen vergleichbare Zahlen.
 
 ### Kinder in polyamoren Familien – geht das?
 
 Ein oft diskutiertes Thema ist: **Wie erleben Kinder polyamore Familien?** Die Sorge, dass Kinder „verwirrt“ oder „vernachlässigt“ werden, hält sich hartnäckig. Doch wissenschaftlich betrachtet zeigt sich ein anderes Bild:
 
-- Studien zeigen, dass **Kinder in polyamoren Haushalten genauso stabil, sozial kompetent und emotional sicher aufwachsen** wie Kinder in anderen Familienformen (Sheff, 2014).
+- Eine qualitative Langzeitstudie mit polyamoren Familien beschreibt Kinder, denen es überwiegend gut geht und die von mehreren Bezugspersonen profitieren (Sheff, 2014). Repräsentative Vergleichsstudien mit anderen Familienformen gibt es bisher nicht; entscheidend sind, wie in allen Familien, Stabilität, Verlässlichkeit und wenig Konflikt.
 - Mehr Erwachsene im Haus bedeuten auch: mehr Bezugspersonen, mehr Unterstützung bei den Hausaufgaben, mehr Flexibilität im Alltag.
 - Herausforderungen bestehen v. a. im **Umgang mit Vorurteilen**: Eltern berichten, dass sie ihr Familienmodell gegenüber Schule, Ärzten oder Behörden oft vorsichtig kommunizieren müssen (Goldfeder, 2020).
 
@@ -98,5 +98,6 @@ Polyamorie bedeutet nicht: *„Ich liebe dich weniger, weil ich noch jemand ande
 - Moors, A. C., Conley, T. D., Edelstein, R. S., & Chopik, W. J. (2017). Attached to monogamy? Avoidance predicts willingness to engage (but not actual engagement) in consensual non-monogamy. *Journal of Social and Personal Relationships*, 34(6), 822–843.
 - Sheff, E. (2014). *The Polyamorists Next Door: Inside Multiple-Partner Relationships and Families*. Rowman & Littlefield.
 - Rodrigues, D. L., Fasoli, F., Huic, A., & Lopes, D. (2020). Which partners are more prone to jealousy? The role of attachment, relationship satisfaction, and consensual non-monogamy. *Personal Relationships*, 27(1), 92–110.
-- Rubel, A. N., & Burleigh, T. J. (2020). Counting polyamorists who count: Prevalence and profiles of openly polyamorous individuals in the United States. *Frontiers in Psychology*, 11, 566894.
+- Rubel, A. N., & Burleigh, T. J. (2020). Counting polyamorists who count: Prevalence and definitions of an under-researched form of consensual nonmonogamy. *Sexualities*, 23(1–2), 3–27.
+- Haupert, M. L., Gesselman, A. N., Moors, A. C., Fisher, H. E., & Garcia, J. R. (2017). Prevalence of experiences with consensual nonmonogamous relationships. *Journal of Sex & Marital Therapy*, 43(5), 424–440.
 - Goldfeder, E. (2020). Raising children in polyamorous families. *Journal of GLBT Family Studies*, 16(3), 223–242.

@@ -247,11 +247,11 @@ Nach Daniel Kahneman wird das menschliche Denken in zwei Systeme unterteilt:
 
 - **System 1: Intuition & Instinkt**
 
-- 95 % der Denkleistungen
+- der weitaus größte Teil der Denkprozesse (die oft genannten „95 %“ sind eine populäre Schätzung, keine gemessene Zahl)
 - Unbewusst, schnell, assoziativ, ressourcenschonend
 - **System 2: Rationales Denken**
 
-- 5 % der Denkleistungen
+- ein kleiner, bewusst gesteuerter Teil
 - Anstrengend, langsam, logisch, entscheidungsfaul
 
 System 1 ist für die meisten unserer alltäglichen Entscheidungen verantwortlich und arbeitet schnell und automatisch, während System 2 aktiv wird, wenn bewusstes, logisches und analytisches Denken erforderlich ist. Die meisten Entscheidungen im Alltag werden von System 1 getroffen, da es effizienter und weniger ressourcenintensiv ist.

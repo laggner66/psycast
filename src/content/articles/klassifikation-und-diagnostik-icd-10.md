@@ -12,6 +12,8 @@ publishDate: "2024-11-23T11:23:59.297Z"
 
 **Klassifikation und Diagnostik (ICD-10)**
 
+*Hinweis: Dieser Leitfaden dient der Aus- und Weiterbildung. Diagnosen nach ICD stellen in Österreich Ärztinnen und Ärzte, Psychotherapeutinnen und Psychotherapeuten sowie Klinische Psychologinnen und Psychologen; Lebens- und Sozialberater:innen stellen keine Diagnosen. Genannte Medikamente sind Beispiele aus Leitlinien; ihre Verordnung ist ausschließlich ärztliche Aufgabe.*
+
 1. **Anamnese und Symptomaufnahme**
 
 - Erhebung der Krankengeschichte (körperlich, psychisch, sozial).
