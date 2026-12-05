@@ -41,3 +41,6 @@ dist-fresh/
 public/search-index.json
 public/llms.txt
 public/robots.txt
+
+# KDP-Druckdateien (werden mit npm run book:kdp erzeugt)
+kdp/
