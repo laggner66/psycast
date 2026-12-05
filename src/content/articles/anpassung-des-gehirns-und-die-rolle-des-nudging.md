@@ -10,7 +10,7 @@ metaDescription: "Erfahren Sie, wie sich das Gehirn an die moderne Welt anpasst 
 publishDate: "2024-10-05T18:52:03.300Z"
 ---
 
-**Anpassung des Gehirns und die Rolle des Nudging: **
+**Anpassung des Gehirns und die Rolle des Nudging:** 
 
 **Wie Berater und EPU von diesen Entwicklungen profitieren können**
 

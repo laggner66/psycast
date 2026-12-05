@@ -26,7 +26,7 @@ In therapeutischen Prozessen berichten Klient:innen häufig davon, sich emotiona
 
 Solche Sätze deuten auf **eine tiefere innere Verstrickung** hin, in der eigene ungeliebte Anteile – etwa Ohnmacht, Chaos, Bedürftigkeit oder Aggression – **unbewusst auf andere projiziert** werden. In unserem Fall etwa auf den Bruder.
 
-**Projektion** bedeutet hier:Was ich in mir selbst nicht sehen oder fühlen will, „finde“ ich im anderen wieder – meist mit großer emotionaler Aufladung.
+**Projektion** bedeutet hier: Was ich in mir selbst nicht sehen oder fühlen will, „finde“ ich im anderen wieder – meist mit großer emotionaler Aufladung.
 
 ### 🛠️ Die Stuhlübung – ein strukturiertes Begegnungsritual
 
@@ -38,7 +38,7 @@ Die Stuhlübung ist eine dialogische Methode, die projektive Prozesse **external
 
 #### **1. Vorbereitung: Inneres Bild aktivieren**
 
-**Therapeut:in:**🗨️ „Stell dir deinen Bruder bitte so vor, als säße er dir jetzt gegenüber. Lass dir Zeit. Wie geht es dir, wenn du ihn siehst?“
+**Therapeut:in:** 🗨️ „Stell dir deinen Bruder bitte so vor, als säße er dir jetzt gegenüber. Lass dir Zeit. Wie geht es dir, wenn du ihn siehst?“
 
 Ziel: emotionale Aktivierung, Zugang zu Affekt und Körperempfindung
 

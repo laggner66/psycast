@@ -10,7 +10,7 @@ metaDescription: "Das bio-psycho-soziale Modell ist ein zentraler Bestandteil in
 publishDate: "2024-10-03T07:31:13.525Z"
 ---
 
-**Das Bio-Psycho-Soziale Modell: Ein ganzheitlicher Ansatz für Lebensberater **
+**Das Bio-Psycho-Soziale Modell: Ein ganzheitlicher Ansatz für Lebensberater** 
 
 Die Ausbildung zum Lebensberater beinhaltet viele wichtige Kompetenzen, die Menschen helfen, sich in schwierigen Lebenssituationen zurechtzufinden.
 

@@ -60,7 +60,7 @@ In diesem Blogartikel wird ein reales Therapiegespräch analysiert, das besonder
 
 ---
 
-#### **Beurteilung des Gesprächs aus der Sicht eines supervidierenden multiprofessionellen Team **
+#### **Beurteilung des Gesprächs aus der Sicht eines supervidierenden multiprofessionellen Team** 
 
 **1. Personzentrierter Ansatz**
 

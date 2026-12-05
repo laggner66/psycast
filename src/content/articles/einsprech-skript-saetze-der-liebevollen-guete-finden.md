@@ -15,13 +15,13 @@ publishDate: "2025-04-19T17:41:13.020Z"
 
 #### 🪷 **Vorbereitung**
 
-Für diese Übung brauchst du Papier und einen Stift.Halte beides griffbereit –du wirst immer wieder Gedanken und Sätze notieren.⏸️
+Für diese Übung brauchst du Papier und einen Stift. Halte beides griffbereit –du wirst immer wieder Gedanken und Sätze notieren.⏸️
 
 Nimm nun eine angenehme Sitzhaltung ein.🫧Wenn es für dich angenehm ist,dann schließe sanft deine Augen …oder lass sie weich geöffnet.⏸️
 
-Lege eine oder beide Hände auf dein Herz –oder auf eine andere Stelle deines Körpers,wo sich die Berührung angenehm anfühlt.🫧Spüre diese Berührung.Die Wärme …die Verbindung.⏸️
+Lege eine oder beide Hände auf dein Herz –oder auf eine andere Stelle deines Körpers,wo sich die Berührung angenehm anfühlt.🫧Spüre diese Berührung. Die Wärme …die Verbindung.⏸️
 
-Nimm ein paar sanfte Atemzüge …und erlaube deinem Herzen, sich zu [öffnen.So](http://öffnen.So) wie eine Blume,die sich dem Licht der Sonne zuwendet.🫧
+Nimm ein paar sanfte Atemzüge …und erlaube deinem Herzen, sich zu öffnen. So wie eine Blume,die sich dem Licht der Sonne zuwendet.🫧
 
 #### 🌿 **Was brauche ich wirklich?**
 
@@ -29,7 +29,7 @@ Stelle dir nun innerlich die Frage:
 
 > *„Was brauche ich – was brauche ich wirklich?“*⏸️Wenn ein Tag vergeht,und dieses Bedürfnis nicht erfüllt wurde …ist dieser Tag nicht vollständig?🫧
 
-Welche Antwort kommt ganz natürlich von innen?Versuche, ein universelles, menschliches Bedürfnis zu benennen …⏸️Zum Beispiel:
+Welche Antwort kommt ganz natürlich von innen? Versuche, ein universelles, menschliches Bedürfnis zu benennen …⏸️Zum Beispiel:
 
 > *„Ich möchte mich verbunden fühlen.“„Ich wünsche mir, geliebt zu sein.“„Ich sehne mich nach Frieden … nach Freiheit … nach Zugehörigkeit.“*🫧
 
@@ -45,7 +45,7 @@ Stelle dir jetzt eine zweite Frage:
 
 > *„Welche Worte wünsche ich mir von anderen zu hören?“*⏸️Worte, nach denen ich mich zutiefst sehne …die mich tief berühren würden,wenn ich sie wirklich hören dürfte.🫧
 
-Öffne dein Herz.Warte. Lausche.Welche Worte tauchen auf?⏸️Vielleicht hörst du:
+Öffne dein Herz. Warte. Lausche. Welche Worte tauchen auf?⏸️Vielleicht hörst du:
 
 > *„Ich liebe dich.“„Du bist wichtig.“„Ich bin für dich da.“*🫧
 
@@ -59,9 +59,9 @@ Zum Beispiel:
 
 Nimm dir nun Zeit,deine aufgeschriebenen Sätze noch einmal in Ruhe zu lesen.🫧Wähle zwei bis vier aus,die dich besonders ansprechen.⏸️Diese Worte sind wie ein Geschenk,das du dir selbst machen darfst –wieder und wieder.🫧
 
-Lass sie in dir klingen …und sage sie dir selbst,behutsam … sanft …⏸️wie du es für einen geliebten Menschen tun würdest.Nur dieses Mal:flüstere sie dir selbst zu.🫧
+Lass sie in dir klingen …und sage sie dir selbst,behutsam … sanft …⏸️wie du es für einen geliebten Menschen tun würdest. Nur dieses Mal:flüstere sie dir selbst zu.🫧
 
-Spüre, wie sie in dir wirken.Lausche dem Echo …⏸️Wie klingt es in dir,wenn du dir selbst sagst:
+Spüre, wie sie in dir wirken. Lausche dem Echo …⏸️Wie klingt es in dir,wenn du dir selbst sagst:
 
 > *„Möge ich in Liebe ruhen.“„Möge ich mich mit mir verbunden fühlen.“*🫧
 
@@ -69,9 +69,9 @@ Wenn dein Geist abschweift –das ist völlig normal.⏸️Führe deine Aufmerks
 
 #### 🌼 **Abschied & Weitergehen**
 
-Und nun löse dich langsam von den Sätzen.Verweile noch einen Moment in deinem inneren Raum.⏸️Nimm wahr, was sich zeigt …und lass alles so sein, wie es ist.🫧
+Und nun löse dich langsam von den Sätzen. Verweile noch einen Moment in deinem inneren Raum.⏸️Nimm wahr, was sich zeigt …und lass alles so sein, wie es ist.🫧
 
-Vielleicht war das heute nur der Beginn …eine erste Annäherung an Worte,die wirklich zu dir gehören.⏸️Du darfst diesen Weg jederzeit fortsetzen.Immer wieder neu fragen:
+Vielleicht war das heute nur der Beginn …eine erste Annäherung an Worte,die wirklich zu dir gehören.⏸️Du darfst diesen Weg jederzeit fortsetzen. Immer wieder neu fragen:
 
 > *„Was brauche ich gerade?“„Was möchte ich gerne hören?“*🫧
 

@@ -34,7 +34,7 @@ Resonanz ist:
 - **Ein Anerkennen** – nicht ein Bewerten.
 - **Ein Erwidern** – nicht ein Reagieren.
 
-In der Resonanz zeigt sich das, was Peter F. Schmid als *„Begegnung im Modus der Authentizität“* beschreibtDiagnose durch Dialog. Es geht nicht darum, zu *machen*, sondern **sich zu zeigen** und dem anderen Raum zu geben, sich selbst zu zeigen.
+In der Resonanz zeigt sich das, was Peter F. Schmid als *„Begegnung im Modus der Authentizität“* beschreibt Diagnose durch Dialog. Es geht nicht darum, zu *machen*, sondern **sich zu zeigen** und dem anderen Raum zu geben, sich selbst zu zeigen.
 
 #### 3. Therapeutische Beziehung: Resonanz statt Methode
 
@@ -69,4 +69,4 @@ Empathie ist kein Mittel zum Zweck. Sie ist das Ziel selbst. Und Resonanz ist ih
 - Eva-Maria Biermann-Ratjen: *Gesprächspsychotherapie. Lehrbuch*2012_Biermann-Ratjen-Ec…
 - Jürgen Kriz: *Rogers als empirischer Psychotherapieforscher*Rogers-Wissen 1
 
-💬 **Was bedeutet Empathie für dich – in deiner beruflichen Rolle oder in deinen Beziehungen?**Ich freue mich auf Kommentare, Reflexionen und Resonanz.
+💬 **Was bedeutet Empathie für dich – in deiner beruflichen Rolle oder in deinen Beziehungen?** Ich freue mich auf Kommentare, Reflexionen und Resonanz.

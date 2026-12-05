@@ -42,11 +42,11 @@ Ein Beispiel für eine **Honorarnote** könnte so aussehen:
 
 **Dein Name** Deine AdressePLZ, Ort
 
-**Name des Klienten** Adresse des KlientenPLZ, Ort
+**Name des Klienten** Adresse des Klienten PLZ, Ort
 
-**Rechnungsdatum**: [TT.MM](http://TT.MM).JJJJ
+**Rechnungsdatum**: TT.MM.JJJJ
 
-**Leistungsbeschreibung**:"Beratung im Rahmen der Lebensberatungsausbildung unter Supervision"Datum der Beratung: [TT.MM](http://TT.MM).JJJJDauer: 60 Minuten
+**Leistungsbeschreibung**:"Beratung im Rahmen der Lebensberatungsausbildung unter Supervision"Datum der Beratung: TT.MM.JJJJDauer: 60 Minuten
 
 **Aufwandsentschädigung**: EUR 40,00
 
@@ -54,7 +54,7 @@ Ein Beispiel für eine **Honorarnote** könnte so aussehen:
 
 **Umsatzsteuer**: Gemäß § 6 Abs. 1 Z 27 UStG von der Umsatzsteuer befreit (Kleinunternehmerregelung).
 
-**Zahlungsbedingungen**: Bitte überweisen Sie den Betrag innerhalb von 14 Tagen auf folgendes Konto:IBAN: XXXX XXXX XXXX XXXXBIC: XXXXXXXX
+**Zahlungsbedingungen**: Bitte überweisen Sie den Betrag innerhalb von 14 Tagen auf folgendes Konto: IBAN: XXXX XXXX XXXX XXXXBIC: XXXXXXXX
 
 #### 4. **Wichtige Hinweise**
 

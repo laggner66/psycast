@@ -26,21 +26,25 @@ Diese Einleitung markiert den Startpunkt unseres Blog-Beitrags: Wir zeichnen nac
 
 ### 1) Ausgangslage & Auftrag – ein System in der Krise
 
-Neue Kolleg:innen fühlten sich *nicht zugehörig*, Dienstpläne wirkten willkürlich, informelle Koalitionen dominierten, die Leitung hatte Autorität eingebüßt. Der Auftrag: **Klare Regeln und Strukturen, die für alle gelten.**Das **Lagebild in vier Perspektiven** (Leitung, Neue, Team, Organisation) verhinderte vorschnelle Parteinahme und sammelte alle relevanten Wahrheiten, bevor entschieden wurde.
+Neue Kolleg:innen fühlten sich *nicht zugehörig*, Dienstpläne wirkten willkürlich, informelle Koalitionen dominierten, die Leitung hatte Autorität eingebüßt. Der Auftrag: **Klare Regeln und Strukturen, die für alle gelten.** Das **Lagebild in vier Perspektiven** (Leitung, Neue, Team, Organisation) verhinderte vorschnelle Parteinahme und sammelte alle relevanten Wahrheiten, bevor entschieden wurde.
 
 ### 2) Drei Systemprinzipien – „Hellinger meets Governance“
 
 Die Diagnose wurde konsequent an drei Prinzipien ausgerichtet und operativ übersetzt:
 
-- **Zugehörigkeit:** Gesicherter Platz ab Tag 1.**Praxis:** Strukturiertes Onboarding mit 2 Mentor:innen, Check-ins in **Woche 1/4/7**, „**Stimme der Neuen**“ eröffnet Reviews.
-- **Reihenfolge:** Erfahrung wird **gewürdigt** – und **verpflichtet** zu Mentoring.**Praxis:** Senior:innen planen Lernschichten, berichten regelmäßig über Mentoring-Fortschritte.
-- **Leistung/Ausgleich:** Beiträge werden sichtbar und fair verteilt.**Praxis:** **Fairness-Index** (±10 % Toleranz) mit **Ampel** (GRÜN/GELB/ROT) und transparenten Kriterien.
+- **Zugehörigkeit:** Gesicherter Platz ab Tag 1.  
+**Praxis:** Strukturiertes Onboarding mit 2 Mentor:innen, Check-ins in **Woche 1/4/7**, „**Stimme der Neuen**“ eröffnet Reviews.
+- **Reihenfolge:** Erfahrung wird **gewürdigt** – und **verpflichtet** zu Mentoring.  
+**Praxis:** Senior:innen planen Lernschichten, berichten regelmäßig über Mentoring-Fortschritte.
+- **Leistung/Ausgleich:** Beiträge werden sichtbar und fair verteilt.  
+**Praxis:** **Fairness-Index** (±10 % Toleranz) mit **Ampel** (GRÜN/GELB/ROT) und transparenten Kriterien.
 
 **Kernnutzen:** Die Prinzipien bleiben nicht moralisch, sondern werden als **Prozesse mit Terminen und Indikatoren**geführt.
 
 ### 3) Kommunikationskodex – Struktur schafft Sicherheit
 
-Statt vager Appelle: **Ich-Botschaften**, **2-Minuten-Timer**, **Stopp-Regel**, **Reflecting Team**.**Warum das wirkt:** In erhitzten Systemen sind **Geländer** hilfreicher als Freiräume; der Kodex senkt Erregung, schützt Minderheiten (Neuzugänge) und macht Moderation handhabbar.
+Statt vager Appelle: **Ich-Botschaften**, **2-Minuten-Timer**, **Stopp-Regel**, **Reflecting Team**.  
+**Warum das wirkt:** In erhitzten Systemen sind **Geländer** hilfreicher als Freiräume; der Kodex senkt Erregung, schützt Minderheiten (Neuzugänge) und macht Moderation handhabbar.
 
 **Übertrag in Einzel-/Paarberatung:** Für strittige Themen Redezeit-Rituale einführen; nach jedem Slot **Spiegeln statt Debattieren**.
 
@@ -58,19 +62,21 @@ Der **Fairness-Index** übersetzt „gefühlte Ungerechtigkeit“ in überprüfb
 
 ### 5) Rollen klären – RACI verhindert Grauzonen
 
-**RACI** (Responsible, Accountable, Consulted, Informed) wurde für Dienstplan, Onboarding/Mentoring, Urlaub, Konfliktklärung festgelegt.**Wirkprinzip:** RACI **entzieht** informeller Macht den Nährboden, **entlastet** Leitung und macht Erwartungen **justiziabel**.
+**RACI** (Responsible, Accountable, Consulted, Informed) wurde für Dienstplan, Onboarding/Mentoring, Urlaub, Konfliktklärung festgelegt.  
+**Wirkprinzip:** RACI **entzieht** informeller Macht den Nährboden, **entlastet** Leitung und macht Erwartungen **justiziabel**.
 
 **Übertrag:** In Familien/Patchwork klärt RACI z. B. Hausaufgaben, Absprachen, Entscheidungswege.
 
 ### 6) Verankerung – KPIs, Reviews, kurzer Regelkreis
 
-Statt Hoffen: **Monatsreview** und **Quartalsblick** mitOnboarding-Fortschritt, Fairness-Index, Fluktuation/Krankenstand, Entwertungs-Incidents, Supervisions-Zielerreichung.**Transparenz** baut Misstrauen ab und hält Musterveränderung **auf Kurs**.
+Statt Hoffen: **Monatsreview** und **Quartalsblick** mit Onboarding-Fortschritt, Fairness-Index, Fluktuation/Krankenstand, Entwertungs-Incidents, Supervisions-Zielerreichung.**Transparenz** baut Misstrauen ab und hält Musterveränderung **auf Kurs**.
 
 ### 7) Konsequenzkorridor – ohne Drohen, aber mit Folgen
 
 **Fünf Stufen:**
 
-1. Hinweis (protokolliert) → 2) Auflage (konkret + Termin) → 3) Funktionsentzug → 4) Rollenwechsel/Versetzung → 5) Personalrecht.**Haltung:** Konsequenzen sind **fürsorglich**, weil sie das Ganze schützen.
+1. Hinweis (protokolliert) → 2) Auflage (konkret + Termin) → 3) Funktionsentzug → 4) Rollenwechsel/Versetzung → 5) Personalrecht.  
+**Haltung:** Konsequenzen sind **fürsorglich**, weil sie das Ganze schützen.
 
 ### 8) Praxisfälle – vom Wissen ins Handeln
 

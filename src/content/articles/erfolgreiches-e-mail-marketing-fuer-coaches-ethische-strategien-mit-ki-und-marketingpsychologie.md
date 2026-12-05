@@ -65,7 +65,7 @@ Du fragst dich, wie du das alles praktisch umsetzen kannst? Hier sind einige ein
 1. **Willkommensserie für neue Klienten:** Sobald sich jemand in deine E-Mail-Liste einträgt, verschickst du eine Serie von automatisierten E-Mails. Die erste E-Mail stellt dich und deinen Coaching-Stil vor. In der zweiten E-Mail bietest du eine kostenlose Ressource an – wie z. B. ein Arbeitsblatt zur Persönlichkeitsentwicklung. Die dritte E-Mail enthält eine Einladung zu einem persönlichen Gespräch oder einer weiteren vertiefenden Session.
 1. **Automatisierte Follow-up-E-Mails nach Sitzungen:** Nach jeder Coaching-Sitzung kannst du automatisch eine E-Mail verschicken, die dem Klienten hilft, die Sitzung zu reflektieren. Du könntest z. B. eine Übung oder einen zusätzlichen Tipp anbieten, der auf die letzte Sitzung aufbaut.
 
-#### **Bist du bereit für den nächsten Schritt? **
+#### **Bist du bereit für den nächsten Schritt?** 
 
 #### **Melde dich zu meinem Workshop an!**
 

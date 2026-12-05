@@ -25,6 +25,6 @@ Bei der Nutzung von KI-Tools gilt: keine personenbezogenen oder sensiblen Klient
 
 ## Fazit
 
-Technologie sollte der therapeutischen Arbeit dienen, nicht sie ersetzen. Ein Werkzeug wie Genspark kann Zeit zurückgeben und mehr Raum für die therapeutische Beziehung schaffen – vorausgesetzen, es wird unter Berücksichtigung berufsethischer Richtlinien und Datenschutzbestimmungen eingesetzt.
+Technologie sollte der therapeutischen Arbeit dienen, nicht sie ersetzen. Ein Werkzeug wie Genspark kann Zeit zurückgeben und mehr Raum für die therapeutische Beziehung schaffen – vorausgesetzt, es wird unter Berücksichtigung berufsethischer Richtlinien und Datenschutzbestimmungen eingesetzt.
 
 *Hinweis: Dieser Artikel dient der Information und stellt keine therapeutische Beratung dar.*

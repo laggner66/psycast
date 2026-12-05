@@ -46,7 +46,7 @@ publishDate: "2025-04-03T14:38:35.802Z"
 - Symptome wie innere Unruhe, Erschöpfung, gedrückte Stimmung und sozialer Rückzug sind erkennbar.
 - Sie befindet sich in einer aktiven, aber belastenden Umstrukturierungsphase.
 
-##### **2. F34.1 Dysthymia (Lang andauernde depressive Verstimmung) – ***(differenzialdiagnostisch)***
+##### **2. F34.1 Dysthymia (Lang andauernde depressive Verstimmung) – *(differenzialdiagnostisch)***
 
 **Begründung:**
 

@@ -44,9 +44,9 @@ Natürlich arbeiten Berater:innen und Psychotherapeut:innen mit Werkzeugen – a
 
 > **Nicht die Methode bestimmt den Menschen – sondern der Mensch bestimmt, ob die Methode sinnvoll ist.**
 
-Ein oft genanntes Bild:„Ich schenke dir eine Rose – nicht damit du dich freust, sondern weil ich mich dir zuwenden will.“
+Ein oft genanntes Bild: „Ich schenke dir eine Rose – nicht damit du dich freust, sondern weil ich mich dir zuwenden will.“
 
-**Absichtslosigkeit** ist hier nicht gleichbedeutend mit Gleichgültigkeit. Sie bedeutet vielmehr:Ich bin da – ohne Plan, aber mit innerer Präsenz.
+**Absichtslosigkeit** ist hier nicht gleichbedeutend mit Gleichgültigkeit. Sie bedeutet vielmehr: Ich bin da – ohne Plan, aber mit innerer Präsenz.
 
 ### Drei Wege – eine Wurzel: Personzentriert, Experientiell, Prozessorientiert
 

@@ -189,8 +189,8 @@ Ein Genogramm ist eine grafische Darstellung der Familienstruktur, die Beziehung
 
 - Beginne mit **Anna** oben als eine einzelne Figur.
 - Zeichne darunter **Maria**, die als Tochter mit Anna durch eine senkrechte Linie verbunden ist.
-- Füge **Sophie **als Tochter von Maria ein und verbinde sie ebenfalls senkrecht darunter.
-- Setze **Michael **seitlich neben **Maria**.
+- Füge **Sophie** als Tochter von Maria ein und verbinde sie ebenfalls senkrecht darunter.
+- Setze **Michael** seitlich neben **Maria**.
 1. **Symbole verwenden**:
 
 - Verwende **Kreise** für weibliche Familienmitglieder (Anna, Maria, Sophie) und **Quadrate** für männliche Familienmitglieder (Michael).

@@ -97,7 +97,7 @@ Ein scheinbares Paradox: Manche Kinder suchen unbewusst wieder jene Situationen 
 - Ein- und Durchschlafprobleme
 - Permanente Unruhe und ständiger „innerer Alarmzustand“
 
-#### **E. Erschütterung auf der Bedürfnissebene**
+#### **E. Erschütterung auf der Bedürfnisebene**
 
 - **Hilflosigkeit** statt bloßer Angst
 - **Zerbrochenes Vertrauen** in sich selbst und andere

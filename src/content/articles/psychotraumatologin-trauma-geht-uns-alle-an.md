@@ -4,8 +4,8 @@ category: "Sonstiges"
 tags: ["Traumatherapie", "MaggieSchauer", "Psychotraumatologie", "NarrativeExpositionstherapie", "HumanitäreArbeit", "KlinischePsychologie", "TraumaBehandlung"]
 originalUrl: "https://www.counselorakademie.com/post/psychotraumatologin-trauma-geht-uns-alle-an"
 readingTime: "5 Min."
-excerpt: "Dr. Margarete \"Maggie\" Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
-metaDescription: "Dr. Margarete \"Maggie\" Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
+excerpt: "Dr. Margarete „Maggie“ Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
+metaDescription: "Dr. Margarete „Maggie“ Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
 publishDate: "2024-11-24T23:02:34.255Z"
 ---
 
@@ -13,7 +13,7 @@ Dr. Margarete "Maggie" Schauer ist eine herausragende Persönlichkeit in der kli
 
 Maggie Schauer ist klinische Psychologin und spezialisiert im Bereich von Traumafolgestörungen. Sie ist als Privatdozentin und Forscherin an der Universität Konstanz tätig. Zusammen mit Thomas Elbert und Frank Neuner hat sie die Narrative Expositionstherapie (NET) zur Behandlung von Traumafolgestörungen entwickelt. In verschiedenen Forschungsprojekten zu multipler und komplexer Traumatisierung sowie zu transgenerationalen Folgen von Gewalt und Vernachlässigung ist sie mitbeteiligt.
 
-Maggie Schauer arbeitet in Therapie- und Hilfsprojekten in Kriegs- und Krisengebieten. So ist sie tätig in Flüchtlingslagern nach humanitären- und Naturkatastrophen, in Demobilisierungsprojekten für Kindersoldaten und in Herkunftsländern mit Überlebenden von Folter und Menschenrechtsverletzungen (u.a. Überlebende des Kosovokrieges, Sudanvertriebene in Uganda, Kindersoldaten in Kongo und Kolumbien, Drogenabhängige Exkombattanten in Somalia, politische Gefangene in Rumänien und Türkei, Waisenkinder in Tanzania, Tsunami- und Kriegsüberlebende in Sri Lanka) sowie in Deutschland mit Asylbewerbern. Sie ist Gründungsmitglied von *vivo international* ([www.vivo.org](http://www.vivo.org)), einer NGO zur Prävention und Behandlung von traumatischem Stress, und Mitglied im Vorstand des *Babyforums*, einem Netzwerk von Fachkräften zur Betreuung von Schwangeren, Vorsorge bei Kindswohlgefährdung und für «Frühe Hilfen».
+Maggie Schauer arbeitet in Therapie- und Hilfsprojekten in Kriegs- und Krisengebieten. So ist sie tätig in Flüchtlingslagern nach humanitären- und Naturkatastrophen, in Demobilisierungsprojekten für Kindersoldaten und in Herkunftsländern mit Überlebenden von Folter und Menschenrechtsverletzungen (u.a. Überlebende des Kosovokrieges, Sudanvertriebene in Uganda, Kindersoldaten in Kongo und Kolumbien, Drogenabhängige Exkombattanten in Somalia, politische Gefangene in Rumänien und Türkei, Waisenkinder in Tanzania, Tsunami- und Kriegsüberlebende in Sri Lanka) sowie in Deutschland mit Asylbewerbern. Sie ist Gründungsmitglied von *vivo international* ([www.vivo.org](http://www.vivo.org)), einer NGO zur Prävention und Behandlung von traumatischem Stress, und Mitglied im Vorstand des *Babyforums*, einem Netzwerk von Fachkräften zur Betreuung von Schwangeren, Vorsorge bei Kindeswohlgefährdung und für «Frühe Hilfen».
 
 Entwicklung der Narrativen Expositionstherapie (NET)
 

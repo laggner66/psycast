@@ -22,11 +22,11 @@ Der Workshop kreist um ein zentrales menschliches Grundthema:
 
 #### **1. Kränkung als alltägliches Beziehungsgeschehen**
 
-Wir hören Beispiele aus Partnerschaft, Familie, Nachbarschaft, Arbeit. Die Gruppe zeigt: **Kränkung ist ein sozialer Schmerz und wirkt wie ein körperlicher Schmerz. **Sie entsteht dort, wo Erwartungen, Bilder und Zuschreibungen brechen.
+Wir hören Beispiele aus Partnerschaft, Familie, Nachbarschaft, Arbeit. Die Gruppe zeigt: **Kränkung ist ein sozialer Schmerz und wirkt wie ein körperlicher Schmerz.** Sie entsteht dort, wo Erwartungen, Bilder und Zuschreibungen brechen.
 
 #### **2. Enttäuschung als heilsamer Prozess**
 
-Ein starkes Motiv: **Ent-Täuschung bedeutet, eine Illusion hinter sich zu lassen. **Damit entsteht oft eine neue Klarheit. Viele Erkenntnisse entstehen im Moment, in dem jemand bemerkt: *„Ich habe mich getäuscht – und jetzt sehe ich klar.“*
+Ein starkes Motiv: **Ent-Täuschung bedeutet, eine Illusion hinter sich zu lassen.** Damit entsteht oft eine neue Klarheit. Viele Erkenntnisse entstehen im Moment, in dem jemand bemerkt: *„Ich habe mich getäuscht – und jetzt sehe ich klar.“*
 
 #### **3. Grenzen, Rollen, Verantwortung**
 
@@ -41,7 +41,7 @@ Kränkung führt zu **Abgrenzung**, aber auch zu **Rollenkonflikten**. Immer wie
 
 #### **4. Selbstachtung und Loslassen**
 
-Im Workshop entsteht ein reifer Gedanke: **Nicht alles muss verziehen werden – aber vieles kann losgelassen werden. **Loslassen schützt Würde, Präsenz, Selbstachtung. Mehrere Personen schildern innere Wachstumsprozesse, die genau daraus entstehen.
+Im Workshop entsteht ein reifer Gedanke: **Nicht alles muss verziehen werden – aber vieles kann losgelassen werden.** Loslassen schützt Würde, Präsenz, Selbstachtung. Mehrere Personen schildern innere Wachstumsprozesse, die genau daraus entstehen.
 
 #### **5. Narzissmus, Empathie und Macht**
 
@@ -53,11 +53,11 @@ Wir hören unterschiedliche Formen von Kränkung:
 - Menschen, die Schuldumkehr betreiben
 - Personen, denen jeder Respekt fehlt
 
-Gemeinsames Muster:**Starke äußere Figuren treffen auf verletzbare innere Anteile.**Und umgekehrt.
+Gemeinsames Muster:**Starke äußere Figuren treffen auf verletzbare innere Anteile.** Und umgekehrt.
 
 #### **6. Teamdynamiken & Organisationen**
 
-Ein großes Thema:**Wie Kränkungen ganze Systeme blockieren.**Ein Beispiel:Eine Pflegedienstleiterin kämpft mit einer spaltenden Primaria,fehlender Unterstützung, emotionalen Zumutungen und Grenzüberschreitungen.
+Ein großes Thema:**Wie Kränkungen ganze Systeme blockieren.** Ein Beispiel: Eine Pflegedienstleiterin kämpft mit einer spaltenden Primaria,fehlender Unterstützung, emotionalen Zumutungen und Grenzüberschreitungen.
 
 Der Workshop zeigt:**Kränkung ist nie nur individuell – sie ist immer systemisch.**
 
@@ -74,13 +74,13 @@ Die Gruppe erlebt, dass **Wissen und Körperresonanz zusammengehören.**
 
 #### **8. Personzentrierte Haltung als Transformationskraft**
 
-Ein roter Faden des Workshops:Das personzentrierte Dreieck wirkt:
+Ein roter Faden des Workshops: Das personzentrierte Dreieck wirkt:
 
 - Präsenz
 - Empathie
 - bedingungsfreie Wertschätzung
 
-Es entsteht spürbar im Raum.Das Zuhören selbst verändert – ohne Methode.
+Es entsteht spürbar im Raum. Das Zuhören selbst verändert – ohne Methode.
 
 #### **9. Energie, Resonanz, innere Räume**
 

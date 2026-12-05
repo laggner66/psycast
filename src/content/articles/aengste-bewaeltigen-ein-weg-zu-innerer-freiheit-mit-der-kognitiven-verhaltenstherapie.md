@@ -5,8 +5,8 @@ tags: ["kognitive Verhaltenstherapie", "Selbsthilfe", "Psychotherapie"]
 originalUrl: "https://www.counselorakademie.com/post/ängste-bewältigen-ein-weg-zu-innerer-freiheit-mit-der-kognitiven-verhaltenstherapie"
 readingTime: "4 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_3f90b007122341948919ed794fa1587c~mv2.jpeg"
-excerpt: "Entdecke, wie das Buch \"Ängste bewältigen\" von David A. Clark und Aaron T. Beck dir helfen kann, mithilfe der kognitiven Verhaltenstherapie"
-metaDescription: "Entdecke, wie das Buch \"Ängste bewältigen\" von David A. Clark und Aaron T. Beck dir helfen kann, mithilfe der kognitiven Verhaltenstherapie"
+excerpt: "Entdecke, wie das Buch „Ängste bewältigen“ von David A. Clark und Aaron T. Beck dir helfen kann, mithilfe der kognitiven Verhaltenstherapie"
+metaDescription: "Entdecke, wie das Buch „Ängste bewältigen“ von David A. Clark und Aaron T. Beck dir helfen kann, mithilfe der kognitiven Verhaltenstherapie"
 publishDate: "2024-11-06T10:59:13.821Z"
 ---
 

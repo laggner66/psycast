@@ -16,9 +16,9 @@ Diese Übung führt dich Schritt für Schritt durch den inneren Raum einer Krän
 
 ### **1. Ankommen**
 
-Setz dich bequem hin.Atme ein paarmal ruhig ein und aus. Spüre deinen Körper. Spüre die Schwere, die Auflagepunkte, den Rhythmus des Atems.
+Setz dich bequem hin. Atme ein paarmal ruhig ein und aus. Spüre deinen Körper. Spüre die Schwere, die Auflagepunkte, den Rhythmus des Atems.
 
-Sag innerlich:Ich bin hier.Ich bin sicher. Ich darf fühlen, was ich fühle.
+Sag innerlich: Ich bin hier. Ich bin sicher. Ich darf fühlen, was ich fühle.
 
 ### **2. Die Kränkung benennen**
 
@@ -50,7 +50,7 @@ Sag dir selbst: Ich erkenne, was in mir schmerzt.
 
 ### **5. Die Perspektive öffnen**
 
-Stell dir den anderen Menschen vor.Nicht um zu entschuldigen.Nur um zu verstehen.
+Stell dir den anderen Menschen vor. Nicht um zu entschuldigen. Nur um zu verstehen.
 
 Welche Geschichte könnte er haben. Welche Überforderung. Welche Blindheit. Welche Angst.
 
@@ -60,7 +60,7 @@ Das löst nicht den Schmerz. Aber es entlädt die Wucht.
 
 ### **6. Dein Schutz und deine Grenze**
 
-Frag dich:Was brauche ich, damit ich mich sicher fühle. Welche Grenze ist sinnvoll. Was will ich für mich klären.
+Frag dich: Was brauche ich, damit ich mich sicher fühle. Welche Grenze ist sinnvoll. Was will ich für mich klären.
 
 Sag dir: Ich darf mich schützen. Ich darf Grenzen setzen.
 
@@ -78,15 +78,15 @@ Sag dir: Ich lasse die Last zurück, Schritt für Schritt.
 
 ### **8. Selbstmitgefühl aktivieren**
 
-Lege eine Hand auf deine Brust.Oder auf deinen Bauch.Spüre die Wärme.
+Lege eine Hand auf deine Brust. Oder auf deinen Bauch. Spüre die Wärme.
 
-Sag zu dir: Ich sehe meinen Schmerz.  Ich bin an meiner Seite.Ich verdiene Achtung und Zuwendung.
+Sag zu dir: Ich sehe meinen Schmerz.  Ich bin an meiner Seite. Ich verdiene Achtung und Zuwendung.
 
 Selbstmitgefühl heilt, was andere verletzt haben.
 
 ### **9. Entscheidung für deinen Weg**
 
-Frag dich:Welcher nächste kleine Schritt tut mir gut.
+Frag dich: Welcher nächste kleine Schritt tut mir gut.
 
 Ein Gespräch. Eine Grenze. Ein Ausatmen. Eine Pause. Ein Stück Wahrheit.
 
@@ -94,6 +94,6 @@ Sag dir: Ich gestalte meinen Weg weiter. Kränkungen definieren mich nicht.
 
 ### **10. Abschluss**
 
-Atme noch einmal tief ein und aus.Spüre deinen Körper. Spüre die Klarheit. Spüre die Selbstverbindung.
+Atme noch einmal tief ein und aus. Spüre deinen Körper. Spüre die Klarheit. Spüre die Selbstverbindung.
 
-Sag innerlich: Ich bin wieder bei mir.Ich gehe gestärkt weiter.
+Sag innerlich: Ich bin wieder bei mir. Ich gehe gestärkt weiter.

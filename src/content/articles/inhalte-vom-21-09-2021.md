@@ -177,8 +177,8 @@ Das bio-psycho-soziale Modell ist ein holistischer Ansatz, der hilft, die Komple
 
 Cancelculture, ist ein politisches Schlagwort, das systematische Bestrebungen zum partiellen sozialen Ausschluss von Personen oder Organisationen bezeichnet, denen beleidigende, diskriminierende, rassistische, antisemitische, verschwörungsideologische, bellizistische, misogyne, homophobe oder transphobe Aussagen beziehungsweise Handlungen vorgeworfen werden.
 
-**17:50 ENDE **
+**17:50 ENDE** 
 
-**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen. **
+**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen.** 
 
 **Herzlichen Dank!**

@@ -16,17 +16,17 @@ publishDate: "2025-03-31T20:36:56.451Z"
 
 Besonders belastend empfindet sie wiederholte kommunikative Missverständnisse in ihrem Freundeskreis, bei denen sie sich unverstanden und abgelehnt fühlt. Sie beschreibt ein starkes Bedürfnis nach Klärung und Verstehen, reflektiert viel, kann aber keine konkrete Ursache identifizieren. In der Therapie zeigt sie sich sehr offen, selbstreflektiert und motiviert zur Veränderung. Themen wie Zugehörigkeit, Selbstwert und Kommunikationsmuster stehen im Zentrum.
 
-**„Ich will es einfach nur gut machen.“**Ein Satz, der hängen bleibt. Eine Klientin, 31 Jahre alt, sitzt in der Praxis. Sie arbeitet, sie plant Urlaub, sie hat Freunde. Und doch: Sie fühlt sich grundlos traurig, innerlich leer und zunehmend missverstanden.
+**„Ich will es einfach nur gut machen.“** Ein Satz, der hängen bleibt. Eine Klientin, 31 Jahre alt, sitzt in der Praxis. Sie arbeitet, sie plant Urlaub, sie hat Freunde. Und doch: Sie fühlt sich grundlos traurig, innerlich leer und zunehmend missverstanden.
 
-Was sie erzählt, trifft viele:„Ich stelle eine Frage – und plötzlich herrscht dicke Luft.“„Ich erkläre mich – und werde unterbrochen.“„Ich versuche, niemanden zu verletzen – und stehe am Ende als die Schuldige da.“
+Was sie erzählt, trifft viele: „Ich stelle eine Frage – und plötzlich herrscht dicke Luft.“„Ich erkläre mich – und werde unterbrochen.“„Ich versuche, niemanden zu verletzen – und stehe am Ende als die Schuldige da.“
 
 In ihrer Stimme liegt keine Wut, sondern Erschöpfung. Eine stille Verzweiflung, die sich nicht durch laute Vorwürfe entlädt, sondern in einem verzweifelten „Warum?“ feststeckt. Warum reicht es nicht, einfach Interesse zu zeigen? Warum wird Hinterfragen als Angriff erlebt?
 
-**Das Paradox: Funktional im Außen, verzweifelt im Innen.**Die Klientin ist reflektiert, klug, sensibel – und dennoch in einer Dauerschleife aus Selbstzweifeln gefangen. Sie stellt sich in Frage, weil andere sie nicht verstehen (wollen?). Ihre Geschichte zeigt, wie schmerzhaft es sein kann, sich mitzuteilen – wenn das Gegenüber nicht hören will.
+**Das Paradox: Funktional im Außen, verzweifelt im Innen.** Die Klientin ist reflektiert, klug, sensibel – und dennoch in einer Dauerschleife aus Selbstzweifeln gefangen. Sie stellt sich in Frage, weil andere sie nicht verstehen (wollen?). Ihre Geschichte zeigt, wie schmerzhaft es sein kann, sich mitzuteilen – wenn das Gegenüber nicht hören will.
 
-**Und doch: Es gibt **[**Hoffnung.**](http://Hoffnung.In)[In](http://Hoffnung.In) der Therapie entwickelt sie die Idee eines „sozialen Puffers“ – ein gedanklicher Schutzraum, bevor die emotionale Wucht einer Missdeutung sie trifft. Sie beginnt, Gruppen zu beobachten, zu analysieren. Nicht mehr nur Betroffene sein, sondern Beobachterin. Forscherin ihrer eigenen sozialen Welt.
+**Und doch: Es gibt** **Hoffnung.** In der Therapie entwickelt sie die Idee eines „sozialen Puffers“ – ein gedanklicher Schutzraum, bevor die emotionale Wucht einer Missdeutung sie trifft. Sie beginnt, Gruppen zu beobachten, zu analysieren. Nicht mehr nur Betroffene sein, sondern Beobachterin. Forscherin ihrer eigenen sozialen Welt.
 
-Ein kraftvoller Schritt.Denn manchmal beginnt Veränderung dort, wo man aufhört, sich selbst als Problem zu sehen – und beginnt, sich selbst als Schatztruhe zu betrachten, die andere einfach nicht zu öffnen wissen.
+Ein kraftvoller Schritt. Denn manchmal beginnt Veränderung dort, wo man aufhört, sich selbst als Problem zu sehen – und beginnt, sich selbst als Schatztruhe zu betrachten, die andere einfach nicht zu öffnen wissen.
 
 #### 📋 **ICD-10-Diagnosehypothese**
 

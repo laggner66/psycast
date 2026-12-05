@@ -24,7 +24,7 @@ Mentaltrainer können folgende Aufgaben im Zusammenhang mit **Z-Diagnosen** übe
 
 1. **Präventive Maßnahmen**: Mentaltrainer dürfen im Rahmen von **Stressbewältigung**, **Burnout-Prävention** oder **Resilienzförderung** tätig sein. Sie bieten Unterstützung an, bevor eine behandlungsbedürftige psychische Störung entsteht.
 1. **Motivationsförderung und Ressourcenstärkung**: Die Arbeit von Mentaltrainern kann auf die Stärkung von Ressourcen und die Entwicklung von Resilienz abzielen. Hierbei helfen sie den Klienten, mit Herausforderungen besser umzugehen.
-1. **Ziele setzen und Selbstwirksamkeit fördern**: Mentaltrainer unterstützen Klienten dabei, persönliche Ziele zu setzen und deren Erreichung zu verfolgen, was besonders im Zusammenhang mit **Lebensbewältigung (Z73)**wichtig ist.
+1. **Ziele setzen und Selbstwirksamkeit fördern**: Mentaltrainer unterstützen Klienten dabei, persönliche Ziele zu setzen und deren Erreichung zu verfolgen, was besonders im Zusammenhang mit **Lebensbewältigung (Z73)** wichtig ist.
 
 #### **Wichtige Abgrenzungen zur Lebens- und Sozialberatung, Psychotherapie und Psychologie**
 

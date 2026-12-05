@@ -48,6 +48,6 @@ Für kleine Unternehmer, die ihr Budget im Blick haben, gibt es einige günstige
 - **Call-Automatisierung**: Twilio (Basisversion)
 - **E-Mail-Marketing**: Mailchimp (kostenlos), Sendinblue (günstig)
 - **Chatbot**: ManyChat, Tidio
-- **Terminplanung**: Calendly (kostenlos), [YouCanBook.me](http://YouCanBook.me)
+- **Terminplanung**: Calendly (kostenlos), YouCanBook.me
 
 Falls du weitere Informationen zu einem spezifischen Tool benötigst oder eine konkrete Implementierungshilfe möchtest, lass es mich gerne wissen! Ich bin Thomas Laggner, Unternehmensberater, und unterstütze dich gerne bei der Planung und Umsetzung dieser Lösungen. Es gibt auch Förderungen von der Wirtschaftskammer, die dir helfen können, eine Menge Geld zu sparen. Zögere nicht, mir eine konkrete Situation zu schildern, damit ich gezielt helfen kann.

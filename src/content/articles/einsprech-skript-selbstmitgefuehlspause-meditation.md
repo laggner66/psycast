@@ -12,7 +12,7 @@ publishDate: "2025-04-19T16:20:26.542Z"
 
 *(mit Atem- und Sprechzeichen)*
 
-**Willkommen zur Selbstmitgefühlspause.**🫧Diese Meditation kann dich dabei unterstützen, dir selbst in einem schwierigen Moment freundlich zu begegnen.Du kannst sie jederzeit im Alltag anwenden – tagsüber oder nachts …… immer dann, wenn du etwas mehr Selbstmitgefühl brauchst.⏸️
+**Willkommen zur Selbstmitgefühlspause.** 🫧Diese Meditation kann dich dabei unterstützen, dir selbst in einem schwierigen Moment freundlich zu begegnen. Du kannst sie jederzeit im Alltag anwenden – tagsüber oder nachts …… immer dann, wenn du etwas mehr Selbstmitgefühl brauchst.⏸️
 
 #### 🧘‍♂️ **Ankommen**
 
@@ -90,7 +90,7 @@ Schenke dir selbst die Freundlichkeit, die du verdienst.⏸️
 #### 🌱 **Abschluss**
 
 Lass die Situation nun langsam in den Hintergrund treten … und spüre, wie es dir jetzt geht.
-🫧Erlaube jeder Empfindung, da zu sein.Und dir selbst – genauso zu sein, wie du gerade bist.⏸️
+🫧Erlaube jeder Empfindung, da zu sein. Und dir selbst – genauso zu sein, wie du gerade bist.⏸️
 
 Wenn du soweit bist,öffne in deinem eigenen Tempo wieder die Augen.
 🫧Nimm ein, zwei tiefere Atemzüge …… und komm ganz sanft ins Hier und Jetzt zurück.⏸️

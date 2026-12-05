@@ -54,7 +54,7 @@ Achtung: Fehlzeitentoleranz laut WKO nicht gegeben!
 
 ---
 
-#### **HAUPTWERK - EINE THEORIE DER PSYCHOTHERAPIE **
+#### **HAUPTWERK - EINE THEORIE DER PSYCHOTHERAPIE** 
 **(AUF EINEN BLICK)**
 
 **Dazu habe ich mir "Merk- und Lernkarten" erstellt:**

@@ -66,7 +66,7 @@ Besonders wichtig: **Eine Pflichtverletzung setzt immer ein schuldhaftes Verhalt
 
 ### 🌱 Warum die Fürsorgepflicht ein Schlüsselthema ist
 
-Gerade aus psychotherapeutischer Perspektive ist klar:Kinder brauchen nicht nur Wissen – sie brauchen Sicherheit, Vertrauen und echte Fürsorge, um ihr Potenzial entfalten zu können.
+Gerade aus psychotherapeutischer Perspektive ist klar: Kinder brauchen nicht nur Wissen – sie brauchen Sicherheit, Vertrauen und echte Fürsorge, um ihr Potenzial entfalten zu können.
 
 Eine Schule, die diese Verantwortung ernst nimmt,
 
@@ -78,7 +78,7 @@ Eine Schule, die diese Verantwortung ernst nimmt,
 
 ## Fazit: Fürsorge ist kein „Bonus“ – sie ist Pflicht!
 
-Die österreichischen Schulen tragen **eine klare gesetzliche und menschliche Verantwortung**: Sie sollen nicht nur unterrichten, sondern **Lebensräume schaffen**, in denen Kinder sicher aufwachsen können.Bildung ohne Fürsorge bleibt oberflächlich – echte Persönlichkeitsentwicklung aber wurzelt in Vertrauen, Schutz und Wertschätzung.
+Die österreichischen Schulen tragen **eine klare gesetzliche und menschliche Verantwortung**: Sie sollen nicht nur unterrichten, sondern **Lebensräume schaffen**, in denen Kinder sicher aufwachsen können. Bildung ohne Fürsorge bleibt oberflächlich – echte Persönlichkeitsentwicklung aber wurzelt in Vertrauen, Schutz und Wertschätzung.
 
 Wer Schulen stärkt, die diese Werte leben, investiert in die gesunde Zukunft unserer Gesellschaft.
 
@@ -96,9 +96,9 @@ Engagierte Fragen zeigen Schulen, dass ihre wichtige Rolle gesehen und wertgesch
 
 ### 1. **Zuerst: Was bedeutet „Mutbeteiligung“ überhaupt?**
 
-In manchen Situationen behaupten Schulen, das betroffene Kind sei „mitbeteiligt“, etwa durch Provokationen, „Zurückschlagen“ oder „unangemessenes Verhalten“.Oft wird damit leider versucht, die Verantwortung zwischen Opfer und Täter aufzuteilen.
+In manchen Situationen behaupten Schulen, das betroffene Kind sei „mitbeteiligt“, etwa durch Provokationen, „Zurückschlagen“ oder „unangemessenes Verhalten“. Oft wird damit leider versucht, die Verantwortung zwischen Opfer und Täter aufzuteilen.
 
-**Aber: Aus rechtlicher und psychologischer Sicht bleibt die Schule trotzdem verpflichtet, das Kind zu schützen. **Selbst wenn es eine "Mutbeteiligung" gäbe, **entbindet das die Schule keineswegs von der Pflicht**, präventiv einzugreifen, Gewalt zu unterbinden und Schutzräume zu schaffen.
+**Aber: Aus rechtlicher und psychologischer Sicht bleibt die Schule trotzdem verpflichtet, das Kind zu schützen.** Selbst wenn es eine "Mutbeteiligung" gäbe, **entbindet das die Schule keineswegs von der Pflicht**, präventiv einzugreifen, Gewalt zu unterbinden und Schutzräume zu schaffen.
 
 ## ✋ Konkrete Schritte für Eltern:
 
@@ -240,7 +240,7 @@ Bei schweren Fällen disziplinäre Schritte setzen (Verweise, Suspendierung etc.
 
 Schulpsycholog:innen, Beratungsstellen oder externe Mediator:innen einbinden.
 
-### 3. ⚠️ **Was die Direktion *****nicht***** darf:**
+### 3. ⚠️ Was die Direktion *nicht* darf:
 
 - **Bagatellisieren oder ignorieren:** Aussagen wie "Das wird sich schon beruhigen" oder "Da ist Ihr Kind selbst schuld" sind klare Pflichtverletzungen.
 - **Schuldzuweisungen ohne Aufklärung:** Es darf nicht pauschal dem Opfer eine Mitschuld gegeben werden, ohne den Fall sachlich zu prüfen.

@@ -20,7 +20,7 @@ Kundenbewertungen und Testimonials tragen maßgeblich dazu bei, dass ein Coach a
 
 Kunden verlassen sich zunehmend auf Bewertungen, um ihre Kaufentscheidungen zu treffen[3]. Sie dienen als sozialer Beweis und signalisieren, dass andere bereits gute Erfahrungen mit dem Coach gemacht haben. Dies reduziert das wahrgenommene Risiko für potenzielle Klienten und erhöht die Wahrscheinlichkeit einer Buchung.
 
-**Emotionale Verbindung **
+**Emotionale Verbindung** 
 
 Positive Bewertungen können eine emotionale Verbindung zu potenziellen Klienten herstellen[3]. Wenn diese lesen, dass andere ähnliche positive Erfahrungen gemacht haben, können sie sich besser vorstellen, selbst von dem Coaching zu profitieren. Dies fördert Vertrauen und Sympathie gegenüber dem Coach.
 

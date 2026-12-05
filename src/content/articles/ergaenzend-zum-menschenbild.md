@@ -16,7 +16,7 @@ publishDate: "2024-09-23T00:06:46.548Z"
 
 ---
 
-**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen. **
+**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen.** 
 
 **Herzlichen Dank!**
 

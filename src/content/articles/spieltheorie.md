@@ -88,13 +88,13 @@ Um die **Spieltheorie** zu erlernen, gibt es einige Schritte, die dich schrittwe
 
 - Es gibt verschiedene Websites und **Blogs**, die sich mit Spieltheorie und strategischem Denken beschäftigen:
 
-- [**GameTheory.net**](http://GameTheory.net) bietet Ressourcen, Aufgaben und Erklärungen, die dir bei den Grundlagen helfen.
+- **GameTheory.net** bietet Ressourcen, Aufgaben und Erklärungen, die dir bei den Grundlagen helfen.
 - Der **Blog von Tim Roughgarden**, einem Professor für Computer Science, bietet eine Übersicht über Vorträge und Papers, die für den Einstieg interessant sein können.
 - **Wikipedia** ist auch eine wertvolle Ressource, um Definitionen und Beispiele der verschiedenen Spielarten zu verstehen.
 
 #### 5. **Übungsaufgaben und Spiele simulieren**
 
-- Die Spieltheorie lernt man am besten durch das **Lösen von Übungsaufgaben** und die Simulation verschiedener Spielarten. Viele Bücher bieten solche Aufgaben, aber du kannst auch Websites wie [**Brilliant.org**](http://Brilliant.org) oder **Khan Academy** nutzen, um interaktive Aufgaben zu lösen.
+- Die Spieltheorie lernt man am besten durch das **Lösen von Übungsaufgaben** und die Simulation verschiedener Spielarten. Viele Bücher bieten solche Aufgaben, aber du kannst auch Websites wie **Brilliant.org** oder **Khan Academy** nutzen, um interaktive Aufgaben zu lösen.
 - **Spiele durchspielen**: Eine weitere Möglichkeit, Spieltheorie zu verstehen, ist das Spielen von **strategischen Brett- oder Kartenspielen**, wie z.B. Schach, Poker oder Diplomacy. Sie helfen dabei, strategisches Denken zu entwickeln und die Auswirkungen von Entscheidungen anderer Spieler zu verstehen.
 
 #### 6. **Arbeiten mit Beispielen aus der Praxis**

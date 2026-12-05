@@ -66,7 +66,7 @@ Ein Kriseninterventionsteam fungiert somit als „erste Hilfe“ für die Seele 
 
 **1. Personzentrierte Perspektive (Carl Rogers)**
 
-**Definition einer Krise:**Eine Krise entsteht, wenn eine Person eine Diskrepanz zwischen ihrem tatsächlichen Erleben und ihrem Selbstkonzept erlebt. Es fehlt die Integration zwischen dem, wer die Person ist (Selbst) und wer sie sein möchte (Ideal-Selbst). Diese Inkongruenz führt zu inneren Spannungen und psychischem Leid.
+**Definition einer Krise:** Eine Krise entsteht, wenn eine Person eine Diskrepanz zwischen ihrem tatsächlichen Erleben und ihrem Selbstkonzept erlebt. Es fehlt die Integration zwischen dem, wer die Person ist (Selbst) und wer sie sein möchte (Ideal-Selbst). Diese Inkongruenz führt zu inneren Spannungen und psychischem Leid.
 
 **Ursachen einer Krise:**
 
@@ -82,7 +82,7 @@ Ein Kriseninterventionsteam fungiert somit als „erste Hilfe“ für die Seele 
 
 **2. Systemische Perspektive**
 
-**Definition einer Krise:**Eine Krise wird als Störung im System verstanden – sei es im Familiensystem, in einer Partnerschaft oder im sozialen Umfeld. Probleme entstehen, wenn die Kommunikations- und Interaktionsmuster eines Systems plötzlich nicht mehr funktionieren oder durch neue Stressoren überfordert werden.
+**Definition einer Krise:** Eine Krise wird als Störung im System verstanden – sei es im Familiensystem, in einer Partnerschaft oder im sozialen Umfeld. Probleme entstehen, wenn die Kommunikations- und Interaktionsmuster eines Systems plötzlich nicht mehr funktionieren oder durch neue Stressoren überfordert werden.
 
 **Ursachen einer Krise:**
 
@@ -98,7 +98,7 @@ Ein Kriseninterventionsteam fungiert somit als „erste Hilfe“ für die Seele 
 
 **3. Kognitive Verhaltenstherapie (KVT)**
 
-**Definition einer Krise:**Eine Krise wird als eine Situation definiert, die aufgrund negativer Gedankenmuster und dysfunktionaler Verhaltensweisen als überwältigend erlebt wird. Die Krise entsteht nicht nur durch das Ereignis selbst, sondern durch die Bewertung des Ereignisses und die fehlenden Bewältigungsstrategien.
+**Definition einer Krise:** Eine Krise wird als eine Situation definiert, die aufgrund negativer Gedankenmuster und dysfunktionaler Verhaltensweisen als überwältigend erlebt wird. Die Krise entsteht nicht nur durch das Ereignis selbst, sondern durch die Bewertung des Ereignisses und die fehlenden Bewältigungsstrategien.
 
 **Ursachen einer Krise:**
 
@@ -114,7 +114,7 @@ Ein Kriseninterventionsteam fungiert somit als „erste Hilfe“ für die Seele 
 
 **4. Tiefenpsychologische Perspektive (z. B. Psychoanalyse)**
 
-**Definition einer Krise:**Eine Krise entsteht, wenn unbewusste Konflikte oder verdrängte Erlebnisse an die Oberfläche treten und das psychische Gleichgewicht stören. Diese Konflikte können durch äußere Ereignisse reaktiviert werden (z. B. Verlust, Trennung) und starke emotionale Reaktionen auslösen.
+**Definition einer Krise:** Eine Krise entsteht, wenn unbewusste Konflikte oder verdrängte Erlebnisse an die Oberfläche treten und das psychische Gleichgewicht stören. Diese Konflikte können durch äußere Ereignisse reaktiviert werden (z. B. Verlust, Trennung) und starke emotionale Reaktionen auslösen.
 
 **Ursachen einer Krise:**
 

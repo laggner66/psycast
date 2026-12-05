@@ -16,7 +16,7 @@ publishDate: "2025-04-11T12:06:32.448Z"
 
 > *„Ich kontrolliere ihn, weil ich ihn liebe. Und er schweigt, weil er mich nicht verletzen will.“*
 
-So oder so ähnlich verlaufen viele Familiendialoge – zwischen Eltern und Jugendlichen, zwischen Generationen, zwischen Erwartungen und [Autonomiewunsch.In](http://Autonomiewunsch.In) einer Beratungssitzung, die ich mit einem Vater-Sohn-Gespann begleiten durfte, zeigte sich eine typische, tief verwurzelte Vertrauensdynamik, wie wir sie oft in der psychosozialen Praxis erleben.
+So oder so ähnlich verlaufen viele Familiendialoge – zwischen Eltern und Jugendlichen, zwischen Generationen, zwischen Erwartungen und Autonomiewunsch. In einer Beratungssitzung, die ich mit einem Vater-Sohn-Gespann begleiten durfte, zeigte sich eine typische, tief verwurzelte Vertrauensdynamik, wie wir sie oft in der psychosozialen Praxis erleben.
 
 ### 🧠 **Was war passiert?**
 
@@ -36,7 +36,7 @@ Je weniger er erzählt, desto mehr kontrolliert der Vater.
 
 Systemisch gesprochen:
 
-> *Vertrauen wird zur Währung im emotionalen Machtspiel.Wer zuerst gibt, hat vermeintlich verloren.*
+> *Vertrauen wird zur Währung im emotionalen Machtspiel. Wer zuerst gibt, hat vermeintlich verloren.*
 
 ### 🎲 **Spieltheorie trifft Psychotherapie: Das Gefangenendilemma**
 
@@ -89,7 +89,7 @@ Im familiären Kontext führt das zu chronischem Rückzug, Kommunikationsabbruch
 
 ### 💬 Fazit
 
-Vertrauen ist ein Prozess – kein [Zustand.In](http://Zustand.In) der Familienberatung geht es nicht nur um Erziehung oder Leistung, sondern um Beziehung, Beziehungswunden und deren Heilung.
+Vertrauen ist ein Prozess – kein Zustand. In der Familienberatung geht es nicht nur um Erziehung oder Leistung, sondern um Beziehung, Beziehungswunden und deren Heilung.
 
 > **Der Weg führt nicht über mehr Kontrolle. Sondern über mehr Menschlichkeit.**
 

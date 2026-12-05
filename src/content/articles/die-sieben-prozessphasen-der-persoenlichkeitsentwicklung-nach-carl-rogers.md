@@ -48,7 +48,7 @@ Diese Phasen verdeutlichen, dass die Persönlichkeitsentwicklung durch eine Bewe
 
 Damit potentiell ein konstruktiver Prozess der Persönlichkeitsänderung stattﬁnden kann, müssen auf beiden Seiten (&erapeut, Klient) verschiedene Bedingungen erfüllt werden. Einerseits muss der &erapeut die speziﬁschen Kernbedingungen einnehmen und verinnerlichen. In gleichem Maße müssen dieselben vom Klienten wahrgenommen werden. Erst wenn die entgegengebrachte Empathie oder Bedingungsfreie Positive Beachtung des &erapeuten vom Klienten als authentisch und kongruent erfahren wird, ist eine konstruktive Persönlichkeitsänderung möglich. Erst dann hat der therapeutische Prozess begonnen (Rogers, !"$+; Rogers & Wood, !"+.).
 
-Das ganzee Video:
+Das ganze Video:
 
 Der dritte Teil zeigt eine Verhaltenstherapeutische Arbeit:
 

@@ -13,7 +13,7 @@ publishDate: "2025-04-19T17:42:54.647Z"
 
 **Willkommen zu einer kurzen Vorbereitung**zur Meditation der liebevollen Güte – für dich selbst.🫧In dieser Praxis schenkst du dir Worte …Wünsche …und eine Haltung innerer Freundlichkeit.⏸️
 
-Vielleicht hast du bereits eigene Sätze aus einer vorherigen Übung entwickelt.Wenn du möchtest,dann gehe diese Sätze jetzt noch einmal durch.🫧Spüre nach:Welche davon erscheinen dir heute besonders passend?Besonders nährend?⏸️
+Vielleicht hast du bereits eigene Sätze aus einer vorherigen Übung entwickelt. Wenn du möchtest,dann gehe diese Sätze jetzt noch einmal durch.🫧Spüre nach: Welche davon erscheinen dir heute besonders passend? Besonders nährend?⏸️
 
 Vielleicht entscheidest du dich für einen Satz …oder für zwei bis drei Wünsche,die dich jetzt ansprechen.🫧
 
@@ -43,7 +43,7 @@ Sie sind wie Samen –die du in dein Inneres pflanzt.🫧Du wirst ihnen Raum geb
 
 Du musst nichts weiter tun –nur innerlich wiederholen,was du dir selbst von Herzen wünschst.🫧
 
-**Du bist bereit.**Wenn du magst,kannst du nun zur Meditation der liebevollen Güte übergehen.⏸️Oder einfach noch einen Moment still sitzenund deine gewählten Sätze in dir wirken lassen.🫧
+**Du bist bereit.** Wenn du magst,kannst du nun zur Meditation der liebevollen Güte übergehen.⏸️Oder einfach noch einen Moment still sitzen und deine gewählten Sätze in dir wirken lassen.🫧
 
 #### 🙏 *Mögest du dich in dieser Praxis getragen fühlen.*
 

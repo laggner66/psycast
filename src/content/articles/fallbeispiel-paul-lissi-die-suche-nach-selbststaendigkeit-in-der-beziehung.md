@@ -1,5 +1,5 @@
 ---
-title: "Fallbeispiel: \"Paul & Lissi - Die Suche nach Selbstständigkeit in der Beziehung\""
+title: "Fallbeispiel: „Paul & Lissi - Die Suche nach Selbstständigkeit in der Beziehung“"
 category: "Fallgeschichten"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/fallbeispiel-paul-lissi-die-suche-nach-selbstständigkeit-in-der-beziehung"

@@ -24,10 +24,10 @@ Ein prägendes Thema ist das Gefühl der Einsamkeit. Die Klientin berichtet, das
 
 Die Fallanalyse hebt folgende zentrale Themen hervor:
 
-1. **Familiäre Konflikte:**Die Mutter-Kind-Beziehung ist von Ambivalenz geprägt. Während die Mutter die Brüder bevorzugt behandelt, wurde die Klientin emotional vernachlässigt und misshandelt. Diese Dynamik hat ein Gefühl der Wertlosigkeit und Wut hinterlassen.
-1. **Selbstwertprobleme:**Trotz großer Eigenständigkeit zeigt die Klientin Anzeichen von Selbstkritik und Perfektionismus. Sie ringt mit dem Gefühl, nicht „gut genug“ zu sein – ein Überbleibsel der ständigen Kritik aus der Kindheit.
-1. **Vergangenheitsbewältigung:**Missbrauchserfahrungen in einer früheren Beziehung spiegeln die destruktiven Muster ihrer familiären Prägung wider. Die Klientin arbeitet daran, diese Muster zu durchbrechen und neue Wege zu finden.
-1. **Einsamkeit und soziale Isolation:**Die Klientin hat Angst, in der Zukunft allein zu sein, was mit ihrem familiären Hintergrund und ihrer Erfahrung, dass Beziehungen „nicht halten“, verknüpft ist.
+1. **Familiäre Konflikte:** Die Mutter-Kind-Beziehung ist von Ambivalenz geprägt. Während die Mutter die Brüder bevorzugt behandelt, wurde die Klientin emotional vernachlässigt und misshandelt. Diese Dynamik hat ein Gefühl der Wertlosigkeit und Wut hinterlassen.
+1. **Selbstwertprobleme:** Trotz großer Eigenständigkeit zeigt die Klientin Anzeichen von Selbstkritik und Perfektionismus. Sie ringt mit dem Gefühl, nicht „gut genug“ zu sein – ein Überbleibsel der ständigen Kritik aus der Kindheit.
+1. **Vergangenheitsbewältigung:** Missbrauchserfahrungen in einer früheren Beziehung spiegeln die destruktiven Muster ihrer familiären Prägung wider. Die Klientin arbeitet daran, diese Muster zu durchbrechen und neue Wege zu finden.
+1. **Einsamkeit und soziale Isolation:** Die Klientin hat Angst, in der Zukunft allein zu sein, was mit ihrem familiären Hintergrund und ihrer Erfahrung, dass Beziehungen „nicht halten“, verknüpft ist.
 
 #### **Diagnosen: F- und Z-Codierungen nach ICD-10**
 
@@ -35,16 +35,16 @@ Die Herausforderungen der Klientin lassen sich durch folgende diagnostische Kate
 
 **F-Diagnosen (psychische Störungen):**
 
-- **F43.1 – Posttraumatische Belastungsstörung (PTBS):**Belastende Kindheitserfahrungen, Misshandlung, emotionale Dysregulation und das Gefühl permanenter innerer Anspannung.
-- **F60.6 – Emotional instabile Persönlichkeitsstörung (Borderline-Typ):**Schwierigkeiten in der Affektregulation, episodischer Selbsthass und impulsive Verhaltensmuster, die aus familiären Dynamiken resultieren.
-- **F32.1 – Mittelgradige depressive Episode:**Rückzug, Einsamkeit, frühere Selbsthassphase und andauernde emotionale Belastung durch vergangene Erfahrungen.
+- **F43.1 – Posttraumatische Belastungsstörung (PTBS):** Belastende Kindheitserfahrungen, Misshandlung, emotionale Dysregulation und das Gefühl permanenter innerer Anspannung.
+- **F60.6 – Emotional instabile Persönlichkeitsstörung (Borderline-Typ):** Schwierigkeiten in der Affektregulation, episodischer Selbsthass und impulsive Verhaltensmuster, die aus familiären Dynamiken resultieren.
+- **F32.1 – Mittelgradige depressive Episode:** Rückzug, Einsamkeit, frühere Selbsthassphase und andauernde emotionale Belastung durch vergangene Erfahrungen.
 
 **Z-Diagnosen (Faktoren, die das Wohlbefinden beeinflussen):**
 
-- **Z63.4 – Auffällige psychosoziale Umstände innerhalb der Familie:**Konflikte mit der Mutter und Ungleichbehandlung der Geschwister.
-- **Z62.3 – Vernachlässigung und Misshandlung in der Kindheit:**Dokumentierte emotionale und körperliche Vernachlässigung sowie Misshandlung durch die Mutter.
-- **Z60.4 – Probleme der sozialen Isolation:**Chronisches Gefühl der Einsamkeit und Schwierigkeiten, stabile Beziehungen zu knüpfen.
-- **Z73.1 – Perfektionismus und übermäßiger Ehrgeiz:**Stark ausgeprägte Selbstkritik und ein hoher Anspruch an die eigene Leistungsfähigkeit.
+- **Z63.4 – Auffällige psychosoziale Umstände innerhalb der Familie:** Konflikte mit der Mutter und Ungleichbehandlung der Geschwister.
+- **Z62.3 – Vernachlässigung und Misshandlung in der Kindheit:** Dokumentierte emotionale und körperliche Vernachlässigung sowie Misshandlung durch die Mutter.
+- **Z60.4 – Probleme der sozialen Isolation:** Chronisches Gefühl der Einsamkeit und Schwierigkeiten, stabile Beziehungen zu knüpfen.
+- **Z73.1 – Perfektionismus und übermäßiger Ehrgeiz:** Stark ausgeprägte Selbstkritik und ein hoher Anspruch an die eigene Leistungsfähigkeit.
 
 #### **Therapeutischer Ansatz: Erste Schritte im Erstgespräch**
 

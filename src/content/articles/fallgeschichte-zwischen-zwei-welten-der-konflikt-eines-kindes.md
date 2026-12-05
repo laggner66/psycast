@@ -1,5 +1,5 @@
 ---
-title: "Fallgeschichte: \"Zwischen zwei Welten - Der Konflikt eines Kindes\""
+title: "Fallgeschichte: „Zwischen zwei Welten - Der Konflikt eines Kindes“"
 category: "Fallgeschichten"
 tags: ["fallsupervision"]
 originalUrl: "https://www.counselorakademie.com/post/fallgeschichte-zwischen-zwei-welten-der-konflikt-eines-kindes"

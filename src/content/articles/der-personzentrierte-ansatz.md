@@ -44,7 +44,7 @@ Um dieses Wachstum zu ermöglichen, formulierte Rogers die *sechs notwendigen un
 
 [de.wikipedia.org](http://de.wikipedia.org)
 
-. Diese**therapeutischen Grundhaltungen**sind:**Empathie**,**Kongruenz**und**bedingungslose positive Wertschätzung**(Akzeptanz)​
+Diese **therapeutischen Grundhaltungen** sind: **Empathie**, **Kongruenz** und **bedingungslose positive Wertschätzung** (Akzeptanz)​
 
 [psychologytoday.com](http://psychologytoday.com)
 
@@ -219,7 +219,7 @@ Aus der Theorie Rogers’ und der empirischen Forschung lassen sich mehrere zent
 
 [verywellmind.com](http://verywellmind.com)
 
-. Besonders bemerkenswert: Rogers’ Ansatz hat sich sogar in schwierigen Anwendungsfeldern bewährt – beispielsweise zeigte sich in einer Untersuchung mit suizidalen Patient*innen, dass über mindestens 15 Sitzungen personzentrierter Therapie hinweg****Wohlbefinden und Authentizität signifikant zunahmen****und die psychische Belastung abnahm​*
+. Besonders bemerkenswert: Rogers’ Ansatz hat sich sogar in schwierigen Anwendungsfeldern bewährt – beispielsweise zeigte sich in einer Untersuchung mit suizidalen Patient*innen, dass über mindestens 15 Sitzungen personzentrierter Therapie hinweg Wohlbefinden und Authentizität signifikant zunahmen und die psychische Belastung abnahm​*
 
 [*nottingham-repository.worktribe.com*](http://nottingham-repository.worktribe.com)
 

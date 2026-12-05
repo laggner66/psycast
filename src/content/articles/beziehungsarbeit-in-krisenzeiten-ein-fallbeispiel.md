@@ -50,9 +50,9 @@ Anna (34, Grundschullehrerin) und Lukas (28, Krankenpfleger) befinden sich in ei
 
 #### **Diskussionsfragen für Fachleute**
 
-1. **Non-Direktivität vs. Intervention:**Wie viel Raum sollten Klienten für ihre Emotionen bekommen, bevor eine klare Struktur eingeführt wird?
-1. **Ethik und Grenzen:**Wie kann man Suizidgedanken in der Beratung professionell begegnen, ohne den Rahmen der Lebensberatung zu verlassen?
-1. **Verantwortung und Machtbalance:**Wie können Fachleute beiden Partnern helfen, Verantwortung für ihren Anteil an der Beziehungskrise zu übernehmen?
+1. **Non-Direktivität vs. Intervention:** Wie viel Raum sollten Klienten für ihre Emotionen bekommen, bevor eine klare Struktur eingeführt wird?
+1. **Ethik und Grenzen:** Wie kann man Suizidgedanken in der Beratung professionell begegnen, ohne den Rahmen der Lebensberatung zu verlassen?
+1. **Verantwortung und Machtbalance:** Wie können Fachleute beiden Partnern helfen, Verantwortung für ihren Anteil an der Beziehungskrise zu übernehmen?
 
 #### **3.Diagnosen**
 

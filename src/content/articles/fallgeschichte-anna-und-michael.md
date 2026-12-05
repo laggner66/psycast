@@ -1,5 +1,5 @@
 ---
-title: "Fallgeschichte \"Anna und Michael\""
+title: "Fallgeschichte „Anna und Michael“"
 category: "Fallgeschichten"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/fallgeschichte-anna-und-michael"

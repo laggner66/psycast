@@ -1,5 +1,5 @@
 ---
-title: "🔄 Was ist eine \"offene Beziehung\"?"
+title: "🔄 Was ist eine „offene Beziehung“?"
 category: "Fallgeschichten"
 tags: ["offene Beziehung"]
 originalUrl: "https://www.counselorakademie.com/post/was-ist-eine-offene-beziehung"

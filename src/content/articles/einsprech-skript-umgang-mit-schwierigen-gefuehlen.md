@@ -11,7 +11,7 @@ publishDate: "2025-04-19T17:56:29.370Z"
 
 *(geeignet für Meditation, Einzelarbeit oder Retreats)*
 
-**Willkommen zur Meditation:**🫧**„Umgang mit schwierigen Gefühlen“**⏸️Diese Übung ist eine Einladung,schwierigen Emotionen mit Mitgefühl und Freundlichkeit zu begegnen.🫧
+**Willkommen zur Meditation:** 🫧 **„Umgang mit schwierigen Gefühlen“** ⏸️Diese Übung ist eine Einladung,schwierigen Emotionen mit Mitgefühl und Freundlichkeit zu begegnen.🫧
 
 #### 🪶 **Ankommen**
 
@@ -19,13 +19,13 @@ Finde eine angenehme Haltung –im Sitzen oder im Liegen.⏸️
 
 Wenn du magst,schließe sanft deine Augen …oder lass sie weich geöffnet.🫧
 
-Spüre deinen Körper.Und nimm jetzt ein paar ruhige, tiefe Atemzüge.⏸️
+Spüre deinen Körper. Und nimm jetzt ein paar ruhige, tiefe Atemzüge.⏸️
 
-Einatmen – dich füllen.Ausatmen – loslassen.🫧
+Einatmen – dich füllen. Ausatmen – loslassen.🫧
 
 Wenn du möchtest,lege deine Hand auf dein Herz… oder auf eine andere Stelle,die dich wärmt.⏸️
 
-Spüre deine eigene Berührung.Deine Zugewandtheit.🫧
+Spüre deine eigene Berührung. Deine Zugewandtheit.🫧
 
 #### 💭 **Eine Situation erinnern**
 
@@ -35,17 +35,17 @@ Nicht das Schwerste …aber auch nichts völlig Banales.🫧
 
 Etwas, das spürbar ist –wie ein tragbarer Brocken in deinem Alltag.⏸️
 
-Etwas, das dir zeigt:Hier brauche ich gerade etwas Freundlichkeit.🫧
+Etwas, das dir zeigt: Hier brauche ich gerade etwas Freundlichkeit.🫧
 
-Erinnere dich an das, was geschehen ist.Wer war beteiligt?Was wurde gesagt oder getan?⏸️
+Erinnere dich an das, was geschehen ist. Wer war beteiligt? Was wurde gesagt oder getan?⏸️
 
 Lass die Szene in deinem Inneren lebendig werden.🫧
 
 #### 💓 **Gefühle wahrnehmen und benennen**
 
-Spüre nun:Welche Gefühle tauchen auf,wenn du an diese Situation denkst?⏸️
+Spüre nun: Welche Gefühle tauchen auf,wenn du an diese Situation denkst?⏸️
 
-Vielleicht Wut.Traurigkeit.Verwirrung.Sehnsucht.🫧
+Vielleicht Wut. Traurigkeit. Verwirrung. Sehnsucht.🫧
 
 Wenn es mehrere Gefühle sind –versuche, das stärkste Gefühl zu benennen.
 
@@ -76,13 +76,13 @@ Mit der Haltung:
 
 Vielleicht möchtest du dir nun innerlich etwas sagen,was dir gerade guttun würde.⏸️
 
-Stell dir vor, ein lieber Freund erlebt genau das, was du gerade fühlst.Was würdest du ihm sagen?🫧Kannst du das auch zu dir selbst sagen?⏸️
+Stell dir vor, ein lieber Freund erlebt genau das, was du gerade fühlst. Was würdest du ihm sagen?🫧Kannst du das auch zu dir selbst sagen?⏸️
 
 > *„Es tut mir leid, dass du dich so fühlst.“„Ich bin bei dir.“„Das ist schwer – und du bist nicht allein.“*🫧
 
 Wenn es zu intensiv wird,richte deine Aufmerksamkeit auf den Atem.⏸️
 
-Oder öffne sanft die Augen.Und komm wieder zu dir zurück.🫧
+Oder öffne sanft die Augen. Und komm wieder zu dir zurück.🫧
 
 #### 🌊 **Zulassen & Dasein lassen**
 
@@ -100,9 +100,9 @@ Wiederhole sanft, wenn du möchtest:
 
 #### 🌟 **Abschluss**
 
-Und nun:Löse dich langsam von der Erinnerung an die Situation.⏸️
+Und nun: Löse dich langsam von der Erinnerung an die Situation.⏸️
 
-Richte deine Aufmerksamkeit wieder auf deinen ganzen Körper.🫧Spüre dich …wie du hier bist.Atmend.Lebendig.⏸️
+Richte deine Aufmerksamkeit wieder auf deinen ganzen Körper.🫧Spüre dich …wie du hier bist. Atmend. Lebendig.⏸️
 
 Erlaube dir, genau so zu sein,wie du jetzt bist.🫧
 

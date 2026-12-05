@@ -26,7 +26,7 @@ Die Selbstmitgefühlspause hilft dir, in belastenden Momenten innezuhalten, dich
 
 **Benennen, was gerade ist**
 
-> 🗣️ Sag dir innerlich:„Das ist ein Moment des Leidens.“oder: „Das ist gerade schwierig / schmerzhaft / unangenehm.“
+> 🗣️ Sag dir innerlich: „Das ist ein Moment des Leidens.“oder: „Das ist gerade schwierig / schmerzhaft / unangenehm.“
 
 → *Beobachte ohne Bewertung, was in Körper, Emotion und Geist präsent ist.*
 
@@ -34,7 +34,7 @@ Die Selbstmitgefühlspause hilft dir, in belastenden Momenten innezuhalten, dich
 
 **Erkennen, dass du nicht allein bist**
 
-> 🗣️ Sag dir innerlich:„Leiden gehört zum Menschsein.“oder: „Auch andere erleben solche Momente.“
+> 🗣️ Sag dir innerlich: „Leiden gehört zum Menschsein.“oder: „Auch andere erleben solche Momente.“
 
 → *Erlaube dir, dich verbunden statt isoliert zu fühlen.*
 
@@ -42,7 +42,7 @@ Die Selbstmitgefühlspause hilft dir, in belastenden Momenten innezuhalten, dich
 
 **Dir selbst liebevoll begegnen**
 
-> 🗣️ Sag dir innerlich:„Möge ich freundlich mit mir sein.“oder: „Ich darf mir jetzt Gutes wünschen.“
+> 🗣️ Sag dir innerlich: „Möge ich freundlich mit mir sein.“oder: „Ich darf mir jetzt Gutes wünschen.“
 
 → *Lege evtl. die Hand aufs Herz oder atme bewusst ein und aus.*
 

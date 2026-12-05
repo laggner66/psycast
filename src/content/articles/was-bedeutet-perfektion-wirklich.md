@@ -64,7 +64,7 @@ Was, wenn sie stattdessen meint:
 
 Vielleicht liegt wahre Perfektion nicht im „Perfektsein“ – sondern im **authentischen Werden**.
 
-> *Ich werde mehr ich selbst.Ich wachse in meine eigene Stimmigkeit hinein.*
+> *Ich werde mehr ich selbst. Ich wachse in meine eigene Stimmigkeit hinein.*
 
 ### Fazit: Perfektion als Prozess, nicht als Zustand
 
@@ -100,13 +100,12 @@ Ja – psychotherapeutische Gespräche können helfen, den inneren Druck zu vers
 
 ### 5. Schlussimpuls / Call-to-Resonance
 
-> *Welche Zeile ist heute bei dir geblieben?Vielleicht ist genau jetzt der richtige Moment, deinen eigenen Maßstab zu finden.*
+> *Welche Zeile ist heute bei dir geblieben? Vielleicht ist genau jetzt der richtige Moment, deinen eigenen Maßstab zu finden.*
 
 Wenn du das Gefühl hast, der Druck des Perfektseins bestimmt dein Leben – sprich darüber. In einem geschützten Raum kann Neues entstehen.
 
 📍 **Praxisadressen:**
 
 - 2442 Unterwaltersdorf, Wienerstrasse 17
-- 2340 Mödling, Enzersdorferstrasse 5/1/5
 
 🌐 **Mehr erfahren und Termin buchen:**[www.professionelle-hilfe.at](http://www.professionelle-hilfe.at/)[www.thomaslaggner.at](http://www.thomaslaggner.at/)📱 0699-12169080📅 [www.etermin.net/thomaslaggner](http://www.etermin.net/thomaslaggner)

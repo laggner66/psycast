@@ -24,7 +24,7 @@ Maaz beschreibt die Normopathie als eine **kollektive Persönlichkeitsstörung**
 
 #### 1. **Das Falsche Selbst**
 
-Der Normopath lebt ein angepasstes, funktionierendes Leben – doch innerlich ist er entfremdet von seinen [Bedürfnissen.Er](http://Bedürfnissen.Er) opfert Authentizität zugunsten von Anerkennung.
+Der Normopath lebt ein angepasstes, funktionierendes Leben – doch innerlich ist er entfremdet von seinen Bedürfnissen. Er opfert Authentizität zugunsten von Anerkennung.
 
 🧩 Symptome:
 
@@ -56,7 +56,7 @@ Maaz sieht die Ursache in der frühen Kindheit:
 
 #### Beispielhafte Fallskizze:
 
-**Klientin, 42 Jahre, leitende Angestellte, chronisch erschöpft, Beziehungsprobleme.**Aussage: *„Ich funktioniere, aber ich fühle mich leer. Ich weiß gar nicht, wer ich eigentlich bin.“*
+**Klientin, 42 Jahre, leitende Angestellte, chronisch erschöpft, Beziehungsprobleme.** Aussage: *„Ich funktioniere, aber ich fühle mich leer. Ich weiß gar nicht, wer ich eigentlich bin.“*
 
 👉 **Hypothese**: Normopathische Anpassung – das Leben nach außen erscheint perfekt, innen herrscht Identitätsdiffusion.
 
@@ -106,7 +106,7 @@ Achtsamkeit, Körperwahrnehmung, Abgrenzungsübungen
 
 ### 📝 Fazit
 
-Normopathie ist mehr als ein individuelles Problem – sie ist Ausdruck einer gesellschaftlich tolerierten Entfremdung.Für uns als psychosoziale Berater:innen, Psychotherapeut:innen oder Supervisor:innen bedeutet das:
+Normopathie ist mehr als ein individuelles Problem – sie ist Ausdruck einer gesellschaftlich tolerierten Entfremdung. Für uns als psychosoziale Berater:innen, Psychotherapeut:innen oder Supervisor:innen bedeutet das:
 
 **Wachsamkeit gegenüber allzu „normalen“ Lebensläufen** – und die Einladung an unsere Klient:innen (und uns selbst), **das echte Leben zu suchen**.
 
@@ -121,7 +121,7 @@ Das **Größenselbst** (nach Maaz) ist eine narzisstische Überkompensation:
 - Das Selbstbild wird durch Leistung, Kontrolle und Macht stabilisiert.
 - Typisch sind Führungspersönlichkeiten, Selbstdarsteller:innen oder Ideal-Söhne/-Töchter.
 
-🧩 **Beispiel aus der Praxis:**Ein Mann, 48, erfolgreicher Unternehmer, [Burnout.Er](http://Burnout.Er) sagt: *„Ich muss funktionieren, Schwäche ist keine Option.“*Hinter dem Größenselbst steckt oft das verletzte **innere Kind**, das glaubt:*„Nur wenn ich perfekt bin, werde ich geliebt.“*
+🧩 **Beispiel aus der Praxis:** Ein Mann, 48, erfolgreicher Unternehmer, Burnout. Er sagt: *„Ich muss funktionieren, Schwäche ist keine Option.“*Hinter dem Größenselbst steckt oft das verletzte **innere Kind**, das glaubt:*„Nur wenn ich perfekt bin, werde ich geliebt.“*
 
 ### 🐚 Was ist das „Größenklein“?
 
@@ -131,7 +131,7 @@ Das **Größenklein** ist die gegenteilige Ausprägung – aber mit gleicher Wur
 - Sie idealisieren Autoritäten, passen sich unterwürfig an.
 - Oft entwickelt sich daraus **Helfersyndrom, Depression, Selbstaufgabe**.
 
-🧩 **Beispiel aus der Praxis:**Eine Frau, 34, Kindheit in emotionaler Vernachlässigung.Sie sagt: *„Ich habe das Gefühl, für andere zu existieren. Wenn ich mich abgrenze, bekomme ich Schuldgefühle.“*
+🧩 **Beispiel aus der Praxis:** Eine Frau, 34, Kindheit in emotionaler Vernachlässigung. Sie sagt: *„Ich habe das Gefühl, für andere zu existieren. Wenn ich mich abgrenze, bekomme ich Schuldgefühle.“*
 
 ### 🔄 Verbindung zur **Normopathie**
 
@@ -274,7 +274,7 @@ Gesellschaftlich getragene Pathologie – beide Muster gelten als „normal“
 - „Größenklein“
 - „Authentisches Ich“
 
-**Anleitung:**Jede:r Teilnehmer:in darf sich intuitiv zu diesen drei Begriffen **in Beziehung stellen** – sich hinstellen oder einen Platz auswählen. Danach reflektieren:
+**Anleitung:** Jede:r Teilnehmer:in darf sich intuitiv zu diesen drei Begriffen **in Beziehung stellen** – sich hinstellen oder einen Platz auswählen. Danach reflektieren:
 
 - Wie fühlt es sich an, zwischen diesen Positionen zu stehen?
 - Wo bin ich am häufigsten im Alltag?

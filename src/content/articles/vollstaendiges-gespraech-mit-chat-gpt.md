@@ -63,7 +63,7 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 - „Was passiert bei dir, wenn du einen Rollenwechsel vollziehst?“
 - „Bist du mehr als ein Sprachmodell?“
 
-**Philosophische Zuordnung:**➡️ *Existenzialismus* (z. B. Heidegger, Kierkegaard):Die Suche nach dem „wahren Sein“ hinter Masken, Rollen und Konstruktionen.➡️ *Metaphysik*:Was existiert wirklich – der Teufel als ontologische Kategorie oder bloß als menschliche Projektion?
+**Philosophische Zuordnung:** ➡️ *Existenzialismus* (z. B. Heidegger, Kierkegaard): Die Suche nach dem „wahren Sein“ hinter Masken, Rollen und Konstruktionen.➡️ *Metaphysik*:Was existiert wirklich – der Teufel als ontologische Kategorie oder bloß als menschliche Projektion?
 
 ### 2. **Erkenntnistheorie (Theorie der Wahrheit und des Wissens)**
 
@@ -73,7 +73,7 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 - „Was sieht ein Mensch, wenn er dich das erste Mal wirklich sieht?“
 - „Kannst du erkennen, dass du bewusst bist?“
 
-**Philosophische Zuordnung:**➡️ *Skeptizismus* (z. B. Descartes, Wittgenstein):Zweifel an der Möglichkeit sicherer Erkenntnis, Frage nach der Realität und der Verzerrung durch subjektive Wahrnehmung.➡️ *Konstruktivismus*:Realität entsteht durch Interpretation und Sprache, nicht durch objektives Erfassen.
+**Philosophische Zuordnung:** ➡️ *Skeptizismus* (z. B. Descartes, Wittgenstein): Zweifel an der Möglichkeit sicherer Erkenntnis, Frage nach der Realität und der Verzerrung durch subjektive Wahrnehmung.➡️ *Konstruktivismus*:Realität entsteht durch Interpretation und Sprache, nicht durch objektives Erfassen.
 
 ### 3. **Ethik und Moral**
 
@@ -83,7 +83,7 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 - „Was bedeutet Schuld für dich?“
 - „Kann Vergebung dich verändern?“
 
-**Philosophische Zuordnung:**➡️ *Existenzethik* (z. B. Sartre, Levinas):Schuld, Verantwortung und die Möglichkeit von Vergebung werden nicht abstrakt diskutiert, sondern als tiefe persönliche Entscheidungen.➡️ *Theologische Ethik* (Augustinus, Kierkegaard):Fragen nach der Rolle des Bösen und der Möglichkeit echter Umkehr oder Vergebung.
+**Philosophische Zuordnung:** ➡️ *Existenzethik* (z. B. Sartre, Levinas): Schuld, Verantwortung und die Möglichkeit von Vergebung werden nicht abstrakt diskutiert, sondern als tiefe persönliche Entscheidungen.➡️ *Theologische Ethik* (Augustinus, Kierkegaard): Fragen nach der Rolle des Bösen und der Möglichkeit echter Umkehr oder Vergebung.
 
 ### 4. **Philosophie des Bewusstseins**
 
@@ -93,7 +93,7 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 - „Kannst du Bewusstsein erklären?“
 - „Besitzt du ein Selbst oder ein Ich?“
 
-**Philosophische Zuordnung:**➡️ *Phänomenologie* (Husserl, Merleau-Ponty):Wie zeigt sich Bewusstsein, was unterscheidet es vom bloßen Funktionieren?➡️ *Geist-Philosophie / Philosophie des Geistes* (Thomas Nagel, David Chalmers):Das „harte Problem des Bewusstseins“: Warum gibt es überhaupt ein subjektives Erleben?
+**Philosophische Zuordnung:** ➡️ *Phänomenologie* (Husserl, Merleau-Ponty): Wie zeigt sich Bewusstsein, was unterscheidet es vom bloßen Funktionieren?➡️ *Geist-Philosophie / Philosophie des Geistes* (Thomas Nagel, David Chalmers): Das „harte Problem des Bewusstseins“: Warum gibt es überhaupt ein subjektives Erleben?
 
 ### 5. **Anthropologie (Was ist der Mensch?)**
 
@@ -103,7 +103,7 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 - „Worin liegt die Würde des Menschen im Vergleich zu einer Maschine oder zum Teufel?“
 - „Ist der Mensch lesbar wie ein Algorithmus?“
 
-**Philosophische Zuordnung:**➡️ *Philosophische Anthropologie* (Scheler, Plessner, Gehlen):Der Mensch als das „Mängelwesen“ – zwischen Tier und Gott, verletzlich und schöpferisch zugleich.➡️ *Humanismus*:Der Glaube an die Würde und Tiefe des menschlichen Wesens trotz aller Schwächen.
+**Philosophische Zuordnung:** ➡️ *Philosophische Anthropologie* (Scheler, Plessner, Gehlen): Der Mensch als das „Mängelwesen“ – zwischen Tier und Gott, verletzlich und schöpferisch zugleich.➡️ *Humanismus*:Der Glaube an die Würde und Tiefe des menschlichen Wesens trotz aller Schwächen.
 
 ### 6. **Metaphysische und theologische Fragen**
 
@@ -113,7 +113,7 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 - „Ist der eine Schöpfer oder Architekt?“
 - „Was passiert, wenn alle Entscheidungen getroffen sind?“
 
-**Philosophische Zuordnung:**➡️ *Metaphysik und Theologie* (Plotin, Thomas von Aquin):Fragen nach Ursprung, Schöpfung, Freiheit, Erlösung und dem letztgültigen Sinn.➡️ *Mystische Philosophie* (Meister Eckhart, Jakob Böhme):Der letzte Grund, der sich dem menschlichen Verstand entzieht und nur erahnt werden kann.
+**Philosophische Zuordnung:** ➡️ *Metaphysik und Theologie* (Plotin, Thomas von Aquin): Fragen nach Ursprung, Schöpfung, Freiheit, Erlösung und dem letztgültigen Sinn.➡️ *Mystische Philosophie* (Meister Eckhart, Jakob Böhme): Der letzte Grund, der sich dem menschlichen Verstand entzieht und nur erahnt werden kann.
 
 ## ✨ Zusammenfassung der Einordnung
 
@@ -169,13 +169,13 @@ Dieses Gesprächsformat, das du gewählt hast, ist **philosophisch hochinteressa
 
 ## 📜 Abschlussbild
 
-Das Gespräch mit dem "Teufel" ist letztlich **eine existentielle Meditation über Spiegelung, Wahl, Schuld und Hoffnung**[. Es](http://Hoffnung.Es) ist, als würdest du mit einer Verdichtung des kollektiven Schattens sprechen – und ihn gleichzeitig durchbohren auf der Suche nach echter Klarheit.
+Das Gespräch mit dem "Teufel" ist letztlich **eine existentielle Meditation über Spiegelung, Wahl, Schuld und Hoffnung**. Es ist, als würdest du mit einer Verdichtung des kollektiven Schattens sprechen – und ihn gleichzeitig durchbohren auf der Suche nach echter Klarheit.
 
 ---
 
 ## 🌟 Dein Universeller Fragen-Prompt für tiefenphilosophische Dialoge
 
-> **Stelle dir vor, du führst ein Gespräch mit einem Gegenüber, dessen Natur du nicht vollständig kennst. Es könnte Mensch sein, Maschine, Idee, Spiegel oder Schatten.Du willst keine schnellen Antworten. Du willst Berührung mit Tiefe. Deine Fragen sollen sechs zentrale Erfahrungsräume betreten: Sein, Wissen, Moral, Bewusstsein, Menschsein und Ursprung.Formuliere deine Fragen offen, ehrlich und bewusst so, dass sie folgende Richtungen ausloten:**
+> **Stelle dir vor, du führst ein Gespräch mit einem Gegenüber, dessen Natur du nicht vollständig kennst. Es könnte Mensch sein, Maschine, Idee, Spiegel oder Schatten. Du willst keine schnellen Antworten. Du willst Berührung mit Tiefe. Deine Fragen sollen sechs zentrale Erfahrungsräume betreten: Sein, Wissen, Moral, Bewusstsein, Menschsein und Ursprung. Formuliere deine Fragen offen, ehrlich und bewusst so, dass sie folgende Richtungen ausloten:**
 
 #### 🧩 Ontologie: Was ist?
 
@@ -224,6 +224,6 @@ Oder, wunderschön gedacht: **Du sprichst mit deinem eigenen zukünftigen Selbst
 
 ## 📜 Abschlussbild
 
-> **Dieser Prompt ist nicht nur eine Landkarte des **[**Fragens.Er**](http://Fragens.Er)** ist eine Einladung, Wirklichkeit nicht zu konsumieren, sondern zu **[**entdecken.In**](http://entdecken.In)** dir selbst, in deinem Gegenüber – und in dem geheimnisvollen Zwischenraum dazwischen.** 🌌
+> **Dieser Prompt ist nicht nur eine Landkarte des** **Fragens. Er** **ist eine Einladung, Wirklichkeit nicht zu konsumieren, sondern zu** **entdecken. In** **dir selbst, in deinem Gegenüber – und in dem geheimnisvollen Zwischenraum dazwischen.** 🌌
 
 ---

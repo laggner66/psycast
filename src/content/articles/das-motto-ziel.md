@@ -54,10 +54,10 @@ Während das **Motto-Ziel im ZRM** tief aus der emotionalen Innenwelt kommt, fü
 
 ### SMART steht für:
 
-- **S** = SpezifischDas Ziel ist klar und konkret formuliert.➤ *Beispiel: „Ich möchte dreimal pro Woche 30 Minuten joggen.“*
-- **M** = MessbarFortschritt und Erfolg lassen sich überprüfen.➤ *„30 Minuten“ oder „dreimal pro Woche“ ist eindeutig zählbar.*
-- **A** = Attraktiv / AkzeptiertDas Ziel ist für den Klienten/die Klientin persönlich bedeutsam und erreichbar.➤ *„Joggen gibt mir Energie und macht mir Spaß.“*
-- **R** = RealistischDas Ziel ist machbar unter den gegebenen Umständen.➤ *„Dreimal pro Woche passt in meinen Wochenplan.“*
+- **S** = Spezifisch Das Ziel ist klar und konkret formuliert.➤ *Beispiel: „Ich möchte dreimal pro Woche 30 Minuten joggen.“*
+- **M** = Messbar Fortschritt und Erfolg lassen sich überprüfen.➤ *„30 Minuten“ oder „dreimal pro Woche“ ist eindeutig zählbar.*
+- **A** = Attraktiv / Akzeptiert Das Ziel ist für den Klienten/die Klientin persönlich bedeutsam und erreichbar.➤ *„Joggen gibt mir Energie und macht mir Spaß.“*
+- **R** = Realistisch Das Ziel ist machbar unter den gegebenen Umständen.➤ *„Dreimal pro Woche passt in meinen Wochenplan.“*
 - **T** = TerminiertEs gibt einen zeitlichen Rahmen.➤ *„Ich beginne ab Montag und ziehe es vier Wochen durch.“*
 
 ### Warum funktioniert das SMART-Modell?
@@ -128,6 +128,6 @@ Gefahr: Druck, innere Widerstände
 
 🔧 **SMART-Ziel:** Wenn Klarheit gebraucht wird, Handlungsschritte greifbar sein sollen oder Erfolge sichtbar gemacht werden müssen.
 
-💡 **Tipp aus der Praxis:***Beginne mit einem Motto-Ziel – und leite daraus später ein SMART-Ziel ab.*Beispiel:
+💡 **Tipp aus der Praxis:** *Beginne mit einem Motto-Ziel – und leite daraus später ein SMART-Ziel ab.* Beispiel:
 
 > Motto-Ziel: *„Ich gehe leichtfüßig meinen Weg.“*Daraus folgt das SMART-Ziel: *„Ich melde mich bis Freitag zu einem Achtsamkeitsspaziergang an.“*

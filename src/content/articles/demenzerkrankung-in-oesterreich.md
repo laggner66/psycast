@@ -76,7 +76,7 @@ Die Betreuung von Angehörigen wird zu einer **gesellschaftlichen Schlüsselfrag
 
 **Für Ausbildungskandidat:innen** eröffnet sich hier ein Feld voller Sinn, Tiefe und Zukunft.
 
-### 💡 **Impulse **
+### 💡 **Impulse** 
 
 - **Balance**: *„Du wirst lernen, wie du Menschen durch liebevolle Präsenz heilst.“*
 - **Stimulanz**: *„Jeder Beratungsprozess ist ein kleines Abenteuer zu innerem Wachstum.“*
@@ -105,7 +105,6 @@ Unbedingt – gerade sie profitieren von der empathischen, nicht pathologisieren
 📍 **Praxisadressen für Selbsterfahrung oder Ausbildungsbegleitung:**
 
 - 2442 Unterwaltersdorf, Wienerstrasse 17
-- 2340 Mödling, Enzersdorferstrasse 5/1/5
 
 🌐 **Web:** [www.professionelle-hilfe.at](http://www.professionelle-hilfe.at) | [www.thomaslaggner.at](http://www.thomaslaggner.at)
 

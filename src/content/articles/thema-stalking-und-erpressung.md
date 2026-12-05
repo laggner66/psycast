@@ -18,7 +18,7 @@ Frau G. leidet infolgedessen unter psychischen Symptomen wie Depressionen, Angst
 
 Diese Fallbeschreibung dient als Grundlage für die nachfolgenden Analysen, die aus verschiedenen psychologischen und therapeutischen Perspektiven das Verhalten des Therapeuten, die Dynamiken in den Beziehungen von Frau G. und die therapeutischen Herausforderungen beleuchten.
 
-[Im](http://beleuchten.Im) Dokument wird eine Geschichte einer Frau beschrieben, die in einer komplexen und belastenden Beziehung steckt. Die Erzählung beginnt mit einer Vertrauenskrise in ihrer Ehe aufgrund von beidseitigen Affären, wobei der Mann und die Frau jeweils Fehler eingestehen, die das Vertrauen tief erschüttern. Diese Situation führt die Frau in eine Affäre, aus der sie jedoch versucht, sich zu lösen, nachdem sie merkt, dass diese Person aggressives und manipulatives Verhalten an den Tag legt.
+Im Dokument wird eine Geschichte einer Frau beschrieben, die in einer komplexen und belastenden Beziehung steckt. Die Erzählung beginnt mit einer Vertrauenskrise in ihrer Ehe aufgrund von beidseitigen Affären, wobei der Mann und die Frau jeweils Fehler eingestehen, die das Vertrauen tief erschüttern. Diese Situation führt die Frau in eine Affäre, aus der sie jedoch versucht, sich zu lösen, nachdem sie merkt, dass diese Person aggressives und manipulatives Verhalten an den Tag legt.
 
 Die Frau beschreibt im Detail die Bedrohungen und die Kontrolle, die ihr Ex-Partner über sie ausübt. Er belästigt sie täglich durch Anrufe, erpresst sie mit intimen Fotos und übt emotionalen Druck aus, um die Beziehung aufrechtzuerhalten. Ihr Ehemann reagiert darauf mit Gleichgültigkeit und sieht ihre Schwierigkeiten mit dem Stalker als eine von ihr selbst verursachte Situation an.
 

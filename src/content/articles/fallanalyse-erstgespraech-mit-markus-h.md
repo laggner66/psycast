@@ -18,15 +18,18 @@ Das Erstgespräch zwischen dem Klienten Markus H. und seinem Berater bietet eine
 
 ##### **1.1 Thematische Einführung durch Markus**
 
-> *"Also mir geht es darum, dass ich eigentlich schon seit mehreren Jahren, laut Google nennt man das Sozialphobie, Probleme habe, mit Leuten zu kommunizieren, die irgendwie oberrangig sind von mir aus."***Analyse:** Markus bringt seine Probleme strukturiert und zielorientiert vor, was für ein hohes Maß an Selbsterkenntnis spricht. Hier wird die Metaebene des Gesprächs klar: Die Diagnose „Sozialphobie“ wird infrage gestellt und in den Dialog überführt.**Mikroprozess:** Klärung und Validierung des Anliegens.
+> *"Also mir geht es darum, dass ich eigentlich schon seit mehreren Jahren, laut Google nennt man das Sozialphobie, Probleme habe, mit Leuten zu kommunizieren, die irgendwie oberrangig sind von mir aus." ***Analyse:** Markus bringt seine Probleme strukturiert und zielorientiert vor, was für ein hohes Maß an Selbsterkenntnis spricht. Hier wird die Metaebene des Gesprächs klar: Die Diagnose „Sozialphobie“ wird infrage gestellt und in den Dialog überführt.  
+**Mikroprozess:** Klärung und Validierung des Anliegens.
 
 ##### **1.2 Markus' berufliche Entwicklung**
 
-> *"Ich habe mich glaube ich viermal als Offizier beworben und dreimal bin ich abgelehnt worden, auch wegen gesundheitlichen Gründen."***Analyse:** Markus zeigt Beharrlichkeit und Frustrationstoleranz. Diese Ressourcen sollten therapeutisch gestärkt werden, um seine Selbstwirksamkeit zu fördern.**Mikroprozess:** Ressourcendiagnostik und Verstärkung positiver Eigenschaften.
+> *"Ich habe mich glaube ich viermal als Offizier beworben und dreimal bin ich abgelehnt worden, auch wegen gesundheitlichen Gründen." ***Analyse:** Markus zeigt Beharrlichkeit und Frustrationstoleranz. Diese Ressourcen sollten therapeutisch gestärkt werden, um seine Selbstwirksamkeit zu fördern.  
+**Mikroprozess:** Ressourcendiagnostik und Verstärkung positiver Eigenschaften.
 
 ##### **1.3 Emotionale Herausforderungen**
 
-> *"Mir fällt es schwer, Smalltalk zu führen. Wenn ich mit jemandem im Auto sitze und der wenig redet, denke ich mir, der findet mich zu ruhig."***Analyse:** Markus beschreibt Gedankenfallen (z. B. „Was denkt der andere über mich?“). Dies zeigt einen hohen kognitiven Anteil seiner sozialen Ängste.**Mikroprozess:** Herausarbeitung kognitiver Verzerrungen und deren Emotionalisierung.
+> *"Mir fällt es schwer, Smalltalk zu führen. Wenn ich mit jemandem im Auto sitze und der wenig redet, denke ich mir, der findet mich zu ruhig." ***Analyse:** Markus beschreibt Gedankenfallen (z. B. „Was denkt der andere über mich?“). Dies zeigt einen hohen kognitiven Anteil seiner sozialen Ängste.  
+**Mikroprozess:** Herausarbeitung kognitiver Verzerrungen und deren Emotionalisierung.
 
 #### **2. Beratungsansätze und Interventionsplanung**
 

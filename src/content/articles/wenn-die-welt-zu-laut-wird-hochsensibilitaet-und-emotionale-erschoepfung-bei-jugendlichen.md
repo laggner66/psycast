@@ -88,4 +88,4 @@ Lebensberater*innen können über das Konzept Hochsensibilität aufklären und h
 - **Keine Traumabearbeitung oder tiefenpsychologische Prozesse:** Wenn das Mobbing, familiäre Einschränkungen oder schulische Erfahrungen tiefer liegende emotionale Verletzungen auslösen (was hier sehr wahrscheinlich ist), muss eine Psychotherapie hinzugezogen werden.
 - **Keine Diagnosestellung:** Die Einschätzung zu ICD-10-F-Diagnosen bleibt dem Fachpersonal (Psychotherapeut*in, Psychiater*in) vorbehalten.
 
-**Fazit:**Lebensberatung kann in diesem Fall **begleitend, stabilisierend und klärend** wirken – etwa in Form eines ressourcenorientierten Coachings. Für die **tiefergehende emotionale Bearbeitung** ist jedoch **eine psychotherapeutische Behandlung** indiziert.
+**Fazit:** Lebensberatung kann in diesem Fall **begleitend, stabilisierend und klärend** wirken – etwa in Form eines ressourcenorientierten Coachings. Für die **tiefergehende emotionale Bearbeitung** ist jedoch **eine psychotherapeutische Behandlung** indiziert.

@@ -68,7 +68,7 @@ Gruppentraining mit Lehrer:innenhaltung
 
 ### 🎭 **2. Fallarbeit: Ruth – Von der Wut zur Einsamkeit** (10–15 Min)
 
-> Ruth (36) berichtet in einem Beratungsgespräch wiederholt von ihrer Wut auf den Partner, der sie „nicht ernst nimmt“. Sie wirkt angespannt, fahrig, sprachlich kontrolliert.Auf die Frage: *„Was passiert, wenn du der Wut Raum gibst?“*…bricht sie in Tränen aus und sagt:*„Ich bin einfach allein. Ich bin immer allein.“*
+> Ruth (36) berichtet in einem Beratungsgespräch wiederholt von ihrer Wut auf den Partner, der sie „nicht ernst nimmt“. Sie wirkt angespannt, fahrig, sprachlich kontrolliert. Auf die Frage: *„Was passiert, wenn du der Wut Raum gibst?“*…bricht sie in Tränen aus und sagt:*„Ich bin einfach allein. Ich bin immer allein.“*
 
 #### 📌 Beobachtung:
 

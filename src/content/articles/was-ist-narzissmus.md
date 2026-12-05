@@ -79,7 +79,7 @@ Diese Dynamiken können zutiefst verwirrend und verletzend sein – besonders f�
 
 ### ⚡ Was ist eine narzisstische Kränkung?
 
-Eine **narzisstische Kränkung** entsteht, wenn das Selbstwertgefühl massiv bedroht wird.Besonders Menschen mit instabiler Selbststruktur erleben jede Form von Kritik oder Ablehnung als persönlichen Angriff.
+Eine **narzisstische Kränkung** entsteht, wenn das Selbstwertgefühl massiv bedroht wird. Besonders Menschen mit instabiler Selbststruktur erleben jede Form von Kritik oder Ablehnung als persönlichen Angriff.
 
 #### 🔥 Typische Auslöser:
 
@@ -117,7 +117,7 @@ Empathie vorhanden
 
 Mangel an echter Resonanz
 
-Jeder Mensch trägt narzisstische Anteile in sich – das ist normal.Problematisch wird es, wenn:
+Jeder Mensch trägt narzisstische Anteile in sich – das ist normal. Problematisch wird es, wenn:
 
 - **Verantwortung konsequent abgeschoben wird**
 - **Andere systematisch abgewertet werden**
@@ -198,8 +198,8 @@ Du bist nicht „zu empfindlich“. Du bist fühlend. Das ist Stärke.
 
 ### 🧭 Fazit
 
-Narzisstische Muster sind kein Beweis für „Bösartigkeit“ – sie sind psychologische Schutzpanzer. Aber sie können zerstörerisch sein.Der wichtigste Schritt: **Dich selbst nicht mehr verlassen**, nur um jemand anderem zu genügen.
+Narzisstische Muster sind kein Beweis für „Bösartigkeit“ – sie sind psychologische Schutzpanzer. Aber sie können zerstörerisch sein. Der wichtigste Schritt: **Dich selbst nicht mehr verlassen**, nur um jemand anderem zu genügen.
 
 Wenn du spürst, dass dich eine Beziehung kleiner, müder, verwirrter macht –dann darfst du gehen. Nicht aus Hass. Sondern aus Liebe zu dir selbst.
 
-**Du bist nicht allein.**Und du darfst dir Hilfe holen.
+**Du bist nicht allein.** Und du darfst dir Hilfe holen.

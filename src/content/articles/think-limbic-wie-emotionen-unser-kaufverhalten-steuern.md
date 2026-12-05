@@ -1,12 +1,12 @@
 ---
-title: "\"Think Limbic\": Wie Emotionen unser Kaufverhalten steuern"
+title: "„Think Limbic“: Wie Emotionen unser Kaufverhalten steuern"
 category: "Unternehmensberatung"
 tags: ["Coaching", "Beratung", "Emotionen", "Therapie", "Kaufentscheidungen", "Marketingpsychologie", "limbisches System", "Hans-Georg Häusel", "Neuromarketing", "Konsumentenverhalten", "Limbic Types"]
 originalUrl: "https://www.counselorakademie.com/post/think-limbic-wie-emotionen-unser-kaufverhalten-steuern"
 readingTime: "5 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_7e4739e355744a7ea57b9e09bf52816d~mv2.jpeg"
-excerpt: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept \"Think Limbic\" von Hans-Georg Häusel unser Kaufverhalten erklärt"
-metaDescription: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept \"Think Limbic\" von Hans-Georg Häusel unser Kaufverhalten erklärt"
+excerpt: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept „Think Limbic“ von Hans-Georg Häusel unser Kaufverhalten erklärt"
+metaDescription: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept „Think Limbic“ von Hans-Georg Häusel unser Kaufverhalten erklärt"
 publishDate: "2024-10-06T11:18:27.234Z"
 ---
 

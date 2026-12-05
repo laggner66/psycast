@@ -252,7 +252,7 @@ Durchführung die Erbringung des in der Lebens- und Sozialberatungs-Verordnung (
 
 (2) Die Voraussetzung des § 1 Z 1 lit. a gilt auch dann als erfüllt, wenn die betreffende Person vor dem 15. Februar 2003 den Lehrgang für Lebens- und Sozialberatung erfolgreich abgeschlossen hat oder vor dem 15. Februar 2003 in den Lehrgang eingetreten ist und diesen danach erfolgreich abgeschlossen hat oder die Zugangsvoraussetzungen laut 221. Verordnung vom Juli 1998 erfüllt hat.
 
-(2) Die Voraussetzung des § 1 Z 1 lit. a gilt auch dann als erfüllt, wenn die betreffende Person vor dem Inkrafttreten dieser Verordnung den Lehrgang für Lebens- und Sozialberatung gemäß der Verordung BGBl II Nr. 140/2003 in der Fassung BGBl. II Nr. 112/2006 erfolgreich abgeschlossen hat oder vor dem Inkrafttreten dieser Verordnung in den Lehrgang eingetreten ist und diesen danach erfolgreich abgeschlossen hat.
+(2) Die Voraussetzung des § 1 Z 1 lit. a gilt auch dann als erfüllt, wenn die betreffende Person vor dem Inkrafttreten dieser Verordnung den Lehrgang für Lebens- und Sozialberatung gemäß der Verordnung BGBl II Nr. 140/2003 in der Fassung BGBl. II Nr. 112/2006 erfolgreich abgeschlossen hat oder vor dem Inkrafttreten dieser Verordnung in den Lehrgang eingetreten ist und diesen danach erfolgreich abgeschlossen hat.
 
 (3) Personen, die als klinische Psychologen oder klinische Psychologinnen oder Psychotherapeuten oder Psychotherapeutinnen gemäß § 5 Abs. 1 der Lebens- und SozialberaterInnen-
 

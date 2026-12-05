@@ -5,8 +5,8 @@ tags: []
 originalUrl: "https://www.counselorakademie.com/post/eudaimonia-glückseligkeit"
 readingTime: "15 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_912f6a9fa6b24bc48994d62b1eb2a439~mv2.png"
-excerpt: "Aristoteles behandelt in seiner \"Nikomachischen Ethik\" Werte im Kontext seiner Vorstellung von Tugenden und der menschlichen..."
-metaDescription: "Aristoteles behandelt in seiner \"Nikomachischen Ethik\" Werte im Kontext seiner Vorstellung von Tugenden und der menschlichen..."
+excerpt: "Aristoteles behandelt in seiner „Nikomachischen Ethik“ Werte im Kontext seiner Vorstellung von Tugenden und der menschlichen..."
+metaDescription: "Aristoteles behandelt in seiner „Nikomachischen Ethik“ Werte im Kontext seiner Vorstellung von Tugenden und der menschlichen..."
 publishDate: "2024-10-15T22:27:56.527Z"
 ---
 
@@ -242,7 +242,7 @@ Hier sind einige moderne Ansätze, die die Mesotes-Idee weiterführen:
 
 #### 10. **Emotional Intelligence (EQ)**
 
-- **Emotionale Intelligenz** nach **Daniel Goleman** beinhaltet die Fähigkeit, die eigenen Emotionen und die Emotionen anderer Menschen zu erkennen, zu verstehen und zu regulieren. Dies erfordert die Balance zwischen dem Ausdruck von Emotionen und der Zurückhaltung, wenn dies der Situation besser angemessen ist.
+- **Emotionale Intelligenz** nach **Daniel Golem an** beinhaltet die Fähigkeit, die eigenen Emotionen und die Emotionen anderer Menschen zu erkennen, zu verstehen und zu regulieren. Dies erfordert die Balance zwischen dem Ausdruck von Emotionen und der Zurückhaltung, wenn dies der Situation besser angemessen ist.
 - **Beispiel**: In einer angespannten Situation sollte jemand, der eine hohe emotionale Intelligenz besitzt, seine **Wut**nicht unterdrücken (was langfristig schädlich sein könnte), aber auch keinen Wutausbruch haben. Stattdessen wäre ein kontrollierter Ausdruck der Emotion die „Mitte“, die zu einem konstruktiven Gespräch führen kann.
 
 #### **Fazit:**

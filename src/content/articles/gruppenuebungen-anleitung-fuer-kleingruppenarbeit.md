@@ -59,7 +59,7 @@ Tuckman's Modell beschreibt die Entwicklung von Gruppen in vier klar definierten
 
 Diese Phasen sind essenziell, um eine Gruppe von einer losen Ansammlung von Individuen zu einer kohärenten und effektiven Einheit zu entwickeln. Tuckman's Modell hilft, die Dynamiken zu verstehen, die in jeder Phase auftreten, und unterstützt dabei, Gruppenprozesse optimal zu gestalten.
 
-**Psychogeographie und systemische Ansätze: **Der Bezug zur Raumgestaltung und die Veränderung der Perspektiven durch Positionswechsel sind typische Elemente systemischer Gruppendynamik. Diese helfen, die Interaktionen und Beziehungen innerhalb der Gruppe zu visualisieren und bewusster zu gestalten.
+**Psychogeographie und systemische Ansätze:** Der Bezug zur Raumgestaltung und die Veränderung der Perspektiven durch Positionswechsel sind typische Elemente systemischer Gruppendynamik. Diese helfen, die Interaktionen und Beziehungen innerhalb der Gruppe zu visualisieren und bewusster zu gestalten.
 
 Humanistische Gruppentherapie (Carl Rogers): Die Betonung auf Offenheit, Feedback und die Ressourcen der Mitglieder passt gut zu den Grundprinzipien der humanistischen Psychologie und personzentrierten Gruppenarbeit, in der die individuelle Erfahrung im Mittelpunkt steht.
 
@@ -78,4 +78,4 @@ Für weitere Informationen und tiefere Einblicke in die Theorie und Praxis der G
 
 - **Deutsche Gesellschaft für Gruppendynamik und Organisationsentwicklung (DGGO)**: [www.dggo.de](http://www.dggo.de/) - Hier findet man Informationen zu verschiedenen gruppendynamischen Ansätzen, Weiterbildungen und Workshops im deutschsprachigen Raum.
 - **Carl Rogers Institut Deutschland**: [www.carl-rogers-institut.de](http://www.carl-rogers-institut.de/) - Eine gute Quelle für Informationen über die personzentrierte Gruppenarbeit und humanistische Psychotherapie.
-- **PsyOnline - Informationen zu Gruppentherapie und Gruppendynamik**: [www.psyonline.at](http://www.psyonline.at/) - Diese österreichische Plattform bietet wertvolle Informationen rund um Psychotherapie und Gruppendynamik.Diese Anleitung soll dabei helfen, Gruppenübungen effektiv zu gestalten und eine Atmosphäre zu schaffen, in der alle Teilnehmer*innen voneinander lernen und sich kontinuierlich weiterentwickeln können.
+- **PsyOnline - Informationen zu Gruppentherapie und Gruppendynamik**: [www.psyonline.at](http://www.psyonline.at/) - Diese österreichische Plattform bietet wertvolle Informationen rund um Psychotherapie und Gruppendynamik. Diese Anleitung soll dabei helfen, Gruppenübungen effektiv zu gestalten und eine Atmosphäre zu schaffen, in der alle Teilnehmer*innen voneinander lernen und sich kontinuierlich weiterentwickeln können.

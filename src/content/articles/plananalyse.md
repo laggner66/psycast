@@ -14,7 +14,7 @@ Die **Plananalyse** ist ein wichtiges diagnostisches Verfahren aus der kognitiv-
 
 ### 🧩 **Was genau ist die Plananalyse?**
 
-Die Plananalyse geht davon aus, dass jedes Verhalten, auch problematisches, letztlich einen Zweck verfolgt und auf die Erfüllung grundlegender Bedürfnisse abzielt. Oft sind diese Ziele aber nicht bewusst oder deutlich sichtbar. Daher analysiert man mithilfe der Plananalyse das Verhalten, um darunter liegende **„Pläne“ oder Intentionen** aufzudecken.Sie versucht zu beantworten:
+Die Plananalyse geht davon aus, dass jedes Verhalten, auch problematisches, letztlich einen Zweck verfolgt und auf die Erfüllung grundlegender Bedürfnisse abzielt. Oft sind diese Ziele aber nicht bewusst oder deutlich sichtbar. Daher analysiert man mithilfe der Plananalyse das Verhalten, um darunter liegende **„Pläne“ oder Intentionen** aufzudecken. Sie versucht zu beantworten:
 
 - Was will der Klient mit seinem Verhalten erreichen (bewusst oder unbewusst)?
 - Welche Bedürfnisse stehen hinter bestimmten Reaktionen oder Verhaltensmustern?
@@ -74,10 +74,10 @@ Die Analyse erfolgt typischerweise in mehreren Schritten:
 
 ### 📋 **Beispiel einer Plananalyse in Kurzform**
 
-- **Problemverhalten:**Klient vermeidet sozialen Kontakt.
-- **Dahinterliegende Ziele/Pläne:**Klient vermeidet soziale Ablehnung, um seine Bedürfnisse nach Sicherheit und Selbstwertschutz zu erfüllen.
-- **Dysfunktionale Strategie:**Vermeidung sozialer Situationen (kurzfristig funktional, langfristig problematisch).
-- **Therapeutische Intervention:**Erarbeiten neuer Strategien, z.B. schrittweise Exposition mit sozialen Situationen, um Kompetenz und Selbstvertrauen zu stärken.
+- **Problemverhalten:** Klient vermeidet sozialen Kontakt.
+- **Dahinterliegende Ziele/Pläne:** Klient vermeidet soziale Ablehnung, um seine Bedürfnisse nach Sicherheit und Selbstwertschutz zu erfüllen.
+- **Dysfunktionale Strategie:** Vermeidung sozialer Situationen (kurzfristig funktional, langfristig problematisch).
+- **Therapeutische Intervention:** Erarbeiten neuer Strategien, z.B. schrittweise Exposition mit sozialen Situationen, um Kompetenz und Selbstvertrauen zu stärken.
 
 ### 🌱 **Vorteile der Plananalyse**
 

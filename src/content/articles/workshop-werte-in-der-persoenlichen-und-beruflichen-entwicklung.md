@@ -1,5 +1,5 @@
 ---
-title: "Workshop: \"Werte in der persönlichen und beruflichen Entwicklung\""
+title: "Workshop: „Werte in der persönlichen und beruflichen Entwicklung“"
 category: "Mentaltraining & NLP"
 tags: ["Werte", "Persönlichkeitsentwicklung", "Coaching", "Beratung", "Psychotherapie", "Ehrlichkeit", "Vertrauen", "Respekt", "Selbstreflexion", "persönliche Entwicklung"]
 originalUrl: "https://www.counselorakademie.com/post/workshop-werte-in-der-persönlichen-und-beruflichen-entwicklung"

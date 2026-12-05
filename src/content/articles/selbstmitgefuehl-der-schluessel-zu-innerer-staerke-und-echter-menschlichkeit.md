@@ -20,7 +20,7 @@ Selbstmitgefühl bedeutet, mit uns selbst so umzugehen, wie wir es mit einem gel
 
 Diese Haltung basiert auf einer tiefen Einsicht:
 
-**Jeder Mensch leidet. Jeder Mensch hat Schwächen. **
+**Jeder Mensch leidet. Jeder Mensch hat Schwächen.** 
 
 **Jeder Mensch verdient Mitgefühl – auch mit sich selbst.**
 
@@ -36,10 +36,10 @@ Selbstmitgefühl ist nicht gleichzusetzen mit Selbstmitleid oder Nachsicht. Es i
 
 Trotz der wachsenden Popularität des Begriffs gibt es viele Missverständnisse rund um Selbstmitgefühl. Einige davon sind tief kulturell verankert:
 
-- **Selbstmitgefühl ist schwach.**Tatsächlich erfordert es Mut, sich ehrlich dem zuzuwenden, was weh tut. Der automatische Reflex ist Vermeidung oder Abwehr.
-- **Selbstmitgefühl ist egoistisch.**Studien zeigen: Wer mit sich selbst mitfühlend ist, hat mehr Empathie und Geduld mit anderen.
-- **Selbstmitgefühl ist gleich Selbstmitleid.**Im Gegenteil: Selbstmitleid ist oft isolierend und passiv. Selbstmitgefühl schafft Verbindung und Handlungsfähigkeit.
-- **Es macht bequem oder faul.**Tatsächlich steigert Selbstmitgefühl die Motivation, weil der Antrieb nicht aus Angst, sondern aus Fürsorge entsteht.
+- **Selbstmitgefühl ist schwach.** Tatsächlich erfordert es Mut, sich ehrlich dem zuzuwenden, was weh tut. Der automatische Reflex ist Vermeidung oder Abwehr.
+- **Selbstmitgefühl ist egoistisch.** Studien zeigen: Wer mit sich selbst mitfühlend ist, hat mehr Empathie und Geduld mit anderen.
+- **Selbstmitgefühl ist gleich Selbstmitleid.** Im Gegenteil: Selbstmitleid ist oft isolierend und passiv. Selbstmitgefühl schafft Verbindung und Handlungsfähigkeit.
+- **Es macht bequem oder faul.** Tatsächlich steigert Selbstmitgefühl die Motivation, weil der Antrieb nicht aus Angst, sondern aus Fürsorge entsteht.
 
 Diese Mythen zu entkräften, ist ein wichtiger erster Schritt, um Selbstmitgefühl im eigenen Leben überhaupt zuzulassen.
 

@@ -109,7 +109,7 @@ Unbewusste Muster äußern sich nicht in Worten, sondern im Verhalten, in der Ar
 
 #### Wie gehst du damit um?
 
-- **Nicht deuten**, sondern beschreiben, was du spürst:„Ich merke, dass ich mich gerade unsicher fühle – geht es Ihnen auch so?“„Irgendetwas fühlt sich im Moment angespannt an – wollen wir einen Moment hinschauen?“
+- **Nicht deuten**, sondern beschreiben, was du spürst: „Ich merke, dass ich mich gerade unsicher fühle – geht es Ihnen auch so?“„Irgendetwas fühlt sich im Moment angespannt an – wollen wir einen Moment hinschauen?“
 - **Bleib beim Erleben – nicht bei der Erklärung.**
 
 #### Übung zur Selbsterfahrung:
@@ -165,9 +165,9 @@ Zeichne drei überlappende Kreise (wie eine Venn-Diagramm):
 
 #### Beschriftung:
 
-- **Kreis 1: Resonanz (ICH)***Was fühle ich? Was passiert in meinem Körper? Was möchte ich tun oder vermeiden?*
-- **Kreis 2: Beziehungsmuster (WIR)***Was wiederholt sich? Welche unausgesprochenen Erwartungen sind im Raum?*
-- **Kreis 3: Verhalten des Klienten (DU)***Wie spricht er? Was wird nicht gesagt? Welche Haltung oder Strategie erkenne ich?*
+- **Kreis 1: Resonanz (ICH)** *Was fühle ich? Was passiert in meinem Körper? Was möchte ich tun oder vermeiden?*
+- **Kreis 2: Beziehungsmuster (WIR)** *Was wiederholt sich? Welche unausgesprochenen Erwartungen sind im Raum?*
+- **Kreis 3: Verhalten des Klienten (DU)** *Wie spricht er? Was wird nicht gesagt? Welche Haltung oder Strategie erkenne ich?*
 
 In der **Schnittmenge** steht groß:
 
@@ -205,7 +205,7 @@ Hier ist eine fundierte Übersicht über **Übertragung und Gegenübertragung** 
 
 > „Der Patient kann Gefühle dem Therapeuten gegenüber ausmachen, die ursprünglich in die Eltern-Beziehung gehören […] Gefühle, die er so nicht nur ihm gegenüber empfindet, sondern schon immer empfunden hat“Psychodynamik 1-7.
 
-Es handelt sich um ein intersubjektives Geschehen: Der Patient erlebt den Therapeuten z. B. als ablehnend, kontrollierend oder überfürsorglich – obwohl dieser sich neutral verhält. In der negativen Übertragung können z. B. starke Widerstände oder Misstrauen auftauchenPsychodynamik 1-7.
+Es handelt sich um ein intersubjektives Geschehen: Der Patient erlebt den Therapeuten z. B. als ablehnend, kontrollierend oder überfürsorglich – obwohl dieser sich neutral verhält. In der negativen Übertragung können z. B. starke Widerstände oder Misstrauen auftauchen Psychodynamik 1-7.
 
 ### 🪞 Was bedeutet **Gegenübertragung**?
 
@@ -216,7 +216,7 @@ Gegenübertragung meint die **emotionalen, bewussten und unbewussten Reaktionen 
 Man unterscheidet:
 
 - **Komplementäre Gegenübertragung**: Der Therapeut fühlt sich wie ein früheres Beziehungspendant des Patienten.
-- **Konkordante Gegenübertragung**: Der Therapeut erlebt einen ähnlichen inneren Zustand wie der Patient selbstPsychodynamik 1-7.
+- **Konkordante Gegenübertragung**: Der Therapeut erlebt einen ähnlichen inneren Zustand wie der Patient selbst Psychodynamik 1-7.
 
 ### 🔄 Die Dynamik beider Konzepte
 
@@ -224,7 +224,7 @@ Psychodynamische Therapie arbeitet bewusst **mit dieser zirkulären Dynamik**:
 
 > „Die Übertragungs-Gegenübertragungs-Dynamik ist ein zirkulärer Prozess, in dem beide Beteiligten bewusst und unbewusst beständig aufeinander reagieren“
 
-Der Therapeut muss seine eigene innere Reaktion reflektieren und mit **Abstinenz** handeln, d. h. er verzichtet auf spontane Reaktionen und nutzt die Resonanz für VerstehenPsychodynamik 1-7.
+Der Therapeut muss seine eigene innere Reaktion reflektieren und mit **Abstinenz** handeln, d. h. er verzichtet auf spontane Reaktionen und nutzt die Resonanz für Verstehen Psychodynamik 1-7.
 
 ### 🤝 Vergleich zum **personzentrierten Ansatz**
 
@@ -359,11 +359,11 @@ Echtheit, empathisch, nicht-direktiv
 - die eigene **Resonanz als Hinweis** auf abgewehrte Inhalte nutzen (z. B. plötzliche Müdigkeit als Fluchtimpuls)
 - **tiefer zuhören**, wenn Klienten „ablenken“, „sachlich bleiben“ oder schnell „Lösungen präsentieren“
 
-> **Beispiel:** Ein Klient spricht über seine Scheidung ohne Gefühl, betont Fakten, wirkt aber innerlich taub.Personzentriert: *„Ich spüre gerade wenig Nähe zu deinen Gefühlen – darf ich fragen, was du in dir wahrnimmst?“*Psychodynamisch: Es könnte sich um **Affektisolierung** oder Verleugnung handeln – was in der Beziehung erlebbar wird.
+> **Beispiel:** Ein Klient spricht über seine Scheidung ohne Gefühl, betont Fakten, wirkt aber innerlich taub. Personzentriert: *„Ich spüre gerade wenig Nähe zu deinen Gefühlen – darf ich fragen, was du in dir wahrnimmst?“*Psychodynamisch: Es könnte sich um **Affektisolierung** oder Verleugnung handeln – was in der Beziehung erlebbar wird.
 
 ### 🧾 Fazit
 
-Abwehrmechanismen schützen das Selbst – in beiden Ansätzen.Die psychodynamische Theorie gibt dir **Sprache und Struktur**, um diese Schutzfunktionen zu verstehen. Der personzentrierte Ansatz erinnert daran, **die Begegnung und das Vertrauen** in den Prozess niemals zu verlassen.
+Abwehrmechanismen schützen das Selbst – in beiden Ansätzen. Die psychodynamische Theorie gibt dir **Sprache und Struktur**, um diese Schutzfunktionen zu verstehen. Der personzentrierte Ansatz erinnert daran, **die Begegnung und das Vertrauen** in den Prozess niemals zu verlassen.
 
 Sie widersprechen sich nicht – sie **ergänzen** sich.
 
@@ -450,11 +450,11 @@ akzeptierend, nicht-direktiv, authentisch
 
 ### 💬 Fazit
 
-> **Konfliktdynamik** beschreibt *das Was* – **Inkongruenz** beschreibt *das Wie*.Beide führen zu innerem Stress – beide brauchen Beziehung, um gelöst zu werden.
+> **Konfliktdynamik** beschreibt *das Was* – **Inkongruenz** beschreibt *das Wie*. Beide führen zu innerem Stress – beide brauchen Beziehung, um gelöst zu werden.
 
 ---
 
-**OPD** steht für **Operationalisierte Psychodynamische **[**Diagnostik**](http://Diagnostik.Es)[.Es](http://Diagnostik.Es) handelt sich um ein diagnostisches System, das psychodynamische Konzepte **strukturiert, systematisch und interdisziplinär anwendbar** macht – insbesondere in Psychotherapie, Beratung, Klinik und Forschung.
+**OPD** steht für **Operationalisierte Psychodynamische** **Diagnostik**. Es handelt sich um ein diagnostisches System, das psychodynamische Konzepte **strukturiert, systematisch und interdisziplinär anwendbar** macht – insbesondere in Psychotherapie, Beratung, Klinik und Forschung.
 
 ### 🧠 Ziel von OPD
 
@@ -556,7 +556,7 @@ Ist sprachlicher Ausdruck differenziert, authentisch und situationsangemessen?
 
 Kann Nähe aufgebaut, gehalten, beendet werden – ohne Angst oder Kontrollverhalten?
 
-> Je nach Ausprägung spricht man von **guter, mäßiger oder geringer Struktur**.Ziel der Therapie: **Stärkung und Nachreifung** dieser Fähigkeiten.
+> Je nach Ausprägung spricht man von **guter, mäßiger oder geringer Struktur**. Ziel der Therapie: **Stärkung und Nachreifung** dieser Fähigkeiten.
 
 ### 🌱 2. **Personzentriertes Selbstkonzept-Modell**
 
@@ -645,11 +645,11 @@ Das Strukturmodell und der personzentrierte Ansatz sprechen unterschiedliche Spr
 - Strukturstörung ≈ tiefe Inkongruenz + fehlende symbolische Repräsentanz
 - Reifung der Struktur ≈ zunehmende Kongruenz, Selbstmitgefühl und differenzierter Ausdruck
 
-👉 **Personzentriert gefragt: **Wie zeigt sich schwache Struktur im Kontakt?
+👉 **Personzentriert gefragt:** Wie zeigt sich schwache Struktur im Kontakt?
 
 Wie halte ich Beziehung, ohne zu überfordern?
 
-👉 **Psychodynamisch gefragt: **Wie erkenne ich strukturelle Defizite – und wie unterstütze ich ihre Nachreifung?
+👉 **Psychodynamisch gefragt:** Wie erkenne ich strukturelle Defizite – und wie unterstütze ich ihre Nachreifung?
 
 ---
 
@@ -659,7 +659,7 @@ Wie halte ich Beziehung, ohne zu überfordern?
 
 #### 🔹 Psychodynamische Sicht (z. B. nach Mertens, Bucci, Schore, Fonagy)
 
-Affekte (Gefühle) sind **primäre Regulationssysteme** – sie zeigen, wie bedeutsam etwas ist und dienen der Orientierung in der Welt.Sie sind:
+Affekte (Gefühle) sind **primäre Regulationssysteme** – sie zeigen, wie bedeutsam etwas ist und dienen der Orientierung in der Welt. Sie sind:
 
 - biologisch grundgelegt
 - **sozial vermittelt**

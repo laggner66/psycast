@@ -5,8 +5,8 @@ tags: ["Ernest Rossi", "Hypnotherapie", "Mind-Body-Therapie", "Selbstheilung", "
 originalUrl: "https://www.counselorakademie.com/post/mirroring-hands-ernest-rossi"
 readingTime: "6 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_b21c928e205a44c98c334dcf62123435~mv2.webp"
-excerpt: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die \"Mirroring Hands\"-Technik, eine nicht-direktive Methode zur Aktivi"
-metaDescription: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die \"Mirroring Hands\"-Technik, eine nicht-direktive Methode zur Aktivi"
+excerpt: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die „Mirroring Hands“-Technik, eine nicht-direktive Methode zur Aktivi"
+metaDescription: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die „Mirroring Hands“-Technik, eine nicht-direktive Methode zur Aktivi"
 publishDate: "2024-10-20T14:59:58.595Z"
 ---
 
