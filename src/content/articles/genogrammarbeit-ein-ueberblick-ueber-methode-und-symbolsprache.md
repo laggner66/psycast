@@ -181,7 +181,7 @@ Erstellen Sie Ihr eigenes Genogramm mithilfe der folgenden Symbole und Beziehung
 
 - **Frau**: Kreis (O)
 - **Mann**: Quadrat (□)
-- **Verstorben**: Kreis oder Quadrat mit einem Kreuz durch (□⃠ / O⃠)
+- **Verstorben**: Kreis oder Quadrat mit einem Kreuz durch (Quadrat bzw. Kreis mit eingezeichnetem Kreuz)
 - **Verheiratet**: Verbundene Ringe (💍)
 - **Geschieden**: Herzsymbol, durchgestrichen (💔)
 - **Streit**: Blitzsymbol (⚡)

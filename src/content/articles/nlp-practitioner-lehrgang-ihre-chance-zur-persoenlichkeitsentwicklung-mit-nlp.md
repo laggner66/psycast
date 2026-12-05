@@ -87,7 +87,7 @@ publishDate: "2024-10-23T11:35:53.222Z"
 ### 11. Zusätzliche Lernressourcen
 
 - **Literaturempfehlungen**: Vertiefende Literatur zu den behandelten Themen, wie "Die Struktur der Magie" von Bandler und Grinder.
-- NLP, Neuro-Linguistisches Programmieren, Mentaltraining, Persönlichkeitsentwicklung, Coaching, Therapie, Stressbewältigung, Diplom
+- NLP, Neuro-Linguistisches Programmieren, Mentaltraining, Persönlichkeitsentwicklung, Coaching, Therapie, Stressbewältigung, Diplom
 
 ### 12. Warum Sie bei uns genau das Richtige finden – Analyse von Mitbewerbern und NLP-Dachverbänden
 

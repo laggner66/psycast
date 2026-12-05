@@ -52,7 +52,7 @@ Im Rahmen des Erstgesprächs mit Martin könnten folgende ICD-10-Diagnosen relev
 - **Z73.0**: Burnout-Zustand – Martins berufliche Überforderung könnte auf einen drohenden Burnout hindeuten.
 - **Z59.6**: Niedriger sozioökonomischer Status – Falls relevant, könnte dies zur Belastung beitragen.
 
-
+
 
 us der Sicht eines Supervisors oder eines Professors für Psychotherapie wird hier die Bedeutung des Erstgesprächs hervorgehoben, um sowohl die persönliche Geschichte des Klienten als auch aktuelle Reaktionsmuster zu beleuchten. Der Therapeut greift auf Methoden zurück, die darauf abzielen, das Verständnis für die eigene Biografie zu vertiefen und den Klienten dabei zu unterstützen, unbewusste Konflikte bewusst zu machen. So wird der Zusammenhang zwischen den Erfahrungen mit dem Vater und den heutigen Gefühlen der Schuld und Wut sichtbar gemacht.
 
