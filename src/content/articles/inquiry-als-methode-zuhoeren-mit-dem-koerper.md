@@ -16,7 +16,7 @@ Teilnehmer:innen lernen Inquiry als eine **achtsame, mitfühlende Form der Selbs
 
 ### 🧩 **1. Praxisbeispiel Noor – Analyse & Diskussion**
 
-> Noor beschreibt, dass sie bei der Berührung ihres Herzens in der Meditation plötzlich begann zu weinen, ohne genau zu wissen, warum. Die Inquiry-Leiterin fragt nur:„Was spürst du jetzt – ganz genau?“„Welche Empfindung ist am deutlichsten?“„Wenn du diesem Empfinden einen Klang geben würdest – wie klingt es?“
+> Noor beschreibt, dass sie bei der Berührung ihres Herzens in der Meditation plötzlich begann zu weinen, ohne genau zu wissen, warum. Die Inquiry-Leiterin fragt nur: „Was spürst du jetzt – ganz genau?“ „Welche Empfindung ist am deutlichsten?“ „Wenn du diesem Empfinden einen Klang geben würdest – wie klingt es?“
 
 **Beobachtung:**
 

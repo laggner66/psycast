@@ -18,11 +18,11 @@ Bis in die Mitte des 20. Jahrhunderts ging man davon aus, dass das Gehirn ab dem
 
 ## Die „innere Apotheke"
 
-Je nach Gedanken schütten wir unterschiedliche Botenstoffe aus: positive Gedanken fördern Dopamin und Serotonin, negative setzen Stresshormone wie Adrenalin frei. Der Placebo-Effekt zeigt eindrücklich, wie Erwartungen selbst ohne Wirkstoffzufuhr Linderung auslösen können – ein Beispiel dafür, wie Gedanken auf körperliche Prozesse einwirken.
+Je nach Gedanken schütten wir unterschiedliche Botenstoffe aus: belastende Gedanken können die Stressachse aktivieren (Adrenalin, Cortisol), angenehme Vorstellungen und Erwartungen können Belohnungs- und Beruhigungssysteme ansprechen. Ganz so einfach wie „positiver Gedanke gleich Serotonin“ ist es allerdings nicht. Der Placebo-Effekt zeigt eindrücklich, wie Erwartungen selbst ohne Wirkstoffzufuhr Linderung auslösen können – ein Beispiel dafür, wie Gedanken auf körperliche Prozesse einwirken.
 
 ## Visualisierung als Werkzeug
 
-Studien zeigen, dass mentales Durchspielen von Bewegungsabläufen – etwa im Spitzensport – die tatsächliche Ausführung verbessern kann, da das Gehirn zwischen realem und vorgestelltem Erleben kaum unterscheidet. Auch in der medizinischen Vorbereitung, etwa vor Operationen, wird Visualisierung genutzt, um Zuversicht und Regeneration zu unterstützen.
+Studien zeigen, dass mentales Durchspielen von Bewegungsabläufen – etwa im Spitzensport – die tatsächliche Ausführung verbessern kann, weil beim Vorstellen teilweise dieselben Hirnareale aktiv werden wie beim tatsächlichen Ausführen; eine Metaanalyse fand einen mittleren Effekt, der aber kleiner ist als der von echtem Üben (Driskell, Copper & Moran 1994). Auch in der medizinischen Vorbereitung, etwa vor Operationen, wird Visualisierung genutzt, um Zuversicht und Regeneration zu unterstützen.
 
 ## Achtsamkeit als Schlüssel
 

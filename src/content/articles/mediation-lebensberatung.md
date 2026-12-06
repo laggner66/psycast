@@ -16,7 +16,7 @@ Im Zentrum steht nicht die Frage, wer Recht hat, sondern wie Menschen wieder in 
 
 ## Prozessbegleitung statt Expertenlösung
 
-Ob Mediator*in oder Lebensberater*in – niemand hat die fertige Antwort. Es geht darum, Menschen zu begleiten, ihre eigene Lösung zu finden. Das stärkt Selbstverantwortung und fördert echte Eigenständigkeit.
+Ob Mediator:in oder Lebensberater:in – niemand hat die fertige Antwort. Es geht darum, Menschen zu begleiten, ihre eigene Lösung zu finden. Das stärkt Selbstverantwortung und fördert echte Eigenständigkeit.
 
 ## Wertschätzung, Empathie und Gewaltfreiheit
 

@@ -10,11 +10,11 @@ metaDescription: "100 protokollierte Beratungseinheiten (darunter mindestens fu�
 publishDate: "2024-09-28T13:45:32.389Z"
 ---
 
-**100 **protokollierte **Beratungseinheiten **(darunter mindestens fünf Erstgesprächsprotokolle und Prozessprotokolle über zwei abgeschlossene Beratungen)
+**100** protokollierte **Beratungseinheiten** (darunter mindestens fünf Erstgesprächsprotokolle und Prozessprotokolle über zwei abgeschlossene Beratungen)
 
 §119. (1) Einer Gewerbeberechtigung für das Gewerbe der Lebens- und Sozialberatung (§ 94 Z 46) bedarf es für die Beratung und Betreuung von Menschen, insbesondere im Zusammenhang mit Persönlichkeitsproblemen, Ehe- und Familienproblemen, Erziehungsproblemen, Berufsproblemen und sexuellen Problemen. Dazu gehört auch die psychologische Beratung mit Ausnahme der Psychotherapie.
 
-**100 **protokollierte **Beratungseinheiten **(darunter mindestens fünf Erstgesprächsprotokolle und Prozessprotokolle über zwei abgeschlossene Beratungen)
+**100** protokollierte **Beratungseinheiten** (darunter mindestens fünf Erstgesprächsprotokolle und Prozessprotokolle über zwei abgeschlossene Beratungen)
 
 ### **Erstgesprächsprotokoll**
 

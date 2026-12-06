@@ -14,7 +14,10 @@ publishDate: "2025-04-18T20:42:16.652Z"
 
 #### 🔹 **Hintergrund & Kontext**
 
-**Name:** Luke (27)**Beruf:** Student der Sozialpädagogik**Rahmen:** Teilnahme an einem achtsamkeitsbasierten Selbsterfahrungsseminar im Zuge der Lebensberater:innen-Ausbildung**Thema:** Schwierigkeit, Mitgefühl auf sich selbst zu richten
+**Name:** Luke (27)  
+**Beruf:** Student der Sozialpädagogik  
+**Rahmen:** Teilnahme an einem achtsamkeitsbasierten Selbsterfahrungsseminar im Zuge der Lebensberater:innen-Ausbildung  
+**Thema:** Schwierigkeit, Mitgefühl auf sich selbst zu richten
 
 Luke wirkt freundlich, hilfsbereit, sozial kompetent – aber gleichzeitig kontrolliert, etwas steif im Körper und schnell verunsichert, wenn es um emotionale Nähe zu sich selbst geht. Im Gruppensetting wird er oft als „der, der für alle da ist“ wahrgenommen.
 
@@ -28,7 +31,7 @@ Luke wirkt freundlich, hilfsbereit, sozial kompetent – aber gleichzeitig kontr
 
 🕯️ **Bei Satz 3 friert Luke innerlich ein.**
 
-> Er öffnet die Augen, seine Atmung wird flacher, Stimme [stockt.Er](http://stockt.Er) sagt leise:„Ich kann diesen Satz nicht sagen. Das fühlt sich falsch an. Ich verdiene das nicht.“
+> Er öffnet die Augen, seine Atmung wird flacher, Stimme stockt. Er sagt leise: „Ich kann diesen Satz nicht sagen. Das fühlt sich falsch an. Ich verdiene das nicht.“
 
 Die Trainer:in bittet ihn, in Kontakt mit dem Körper zu gehen, statt am Satz festzuhalten.
 
@@ -74,7 +77,7 @@ Die Trainerin reagiert nicht mit „Du darfst dir das erlauben“, sondern mit:
 
 Danach folgt ein Satzangebot:
 
-> *„Auch das darf da sein.“„Es ist mutig, gerade genau das zu fühlen.“*
+> *„Auch das darf da sein.“ „Es ist mutig, gerade genau das zu fühlen.“*
 
 ### 🌱 **Nachbesprechung in der Reflexionsrunde**
 

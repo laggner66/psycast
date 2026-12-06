@@ -12,7 +12,7 @@ publishDate: "2025-10-25T14:56:01.234Z"
 
 ### 1. Setting & Aufgabencharakter
 
-Die Aufgabe ist ein klassisches Beispiel für **kreatives Problemlösen unter Unsicherheit**.Ein scheinbar unmögliches Ziel („11 Nägel auf einem Nagelkopf balancieren“) löst spontan **kognitive Dissonanz, Unglauben und kreative Spannung** aus.Sie zwingt die Gruppe, **explorativ, kommunizierend und emotional reguliert** zu agieren – eine Miniatur menschlicher Team- und Lernprozesse.
+Die Aufgabe ist ein klassisches Beispiel für **kreatives Problemlösen unter Unsicherheit**. Ein scheinbar unmögliches Ziel („11 Nägel auf einem Nagelkopf balancieren“) löst spontan **kognitive Dissonanz, Unglauben und kreative Spannung** aus. Sie zwingt die Gruppe, **explorativ, kommunizierend und emotional reguliert** zu agieren – eine Miniatur menschlicher Team- und Lernprozesse.
 
 Das Setting enthält:
 
@@ -27,15 +27,15 @@ Das Setting enthält:
 
 Zu Beginn dominiert **Verwirrung und Regelklärung**:
 
-> „Dürfen wir das Klebeband verwenden?“„Es geht nur um die zwölf Nägel.“
+> „Dürfen wir das Klebeband verwenden?“ „Es geht nur um die zwölf Nägel.“
 
-Hier entstehen Unsicherheit, Nachfragen, Klärungsversuche.Typisch: Die Gruppe sucht **Autorität und Struktur**, der Fokus liegt auf *Regeln statt Lösung*.
+Hier entstehen Unsicherheit, Nachfragen, Klärungsversuche. Typisch: Die Gruppe sucht **Autorität und Struktur**, der Fokus liegt auf *Regeln statt Lösung*.
 
 #### **2. Storming – Auseinandersetzung**
 
 Es kommt zu **Verhandlungen und Mikrokonflikten** über Bedeutung und Strategie:
 
-> „Das geht ja sowieso nicht.“„Aber man darf es nicht anbinden!“„Ich hab gedacht, durch das Verkanten entsteht die Position…“
+> „Das geht ja sowieso nicht.“ „Aber man darf es nicht anbinden!“ „Ich hab gedacht, durch das Verkanten entsteht die Position…“
 
 Unterschiedliche Denkstile prallen aufeinander:
 
@@ -60,9 +60,9 @@ Der Moment der Lösung („Verhaken der Nägel“ – sichtbar im Foto) erzeugt:
 
 > „Ich habe mich für dich gefreut… es war eine unglaubliche Gefühlswelle.“
 
-Das Erfolgserlebnis ist **geteilte Freude, nicht individueller **[**Triumph**](http://Triumph.Es)[.Es](http://Triumph.Es) entsteht *Wir-Bewusstsein*, Sinn und Stolz.Zugleich beginnt sofort die **Metareflexion** – typisch für Lern- und Therapiegruppen:
+Das Erfolgserlebnis ist **geteilte Freude, nicht individueller Triumph**. Es entsteht *Wir-Bewusstsein*, Sinn und Stolz. Zugleich beginnt sofort die **Metareflexion** – typisch für Lern- und Therapiegruppen:
 
-> „Ich weiß nicht, ob ich es ohne die Gruppe geschafft hätte.“„Das Soziale, das Miteinander, nichts ist wertlos.“
+> „Ich weiß nicht, ob ich es ohne die Gruppe geschafft hätte.“ „Das Soziale, das Miteinander, nichts ist wertlos.“
 
 ### 3. Psychologische Tiefenanalyse
 
@@ -79,7 +79,7 @@ Das Erfolgserlebnis ist **geteilte Freude, nicht individueller **[**Triumph**](h
 - Danach ein emotionaler **Kippmoment**: Hoffnung, Versuch, Flow.
 - Am Ende: **Euphorie und soziale Resonanz**.
 
-Diese Emotionen sind Motoren des Lernens:Ohne Frustration keine Innovation.
+Diese Emotionen sind Motoren des Lernens: Ohne Frustration keine Innovation.
 
 #### **c) Gruppendynamik & Macht**
 
@@ -101,7 +101,7 @@ Diese Metakommunikation zeigt ein hohes Maß an **Selbstbeobachtungskompetenz**,
 
 ### 5. Symbolische und existenzielle Bedeutung
 
-Das Bild (nagel.pdf) zeigt die **physische Lösung**:Die Nägel liegen **wechselseitig verhakt**, auf einem einzigen Nagelkopf balanciert – stabil durch Gleichgewicht der Gegensätze.
+Das Bild (nagel.pdf) zeigt die **physische Lösung**: Die Nägel liegen **wechselseitig verhakt**, auf einem einzigen Nagelkopf balanciert – stabil durch Gleichgewicht der Gegensätze.
 
 Diese Konstruktion spiegelt psychologisch:
 

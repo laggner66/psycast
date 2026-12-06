@@ -56,6 +56,6 @@ Der Sinn des Lebens ist eine komplexe, vielschichtige Frage, die unterschiedlich
 #### Quellen:
 
 1. Frankl, Viktor E. (1946). „...trotzdem Ja zum Leben sagen: Ein Psychologe erlebt das Konzentrationslager“
-1. Sartre, Jean-Paul (1946). „Das Sein und das Nichts“
+1. Sartre, Jean-Paul (1943). „Das Sein und das Nichts“ (dt. 1952).
 1. Maslow, Abraham (1954). „Motivation und Persönlichkeit“
 1. Seligman, Martin (2011). „Flourish: Wie Menschen aufblühen“

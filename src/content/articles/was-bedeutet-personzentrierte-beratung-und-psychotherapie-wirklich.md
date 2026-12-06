@@ -44,9 +44,9 @@ Natürlich arbeiten Berater:innen und Psychotherapeut:innen mit Werkzeugen – a
 
 > **Nicht die Methode bestimmt den Menschen – sondern der Mensch bestimmt, ob die Methode sinnvoll ist.**
 
-Ein oft genanntes Bild:„Ich schenke dir eine Rose – nicht damit du dich freust, sondern weil ich mich dir zuwenden will.“
+Ein oft genanntes Bild: „Ich schenke dir eine Rose – nicht damit du dich freust, sondern weil ich mich dir zuwenden will.“
 
-**Absichtslosigkeit** ist hier nicht gleichbedeutend mit Gleichgültigkeit. Sie bedeutet vielmehr:Ich bin da – ohne Plan, aber mit innerer Präsenz.
+**Absichtslosigkeit** ist hier nicht gleichbedeutend mit Gleichgültigkeit. Sie bedeutet vielmehr: Ich bin da – ohne Plan, aber mit innerer Präsenz.
 
 ### Drei Wege – eine Wurzel: Personzentriert, Experientiell, Prozessorientiert
 
@@ -65,7 +65,7 @@ In den letzten Jahrzehnten haben sich innerhalb der personzentrierten Tradition 
 - Methode zur gezielten Aktivierung emotionaler Verarbeitungsprozesse
 - Primär psychotherapeutisch und wissenschaftlich fundiert
 
-Alle drei Zugänge wurzeln in der Idee, dass der Mensch über **eine ihm innewohnende Kraft zur Selbstaktualisierung**verfügt – und dass Beziehung der Katalysator ist.
+Alle drei Zugänge wurzeln in der Idee, dass der Mensch über **eine ihm innewohnende Kraft zur Selbstaktualisierung** verfügt – und dass Beziehung der Katalysator ist.
 
 ### 💬 Was heißt das für die Beratungspraxis?
 

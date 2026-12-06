@@ -4,8 +4,8 @@ category: "Fallgeschichten"
 tags: ["fallsupervision", "Gesprächsanalyse", "Supervision"]
 originalUrl: "https://www.counselorakademie.com/post/fallgeschichte-klientin-umgang-mit-einer-möglichen-aufmerksamkeitsstörung"
 readingTime: "6 Min."
-excerpt: "Dialog zwischen Klientin und Berater Berater : \"Hallo Klientin, schön, dass du heute da bist. Was führt dich zu mir?\" Klientin : \"Ich..."
-metaDescription: "Dialog zwischen Klientin und Berater Berater : \"Hallo Klientin, schön, dass du heute da bist. Was führt dich zu mir?\" Klientin : \"Ich..."
+excerpt: "Dialog zwischen Klientin und Berater Berater : „Hallo Klientin, schön, dass du heute da bist. Was führt dich zu mir?“ Klientin : \"Ich..."
+metaDescription: "Dialog zwischen Klientin und Berater Berater : „Hallo Klientin, schön, dass du heute da bist. Was führt dich zu mir?“ Klientin : \"Ich..."
 publishDate: "2024-10-24T22:21:48.615Z"
 ---
 

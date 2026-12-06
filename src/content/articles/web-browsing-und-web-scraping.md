@@ -21,7 +21,7 @@ ChatGPT mit Browser-Plugin, Google Bard und Microsoft Bing Chat können alle in 
 
 ## Spezialisierte Werkzeuge
 
-Für gezielte Datenerhebungen gibt es Python-Bibliotheken wie BeautifulSoup und Scrapy sowie Automatisierungstools wie Puppeteer und Selenium, die auch dynamische, durch JavaScript generierte Inhalte erfassen können. KI-gestützte Plattformen wie Diffbot oder ParseHub ermöglichen strukturierte Datenextraktion auch ohne Programmierkenntnisse.
+Für gezielte Datenerhebungen gibt es Python-Bibliotheken wie BeautifulSoup und Scrapy sowie Automatisierungstools wie Puppeteer und Selenium, die auch dynamische, durch JavaScript generierte Inhalte erfassen können. KI-gestützte Plattformen wie Diffbot oder Parse Hub ermöglichen strukturierte Datenextraktion auch ohne Programmierkenntnisse.
 
 ## Vorteile und Risiken
 

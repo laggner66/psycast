@@ -42,17 +42,17 @@ Carl Rogers beschreibt die sechs Bedingungen, die er als notwendig und hinreiche
 
 #### 3. Detaillierte Erläuterungen der Bedingungen
 
-- **Psychologischer Kontakt **Rogers betont, dass ein minimaler Kontakt ausreichend ist, um die Wirkung des therapeutischen Einflusses zu ermöglichen. Dieser Kontakt bildet die Grundvoraussetzung für die therapeutische Arbeit.
-- **Inkongruenz und Vulnerabilität des Klienten **Inkongruenz beschreibt eine Diskrepanz im Erleben des Klienten, die zu einem Spannungszustand führt. Diese Inkongruenz wird oft als Angst oder Bedrohung des Selbst wahrgenommen.
-- **Kongruenz des Therapeuten **Der Therapeut soll innerhalb der Beziehung kongruent sein, also echt und ohne Fassade auftreten. Rogers sieht die Kongruenz als das Gegenteil von Schein und Maskerade.
-- **Unbedingte positive Beachtung**Der Therapeut zeigt eine Haltung des vollständigen Akzeptierens, ohne Bedingungen an den Klienten zu stellen. Diese Haltung fördert Vertrauen und eröffnet einen Raum für den Klienten, seine Persönlichkeit zu erforschen.
-- **Einfühlendes Verstehen **Das empathische Eintauchen des Therapeuten in die Welt des Klienten ist von zentraler Bedeutung. Der Therapeut nimmt die Wahrnehmungen des Klienten als gültig und real wahr, wodurch ein tieferes Verstehen ermöglicht wird.
-- **Kommunikation der Akzeptanz **Rogers betont, dass die unbedingte positive Beachtung und das einfühlende Verstehen auch tatsächlich beim Klienten ankommen müssen, damit der therapeutische Prozess in Gang kommt.
+- **Psychologischer Kontakt** Rogers betont, dass ein minimaler Kontakt ausreichend ist, um die Wirkung des therapeutischen Einflusses zu ermöglichen. Dieser Kontakt bildet die Grundvoraussetzung für die therapeutische Arbeit.
+- **Inkongruenz und Vulnerabilität des Klienten** Inkongruenz beschreibt eine Diskrepanz im Erleben des Klienten, die zu einem Spannungszustand führt. Diese Inkongruenz wird oft als Angst oder Bedrohung des Selbst wahrgenommen.
+- **Kongruenz des Therapeuten** Der Therapeut soll innerhalb der Beziehung kongruent sein, also echt und ohne Fassade auftreten. Rogers sieht die Kongruenz als das Gegenteil von Schein und Maskerade.
+- **Unbedingte positive Beachtung** Der Therapeut zeigt eine Haltung des vollständigen Akzeptierens, ohne Bedingungen an den Klienten zu stellen. Diese Haltung fördert Vertrauen und eröffnet einen Raum für den Klienten, seine Persönlichkeit zu erforschen.
+- **Einfühlendes Verstehen** Das empathische Eintauchen des Therapeuten in die Welt des Klienten ist von zentraler Bedeutung. Der Therapeut nimmt die Wahrnehmungen des Klienten als gültig und real wahr, wodurch ein tieferes Verstehen ermöglicht wird.
+- **Kommunikation der Akzeptanz** Rogers betont, dass die unbedingte positive Beachtung und das einfühlende Verstehen auch tatsächlich beim Klienten ankommen müssen, damit der therapeutische Prozess in Gang kommt.
 
 #### 4. Forschungsimplikationen und Übertragbarkeit
 
-- **Übertragbarkeit auf andere Kontexte**Rogers erklärt, dass seine Theorie und die Bedingungen nicht nur für die Psychotherapie, sondern auch für andere Felder wie Bildung und persönliche Entwicklung gültig sein können.
-- **Empirische Forschung**Er regt an, seine Hypothesen in verschiedenen therapeutischen und außertherapeutischen Kontexten zu überprüfen, um eine empirische Basis für die Anwendung der Theorie zu schaffen.
+- **Übertragbarkeit auf andere Kontexte** Rogers erklärt, dass seine Theorie und die Bedingungen nicht nur für die Psychotherapie, sondern auch für andere Felder wie Bildung und persönliche Entwicklung gültig sein können.
+- **Empirische Forschung** Er regt an, seine Hypothesen in verschiedenen therapeutischen und außertherapeutischen Kontexten zu überprüfen, um eine empirische Basis für die Anwendung der Theorie zu schaffen.
 
 #### 5. Schlussfolgerungen und Zusammenfassung
 

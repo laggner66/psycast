@@ -10,7 +10,7 @@ metaDescription: "🧭 Ziel der Einheit: Teilnehmer:innen verstehen die Dynamik 
 publishDate: "2025-04-18T20:50:24.796Z"
 ---
 
-🧭 **Ziel der Einheit:**Teilnehmer:innen verstehen die Dynamik von Scham als Beziehungsreaktion und erkennen, wie Selbstmitgefühl als Gegengewicht (Antidot) wirkt. Sie reflektieren die Wirksamkeit achtsamer Begleitung anhand des Fallbeispiels LUKE.
+🧭 **Ziel der Einheit:** Teilnehmer:innen verstehen die Dynamik von Scham als Beziehungsreaktion und erkennen, wie Selbstmitgefühl als Gegengewicht (Antidot) wirkt. Sie reflektieren die Wirksamkeit achtsamer Begleitung anhand des Fallbeispiels LUKE.
 
 ### 🟣 **1. Scham als Beziehungserfahrung**
 

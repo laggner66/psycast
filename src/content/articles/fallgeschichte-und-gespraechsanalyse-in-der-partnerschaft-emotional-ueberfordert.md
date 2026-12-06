@@ -246,7 +246,7 @@ Ein Traumatherapeut konzentriert sich auf die Auswirkungen vergangener traumatis
 - Anna hat das Gefühl, von ihrem Partner manipuliert und emotional abhängig zu sein. Ein Traumatherapeut würde gezielt daran arbeiten, Annas Gefühl der Selbstwirksamkeit wiederherzustellen. Das bedeutet, Anna in ihrer Entscheidungsfähigkeit zu stärken und ihr das Gefühl zurückzugeben, die Kontrolle über ihr Leben zurückgewinnen zu können. Übungen, die ihr helfen, kleine Erfolge und Entscheidungen bewusst wahrzunehmen, könnten hierbei unterstützend wirken.
 1. **Körperliche Dimension von Trauma berücksichtigen**:
 
-- Die psychosomatischen Beschwerden, die Anna beschreibt, sind häufige Begleiterscheinungen von Traumata. Ein somatisch orientierter Ansatz könnte hilfreich sein, um Anna wieder mit ihrem Körper zu verbinden. Methoden wie achtsame Körperwahrnehmung (Body Scan) oder Übungen zur Erspüren von sicheren Körperempfindungen könnten dazu beitragen, ihr Verhältnis zum eigenen Körper zu verbessern und die Symptome zu lindern.
+- Die psychosomatischen Beschwerden, die Anna beschreibt, sind häufige Begleiterscheinungen von Traumata. Ein somatisch orientierter Ansatz könnte hilfreich sein, um Anna wieder mit ihrem Körper zu verbinden. Methoden wie achtsame Körperwahrnehmung (Body Scan) oder Übungen zum Erspüren von sicheren Körperempfindungen könnten dazu beitragen, ihr Verhältnis zum eigenen Körper zu verbessern und die Symptome zu lindern.
 
 **Empfehlungen für die weitere Arbeit**:
 

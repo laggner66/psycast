@@ -10,7 +10,7 @@ metaDescription: "1. Kontaktaufnahme mit der WKNÖ Link zur WKNÖ über die För
 publishDate: "2024-09-28T13:25:59.501Z"
 ---
 
-**1. Kontaktaufnahme mit der WKNÖ **
+**1. Kontaktaufnahme mit der WKNÖ** 
 
 Link zur WKNÖ über die Förderung: [https://www.wko.at/noe/beratungsservice/gefoerderte-beratungsangebote-der-wknoe](https://www.wko.at/noe/beratungsservice/gefoerderte-beratungsangebote-der-wknoe)
 
@@ -39,7 +39,7 @@ Im Anschluss an dein Gespräch mit dem Beratungsunternehmen übermittelst du das
 
 **Beratungsumfang**:
 
-20 Stunden**Zielgruppe**: Existenzgründer**Kosten**: 2.000 € netto
+20 Stunden **Zielgruppe**: Existenzgründer **Kosten**: 2.000 € netto
 
 ##### **1. Strategische Geschäftsplanung (8 Stunden)**
 
@@ -56,7 +56,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 - Ein präzise formuliertes Geschäftsmodell mit klaren Zielen.
 
-**1.2. Zielgruppenanalyse und Marktrecherche (2 Stunden)**Ziel: Identifizierung der idealen Kunden und eine klare Marktanalyse.
+**1.2. Zielgruppenanalyse und Marktrecherche (2 Stunden)** Ziel: Identifizierung der idealen Kunden und eine klare Marktanalyse.
 
 - **Themen**:
 
@@ -68,7 +68,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 - Ein Zielkundenprofil (Persona).
 - Marktrechercheergebnisse mit Wettbewerbsanalyse.
 
-**1.3. Positionierung und Angebot (2 Stunden)**Ziel: Klare Positionierung und Entwicklung eines überzeugenden Angebots.
+**1.3. Positionierung und Angebot (2 Stunden)** Ziel: Klare Positionierung und Entwicklung eines überzeugenden Angebots.
 
 - **Themen**:
 
@@ -79,7 +79,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 - Eine klare Positionierungsstrategie.
 - Ein wettbewerbsfähiges und attraktives Angebot für Ihre Kunden.
 
-**1.4. Finanzielle Grundplanung (2 Stunden)**Ziel: Erste Finanzplanung und Beratung zu Finanzierungsmöglichkeiten.
+**1.4. Finanzielle Grundplanung (2 Stunden)** Ziel: Erste Finanzplanung und Beratung zu Finanzierungsmöglichkeiten.
 
 - **Themen**:
 
@@ -92,7 +92,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 ##### **2. Marketing- und Branding-Strategie (6 Stunden)**
 
-**2.1. Markenbildung und Positionierung (2 Stunden)**Ziel: Entwicklung einer starken Marke, die Ihre Zielgruppe anspricht.
+**2.1. Markenbildung und Positionierung (2 Stunden)** Ziel: Entwicklung einer starken Marke, die Ihre Zielgruppe anspricht.
 
 - **Themen**:
 
@@ -102,7 +102,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 - Klarer Markenauftritt mit konsistenter Botschaft.
 
-**2.2. Online-Marketing-Grundlagen (2 Stunden)**Ziel: Einführung in die wichtigsten Online-Marketing-Strategien.
+**2.2. Online-Marketing-Grundlagen (2 Stunden)** Ziel: Einführung in die wichtigsten Online-Marketing-Strategien.
 
 - **Themen**:
 
@@ -114,7 +114,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 - Verständnis für die wichtigsten Marketinginstrumente.
 - Empfehlungen für die besten Kanäle und Maßnahmen zur Zielgruppenansprache.
 
-**2.3. Erstellung eines Marketingplans (2 Stunden)**Ziel: Entwicklung eines Marketingplans für die ersten sechs Monate.
+**2.3. Erstellung eines Marketingplans (2 Stunden)** Ziel: Entwicklung eines Marketingplans für die ersten sechs Monate.
 
 - **Themen**:
 
@@ -126,7 +126,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 ##### **3. Technisches Setup und Online-Präsenz (6 Stunden)**
 
-**3.1. Einrichtung einer einfachen Website (3 Stunden)**Ziel: Aufbau einer einfachen Website, die das Unternehmen und die Angebote präsentiert.
+**3.1. Einrichtung einer einfachen Website (3 Stunden)** Ziel: Aufbau einer einfachen Website, die das Unternehmen und die Angebote präsentiert.
 
 - **Themen**:
 
@@ -137,7 +137,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 - Eine funktionale, ansprechend gestaltete Onepage-Website mit SEO-Grundoptimierung.
 
-**3.2. Einrichtung von Social-Media-Profilen (2 Stunden)**Ziel: Erstellung und Optimierung der wichtigsten Social-Media-Profile.
+**3.2. Einrichtung von Social-Media-Profilen (2 Stunden)** Ziel: Erstellung und Optimierung der wichtigsten Social-Media-Profile.
 
 - **Themen**:
 
@@ -147,7 +147,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 - Professionelle Social-Media-Profile, die das Unternehmen optimal repräsentieren.
 
-**3.3. Technische Grundoptimierungen (1 Stunde)**Ziel: Sicherstellung der technischen Funktionalität und Sicherheit.
+**3.3. Technische Grundoptimierungen (1 Stunde)** Ziel: Sicherstellung der technischen Funktionalität und Sicherheit.
 
 - **Themen**:
 
@@ -159,7 +159,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 ##### **4. Abschluss und Follow-up (2 Stunden)**
 
-**4.1. Schulung zu den verwendeten Tools (1 Stunde)**Ziel: Schulung im Umgang mit den wichtigsten digitalen Tools.
+**4.1. Schulung zu den verwendeten Tools (1 Stunde)** Ziel: Schulung im Umgang mit den wichtigsten digitalen Tools.
 
 - **Themen**:
 
@@ -168,7 +168,7 @@ Ziel: Eine klare Definition der Geschäftsidee, Vision und Unternehmensziele.
 
 - Der Kunde versteht die grundlegende Handhabung der eingesetzten Tools und kann diese eigenständig verwalten.
 
-**4.2. Abschlussbesprechung und nächste Schritte (1 Stunde)**Ziel: Abschluss der Beratung und Definition der weiteren Maßnahmen.
+**4.2. Abschlussbesprechung und nächste Schritte (1 Stunde)** Ziel: Abschluss der Beratung und Definition der weiteren Maßnahmen.
 
 - **Themen**:
 

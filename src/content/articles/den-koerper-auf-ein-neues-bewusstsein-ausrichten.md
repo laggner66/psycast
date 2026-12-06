@@ -102,7 +102,7 @@ Wenn du möchtest, erstelle ich dir daraus gerne:
 - ein **Skript für Audioaufnahmen**
 - oder eine **kommentierte Version mit psychologischen Erklärungen** passend zu deiner Arbeitsweise (z. B. personzentriert, systemisch, körperorientiert, etc.)
 
-Hier ist eine **kompakte Mini-Meditation** im Stil von Dr. Joe Dispenza – auf ca. 5–7 Minuten verkürzt, sodass sie sich ideal eignet für den Alltag, für Gruppen, Zwischendurch-Übungen oder als Einstieg in einen Workshop.Sie ist in **klaren Schritten aufgebaut**, wirkt trotzdem tief, emotional und transformierend.
+Hier ist eine **kompakte Mini-Meditation** im Stil von Dr. Joe Dispenza – auf ca. 5–7 Minuten verkürzt, sodass sie sich ideal eignet für den Alltag, für Gruppen, Zwischendurch-Übungen oder als Einstieg in einen Workshop. Sie ist in **klaren Schritten aufgebaut**, wirkt trotzdem tief, emotional und transformierend.
 
 ### 🌿 **Mini-Meditation: Deine Zukunft fühlen – jetzt**
 
@@ -112,25 +112,25 @@ Hier ist eine **kompakte Mini-Meditation** im Stil von Dr. Joe Dispenza – auf 
 
 #### **1. Ankommen & Atmung (1 Minute)**
 
-Setz dich bequem hin.Schließ deine Augen.Lenke deine Aufmerksamkeit nach innen.
+Setz dich bequem hin. Schließ deine Augen. Lenke deine Aufmerksamkeit nach innen.
 
-👉 Atme tief durch die Nase ein – und langsam aus.👉 Noch einmal – ganz bewusst – ein … und aus.👉 Beim nächsten Einatmen: Spanne leicht den Beckenboden, den Unterbauch, den Oberbauch an –… zieh deine Aufmerksamkeit mit dem Atem vom Beckenboden nach oben – bis zum Scheitelpunkt deines Kopfes.Halte. Spüre. Und dann – entspanne beim Ausatmen.Noch einmal: Einatmen, anspannen, Aufmerksamkeit nach oben ziehen – halten – und loslassen.
+👉 Atme tief durch die Nase ein – und langsam aus.👉 Noch einmal – ganz bewusst – ein … und aus.👉 Beim nächsten Einatmen: Spanne leicht den Beckenboden, den Unterbauch, den Oberbauch an –… zieh deine Aufmerksamkeit mit dem Atem vom Beckenboden nach oben – bis zum Scheitelpunkt deines Kopfes. Halte. Spüre. Und dann – entspanne beim Ausatmen. Noch einmal: Einatmen, anspannen, Aufmerksamkeit nach oben ziehen – halten – und loslassen.
 
 #### **2. Emotion der Zukunft (3 Minuten)**
 
 Nun frage dich:
 
-🌀 **Wie würde es sich anfühlen, bereits in deiner erfüllten Zukunft zu leben?**Stell es dir lebendig vor – **Fülle, Freude, Freiheit, Gesundheit, Liebe, Dankbarkeit** … was immer du dir wünschst.
+🌀 **Wie würde es sich anfühlen, bereits in deiner erfüllten Zukunft zu leben?** Stell es dir lebendig vor – **Fülle, Freude, Freiheit, Gesundheit, Liebe, Dankbarkeit** … was immer du dir wünschst.
 
-Wähle eine dieser Emotionen. Nur eine.Spüre sie.
+Wähle eine dieser Emotionen. Nur eine. Spüre sie.
 
-> Stell dir vor, dein Körper **lernt jetzt**, wie sich das anfühlt – noch bevor es im Außen passiert.Du **feierst das Ergebnis, bevor es eingetroffen ist.**
+> Stell dir vor, dein Körper **lernt jetzt**, wie sich das anfühlt – noch bevor es im Außen passiert. Du **feierst das Ergebnis, bevor es eingetroffen ist.**
 
-💖 Lass dieses Gefühl in deinem ganzen Körper zirkulieren.Von deinem Herzen – in jede Zelle.Halte den Zustand. Genieße ihn.
+💖 Lass dieses Gefühl in deinem ganzen Körper zirkulieren. Von deinem Herzen – in jede Zelle. Halte den Zustand. Genieße ihn.
 
 #### **3. Integration & Dankbarkeit (1–2 Minuten)**
 
-Lege jetzt deine Hand aufs Herz.Spüre deinen Herzschlag.Und sage innerlich:
+Lege jetzt deine Hand aufs Herz. Spüre deinen Herzschlag. Und sage innerlich:
 
 🗣️ *„Danke. Ich bin bereit zu empfangen.“*🗣️ *„Ich bin bereit, meine Zukunft zuzulassen.“*🗣️ *„Ich weiß, dass es bereits geschieht.“*
 
@@ -138,7 +138,7 @@ Lege jetzt deine Hand aufs Herz.Spüre deinen Herzschlag.Und sage innerlich:
 
 Bleib noch einen Moment in diesem Gefühl.
 
-Dann bring deine Aufmerksamkeit sanft [zurück.In](http://zurück.In) den Raum. In deinen Körper. In diesen Moment.Wenn du soweit bist: Öffne deine Augen.
+Dann bring deine Aufmerksamkeit sanft zurück. In den Raum. In deinen Körper. In diesen Moment. Wenn du soweit bist: Öffne deine Augen.
 
 #### ✨ Abschlussgedanke
 
@@ -146,4 +146,4 @@ Dann bring deine Aufmerksamkeit sanft [zurück.In](http://zurück.In) den Raum. 
 
 Wenn du möchtest, kann ich dir daraus ein schönes **grafisches Handout, PDF oder Audio-Skript** erstellen – oder sogar mit deiner Stimme als Anleitung konzipieren.
 
-Wär das etwas für deine Praxis oder für deine Toolbox zur Selbstaktualisierung?Ich kann es auch auf spezielle Themen anpassen (z. B. Mut, Vertrauen, Loslassen, Selbstwert …). 🌬️💫
+Wär das etwas für deine Praxis oder für deine Toolbox zur Selbstaktualisierung? Ich kann es auch auf spezielle Themen anpassen (z. B. Mut, Vertrauen, Loslassen, Selbstwert …). 🌬️💫

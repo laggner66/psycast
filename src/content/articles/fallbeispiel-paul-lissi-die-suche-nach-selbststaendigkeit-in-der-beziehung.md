@@ -1,5 +1,5 @@
 ---
-title: "Fallbeispiel: \"Paul & Lissi - Die Suche nach Selbstständigkeit in der Beziehung\""
+title: "Fallbeispiel: „Paul & Lissi - Die Suche nach Selbstständigkeit in der Beziehung“"
 category: "Fallgeschichten"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/fallbeispiel-paul-lissi-die-suche-nach-selbstständigkeit-in-der-beziehung"
@@ -232,7 +232,7 @@ In dieser Dynamik zeigt sich eine typische Mikrostruktur: Zuerst werden die eige
 
 **Titel: Beziehungen reflektieren - Mikroprozessuale Kommunikation in der Lebensberatung**
 
-**Einleitung**: In dieser Lerneinheit widmen wir uns der Analyse von mikroprozessualen Kommunikationsstrukturen in Beziehungen. Als Berater*in ist es wichtig, die Dynamiken zu erkennen, die innerhalb eines Gesprächs entstehen, und Klienten zu helfen, neue Wege der Kommunikation und Interaktion zu entdecken. Wir nutzen das Fallbeispiel von Pat und El, um zu verstehen, wie Abhängigkeit und Autonomie in einer Beziehung miteinander ringen und wie diese verbal ausgedrückt werden.
+**Einleitung**: In dieser Lerneinheit widmen wir uns der Analyse von mikroprozessualen Kommunikationsstrukturen in Beziehungen. Als Berater:in ist es wichtig, die Dynamiken zu erkennen, die innerhalb eines Gesprächs entstehen, und Klienten zu helfen, neue Wege der Kommunikation und Interaktion zu entdecken. Wir nutzen das Fallbeispiel von Pat und El, um zu verstehen, wie Abhängigkeit und Autonomie in einer Beziehung miteinander ringen und wie diese verbal ausgedrückt werden.
 
 **Ziel der Lerneinheit**:
 
@@ -279,4 +279,4 @@ In dieser Dynamik zeigt sich eine typische Mikrostruktur: Zuerst werden die eige
 
 **5. Abschluss der Lerneinheit** Die Studierenden werden ermutigt, die Dynamiken, die sie in diesem Fallbeispiel kennengelernt haben, auf ihre eigenen Beratungsfälle anzuwenden. Die Reflexion über transgenerationale Prägungen und die bewusste Arbeit an der Kommunikation können entscheidende Faktoren für die Heilung und Entwicklung innerhalb von Beziehungen sein.
 
-Dieses Skript dient dazu, angehende Lebensberater*innen zu sensibilisieren, wie sie komplexe Beziehungsmuster in ihrer Arbeit erkennen, reflektieren und die Klienten in ihrer Selbstentwicklung und Autonomie stärken können.
+Dieses Skript dient dazu, angehende Lebensberater:innen zu sensibilisieren, wie sie komplexe Beziehungsmuster in ihrer Arbeit erkennen, reflektieren und die Klienten in ihrer Selbstentwicklung und Autonomie stärken können.

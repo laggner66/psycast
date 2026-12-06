@@ -49,7 +49,7 @@ Obwohl die Anliegenaufstellung in der Praxis gewisse Ähnlichkeiten zur **Famili
 
 #### Kritische Betrachtung
 
-Die Methode von Franz Ruppert hat sowohl starke Befürworter als auch Kritiker. Die **Anhänger** loben die IoPT für ihre tiefgehenden Einsichten und die Möglichkeit, innere Konflikte und Traumata nachhaltig zu heilen. Sie betonen die Wichtigkeit des behutsamen Vorgehens und die Fähigkeit, tief verwurzelte emotionale Wunden aufzudecken. **Kritiker**hingegen bemängeln unter anderem den fehlenden empirischen Nachweis für die Wirksamkeit der Methode sowie das Potenzial, durch die intensive Auseinandersetzung mit traumatischen Inhalten in tiefe emotionale Krisen zu stürzen.
+Die Methode von Franz Ruppert hat sowohl starke Befürworter als auch Kritiker. Die **Anhänger** loben die IoPT für ihre tiefgehenden Einsichten und die Möglichkeit, innere Konflikte und Traumata nachhaltig zu heilen. Sie betonen die Wichtigkeit des behutsamen Vorgehens und die Fähigkeit, tief verwurzelte emotionale Wunden aufzudecken. **Kritiker** hingegen bemängeln unter anderem den fehlenden empirischen Nachweis für die Wirksamkeit der Methode sowie das Potenzial, durch die intensive Auseinandersetzung mit traumatischen Inhalten in tiefe emotionale Krisen zu stürzen.
 
 #### Fazit
 
@@ -57,8 +57,8 @@ Die von Franz Ruppert entwickelte **Identitätsorientierte Psychotraumatheorie (
 
 #### Quellen
 
-- Ruppert, F. (2014). **Meine Seele, mein Trauma, mein Ich**. Kösel-Verlag.
-- Ruppert, F. (2015). **Trauma, Angst und Liebe**. Kösel-Verlag.
+- Ruppert, F. & Banzhaf, H. (2017). Mein Körper, mein Trauma, mein Ich. Anliegen aufstellen – aus der Traumabiografie aussteigen. München: Kösel.
+- Ruppert, F. (2012). Trauma, Angst und Liebe. Unterwegs zu gesunder Eigenständigkeit. München: Kösel.
 
 ---
 

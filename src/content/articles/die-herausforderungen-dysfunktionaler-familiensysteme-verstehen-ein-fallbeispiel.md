@@ -189,8 +189,8 @@ Ein Genogramm ist eine grafische Darstellung der Familienstruktur, die Beziehung
 
 - Beginne mit **Anna** oben als eine einzelne Figur.
 - Zeichne darunter **Maria**, die als Tochter mit Anna durch eine senkrechte Linie verbunden ist.
-- Füge **Sophie **als Tochter von Maria ein und verbinde sie ebenfalls senkrecht darunter.
-- Setze **Michael **seitlich neben **Maria**.
+- Füge **Sophie** als Tochter von Maria ein und verbinde sie ebenfalls senkrecht darunter.
+- Setze **Michael** seitlich neben **Maria**.
 1. **Symbole verwenden**:
 
 - Verwende **Kreise** für weibliche Familienmitglieder (Anna, Maria, Sophie) und **Quadrate** für männliche Familienmitglieder (Michael).
@@ -250,11 +250,11 @@ Anna: "Ich weiß nicht, ob ich mich einmischen soll oder ob ich nur zuschauen ka
 1. **Emotionaler Missbrauch gegenüber dem Kind**
 Anna: "Ich merke, wie Lena das Männerbild, das Jenny vermittelt, übernimmt. Das beunruhigt mich sehr, weil sie damit lernt, dass es normal ist, andere zu kontrollieren und abzuwerten."
 **Lehrzweck:** Verdeutlicht, wie dysfunktionale Beziehungen negative Rollenbilder und Stereotypen an Kinder weitergeben. Kann verwendet werden, um die Entwicklung der Geschlechterrollen und Identitätsbildung zu analysieren.
-1. **Gaslighting und Abwertung**Anna: "Jenny macht Michael ständig Vorwürfe und bringt ihn dazu zu glauben, er sei das Problem. Es scheint, dass er selbst schon nicht mehr an seine eigenen Fähigkeiten glaubt."
+1. **Gaslighting und Abwertung** Anna: "Jenny macht Michael ständig Vorwürfe und bringt ihn dazu zu glauben, er sei das Problem. Es scheint, dass er selbst schon nicht mehr an seine eigenen Fähigkeiten glaubt."
 **Lehrzweck:** Typisches Beispiel für Gaslighting in einer Partnerschaft. Eignet sich zur Analyse, wie manipulatives Verhalten zur Schwächung des Selbstwertgefühls eines Partners führt.
-1. **Emotionale Verstrickungen durch elterliche Konflikte**Anna: "Michael ist jetzt nur noch da, um für Lena da zu sein. Das ist sein Auftrag, so sieht es zumindest aus."
+1. **Emotionale Verstrickungen durch elterliche Konflikte** Anna: "Michael ist jetzt nur noch da, um für Lena da zu sein. Das ist sein Auftrag, so sieht es zumindest aus."
 **Lehrzweck:** Zeigt, wie Kinder und Partner in Rollen gezwungen werden, die nicht ihrem Entwicklungsstand entsprechen. Ideal zur Diskussion über Parentifizierung und Rollenverwirrung.
-1. **Die Hilflosigkeit der Großmutter**Anna: "Es tut mir im Herzen weh, dass ich nichts tun kann, um Michael und Lena zu schützen, ohne dass es in der Familie eskaliert."
+1. **Die Hilflosigkeit der Großmutter** Anna: "Es tut mir im Herzen weh, dass ich nichts tun kann, um Michael und Lena zu schützen, ohne dass es in der Familie eskaliert."
 **Lehrzweck:** Thematisiert die Herausforderungen von Großeltern, die versuchen, ihre Enkel zu schützen, während sie die Dynamik der Kernfamilie respektieren müssen. Wichtiger Diskussionspunkt für die Rollen von Großeltern in schwierigen Familiensituationen.
-1. **Widersprüchliche Bindungen und Abhängigkeiten**Anna: "Je mehr Jenny Michael erniedrigt und er trotzdem zurückkommt, desto mehr fühlen beide, dass sie zusammengehören. Das ist ein Paradoxon, das ich kaum verstehen kann."
+1. **Widersprüchliche Bindungen und Abhängigkeiten** Anna: "Je mehr Jenny Michael erniedrigt und er trotzdem zurückkommt, desto mehr fühlen beide, dass sie zusammengehören. Das ist ein Paradoxon, das ich kaum verstehen kann."
 **Lehrzweck:** Zeigt die paradoxe Dynamik emotionaler Abhängigkeit in toxischen Beziehungen auf. Kann genutzt werden, um zu zeigen, wie Bindung trotz Missbrauch aufrechterhalten wird.

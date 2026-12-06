@@ -5,8 +5,8 @@ tags: ["Persönlichkeitsanteile"]
 originalUrl: "https://www.counselorakademie.com/post/die-9-persönlichkeitsstile-nach-prof-dr-rainer-sachse"
 readingTime: "2 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_491bab769a84432b80be5a58db9cb92b~mv2.png"
-excerpt: "Prof. Rainer Sachse beschreibt im Rahmen seines \"Klärungsorientierten Ansatzes\" 9 zentrale Persönlichkeitsstile , die er auch als..."
-metaDescription: "Prof. Rainer Sachse beschreibt im Rahmen seines \"Klärungsorientierten Ansatzes\" 9 zentrale Persönlichkeitsstile , die er auch als..."
+excerpt: "Prof. Rainer Sachse beschreibt im Rahmen seines „Klärungsorientierten Ansatzes“ 9 zentrale Persönlichkeitsstile , die er auch als..."
+metaDescription: "Prof. Rainer Sachse beschreibt im Rahmen seines „Klärungsorientierten Ansatzes“ 9 zentrale Persönlichkeitsstile , die er auch als..."
 publishDate: "2025-04-27T14:42:02.765Z"
 ---
 
@@ -83,7 +83,7 @@ Hier die Übersicht:
 
 - **Prof. Sachse** betont, dass **Persönlichkeitsstile fließend sind** – viele Menschen tragen *Anteile mehrerer Stile* in sich.
 - Entscheidend für die therapeutische Arbeit ist es, die dahinterliegenden **Bedürfnisse und Überzeugungen**("Schemata") aufzudecken und zu klären.
-- Diese Stile spielen eine wichtige Rolle in der **klientenzentrierten Gesprächsführung**, bei **Motivationsklärung**und in der **Beziehungsdiagnostik**.
+- Diese Stile spielen eine wichtige Rolle in der **klientenzentrierten Gesprächsführung**, bei **Motivationsklärung** und in der **Beziehungsdiagnostik**.
 - Stile können je nach Kontext **ressourcenhaft** oder **problematisch** sein.
 
 ## 📚 Falls du noch tiefer eintauchen willst

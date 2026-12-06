@@ -14,7 +14,7 @@ Hast du dich schon mal gefragt, warum du nach einem langen Arbeitstag oder einer
 
 Ego Depletion ist ein Phänomen, das beschreibt, dass die Fähigkeit zur Selbstkontrolle nach dem Ausüben von Selbstkontrolle erschöpft sein kann. Das bedeutet, dass es uns nach einer anstrengenden Aufgabe schwerer fällt, uns zu konzentrieren, Impulsivität zu kontrollieren und gute Entscheidungen zu treffen.
 
-**Forschungen zeigen, dass Ego Depletion durch eine Vielzahl von Faktoren ausgelöst werden kann, darunter:**
+Ältere Studien deuteten darauf hin, dass Selbstkontrolle nach Anstrengung nachlassen kann; eine große Replikation in 23 Laboren fand diesen Effekt jedoch kaum (Hagger u. a. 2016), sodass das Modell heute umstritten ist. Unabhängig davon erleben viele Menschen, dass Stress und Müdigkeit es schwerer machen, gelassen zu entscheiden:
 
 - **Selbstkontrolle:** Wenn wir uns selbst kontrollieren müssen, um eine Aufgabe zu erledigen oder ein Ziel zu erreichen, kann das unsere Selbstkontrolle erschöpfen.
 - **Stress:** Stress kann auch zu Ego Depletion führen, da er unsere Ressourcen an Aufmerksamkeit und Konzentration beansprucht.
@@ -38,4 +38,4 @@ Es gibt einige Dinge, die wir tun können, um Ego Depletion zu vermeiden oder zu
 
 **Fazit:**
 
-Ego Depletion ist ein reales Phänomen, das uns in unserem Alltag beeinflussen kann. Wenn wir wissen, wie Ego Depletion entsteht und welche Folgen sie haben kann, können wir vorbeugen und uns vor negativen Folgen schützen.
+Ob es Ego Depletion als eigenes Phänomen gibt, ist in der Forschung umstritten (Hagger u. a. 2016). Hilfreich bleibt aber, auf die eigenen Grenzen zu achten: Pausen, Schlaf und Unterstützung durch andere machen es leichter, gut für sich zu sorgen und überlegt zu entscheiden.

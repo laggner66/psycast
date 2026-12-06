@@ -14,11 +14,11 @@ publishDate: "2025-05-20T11:44:54.267Z"
 
 Platon erzählt in seinem Werk „Politeia“ eine Geschichte, die bis heute berührt. In einem fiktiven Dialog lässt er Sokrates ein Bild malen:
 
-**Menschen leben gefesselt in einer Höhle.**Ihr Blick ist auf die Wand vor ihnen gerichtet. Hinter ihnen brennt ein Feuer – und zwischen Feuer und Menschen bewegen sich Gestalten mit Gegenständen. Doch die Gefesselten sehen nur **die Schatten** dieser Dinge an der Wand – und halten diese Schatten für die Realität.
+**Menschen leben gefesselt in einer Höhle.** Ihr Blick ist auf die Wand vor ihnen gerichtet. Hinter ihnen brennt ein Feuer – und zwischen Feuer und Menschen bewegen sich Gestalten mit Gegenständen. Doch die Gefesselten sehen nur **die Schatten** dieser Dinge an der Wand – und halten diese Schatten für die Realität.
 
 ##### Und dann geschieht das Unerwartete:
 
-Ein Mensch wird befreit.Zuerst ist er geblendet, verwirrt, schmerzerfüllt.Doch dann wird er hinausgeführt – in eine Welt voller Licht, Farben und Leben.Am Ende erkennt er **die Sonne als das Symbol für Wahrheit, Güte und Sein.**
+Ein Mensch wird befreit. Zuerst ist er geblendet, verwirrt, schmerzerfüllt. Doch dann wird er hinausgeführt – in eine Welt voller Licht, Farben und Leben. Am Ende erkennt er **die Sonne als das Symbol für Wahrheit, Güte und Sein.**
 
 Als er zurückkehrt, um zu berichten, stößt er auf Spott. Die anderen glauben nur an das, was sie kennen – **die Schatten.**
 
@@ -77,18 +77,18 @@ Für mich ist dieses Gleichnis mehr als ein Modell:
 
 #### FAQ – häufige Fragen
 
-**Was bedeutet das Höhlengleichnis nach Platon?**Es beschreibt, wie Menschen Illusionen für die Wahrheit halten – und welche Schritte nötig sind, um zur Erkenntnis zu gelangen.
+**Was bedeutet das Höhlengleichnis nach Platon?** Es beschreibt, wie Menschen Illusionen für die Wahrheit halten – und welche Schritte nötig sind, um zur Erkenntnis zu gelangen.
 
-**Was symbolisiert das Licht im Höhlengleichnis?**Das Licht steht für Erkenntnis, Wahrheit, das Gute und letztlich für Bewusstwerdung.
+**Was symbolisiert das Licht im Höhlengleichnis?** Das Licht steht für Erkenntnis, Wahrheit, das Gute und letztlich für Bewusstwerdung.
 
-**Wie kann ich das Höhlengleichnis psychologisch nutzen?**Als Spiegel für innere Prozesse: Veränderung, Krisen, Entwicklung und Transformation.
+**Wie kann ich das Höhlengleichnis psychologisch nutzen?** Als Spiegel für innere Prozesse: Veränderung, Krisen, Entwicklung und Transformation.
 
-**Warum ist der Rückweg in die Höhle wichtig?**Er symbolisiert Verantwortung – das Teilen von Erkenntnis trotz möglicher Ablehnung.
+**Warum ist der Rückweg in die Höhle wichtig?** Er symbolisiert Verantwortung – das Teilen von Erkenntnis trotz möglicher Ablehnung.
 
-**Wie kann ich mit meinen eigenen „Schatten“ arbeiten?**Achtsam, in Begleitung, mit Übungen aus Therapie, Meditation oder Gruppenerfahrung.
+**Wie kann ich mit meinen eigenen „Schatten“ arbeiten?** Achtsam, in Begleitung, mit Übungen aus Therapie, Meditation oder Gruppenerfahrung.
 
 #### Schlussimpuls – Call-to-Resonance
 
-> „Welche Schatten hast du heute erkannt?“„Vielleicht ist genau jetzt der richtige Moment für eine innere Wende.“
+> „Welche Schatten hast du heute erkannt?“ „Vielleicht ist genau jetzt der richtige Moment für eine innere Wende.“
 
-Wenn du tiefer einsteigen möchtest:Ich begleite dich gerne – in **2442 Unterwaltersdorf, Wienerstrasse 17** oder **2340 Mödling, Enzersdorferstrasse 5/1/5**.Infos, Termine und Kontakt: [www.thomaslaggner.at](http://www.thomaslaggner.at/)📞 0699-12169080 | 🗓 [www.etermin.net/thomaslaggner](http://www.etermin.net/thomaslaggner)
+Wenn du tiefer einsteigen möchtest: Ich begleite dich gerne – in **2442 Unterwaltersdorf, Wienerstrasse 17**. Infos, Termine und Kontakt: [www.thomaslaggner.at](http://www.thomaslaggner.at/)📞 0699-12169080 | 🗓 [www.professionellehilfe.at](https://www.professionellehilfe.at)

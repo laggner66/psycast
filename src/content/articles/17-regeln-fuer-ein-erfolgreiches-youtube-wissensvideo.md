@@ -52,11 +52,11 @@ Die meisten Nutzer konsumieren YouTube mobil. Achte also auf klare Schrift, gro�
 
 Lang genug für Tiefe, kurz genug für Aufmerksamkeit. Diese Spanne hat sich als optimal erwiesen.
 
-### 🎭 Der Mensch vor der Kamera: Moderator*in
+### 🎭 Der Mensch vor der Kamera: Moderator:in
 
 #### 8. **Zeige deine Persönlichkeit**
 
-Zuschauer*innen folgen **Menschen**, nicht nur Inhalten. Sei echt, zeig Emotion, sei DU – nicht perfekt, aber präsent.
+Zuschauer:innen folgen **Menschen**, nicht nur Inhalten. Sei echt, zeig Emotion, sei DU – nicht perfekt, aber präsent.
 
 #### 9. **Nutze Humor**
 
@@ -86,7 +86,7 @@ Ein akademischer oder beruflicher Kontext wirkt vertrauensbildend. Sag, warum du
 
 #### 15. **Hol dir Expert:innen ins Boot**
 
-Lass echte Fachleute sprechen – aber fasse ihre Aussagen in deiner Sprache zusammen. Ideal: etwa **25 % Expertenanteil**im Video.
+Lass echte Fachleute sprechen – aber fasse ihre Aussagen in deiner Sprache zusammen. Ideal: etwa **25 % Expertenanteil** im Video.
 
 ### 🎯 Themenwahl mit Fingerspitzengefühl
 

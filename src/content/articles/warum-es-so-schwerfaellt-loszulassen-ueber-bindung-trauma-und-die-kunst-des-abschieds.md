@@ -75,7 +75,7 @@ Das Gespräch zeigt wiederkehrende Muster:
 
 „Ein Wahn ist eine Illusion?
 
-“„Ja, ein Wahn. Ich wähne.“
+“ „Ja, ein Wahn. Ich wähne.“
 
 **Mikroprozess**: Reflexion über die Rolle von Illusionen und deren Einfluss auf das Erleben.
 

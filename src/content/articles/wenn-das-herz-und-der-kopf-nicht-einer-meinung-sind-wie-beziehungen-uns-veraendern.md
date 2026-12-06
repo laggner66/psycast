@@ -20,7 +20,7 @@ publishDate: "2024-11-28T23:15:46.730Z"
 
 Der Klient, 37 Jahre alt, sucht therapeutische Unterstützung, um seine erste Langzeitbeziehung aufzuarbeiten. Nach sechs Jahren endete die Beziehung in einer emotional belastenden Trennung, die von Schuldzuweisungen und Kommunikationsproblemen geprägt war. Der Klient beschreibt sich als intellektuell und selbstkritisch, mit einer Neigung, Dinge zu überdenken. Er reflektiert frühere Traumata, darunter eine schwierige Jugend, familiäre Konflikte und Erfahrungen mit Drogen. Sein Ziel ist es, seine persönliche Entwicklung voranzutreiben und zu einem aktiveren, zufriedeneren Lebensstil zurückzufinden.
 
-**1. Gesprächsanalyse **
+**1. Gesprächsanalyse** 
 
 ##### **Inhaltliche Ebene:**
 
@@ -47,7 +47,7 @@ Der Klient spricht über zentrale Themen wie:
 
 - **Empathisches Zuhören:** Wichtig, die Erzählungen des Klienten nicht zu unterbrechen, um ihm Raum für seine Selbstreflexion zu geben.
 - **Somatische Ansätze:** Unterstützung, um seine Kopflastigkeit zu reduzieren, beispielsweise durch Atemtechniken oder Achtsamkeitsübungen.
-- **Arbeit mit inneren Anteilen:** Der Klient könnte von einer Arbeit profitieren, die zwischen seinen selbstkritischen und seinem fürsorglichen Anteilen vermittelt.
+- **Arbeit mit inneren Anteilen:** Der Klient könnte von einer Arbeit profitieren, die zwischen seinen selbstkritischen und seinen fürsorglichen Anteilen vermittelt.
 - **Auftragsklärung:** Klärung, ob es um Persönlichkeitsentwicklung, Beziehungsaufarbeitung oder um ein tiefergehendes Trauma geht.
 
 #### **2. Auswahl zentraler Dialoge für Ausbildungszwecke**

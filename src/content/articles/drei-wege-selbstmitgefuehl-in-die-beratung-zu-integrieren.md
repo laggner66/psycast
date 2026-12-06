@@ -22,7 +22,7 @@ publishDate: "2025-04-18T21:10:21.196Z"
 
 ##### 💬 Beispiel:
 
-> „Ich spüre, dass mich diese Situation berührt – und das ist okay.“„Auch ich darf nicht perfekt sein, um hilfreich zu sein.“
+> „Ich spüre, dass mich diese Situation berührt – und das ist okay.“ „Auch ich darf nicht perfekt sein, um hilfreich zu sein.“
 
 #### 2️⃣ **Beziehung – Wie ich dem Gegenüber begegne**
 
@@ -36,7 +36,7 @@ publishDate: "2025-04-18T21:10:21.196Z"
 
 ##### 💬 Beispiel:
 
-> „Ich bin da – auch wenn du gerade keinen Ausweg siehst.“„Es darf schwer sein. Ich gehe ein Stück mit dir.“
+> „Ich bin da – auch wenn du gerade keinen Ausweg siehst.“ „Es darf schwer sein. Ich gehe ein Stück mit dir.“
 
 #### 3️⃣ **Intervention – Wie ich Übungen einsetze**
 
@@ -50,7 +50,7 @@ publishDate: "2025-04-18T21:10:21.196Z"
 
 ##### 💬 Beispiel:
 
-> „Wenn es für dich stimmig ist, lade ich dich ein, diesen Satz innerlich zu wiederholen...“„Du kannst auch einfach spüren, was es macht, ohne etwas zu tun.“
+> „Wenn es für dich stimmig ist, lade ich dich ein, diesen Satz innerlich zu wiederholen...“ „Du kannst auch einfach spüren, was es macht, ohne etwas zu tun.“
 
 ### 🧭 Zusammenfassung als Merksatz:
 

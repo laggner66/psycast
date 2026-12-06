@@ -10,28 +10,28 @@ metaDescription: "Die Plananalyse ist ein wichtiges diagnostisches Verfahren aus
 publishDate: "2025-03-29T14:28:37.511Z"
 ---
 
-Die **Plananalyse** ist ein wichtiges diagnostisches Verfahren aus der kognitiv-behavioralen Therapie (Verhaltenstherapie), das ursprünglich von **Fritz Caspar** entwickelt wurde. Sie wird eingesetzt, um hinter beobachtbaren Verhaltensweisen eines Klienten dessen implizite, oft unbewusste Ziele, Bedürfnisse und zugrundeliegende Motive (die sogenannten „Pläne“) zu verstehen. Ziel ist es, komplexe Zusammenhänge zwischen Verhalten, Gedanken, Gefühlen und äußeren Umständen sichtbar und nachvollziehbar zu machen.
+Die **Plananalyse** ist ein wichtiges diagnostisches Verfahren aus der kognitiv-behavioralen Therapie (Verhaltenstherapie), das von **Franz Caspar** entwickelt wurde. Sie wird eingesetzt, um hinter beobachtbaren Verhaltensweisen eines Klienten dessen implizite, oft unbewusste Ziele, Bedürfnisse und zugrundeliegende Motive (die sogenannten „Pläne“) zu verstehen. Ziel ist es, komplexe Zusammenhänge zwischen Verhalten, Gedanken, Gefühlen und äußeren Umständen sichtbar und nachvollziehbar zu machen.
 
 ### 🧩 **Was genau ist die Plananalyse?**
 
-Die Plananalyse geht davon aus, dass jedes Verhalten, auch problematisches, letztlich einen Zweck verfolgt und auf die Erfüllung grundlegender Bedürfnisse abzielt. Oft sind diese Ziele aber nicht bewusst oder deutlich sichtbar. Daher analysiert man mithilfe der Plananalyse das Verhalten, um darunter liegende **„Pläne“ oder Intentionen** aufzudecken.Sie versucht zu beantworten:
+Die Plananalyse geht davon aus, dass jedes Verhalten, auch problematisches, letztlich einen Zweck verfolgt und auf die Erfüllung grundlegender Bedürfnisse abzielt. Oft sind diese Ziele aber nicht bewusst oder deutlich sichtbar. Daher analysiert man mithilfe der Plananalyse das Verhalten, um darunter liegende **„Pläne“ oder Intentionen** aufzudecken. Sie versucht zu beantworten:
 
 - Was will der Klient mit seinem Verhalten erreichen (bewusst oder unbewusst)?
 - Welche Bedürfnisse stehen hinter bestimmten Reaktionen oder Verhaltensmustern?
 - Welche funktionalen und dysfunktionalen Strategien nutzt der Klient zur Bedürfnisbefriedigung?
 
-Kartenset **„Sei perfekt“** von Andrea Burri ist ein therapeutisches Werkzeug zur Anwendung der **Plananalyse** in der Psychotherapie. Es umfasst **150 Karten** und ein **16-seitiges Booklet**, verpackt in einer stabilen Box. ​
+Kartenset **„Sei perfekt“** von Andrea Burri ist ein therapeutisches Werkzeug zur Anwendung der **Plananalyse** in der Psychotherapie. Es umfasst **150 Karten** und ein **16-seitiges Booklet**, verpackt in einer stabilen Box. 
 
-**Ziel des Kartensets:** Das Set unterstützt Therapeut:innen dabei, gemeinsam mit Klient:innen deren **Grundbedürfnisse**und **Lebenspläne** spielerisch zu erarbeiten. Durch die Visualisierung und Strukturierung von Verhaltensweisen und dahinterliegenden Motiven ermöglicht es ein tieferes Fallverständnis und eine gezielte Therapieplanung.
+**Ziel des Kartensets:** Das Set unterstützt Therapeut:innen dabei, gemeinsam mit Klient:innen deren **Grundbedürfnisse** und **Lebenspläne** spielerisch zu erarbeiten. Durch die Visualisierung und Strukturierung von Verhaltensweisen und dahinterliegenden Motiven ermöglicht es ein tieferes Fallverständnis und eine gezielte Therapieplanung.
 
 **Aufbau des Sets:**
 
-Die Karten sind in **vier Ebenen** unterteilt:​
+Die Karten sind in **vier Ebenen** unterteilt:
 
-1. **Grundbedürfnisse**​
+1. **Grundbedürfnisse**
 1. **Verhaltensweisen**
-1. **Plan 1 & 2**​
-1. **Plan 3**​
+1. **Plan 1 & 2**
+1. **Plan 3**
 
 Zusätzlich enthält das Set leere Karten zur individuellen Anpassung und Erweiterung des Modells.
 
@@ -74,10 +74,10 @@ Die Analyse erfolgt typischerweise in mehreren Schritten:
 
 ### 📋 **Beispiel einer Plananalyse in Kurzform**
 
-- **Problemverhalten:**Klient vermeidet sozialen Kontakt.
-- **Dahinterliegende Ziele/Pläne:**Klient vermeidet soziale Ablehnung, um seine Bedürfnisse nach Sicherheit und Selbstwertschutz zu erfüllen.
-- **Dysfunktionale Strategie:**Vermeidung sozialer Situationen (kurzfristig funktional, langfristig problematisch).
-- **Therapeutische Intervention:**Erarbeiten neuer Strategien, z.B. schrittweise Exposition mit sozialen Situationen, um Kompetenz und Selbstvertrauen zu stärken.
+- **Problemverhalten:** Klient vermeidet sozialen Kontakt.
+- **Dahinterliegende Ziele/Pläne:** Klient vermeidet soziale Ablehnung, um seine Bedürfnisse nach Sicherheit und Selbstwertschutz zu erfüllen.
+- **Dysfunktionale Strategie:** Vermeidung sozialer Situationen (kurzfristig funktional, langfristig problematisch).
+- **Therapeutische Intervention:** Erarbeiten neuer Strategien, z.B. schrittweise Exposition mit sozialen Situationen, um Kompetenz und Selbstvertrauen zu stärken.
 
 ### 🌱 **Vorteile der Plananalyse**
 
@@ -92,5 +92,5 @@ Die Plananalyse ist nicht bloß ein technisches Schema, sondern lebt davon, dass
 
 ### 📖 **Weiterführende Literatur**
 
-- **Fritz Caspar** (2018). *Plananalyse und Fallkonzeption.* Hogrefe Verlag.
-- **Kanfer, Reinecker, Schmelzer** (2020). *Selbstmanagement-Therapie: Ein Lehrbuch für die klinische Praxis.*Springer Verlag.
+- Franz Caspar (2018). Beziehungen und Probleme verstehen. Eine Einführung in die psychotherapeutische Plananalyse (4. Aufl.). Bern: Hogrefe.
+- Kanfer, F. H., Reinecker, H. & Schmelzer, D. (2012). Selbstmanagement-Therapie. Ein Lehrbuch für die klinische Praxis (5. Aufl.). Berlin: Springer.

@@ -28,7 +28,7 @@ Diese Aktionen sind darauf ausgelegt, dem Opfer ein Gefühl der Ohnmacht und Bed
 
 Laut polizeilichen Daten nimmt Stalking jährlich Tausende Opfer in Anspruch. Im Jahr 2022 wurden in Deutschland beispielsweise etwa 20.000 Fälle von Stalking gemeldet – ein Wert, der nur die Spitze des Eisbergs darstellt. Experten gehen davon aus, dass die Dunkelziffer deutlich höher liegt, da viele Opfer sich aus Angst vor Eskalation oder aus Schamgefühl nicht bei der Polizei melden.
 
-Studien zur Gefährlichkeit von Stalkern zeigen, dass etwa 10–30 % aller Fälle in gewaltsame Übergriffe münden. Der Übergang zu körperlicher Gewalt ist dabei oft fließend und hängt davon ab, wie intensiv die Fixierung des Stalkers auf die Zielperson ist und wie sehr der Stalker sich durch Ignorieren oder Abweisung herausgefordert fühlt.
+Übersichtsarbeiten zeigen, dass es in etwa einem Drittel der Stalking-Fälle zu körperlicher Gewalt kommt (rund 32 % über 82 Studien, Spitzberg & Cupach 2007; 30 bis 50 % je nach Stichprobe, Rosenfeld 2004); schwere Gewalt ist seltener (rund 6 %). Am höchsten ist das Risiko, wenn Täter und Opfer früher eine Paarbeziehung hatten. Der Übergang zu körperlicher Gewalt ist dabei oft fließend und hängt davon ab, wie intensiv die Fixierung des Stalkers auf die Zielperson ist und wie sehr der Stalker sich durch Ignorieren oder Abweisung herausgefordert fühlt.
 
 ##### Anzeichen für eskalierendes Stalking
 
@@ -47,7 +47,7 @@ Frühzeitige Prävention und klare Grenzen sind der beste Schutz vor eskalierend
 1. **Klar und deutlich Grenzen setzen:** Stelle unmissverständlich klar, dass der Kontakt nicht erwünscht ist. Oft ist dies der erste wichtige Schritt, um sich abzugrenzen.
 1. **Dokumentiere alle Vorfälle:** Notiere Datum, Uhrzeit und Art der Belästigung. Diese Dokumentation kann bei einer späteren Anzeige sehr nützlich sein und dir helfen, den Verlauf der Ereignisse besser nachzuvollziehen.
 1. **Vertraue dich anderen an:** Hole dir Hilfe von vertrauten Personen oder Beratungsstellen. Es kann sehr hilfreich sein, mit jemandem darüber zu sprechen, um nicht das Gefühl zu haben, alleine damit umgehen zu müssen.
-1. **Rechtliche Schritte einleiten:** Wenn du dich bedroht fühlst, zögere nicht, Anzeige zu erstatten. Die Polizei kann bei Bedarf Kontaktverbote verhängen und dich über Schutzmaßnahmen informieren.
+1. **Rechtliche Schritte einleiten:** Wenn du dich bedroht fühlst, zögere nicht, Anzeige zu erstatten. Die Polizei kann bei drohender Gewalt ein Betretungs- und Annäherungsverbot aussprechen (§ 38a SPG); ein längerfristiges Kontakt- und Annäherungsverbot kannst du beim Bezirksgericht mit einer einstweiligen Verfügung beantragen (§§ 382c, 382d EO).
 
 ##### Was tun, wenn du gestalkt wirst?
 

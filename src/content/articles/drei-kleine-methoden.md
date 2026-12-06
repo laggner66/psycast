@@ -20,15 +20,15 @@ publishDate: "2025-04-18T19:47:15.013Z"
 
 🟠 **1. Achtsamkeit – Wahrnehmen, was ist**
 
-> „Das ist ein Moment des Leidens.“Oder: „Das ist gerade schwer / unangenehm.“
+> „Das ist ein Moment des Leidens.“ Oder: „Das ist gerade schwer / unangenehm.“
 
 🟡 **2. Menschlichkeit – Ich bin nicht allein**
 
-> „Leiden gehört zum Menschsein.“Oder: „Auch andere Menschen erleben solche Momente.“
+> „Leiden gehört zum Menschsein.“ Oder: „Auch andere Menschen erleben solche Momente.“
 
 🔵 **3. Selbstmitgefühl – Freundlich mit sich sein**
 
-> „Möge ich freundlich mit mir sein.“Oder: „Ich darf mir jetzt Gutes wünschen.“
+> „Möge ich freundlich mit mir sein.“ Oder: „Ich darf mir jetzt Gutes wünschen.“
 
 🎯 *Optional*: Hand aufs Herz legen, Körperhaltung weicher werden lassen, Atem vertiefen.
 

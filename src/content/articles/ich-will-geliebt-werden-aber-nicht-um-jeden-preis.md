@@ -34,7 +34,7 @@ Lena erkannte irgendwann: Nicht alles, was sich wie Liebe anfühlt, ist auch ges
 
 Nach einem besonders heftigen Streit – inklusive Beleidigungen und einem dramatischen Brief mit Rosen – begann sie, ihre Muster zu hinterfragen. „Früher hätte ich das als Beweis seiner Liebe gesehen. Jetzt sehe ich, dass ich lange Zeit verwechselt habe: Bedürftigkeit mit Nähe.“
 
-Sie begann, sich selbst besser kennenzulernen. Reflektierte mit Therapeut*innen über ihre Prägungen, ihre Ängste, ihre Bedürfnisse. Lernte, dass Liebe ohne Respekt keine Liebe ist. Und dass Selbstfürsorge kein Egoismus ist, sondern ein Akt von Selbstachtung.
+Sie begann, sich selbst besser kennenzulernen. Reflektierte mit Therapeut:innen über ihre Prägungen, ihre Ängste, ihre Bedürfnisse. Lernte, dass Liebe ohne Respekt keine Liebe ist. Und dass Selbstfürsorge kein Egoismus ist, sondern ein Akt von Selbstachtung.
 
 #### **„Ich arbeite noch an mir – aber ich bin nicht mehr dieselbe.“**
 

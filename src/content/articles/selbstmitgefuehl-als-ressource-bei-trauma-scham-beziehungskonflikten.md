@@ -14,7 +14,7 @@ publishDate: "2025-04-18T20:39:38.747Z"
 
 > *„Scham ist die schmerzhafteste Form von Trennung.“*— Brené Brown
 
-- Scham entsteht im Beziehungskontext – meist in Momenten, in denen wir das Gefühl hatten, **nicht richtig, nicht genügeng oder zu viel zu sein.**
+- Scham entsteht im Beziehungskontext – meist in Momenten, in denen wir das Gefühl hatten, **nicht richtig, nicht genügend oder zu viel zu sein.**
 - Scham führt oft zu **innerem Rückzug, Erstarrung, Selbstkritik oder Dissoziation**.
 - Das Gegenmittel ist **resonante Beziehung** – besonders zu sich selbst.
 

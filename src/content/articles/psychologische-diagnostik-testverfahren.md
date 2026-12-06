@@ -18,7 +18,7 @@ Sie erleichtern die Exploration von Ursachen für psychische Symptome und bieten
 
 In Österreich dürfen Lebensberater grundsätzlich keine psychologischen Tests im klinischen Sinn anwenden. Die Durchführung von psychologischen Testverfahren, insbesondere die Diagnostik von psychischen Störungen, fällt in den Aufgabenbereich von klinischen Psychologen, Gesundheitspsychologen und Psychotherapeuten. Diese Berufsgruppen sind rechtlich dazu befugt, psychische Gesundheitszustände zu diagnostizieren und entsprechende Maßnahmen zur Behandlung einzuleiten.
 
-**Lebensberater sind jedoch dazu berechtigt, Selbsteinschätzungsfragebögen und allgemeine Persönlichkeits- oder Lebensstilanalysen zu nutzen, **um den Klienten zu unterstützen. Diese Instrumente dürfen jedoch nicht der Diagnose psychischer Erkrankungen dienen und müssen einen klaren Coaching- und Beratungsansatz haben, der keine klinische Interpretation zulässt.
+**Lebensberater sind jedoch dazu berechtigt, Selbsteinschätzungsfragebögen und allgemeine Persönlichkeits- oder Lebensstilanalysen zu nutzen,** um den Klienten zu unterstützen. Diese Instrumente dürfen jedoch nicht der Diagnose psychischer Erkrankungen dienen und müssen einen klaren Coaching- und Beratungsansatz haben, der keine klinische Interpretation zulässt.
 
 Wichtige Punkte für Lebensberater in Bezug auf psychologische Tests in Österreich:
 

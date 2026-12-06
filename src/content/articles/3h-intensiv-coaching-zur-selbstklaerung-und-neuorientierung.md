@@ -16,29 +16,29 @@ Ein Coachingangebot von **Thomas Laggner**, Psychotherapeut, Mediator & Coach
 
 ##### Warum dieses Coaching anders ist
 
-Ich begleite seit Jahrzehnten Menschen durch Krisen, Veränderungsprozesse und innere Suchbewegungen.Was mich dabei am meisten berührt: Wie schnell sich der „Knoten im Leben“ zeigt, wenn ein sicherer Raum, echte Aufmerksamkeit und psychologische Tiefe zusammenkommen. Genau darum geht es in meinem 3h-Intensivcoaching.
+Ich begleite seit Jahrzehnten Menschen durch Krisen, Veränderungsprozesse und innere Suchbewegungen. Was mich dabei am meisten berührt: Wie schnell sich der „Knoten im Leben“ zeigt, wenn ein sicherer Raum, echte Aufmerksamkeit und psychologische Tiefe zusammenkommen. Genau darum geht es in meinem 3h-Intensivcoaching.
 
-Keine jahrelange Begleitung, kein Coaching-Klein-Klein.Sondern:
+Keine jahrelange Begleitung, kein Coaching-Klein-Klein. Sondern:
 
 **3 Stunden echter Selbsterkenntnis.**
 
-Geeignet für:Führungskräfte, Selbstständige, Sinnsuchende, Menschen in privaten oder beruflichen Umbruchphasen – und für alle, die wissen:
+Geeignet für: Führungskräfte, Selbstständige, Sinnsuchende, Menschen in privaten oder beruflichen Umbruchphasen – und für alle, die wissen:
 
 *„So wie bisher geht’s nicht weiter.“*
 
 #### 🔍 Was dich erwartet
 
-**1. Standortbestimmung – innen & außen**Wo stehst du gerade im Leben? Was funktioniert, was nicht mehr? Was drückt, zieht, irritiert?
+**1. Standortbestimmung – innen & außen** Wo stehst du gerade im Leben? Was funktioniert, was nicht mehr? Was drückt, zieht, irritiert?
 
-**2. Klärung deines Themas – präzise & achtsam**Wir finden heraus, was hinter deinem Anliegen steckt:Ein innerer Konflikt? Eine biografische Wiederholung? Eine emotionale Blockade?
+**2. Klärung deines Themas – präzise & achtsam** Wir finden heraus, was hinter deinem Anliegen steckt: Ein innerer Konflikt? Eine biografische Wiederholung? Eine emotionale Blockade?
 
 **3. Tiefenfokus: der Engpass deiner Lebensgeschichte**
 
-Mit psychologischer Tiefe, achtsamer Körperwahrnehmung und analytischer Klarheitspüren wir dein zentrales Lebensthema auf. Das Muster, das dich in vielen Situationen unbewusst lenkt.
+Mit psychologischer Tiefe, achtsamer Körperwahrnehmung und analytischer Klarheit spüren wir dein zentrales Lebensthema auf. Das Muster, das dich in vielen Situationen unbewusst lenkt.
 
 **4. Perspektivenwechsel: neue Wege sehen & ausprobieren**
 
-Wenn du deinen inneren Engpass erkennst, kannst du neue Entscheidungen treffen.Du bekommst Klarheit über deine Handlungsspielräume und erste Schritte zur Veränderung.
+Wenn du deinen inneren Engpass erkennst, kannst du neue Entscheidungen treffen. Du bekommst Klarheit über deine Handlungsspielräume und erste Schritte zur Veränderung.
 
 #### 💬 Was andere sagen
 

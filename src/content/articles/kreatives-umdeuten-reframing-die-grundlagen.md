@@ -1,5 +1,5 @@
 ---
-title: "Kreatives Umdeuten (Reframing) - Die Grundlagen"
+title: "Kreatives Umdeuten (Reframing): Grundlagen und Seminarübungen"
 category: "Mentaltraining & NLP"
 tags: ["Reframing", "NLP", "Selbstentwicklung", "Kontextreframing", "Bedeutungsreframing", "Persönlichkeitsanteile", "Therapie", "Coaching", "Power-Reframing", "Positive Psychologie"]
 originalUrl: "https://www.counselorakademie.com/post/kreatives-umdeuten-reframing-die-grundlagen"

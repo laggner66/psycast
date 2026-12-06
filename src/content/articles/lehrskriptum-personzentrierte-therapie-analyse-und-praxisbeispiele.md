@@ -18,7 +18,7 @@ Der personzentrierte Ansatz, entwickelt von Carl Rogers, setzt den Menschen mit 
 
 Ein zentraler Bestandteil der personzentrierten Therapie ist das empathische Zuhören. Der Therapeut validiert die Gefühle des Klienten und gibt ihm das Gefühl, vollständig verstanden zu werden. Im Gesprächsverlauf zeigt sich das wiederholt durch Aussagen wie:
 
-- **Therapeut**: „Letzte Stunde habe ich mich noch gut in Erinnerung. Die war... ganz... eigentlich intensiv, oder?“Hier wird auf die letzte Sitzung verwiesen, wodurch die Intensität und Wichtigkeit des Erlebten aufgegriffen wird. Der Klient fühlt sich in seinen Gefühlen wahrgenommen, was ihm hilft, diese weiter zu explorieren und zu verarbeiten.
+- **Therapeut**: „Letzte Stunde habe ich mich noch gut in Erinnerung. Die war... ganz... eigentlich intensiv, oder?“ Hier wird auf die letzte Sitzung verwiesen, wodurch die Intensität und Wichtigkeit des Erlebten aufgegriffen wird. Der Klient fühlt sich in seinen Gefühlen wahrgenommen, was ihm hilft, diese weiter zu explorieren und zu verarbeiten.
 
 ##### 3. Erforschung von Glaubenssätzen und familiären Prägungen
 
@@ -33,7 +33,7 @@ Hier wird deutlich, wie der Therapeut diese Aussagen des Klienten spiegelt und w
 
 Der Therapeut arbeitet kontinuierlich daran, die Ressourcen des Klienten zu stärken und ihn zu ermutigen, seine Fortschritte wahrzunehmen. Das zeigt sich in Situationen, in denen positive Entwicklungen gewürdigt werden:
 
-- **Therapeut**: „Darfst dir auch auf die Schulter klopfen.“Solche Sätze sind entscheidend, um dem Klienten ein Gefühl der Selbstwirksamkeit zu vermitteln. Das positive Bestärken fördert das Vertrauen in die eigenen Fähigkeiten und lässt ihn schrittweise ein positiveres Selbstbild entwickeln.
+- **Therapeut**: „Darfst dir auch auf die Schulter klopfen.“ Solche Sätze sind entscheidend, um dem Klienten ein Gefühl der Selbstwirksamkeit zu vermitteln. Das positive Bestärken fördert das Vertrauen in die eigenen Fähigkeiten und lässt ihn schrittweise ein positiveres Selbstbild entwickeln.
 
 ##### 5. Emotionsregulation und Wutmanagement
 

@@ -32,7 +32,7 @@ Menschen wie Richard Branson, Steven Spielberg oder Agatha Christie hatten Mühe
 
 ## Was im Alltag hilft
 
-Texte hören statt lesen, Rechtschreib-Tools nutzen, Lernpausen anders setzen, Wichtiges markieren statt alles zu lesen, Gelerntes mündlich zeigen und offen mit Lehrer*innen oder Ausbildner*innen sprechen.
+Texte hören statt lesen, Rechtschreib-Tools nutzen, Lernpausen anders setzen, Wichtiges markieren statt alles zu lesen, Gelerntes mündlich zeigen und offen mit Lehrer:innen oder Ausbildner:innen sprechen.
 
 ## Fazit
 

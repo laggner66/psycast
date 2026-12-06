@@ -20,7 +20,7 @@ Selbstmitgefühl bedeutet, mit uns selbst so umzugehen, wie wir es mit einem gel
 
 Diese Haltung basiert auf einer tiefen Einsicht:
 
-**Jeder Mensch leidet. Jeder Mensch hat Schwächen. **
+**Jeder Mensch leidet. Jeder Mensch hat Schwächen.** 
 
 **Jeder Mensch verdient Mitgefühl – auch mit sich selbst.**
 
@@ -36,10 +36,10 @@ Selbstmitgefühl ist nicht gleichzusetzen mit Selbstmitleid oder Nachsicht. Es i
 
 Trotz der wachsenden Popularität des Begriffs gibt es viele Missverständnisse rund um Selbstmitgefühl. Einige davon sind tief kulturell verankert:
 
-- **Selbstmitgefühl ist schwach.**Tatsächlich erfordert es Mut, sich ehrlich dem zuzuwenden, was weh tut. Der automatische Reflex ist Vermeidung oder Abwehr.
-- **Selbstmitgefühl ist egoistisch.**Studien zeigen: Wer mit sich selbst mitfühlend ist, hat mehr Empathie und Geduld mit anderen.
-- **Selbstmitgefühl ist gleich Selbstmitleid.**Im Gegenteil: Selbstmitleid ist oft isolierend und passiv. Selbstmitgefühl schafft Verbindung und Handlungsfähigkeit.
-- **Es macht bequem oder faul.**Tatsächlich steigert Selbstmitgefühl die Motivation, weil der Antrieb nicht aus Angst, sondern aus Fürsorge entsteht.
+- **Selbstmitgefühl ist schwach.** Tatsächlich erfordert es Mut, sich ehrlich dem zuzuwenden, was weh tut. Der automatische Reflex ist Vermeidung oder Abwehr.
+- **Selbstmitgefühl ist egoistisch.** Studien deuten darauf hin, dass Selbstmitgefühl bei vielen Erwachsenen mit etwas mehr Mitgefühl für andere einhergeht – bei Studierenden zeigte sich dieser Zusammenhang allerdings nicht (Neff & Pommier 2013).
+- **Selbstmitgefühl ist gleich Selbstmitleid.** Im Gegenteil: Selbstmitleid ist oft isolierend und passiv. Selbstmitgefühl schafft Verbindung und Handlungsfähigkeit.
+- **Es macht bequem oder faul.** Tatsächlich steigert Selbstmitgefühl die Motivation, weil der Antrieb nicht aus Angst, sondern aus Fürsorge entsteht.
 
 Diese Mythen zu entkräften, ist ein wichtiger erster Schritt, um Selbstmitgefühl im eigenen Leben überhaupt zuzulassen.
 
@@ -71,7 +71,7 @@ Obwohl sie eng verwandt sind, ist Selbstmitgefühl nicht dasselbe wie Achtsamkei
 
 Ein achtsamer Mensch kann seine innere Not erkennen, ohne etwas dagegen zu tun. Ein mitfühlender Mensch begegnet dieser Not mit liebevoller Zuwendung.
 
-> Achtsamkeit sagt: *„Da ist Schmerz.“*Selbstmitgefühl sagt: *„Ich bin für mich da, während Schmerz da ist.“*
+> Achtsamkeit sagt: *„Da ist Schmerz.“* Selbstmitgefühl sagt: *„Ich bin für mich da, während Schmerz da ist.“*
 
 Diese Kombination – bewusst & zugewandt – ist der therapeutisch wirksamste Ansatz zur emotionalen Selbstregulation.
 
@@ -163,7 +163,7 @@ Diese Haltung reduziert die Angst vor Fehlern – und damit auch Prüfungsangst,
 
 #### 🧬 9. Neurobiologische Grundlagen
 
-Moderne Bildgebung zeigt: Selbstkritik aktiviert das Bedrohungssystem (Amygdala, Sympathikus, Cortisol). Selbstmitgefühl hingegen aktiviert das Beruhigungssystem (präfrontaler Cortex, Oxytocin, parasympathisches Nervensystem).
+Nach dem Modell von Paul Gilbert spricht Selbstkritik eher unser Bedrohungs- und Alarmsystem an; in einer Bildgebungsstudie war Selbstkritik mit Hirnregionen verbunden, die bei Fehlerverarbeitung und Verhaltenshemmung aktiv sind (Longe u. a. 2010). Selbstmitgefühl soll nach Gilberts Modell das Beruhigungs- und Fürsorgesystem ansprechen; in einer Bildgebungsstudie war freundliche Selbstberuhigung mit Regionen verbunden, die auch beim Mitgefühl mit anderen beteiligt sind (Longe u. a. 2010) – die genauen biologischen Abläufe sind aber noch nicht geklärt.
 
 **Zentrale Neurotransmitter:**
 
@@ -396,12 +396,12 @@ Und er beginnt mit einem ersten Schritt:
 
 **Inspirierende Zitate:**
 
-> *„Wenn ich mich so akzeptiere, wie ich bin, kann ich mich verändern.“* – Carl R. Rogers*„Das Mitgefühl beginnt dort, wo das Urteilen endet.“* – Tara Brach*„Wut schützt oft das weichste Bedürfnis.“* – Thomas Laggner
+> *„Wenn ich mich so akzeptiere, wie ich bin, kann ich mich verändern.“* – Carl R. Rogers *„Das Mitgefühl beginnt dort, wo das Urteilen endet.“* – Tara Brach *„Wut schützt oft das weichste Bedürfnis.“* – Thomas Laggner
 
 **Literatur & Quellen:**
 
 - Neff, K. (2011): *Selbstmitgefühl*
 - Germer, C. (2009): *Der achtsame Weg zum Selbstmitgefühl*
-- Gilbert, P. (2010): *Mitgefühl – Fokus für Heilung & Entwicklung*
+- Gilbert, P. (2013): Compassion Focused Therapy. Paderborn: Junfermann (Original 2010: Compassion Focused Therapy. Distinctive Features).
 - MSC-Programm: [www.centerformsc.org](http://www.centerformsc.org)
 - Arbor Verlag & Arbor Online-Center

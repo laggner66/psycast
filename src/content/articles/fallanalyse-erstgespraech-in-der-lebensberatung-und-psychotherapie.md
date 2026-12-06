@@ -168,7 +168,7 @@ Die **Zielsetzung** im Beratungskontext wäre, die Mutter dabei zu unterstützen
 
 #### Therapieperspektive
 
-Ein Psychotherapeut hingegen würde sich in einem solchen Fall mit den **tieferliegenden psychischen Prozessen**beschäftigen. Es wäre relevant zu untersuchen, **woher die Schuldgefühle** kommen, und wie die **frühe Bindungserfahrung** der Mutter die gegenwärtige Situation beeinflusst. Hier könnten **traumatherapeutische Ansätze**oder eine Arbeit mit **Persönlichkeitsstörungen** (wie narzisstische Strukturen) im Vordergrund stehen.
+Ein Psychotherapeut hingegen würde sich in einem solchen Fall mit den **tieferliegenden psychischen Prozessen** beschäftigen. Es wäre relevant zu untersuchen, **woher die Schuldgefühle** kommen, und wie die **frühe Bindungserfahrung** der Mutter die gegenwärtige Situation beeinflusst. Hier könnten **traumatherapeutische Ansätze** oder eine Arbeit mit **Persönlichkeitsstörungen** (wie narzisstische Strukturen) im Vordergrund stehen.
 
 ### 6. Vertiefte Analyse durch psychotherapeutische Ansätze
 
@@ -200,4 +200,4 @@ In der Rolle des Therapeuten ist es entscheidend, eine **haltende Funktion** ein
 
 Ein zentrales Ziel ist dabei die **Stärkung der Ressourcen** der Klientin und die Unterstützung beim **Aufbau von Selbstwirksamkeit**. Die Klientin sollte dazu ermutigt werden, ihre eigenen Fähigkeiten zu entdecken und weiterzuentwickeln, um schwierige Situationen eigenständig zu bewältigen.
 
-Für Supervisoren ist es hilfreich, dem Therapeuten zu verdeutlichen, wie wichtig es ist, **professionelle Distanz** zu wahren, insbesondere in emotional sehr belasteten Fällen. Der Therapeut sollte sich der Gefahr bewusst sein, selbst in die **emotionalen Verstrickungen** der Klientin hineingezogen zu werden, und kontinuierlich an seiner **Selbstreflexion**arbeiten. Supervision kann helfen, blinde Flecken aufzudecken und die eigene Haltung zu überprüfen.
+Für Supervisoren ist es hilfreich, dem Therapeuten zu verdeutlichen, wie wichtig es ist, **professionelle Distanz** zu wahren, insbesondere in emotional sehr belasteten Fällen. Der Therapeut sollte sich der Gefahr bewusst sein, selbst in die **emotionalen Verstrickungen** der Klientin hineingezogen zu werden, und kontinuierlich an seiner **Selbstreflexion** arbeiten. Supervision kann helfen, blinde Flecken aufzudecken und die eigene Haltung zu überprüfen.

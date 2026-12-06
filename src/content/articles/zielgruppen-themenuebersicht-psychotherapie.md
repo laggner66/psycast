@@ -13,7 +13,7 @@ Eine kompakte Übersicht, für wen ein psychosoziales Beratungsangebot gedacht s
 
 ## Zielgruppen und typische Themen
 
-Kinder und Jugendliche kommen häufig mit Schulstress, Ängsten oder sozialem Rückzug. Erwachsene suchen Unterstützung bei seelischem Druck, Burnout oder in Übergangsphasen wie Trennung oder Neubeginn. Paare ringen mit Kommunikationsmustern oder dem Wechsel zwischen Nähe und Distanz. Familien brauchen oft Begleitung bei Erziehungsfragen oder in Patchwork-Konstellationen. Unternehmer*innen und Führungskräfte suchen innere Stabilität in stressigen Kontexten und Klarheit in Entscheidungsprozessen.
+Kinder und Jugendliche kommen häufig mit Schulstress, Ängsten oder sozialem Rückzug. Erwachsene suchen Unterstützung bei seelischem Druck, Burnout oder in Übergangsphasen wie Trennung oder Neubeginn. Paare ringen mit Kommunikationsmustern oder dem Wechsel zwischen Nähe und Distanz. Familien brauchen oft Begleitung bei Erziehungsfragen oder in Patchwork-Konstellationen. Unternehmer:innen und Führungskräfte suchen innere Stabilität in stressigen Kontexten und Klarheit in Entscheidungsprozessen.
 
 ## Methodische Zugänge je Angebotsform
 

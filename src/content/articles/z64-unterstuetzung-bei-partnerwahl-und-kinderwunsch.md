@@ -12,7 +12,7 @@ publishDate: "2024-10-09T12:01:08.061Z"
 
 **Wie Lebensberater mit psychosozialen Problemen umgehen: Unterstützung bei Partnerwahl und Kinderwunsch**
 
-Probleme im Zusammenhang mit psychosozialen Umständen betreffen häufig sehr persönliche Entscheidungen und Fragen, die tief in das Leben und die Identität von Menschen eingreifen. Dazu gehören auch die Themen **Partnerwahl**und der **Umgang mit dem Wunsch nach Kindern**. In der Z-Diagnose **Z64** werden diese Herausforderungen beschrieben. In diesem Artikel erfährst du, wie du als Lebensberater diese Menschen unterstützen kannst und welche konkreten Beratungsangebote du dazu entwickeln kannst.
+Probleme im Zusammenhang mit psychosozialen Umständen betreffen häufig sehr persönliche Entscheidungen und Fragen, die tief in das Leben und die Identität von Menschen eingreifen. Dazu gehören auch die Themen **Partnerwahl** und der **Umgang mit dem Wunsch nach Kindern**. In der Z-Diagnose **Z64** werden diese Herausforderungen beschrieben. In diesem Artikel erfährst du, wie du als Lebensberater diese Menschen unterstützen kannst und welche konkreten Beratungsangebote du dazu entwickeln kannst.
 
 #### **Z64.0 - Probleme im Zusammenhang mit der Partnerwahl**
 

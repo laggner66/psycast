@@ -23,43 +23,43 @@ Das **AIDA-Modell** ist eine der bekanntesten Copywriting-Formeln. Es hilft dir,
 - **D** (Desire) – Schaffe Verlangen: Zeige, wie dein Angebot das Problem löst.
 - **A** (Action) – Rufe zur Handlung auf: Fordere den Leser auf, etwas zu tun, z.B. „Melde dich jetzt an!“
 
-**Beispiel**:„Entdecke, wie du mit den richtigen Texten mehr Kunden gewinnst!“ (Aufmerksamkeit)„Lerne einfache, aber effektive Techniken, die jeder anwenden kann.“ (Interesse)„Mit diesen Copywriting-Formeln wirst du sofort überzeugendere Angebote schreiben.“ (Verlangen)„Melde dich jetzt für meinen Workshop an und steigere deinen Umsatz!“ (Aktion)
+**Beispiel**: „Entdecke, wie du mit den richtigen Texten mehr Kunden gewinnst!“ (Aufmerksamkeit)„Lerne einfache, aber effektive Techniken, die jeder anwenden kann.“ (Interesse)„Mit diesen Copywriting-Formeln wirst du sofort überzeugendere Angebote schreiben.“ (Verlangen)„Melde dich jetzt für meinen Workshop an und steigere deinen Umsatz!“ (Aktion)
 
 #### **2. Problem-Agitation-Lösung: Das Problem ansprechen und lösen**
 
 Diese Technik greift ein Problem auf, verstärkt die emotionale Dringlichkeit (Agitation) und bietet eine Lösung. Das funktioniert besonders gut, wenn du direkt die Sorgen und Bedürfnisse deiner Zielgruppe ansprichst.
 
-**Beispiel**:„Bist du frustriert, weil deine Texte keine Kunden anziehen?“ (Problem)„Deine Dienstleistungen bleiben unbemerkt, obwohl du großartige Arbeit leistest?“ (Agitation)„Lerne im Workshop, wie du mit Copywriting deine Texte so optimierst, dass Kunden sofort reagieren!“ (Lösung)
+**Beispiel**: „Bist du frustriert, weil deine Texte keine Kunden anziehen?“ (Problem)„Deine Dienstleistungen bleiben unbemerkt, obwohl du großartige Arbeit leistest?“ (Agitation)„Lerne im Workshop, wie du mit Copywriting deine Texte so optimierst, dass Kunden sofort reagieren!“ (Lösung)
 
 #### **3. FAB-Formel: Merkmale, Vorteile und Nutzen**
 
 Die **FAB-Formel** konzentriert sich darauf, was dein Angebot auszeichnet (Merkmale), warum es nützlich ist (Vorteile) und was dein Kunde konkret davon hat (Nutzen). Es reicht nicht, nur die Merkmale deines Produkts zu beschreiben – du musst klar machen, wie diese Merkmale dem Kunden helfen.
 
-**Beispiel**:„In meinem Copywriting-Workshop lernst du Schritt für Schritt die effektivsten Texttechniken (Merkmal). Du kannst sie sofort auf deine eigenen Angebote anwenden (Vorteil) und damit mehr Kunden überzeugen (Nutzen).“
+**Beispiel**: „In meinem Copywriting-Workshop lernst du Schritt für Schritt die effektivsten Texttechniken (Merkmal). Du kannst sie sofort auf deine eigenen Angebote anwenden (Vorteil) und damit mehr Kunden überzeugen (Nutzen).“
 
 #### **4. PAS-Formel: Problem, Agitation, Lösung**
 
 Diese Technik ähnelt der „Problem-Agitation-Lösung“-Formel, aber sie konzentriert sich stärker darauf, das Problem zu verschärfen und die emotionale Seite zu betonen, bevor die Lösung präsentiert wird.
 
-**Beispiel**:„Deine Texte erreichen einfach nicht das, was du dir erhoffst?“ (Problem)„Du verlierst wertvolle Kunden, weil dein Angebot sie nicht anspricht.“ (Agitation)„Im Workshop lernst du, wie du überzeugendere Texte schreibst und mehr Kunden gewinnst.“ (Lösung)
+**Beispiel**: „Deine Texte erreichen einfach nicht das, was du dir erhoffst?“ (Problem)„Du verlierst wertvolle Kunden, weil dein Angebot sie nicht anspricht.“ (Agitation)„Im Workshop lernst du, wie du überzeugendere Texte schreibst und mehr Kunden gewinnst.“ (Lösung)
 
 #### **5. BAB-Formel: Vorher-Nachher-Ergebnisse zeigen**
 
 Diese Technik verwendet eine Vorher-Nachher-Geschichte, um deutlich zu machen, wie dein Produkt oder deine Dienstleistung die Situation des Kunden verbessern kann.
 
-**Beispiel**:„Vor dem Workshop hatten meine Teilnehmer oft Schwierigkeiten, ihre Dienstleistungen klar zu kommunizieren.“ (Vorher)„Jetzt schreiben sie Texte, die sofort die Aufmerksamkeit ihrer Kunden wecken und zu mehr Anfragen führen.“ (Nachher)„Du kannst diesen Unterschied auch erleben – melde dich jetzt an!“ (Nutzen)
+**Beispiel**: „Vor dem Workshop hatten meine Teilnehmer oft Schwierigkeiten, ihre Dienstleistungen klar zu kommunizieren.“ (Vorher)„Jetzt schreiben sie Texte, die sofort die Aufmerksamkeit ihrer Kunden wecken und zu mehr Anfragen führen.“ (Nachher)„Du kannst diesen Unterschied auch erleben – melde dich jetzt an!“ (Nutzen)
 
 #### **6. FOMO (Fear of Missing Out): Knappheit erzeugen**
 
 Menschen reagieren stark auf das Gefühl, etwas zu verpassen. Nutze diese Psychologie, um deine Leser zur Handlung zu motivieren.
 
-**Beispiel**:„Es sind nur noch wenige Plätze für den Copywriting-Workshop verfügbar! Melde dich jetzt an und verpasse nicht die Chance, deine Marketing-Texte zu verbessern!“
+**Beispiel**: „Es sind nur noch wenige Plätze für den Copywriting-Workshop verfügbar! Melde dich jetzt an und verpasse nicht die Chance, deine Marketing-Texte zu verbessern!“
 
 #### **7. Testimonial-Formel: Erfolgsgeschichten erzählen**
 
 Erfolgsgeschichten und Kundenbewertungen schaffen Vertrauen. Sie zeigen potenziellen Kunden, dass dein Angebot bereits anderen geholfen hat.
 
-**Beispiel**:„Dank des Copywriting-Workshops habe ich gelernt, wie ich meine Texte optimieren kann. Jetzt generiere ich regelmäßig Anfragen von neuen Klienten!“ – Sabine, Coach
+**Beispiel**: „Dank des Copywriting-Workshops habe ich gelernt, wie ich meine Texte optimieren kann. Jetzt generiere ich regelmäßig Anfragen von neuen Klienten!“ – Sabine, Coach
 
 #### **8. 5-W-Formel: Die wichtigsten Fragen beantworten**
 

@@ -12,30 +12,20 @@ publishDate: "2024-10-09T00:14:53.846Z"
 
 ### Hochsensible Menschen – auch oft als "hochsensitiv" bezeichnet – nehmen ihre Umgebung intensiver wahr als andere. Geräusche, Licht, Gerüche, Emotionen und soziale Situationen können für sie überwältigend sein.
 
-Was viele als übertriebene Empfindsamkeit abtun, ist in Wirklichkeit eine biologische Veranlagung, die rund 15-20 % der Menschen betrifft. Die Wissenschaft hat Hochsensibilität als einen natürlichen, gesunden Teil der menschlichen Vielfalt erkannt. Dieses Wesensmerkmal bringt zahlreiche Herausforderungen, aber auch besondere Stärken mit sich.
+Was viele als übertriebene Empfindsamkeit abtun, beschreibt die Forschung als Persönlichkeitsmerkmal: Menschen unterscheiden sich darin, wie stark und wie tief sie Reize verarbeiten. Elaine Aron ging ursprünglich von etwa 15 bis 20 % hochsensiblen Menschen aus. Neuere Auswertungen sehen Sensibilität eher als Kontinuum: In einer Studie mit über 900 Erwachsenen ließen sich etwa 31 % hoch, 40 % mittel und 29 % niedrig sensible Menschen unterscheiden (Lionetti u. a. 2018). Hochsensibilität ist keine Diagnose und keine Krankheit.
 
-### Forschung zur Hochsensibilität in Deutschland und Österreich
+### Was die Forschung sagt
 
-Die Forschung zur Hochsensibilität hat in den letzten Jahren zunehmend Aufmerksamkeit erhalten, insbesondere in Deutschland und Österreich. Eine zentrale Figur in diesem Bereich ist Dr. Elaine Aron, die mit ihren Studien in den USA und international den Begriff Hochsensibilität prägte. In Deutschland und Österreich wurden diese Erkenntnisse weiter untersucht, um die Besonderheiten und Bedürfnisse hochsensibler Menschen besser zu verstehen. In Deutschland hat beispielsweise Prof. Dr. Erb eine psychologische Testung zur Erfassung von Hochsensibilität entwickelt, die bei der Diagnostik und Beratung von hochsensiblen Personen eingesetzt wird.
+Den Begriff prägte die US-amerikanische Psychologin **Elaine N. Aron** in den 1990er-Jahren; ihre „Highly Sensitive Person Scale“ (HSPS) ist bis heute das gebräuchlichste Messinstrument. Wichtige Impulse kommen heute vom Entwicklungspsychologen **Michael Pluess** (University of Surrey, Großbritannien). Er beschreibt mit dem Konzept der Umweltsensitivität, dass sensible Menschen nicht nur stärker unter belastenden Umständen leiden, sondern auch besonders von guten Bedingungen profitieren. In einer Zwillingsstudie seines Teams erklärten genetische Unterschiede knapp die Hälfte der Unterschiede in der Sensibilität (Assary u. a. 2021, rund 47 %).
 
-#### Studien und Literatur
+Im deutschsprachigen Raum wird das Thema unter anderem an Universitäten in Österreich, Deutschland und der Schweiz untersucht, etwa in Abschlussarbeiten zur Rolle von Hochsensibilität im psychotherapeutischen Prozess (Universität Wien) und zur deutschen Fassung des Fragebogens für Kinder (Universität Bern). Fachleute sind sich allerdings nicht in allen Punkten einig, etwa wie stark sich Hochsensibilität von emotionaler Labilität (Neurotizismus) abgrenzen lässt.
 
-Eine bedeutende Untersuchung in Deutschland führte Prof. Dr. Michael Plüess, der sich mit den genetischen und entwicklungspsychologischen Grundlagen von Hochsensibilität befasst. Seine Studien zeigen, dass Hochsensibilität nicht nur mit Belastungen, sondern auch mit überdurchschnittlicher Resilienz und Kreativität verbunden sein kann, sofern die betroffene Person in einem unterstützenden Umfeld lebt.
+#### Zum Weiterlesen
 
-In Österreich befasst sich die Psychologin Dr. Christiane Rainer intensiv mit Hochsensibilität. Sie hat beispielsweise untersucht, wie spezifische Achtsamkeitstechniken dazu beitragen können, die Stressreaktion hochsensibler Menschen zu reduzieren. Sie hat in Zusammenarbeit mit verschiedenen psychotherapeutischen Einrichtungen Studien durchgeführt, die zeigen, dass hochsensible Menschen durch gezielte Interventionen ihre Reaktionsmuster regulieren und ihre Stärken besser nutzen können.
-
-#### Relevante Bücher
-
-1. **Elaine Aron: "The Highly Sensitive Person"** – Dieses Buch gilt als Grundwerk für die Hochsensibilität. Es beschreibt sowohl die Herausforderungen als auch die Stärken hochsensibler Menschen und bietet hilfreiche Tipps, um das Leben bewusster und stressfreier zu gestalten.
-1. **Sylvia Harke: "Hochsensibilität – Warum wir alles intensiv wahrnehmen"** – Sylvia Harke hat eine Vielzahl praktischer Anleitungen für den Alltag entwickelt, speziell für hochsensible Menschen in Deutschland und Österreich. Sie beschreibt, wie Hochsensible lernen können, ihre intensiven Wahrnehmungen als Quelle von Stärke zu nutzen.
-1. **Michael Plüess: "Hochsensible Kinder"** – In diesem Buch geht es darum, wie Hochsensibilität schon im Kindesalter gefördert werden kann, um Herausforderungen in Schule und sozialen Kontexten zu meistern.
-
-#### Wissenschaftliche Artikel und Quellen im Internet
-
-- **YouTube-Beitrag von Prof. Dr. Erb zum Thema Hochsensibilität**: Ein informativer Video-Beitrag, der die Grundlagen und Besonderheiten von Hochsensibilität anschaulich erklärt.
-- [**Zartbesaitet.net**](http://Zartbesaitet.net) (https://www.zartbesaitet.net): Diese Plattform bietet umfassende Informationen zu Hochsensibilität, einschließlich praktischer Tipps und einer Liste von Fachleuten in Deutschland und Österreich.
-- [**Hochsensibel.org**](http://Hochsensibel.org) (https://www.hochsensibel.org): Hier gibt es zahlreiche Artikel und Studien über Hochsensibilität, einschließlich Hinweise auf aktuelle Forschungsprojekte.
-- **Forschungseinheit zur Hochsensibilität der Universität Wien**: Diese Forschungseinheit befasst sich mit der Erfassung und dem besseren Verständnis hochsensibler Reaktionen und bietet auch Studien zum Thema psychische Gesundheit an.
+- Elaine N. Aron: *Sind Sie hochsensibel?* (deutsche Ausgabe von *The Highly Sensitive Person*) – das Grundlagenwerk.
+- Lionetti, F. u. a. (2018): Dandelions, tulips and orchids. *Translational Psychiatry*, 8, 24 – die Studie zu den drei Sensibilitätsgruppen.
+- Gesundheitsportal des österreichischen Gesundheitsministeriums: Beitrag „Hochsensibilität“ auf gesundheit.gv.at – sachliche Übersicht in deutscher Sprache.
+- sensitivityresearch.com – Informationsseite der Forschungsgruppe um Michael Pluess, mit kostenlosen Selbsttests.
 
 ### Was brauchen hochsensible Menschen?
 
@@ -50,7 +40,7 @@ Hochsensible Menschen benötigen vor allem ein Verständnis ihrer Eigenarten, so
 
 ### Hochsensibilität ist keine Krankheit
 
-Hochsensibilität ist keine Krankheit, sondern eine ganz natürliche Veranlagung, die etwa ein Fünftel der Bevölkerung betrifft. Diese Menschen sind nicht überempfindlich oder überfordert, sondern besitzen die besondere Fähigkeit, Details zu erkennen und Zusammenhänge zu verstehen, die andere übersehen.
+Hochsensibilität ist keine Krankheit, sondern eine ganz natürliche Veranlagung, die je nach Messung etwa ein Fünftel bis ein Drittel der Bevölkerung betrifft. Diese Menschen sind nicht überempfindlich oder überfordert, sondern besitzen die besondere Fähigkeit, Details zu erkennen und Zusammenhänge zu verstehen, die andere übersehen.
 
 Das kann im Alltag eine Herausforderung sein, ist aber auch eine enorme Bereicherung – für die hochsensible Person selbst und für ihr soziales Umfeld.
 

@@ -16,33 +16,33 @@ Die Haltung des Nicht-Wissens
 
 **„Lebe jetzt die Fragen.“ – Rainer Maria Rilke**
 
-Manche Sätze sind wie leise Türen, durch die man in ein tieferes Verstehen tritt.Rilkes Satz ist eine solche [Schwelle.Er](http://Schwelle.Er) erinnert uns daran, dass Wachstum nicht im Wissen beginnt,sondern im ehrlichen Nicht-Wissen.
+Manche Sätze sind wie leise Türen, durch die man in ein tieferes Verstehen tritt. Rilkes Satz ist eine solche Schwelle. Er erinnert uns daran, dass Wachstum nicht im Wissen beginnt, sondern im ehrlichen Nicht-Wissen.
 
-In der Ausbildung zur personzentrierten Lebensberatung ist diese Haltung ein Prüfstein:Wie bleibe ich präsent, wenn ich nicht weiß?Wie halte ich Raum, wenn keine Lösung sichtbar ist?
+In der Ausbildung zur personzentrierten Lebensberatung ist diese Haltung ein Prüfstein: Wie bleibe ich präsent, wenn ich nicht weiß? Wie halte ich Raum, wenn keine Lösung sichtbar ist?
 
 ### 1 | Die Suche als Haltung
 
-Antworten sind Momentaufnahmen – die Suche ist Beziehung.Personzentrierte Arbeit misst sich nicht an der Zahl der Ratschläge,sondern an der Qualität des Kontakts.
+Antworten sind Momentaufnahmen – die Suche ist Beziehung. Personzentrierte Arbeit misst sich nicht an der Zahl der Ratschläge, sondern an der Qualität des Kontakts.
 
-Carl Rogers verstand Psychotherapie nie als medizinischen Vorgang,sondern als Begegnung zwischen Personen – als Prozess, in demSelbst-Verstehen und Beziehung einander hervorbringen.Sein Ansatz war humanwissenschaftlich, nicht naturwissenschaftlich:Er sah den Menschen als Subjekt, nicht als Objekt.
+Carl Rogers verstand Psychotherapie nie als medizinischen Vorgang, sondern als Begegnung zwischen Personen – als Prozess, in dem Selbst-Verstehen und Beziehung einander hervorbringen. Sein Ansatz war humanwissenschaftlich, nicht naturwissenschaftlich: Er sah den Menschen als Subjekt, nicht als Objekt.
 
-Darauf baut **Peter F. Schmid (2004)** mit seinem Konzept des**„Kreativen Nicht-Wissens“** auf:eine erkenntnistheoretische Bescheidenheit, die Beziehung ermöglicht.Sie anerkennt, dass jedes Wissen über den Menschennur vorläufig und relational ist.
+Darauf baut **Peter F. Schmid (2004)** mit seinem Konzept des **„Kreativen Nicht-Wissens“** auf: eine erkenntnistheoretische Bescheidenheit, die Beziehung ermöglicht. Sie anerkennt, dass jedes Wissen über den Menschen nur vorläufig und relational ist.
 
-> „Wir sollen nicht die Krankheit kennen,sondern den Menschen, der die Krankheit hat.“
+> „Wir sollen nicht die Krankheit kennen, sondern den Menschen, der die Krankheit hat.“
 
-Das Nicht-Wissen ist kein Mangel,sondern Ausdruck von Achtung:
+Das Nicht-Wissen ist kein Mangel, sondern Ausdruck von Achtung:
 
 - Es schützt vor vorschneller Definition,
 - es bewahrt den Anderen in seiner Unverfügbarkeit,
 - es macht Beratung zu einer schöpferischen Begegnung.
 
-Wer nicht alles wissen muss, kann wirklich zuhören.Wer sich nicht auf eine Diagnose fixiert,kann dem Lebendigen Raum geben.
+Wer nicht alles wissen muss, kann wirklich zuhören. Wer sich nicht auf eine Diagnose fixiert, kann dem Lebendigen Raum geben.
 
 ### 2 | Fünf Grundsätze der suchenden Haltung
 
 #### **1. Demut – Wissen, dass wir nicht alles wissen.**
 
-Demut schützt vor subtiler Macht.Sie hält den Raum offen, in dem der Klient sich selbst entdecken darf.
+Demut schützt vor subtiler Macht. Sie hält den Raum offen, in dem der Klient sich selbst entdecken darf.
 
 #### **2. Differenzierung – Beobachtung, Deutung, Bewertung trennen.**
 
@@ -58,7 +58,7 @@ Theorien sind Werkzeuge, keine Wahrheiten.
 
 #### **5. Einladung – Optionen öffnen statt reduzieren.**
 
-„Du entscheidest, was für dich Sinn ergibt.“So wird Beziehung zur gemeinsamen Forschung.
+„Du entscheidest, was für dich Sinn ergibt.“ So wird Beziehung zur gemeinsamen Forschung.
 
 ### 3 | Mikro-Kompetenzen für die Praxis
 
@@ -68,17 +68,17 @@ Theorien sind Werkzeuge, keine Wahrheiten.
 
 **Vertiefendes Fragen**
 
-> „Was zeigt sich jenseits deiner ersten Erwartung?“„Was braucht Schutz, während wir weiterforschen?“
+> „Was zeigt sich jenseits deiner ersten Erwartung?“ „Was braucht Schutz, während wir weiterforschen?“
 
 **Focusing-Fenster**
 
-> „Wo im Körper bemerkst du das gerade?“Wir warten auf den *Felt Sense* – und auf den Moment der Stimmigkeit.
+> „Wo im Körper bemerkst du das gerade?“ Wir warten auf den *Felt Sense* – und auf den Moment der Stimmigkeit.
 
 **Zirkuläre Perspektiven**
 
 > „Wie sähe das aus den Augen deiner zukünftigen Version?“
 
-**Narrative Re-Autorenschaft**Das Problem ist nicht die Person, sondern ihr Muster.
+**Narrative Re-Autorenschaft** Das Problem ist nicht die Person, sondern ihr Muster.
 
 **Ethik-Check**
 
@@ -88,15 +88,15 @@ Theorien sind Werkzeuge, keine Wahrheiten.
 
 #### **A) 7-Minuten-Suchdialog (Dyade)**
 
-Kein Rat, kein Trost, kein „Ich an deiner Stelle“.Nur Spiegeln, Verlangsamen, Re-Fragen.
+Kein Rat, kein Trost, kein „Ich an deiner Stelle“. Nur Spiegeln, Verlangsamen, Re-Fragen.
 
 #### **B) Rilke-Leselupen (Triade)**
 
-„Lebe jetzt die Fragen.“ – eine Person liest,eine benennt ein Ungelöstes,eine fragt nur zur Klärung.Abschluss: „Was hat die Frage vergrößert?“
+„Lebe jetzt die Fragen.“ – eine Person liest, eine benennt ein Ungelöstes, eine fragt nur zur Klärung. Abschluss: „Was hat die Frage vergrößert?“
 
 #### **C) Körperkompass (Kleingruppe)**
 
-Innenwahrnehmung – ein Wort für den Körperzustand – eine kleine Bewegung.Lernfokus: Somatische Stimmigkeit.
+Innenwahrnehmung – ein Wort für den Körperzustand – eine kleine Bewegung. Lernfokus: Somatische Stimmigkeit.
 
 ### 5 | Sitzungsrituale – Beginn und Abschluss
 
@@ -114,7 +114,7 @@ Innenwahrnehmung – ein Wort für den Körperzustand – eine kleine Bewegung.L
 
 ### 6 | Fallvignette – Maria, 42
 
-Thema: Erschöpfung und Entscheidungsdruck.Reflex: „Ich muss sofort die richtige Lösung finden.“Intervention: Verlangsamung, Felt-Sense-Check.Schlüsselfrage: „Was bleibt wahr, wenn du das Gegenteil annimmst?“Shift: Druck → Neugier.Outcome: Eine „Testwoche“ statt Endentscheidung.Lernpunkt: Suchhaltung ermöglicht reversible Experimente.
+Thema: Erschöpfung und Entscheidungsdruck. Reflex: „Ich muss sofort die richtige Lösung finden.“ Intervention: Verlangsamung, Felt-Sense-Check. Schlüsselfrage: „Was bleibt wahr, wenn du das Gegenteil annimmst?“ Shift: Druck → Neugier. Outcome: Eine „Testwoche“ statt Endentscheidung. Lernpunkt: Suchhaltung ermöglicht reversible Experimente.
 
 ### 7 | Sprachkarten
 
@@ -147,17 +147,17 @@ Rat nur auf Einladung
 
 ### 9 | Evaluationsraster
 
-0 – 3 Punkte: Raumhalten · Präzision · Fragen · Autonomie · 1 %-ExperimenteDann: eine Stärke, ein Wunsch.
+0 – 3 Punkte: Raumhalten · Präzision · Fragen · Autonomie · 1 %-Experimente Dann: eine Stärke, ein Wunsch.
 
 ### 10 | Mini-Handout für Klient:innen
 
-> „Wir lösen nicht dich.Wir lösen ein Muster.Wir prüfen, was dir dient.Wir lassen Raum für Reife.Wir finden Antworten, indem wir gut fragen.“
+> „Wir lösen nicht dich. Wir lösen ein Muster. Wir prüfen, was dir dient. Wir lassen Raum für Reife. Wir finden Antworten, indem wir gut fragen.“
 
 ### 11 | Rilke und das Kreative Nicht-Wissen
 
-Rilkes Satz ist kein Romantizismus, sondern eine erkenntnistheoretische Haltung.Geduld schützt vor Scheinlösungen – Fragen schaffen Zukunft.
+Rilkes Satz ist kein Romantizismus, sondern eine erkenntnistheoretische Haltung. Geduld schützt vor Scheinlösungen – Fragen schaffen Zukunft.
 
-**Peter F. Schmid** nannte dies das *kreative Nicht-Wissen*:eine schöpferische Form von Ungewissheit,die dem Menschen erlaubt, sich selbst zu entdecken,statt beschrieben zu werden.
+**Peter F. Schmid** nannte dies das *kreative Nicht-Wissen*:eine schöpferische Form von Ungewissheit, die dem Menschen erlaubt, sich selbst zu entdecken, statt beschrieben zu werden.
 
 > „Personzentrierte Psychotherapie ist kein Wissens-,sondern ein Begegnungsprojekt.“ (Schmid, 2004)
 
@@ -171,7 +171,7 @@ Damit wird Rilkes poetischer Imperativ – „Lebe jetzt die Fragen“ –zur pr
 
 ### 12 | Transfer in Beratung, Führung, Pädagogik
 
-Suchende Zonen sind nicht nur therapeutisch bedeutsam.Teams, Schulen und Organisationen brauchen sie ebenso:
+Suchende Zonen sind nicht nur therapeutisch bedeutsam. Teams, Schulen und Organisationen brauchen sie ebenso:
 
 - **Retros ohne Schuldzuweisung:** Lernen statt Rechtfertigen.
 - **Entscheidungen als Hypothesen:** „Wir prüfen in zwei Wochen.“
@@ -182,15 +182,15 @@ Suchende Zonen sind nicht nur therapeutisch bedeutsam.Teams, Schulen und Organis
 - Flipchart-Vorlagen „Frage-Kompass“, „1 %-Leiter“
 - Arbeitsblatt Evaluationsraster 0 – 3
 - Karteikarten 20 Sprachimpulse für Suchdialoge
-- Lesetipp: Peter F. Schmid (2004) *Kreatives Nicht-Wissen*in: **Gesprächspsychotherapie und Personzentrierte Beratung**, 3 (4)
+- Lesetipp: Peter F. Schmid (2004) *Kreatives Nicht-Wissen*. In: *Gesprächspsychotherapie und Personzentrierte Beratung*, 3 (4)
 - Lesetipp: R. M. Rilke *Briefe an einen jungen Dichter*
 
 ### Zum Nachdenken
 
-Vielleicht ist Reife die Fähigkeit,Antworten nicht mehr zu erzwingen.
+Vielleicht ist Reife die Fähigkeit, Antworten nicht mehr zu erzwingen.
 
 Im kreativen Nicht-Wissen beginnt Beziehung –und mit ihr das, was keine Technik je leisten kann: Vertrauen.
 
 ### Kontakt & Begleitung
 
-**Thomas Laggner – Praxis für Psychotherapie & Beratung**📍 2442 Unterwaltersdorf, Wienerstraße 17📍 2340 Mödling, Enzersdorferstraße 5/1/5🌐 [www.professionelle-hilfe.at](http://www.professionelle-hilfe.at) | [www.thomaslaggner.at](https://www.thomaslaggner.at/)📞 0699 12169080🗓️ [Online-Terminbuchung](https://www.etermin.net/thomaslaggner)
+**Thomas Laggner – Praxis für Psychotherapie & Beratung**📍 2442 Unterwaltersdorf, Wienerstraße 17🌐 [www.professionellehilfe.at](https://www.professionellehilfe.at) | [www.thomaslaggner.at](https://www.thomaslaggner.at/)📞 0699 12169080🗓️ [Online-Terminbuchung](https://www.professionellehilfe.at)

@@ -12,7 +12,7 @@ publishDate: "2024-10-09T12:04:33.242Z"
 
 **Wie Lebensberater bei beruflichen Risiken unterstützen: Umgang mit Stress und gesundheitsschädlichen Einflüssen**
 
-Der Arbeitsplatz kann sowohl Quelle der Erfüllung als auch Ursache für erheblichen Stress sein. Die **Z-Diagnose Z57**beschreibt Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren. Für Lebensberater bietet diese Z-Diagnose wichtige Anhaltspunkte, um Menschen dabei zu unterstützen, mit beruflichem Stress und gesundheitsschädlichen Einflüssen im Arbeitsumfeld umzugehen. In diesem Artikel erfährst du, wie du als Lebensberater gezielte Angebote entwickeln kannst, um Menschen in diesen Situationen zu helfen.
+Der Arbeitsplatz kann sowohl Quelle der Erfüllung als auch Ursache für erheblichen Stress sein. Die **Z-Diagnose Z57** beschreibt Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren. Für Lebensberater bietet diese Z-Diagnose wichtige Anhaltspunkte, um Menschen dabei zu unterstützen, mit beruflichem Stress und gesundheitsschädlichen Einflüssen im Arbeitsumfeld umzugehen. In diesem Artikel erfährst du, wie du als Lebensberater gezielte Angebote entwickeln kannst, um Menschen in diesen Situationen zu helfen.
 
 #### **Z57 - Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren**
 

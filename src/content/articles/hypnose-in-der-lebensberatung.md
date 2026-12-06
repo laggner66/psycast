@@ -12,7 +12,7 @@ publishDate: "2024-10-11T22:50:29.920Z"
 
 In Österreich ist die Anwendung von Hypnose im Bereich der Lebens- und Sozialberatung (LSB) rechtlich geregelt und an bestimmte Voraussetzungen gebunden.
 
-Nach dem österreichischen Gewerbeordnungsgesetz (§ 119 GewO) gehört die Lebens- und Sozialberatung zu den reglementierten Gewerben, die Beratung zu persönlichen und sozialen Fragen erlaubt. Lebensberater (auch als psychologische Berater bekannt) dürfen Hypnose jedoch nur im Rahmen ihrer beruflichen Tätigkeit durchführen, wenn bestimmte Bedingungen erfüllt sind:
+Nach der österreichischen Gewerbeordnung 1994 ist die Lebens- und Sozialberatung ein reglementiertes Gewerbe (§ 94 Z 46 GewO); sie umfasst nach § 119 Abs. 1 GewO die Beratung und Betreuung von Menschen, insbesondere bei Persönlichkeits-, Ehe- und Familien-, Erziehungs-, Berufs- und sexuellen Problemen, einschließlich psychologischer Beratung mit Ausnahme der Psychotherapie. Lebensberater (auch als psychologische Berater bekannt) dürfen Hypnose jedoch nur im Rahmen ihrer beruflichen Tätigkeit durchführen, wenn bestimmte Bedingungen erfüllt sind:
 
 #### 1. **Keine Heilbehandlung**:
 
@@ -24,11 +24,11 @@ Hypnose kann von Lebens- und Sozialberatern als Methode zur Entspannung, Motivat
 
 #### 3. **Abgrenzung zur Psychotherapie und Medizin**:
 
-Hypnose, die im medizinischen oder psychotherapeutischen Kontext angewendet wird, ist in Österreich **ausschließlich Ärzten und Psychotherapeuten** vorbehalten. Lebensberater müssen sicherstellen, dass sie keine Behandlung durchführen, die eine Diagnose, Therapie oder Heilbehandlung beinhaltet. Das bedeutet, dass sie keine Hypnose anwenden dürfen, wenn psychische Erkrankungen wie Angststörungen, Depressionen oder Traumata vorliegen.
+Hypnose zur Behandlung von Krankheiten bzw. psychischen Störungen ist in Österreich den gesetzlich geregelten Gesundheitsberufen vorbehalten, insbesondere Ärzt:innen, Psychotherapeut:innen und Klinischen Psycholog:innen (im Rahmen der klinisch-psychologischen Behandlung nach § 22 PlG 2013). Lebensberater müssen sicherstellen, dass sie keine Behandlung durchführen, die eine Diagnose, Therapie oder Heilbehandlung beinhaltet. Das bedeutet, dass sie keine Hypnose anwenden dürfen, wenn psychische Erkrankungen wie Angststörungen, Depressionen oder Traumata vorliegen.
 
 #### 4. **Ausbildung und Qualifikation**:
 
-Lebensberater, die Hypnose anwenden möchten, müssen eine entsprechende **Zusatzqualifikation** nachweisen. Es ist wichtig, dass die Hypnoseausbildung fundiert und umfassend ist, um sicherzustellen, dass die Methode verantwortungsvoll und sicher angewendet wird. Eine Ausbildung in Hypnose sollte spezifische Techniken, Ethik und die klare Abgrenzung zu medizinischen und therapeutischen Anwendungen umfassen.
+Lebensberater, die Hypnose anwenden möchten, sollten eine fundierte Zusatzausbildung absolvieren; wer „Hypnose“ als Zusatz zur Berufsbezeichnung führt, muss nach § 6 Abs. 2 der Standes- und Ausübungsregeln für Lebens- und Sozialberatung eine entsprechende Qualifikation erworben haben. Es ist wichtig, dass die Hypnoseausbildung fundiert und umfassend ist, um sicherzustellen, dass die Methode verantwortungsvoll und sicher angewendet wird. Eine Ausbildung in Hypnose sollte spezifische Techniken, Ethik und die klare Abgrenzung zu medizinischen und therapeutischen Anwendungen umfassen.
 
 #### 5. **Informationspflicht und Aufklärung**:
 
@@ -101,7 +101,7 @@ In diesem Beispiel gibt es vage Sprache („diese Worte“), unbestimmte Verben 
 
 #### **Zusammenfassung**
 
-Das Milton-Modell ist ein mächtiges Werkzeug im NLP, das die Prinzipien der Hypnotherapie nutzt, um das Bewusstsein zu erweitern und das Unbewusste anzusprechen. Durch die Verwendung vager, unspezifischer und metaphorischer Sprache kann der Sprecher dem Zuhörer helfen, Zugang zu seinen eigenen Ressourcen und Lösungen zu finden, ohne dass der bewusste Verstand Widerstand leistet. Die Techniken des Milton-Modells sind besonders wertvoll in therapeutischen und beratenden Kontexten, in denen es darum geht, Veränderungsprozesse auf sanfte, aber wirkungsvolle Weise [anzustoßen.Es](http://anzustoßen.Es) gibt einige weitere berühmte Hypnotherapeuten, die wichtige Beiträge zur Entwicklung und Anwendung der Hypnose geleistet haben:
+Das Milton-Modell ist ein mächtiges Werkzeug im NLP, das die Prinzipien der Hypnotherapie nutzt, um das Bewusstsein zu erweitern und das Unbewusste anzusprechen. Durch die Verwendung vager, unspezifischer und metaphorischer Sprache kann der Sprecher dem Zuhörer helfen, Zugang zu seinen eigenen Ressourcen und Lösungen zu finden, ohne dass der bewusste Verstand Widerstand leistet. Die Techniken des Milton-Modells sind besonders wertvoll in therapeutischen und beratenden Kontexten, in denen es darum geht, Veränderungsprozesse auf sanfte, aber wirkungsvolle Weise anzustoßen. Es gibt einige weitere berühmte Hypnotherapeuten, die wichtige Beiträge zur Entwicklung und Anwendung der Hypnose geleistet haben:
 
 1. **Dave Elman**: Er ist bekannt für seine Arbeit in der medizinischen Hypnose und hat viele Methoden entwickelt, die in der zahnärztlichen und chirurgischen Hypnose verwendet wurden. Seine Techniken, insbesondere die schnelle Induktion, sind auch heute noch weit verbreitet.
 1. **Ernest Rossi**: Ein enger Mitarbeiter von Milton Erickson, der sich mit Hypnose und Psychotherapie befasst hat. Rossi hat viel dazu beigetragen, die Hypnose als Werkzeug zur Selbstheilung und Veränderung zu etablieren.
