@@ -37,7 +37,7 @@ In der römischen Philosophie sind vor allem **Seneca**, **Epiktet** und **Marcu
 
 Mit der **Renaissance** wurde die Philosophie weltlicher und wandte sich wieder den griechischen und römischen Denkern zu. **Niccolò Machiavelli** entwickelte eine Philosophie der Macht, die in seinem Werk „Der Fürst“ beschrieben ist. **René Descartes**, Vater des Rationalismus, zweifelte an allem, bis er auf den unbezweifelbaren Satz stieß: "Cogito, ergo sum" („Ich denke, also bin ich“). Descartes entwickelte den **Dualismus** von Geist und Materie.
 
-Weitere Rationalisten wie **Baruch de Spinoza** und **Gottfried Wilhelm Leibniz** entwickelten ihre eigene Vorstellungen einer **einzigen Substanz** („Gott“ bei Spinoza) und den **Monaden** (individuelle geistige Einheiten) bei Leibniz.
+Weitere Rationalisten wie **Baruch de Spinoza** und **Gottfried Wilhelm Leibniz** entwickelten ihre eigenen Vorstellungen einer **einzigen Substanz** („Gott“ bei Spinoza) und den **Monaden** (individuelle geistige Einheiten) bei Leibniz.
 
 ### Empirismus und der Deutsche Idealismus
 
@@ -65,9 +65,9 @@ In der **Postmoderne** stellten **Theodor Adorno** und **Max Horkheimer** die Au
 
 Viele philosophische Ansätze haben den Grundstein für unterschiedliche Psychotherapie- und Beratungsansätze gelegt. Die Ideen der **Stoa** finden sich in der **kognitiven Verhaltenstherapie** wieder, die auf die Kontrolle und Veränderung negativer Gedanken abzielt, um ein erfüllteres Leben zu führen. **Sokratische Dialoge** bilden die Grundlage für viele therapeutische Gespräche, insbesondere in der **Rational-Emotiven Verhaltenstherapie (REVT)** nach Albert Ellis, die durch gezieltes Hinterfragen von Überzeugungen versucht, irrationale Gedanken zu entlarven.
 
-Der **Existenzialismus** beeinflusst die **existenzielle Therapie**, die sich mit Fragen der Freiheit, Verantwortung und Sinnsuche auseinandersetzt. **Nietzsches** Idee des „Übermenschen“ und der Eigenverantwortung hat die **Gestalttherapie**geprägt, die den Fokus auf das „Hier und Jetzt“ sowie auf Selbstverantwortung legt.
+Der **Existenzialismus** beeinflusst die **existenzielle Therapie**, die sich mit Fragen der Freiheit, Verantwortung und Sinnsuche auseinandersetzt. **Nietzsches** Idee des „Übermenschen“ und der Eigenverantwortung hat die **Gestalttherapie** geprägt, die den Fokus auf das „Hier und Jetzt“ sowie auf Selbstverantwortung legt.
 
-**Freuds** Psychoanalyse wurzelt in der Philosophie des **Unbewussten**, die in Teilen auch bei **Schopenhauer**vorweggenommen wurde. Die Konzepte der Phänomenologie von **Husserl** flossen in die **personzentrierte Therapie** von Carl Rogers ein, welche das direkte Erleben und die Selbstwahrnehmung des Klienten in den Mittelpunkt stellt. Auch die **systemische Therapie** ist stark von **Foucaults** Diskursanalyse beeinflusst, indem sie die Dynamiken in sozialen Systemen und deren Einfluss auf das Individuum untersucht.
+**Freuds** Psychoanalyse wurzelt in der Philosophie des **Unbewussten**, die in Teilen auch bei **Schopenhauer** vorweggenommen wurde. Die Konzepte der Phänomenologie von **Husserl** flossen in die **personzentrierte Therapie** von Carl Rogers ein, welche das direkte Erleben und die Selbstwahrnehmung des Klienten in den Mittelpunkt stellt. Auch die **systemische Therapie** ist stark von **Foucaults** Diskursanalyse beeinflusst, indem sie die Dynamiken in sozialen Systemen und deren Einfluss auf das Individuum untersucht.
 
 ### Fazit
 

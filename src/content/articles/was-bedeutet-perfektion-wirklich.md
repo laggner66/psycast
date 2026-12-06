@@ -21,7 +21,7 @@ Die Spur führt ins Lateinische:
 - **„per“** – durch, vollständig
 - **„facere“** – machen, tun
 
-Aus „perficere“ wurde „Perfektion“ – im ursprünglichen Sinne: **etwas ganz machen**, es vollenden, zur **Stimmigkeit**führen.
+Aus „perficere“ wurde „Perfektion“ – im ursprünglichen Sinne: **etwas ganz machen**, es vollenden, zur **Stimmigkeit** führen.
 
 > *Perfectio* – das lateinische Hauptwort – bedeutete einst: **Vollendung**, **Erfüllung**, **Ausführung**.
 
@@ -108,4 +108,4 @@ Wenn du das Gefühl hast, der Druck des Perfektseins bestimmt dein Leben – spr
 
 - 2442 Unterwaltersdorf, Wienerstrasse 17
 
-🌐 **Mehr erfahren und Termin buchen:**[www.professionelle-hilfe.at](http://www.professionelle-hilfe.at/)[www.thomaslaggner.at](http://www.thomaslaggner.at/)📱 0699-12169080📅 [www.etermin.net/thomaslaggner](http://www.etermin.net/thomaslaggner)
+🌐 **Mehr erfahren und Termin buchen:**[www.professionellehilfe.at](https://www.professionellehilfe.at)[www.thomaslaggner.at](http://www.thomaslaggner.at/)📱 0699-12169080📅 [www.professionellehilfe.at](https://www.professionellehilfe.at)

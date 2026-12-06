@@ -20,7 +20,7 @@ Die Beziehung zu seiner aktuellen Partnerin ist liebevoll, aber auch belastend: 
 
 ### 🧭 Was bedeutet das für die Beratung?
 
-Für Lebens- und Sozialberater*innen ist dieser Fall ein Beispiel für eine Grenze zur Psychotherapie – aber auch eine Chance, unterstützend zu wirken.
+Für Lebens- und Sozialberater:innen ist dieser Fall ein Beispiel für eine Grenze zur Psychotherapie – aber auch eine Chance, unterstützend zu wirken.
 
 **Was gehört in die Beratung?**
 
@@ -50,6 +50,6 @@ In Fällen wie diesem ist eine **medizinische Abklärung zwingend notwendig**, b
 
 ### 🎓 Fazit für die Ausbildung
 
-Dieser Fall zeigt, wie komplex der Übergang zwischen Beratung und Therapie sein kann. Lebensberater*innen sind in der wichtigen Position, Orientierung, Stabilisierung und Struktur zu geben – aber auch, Klient*innen respektvoll weiterzuleiten, wenn psychotherapeutische oder psychiatrische Behandlung erforderlich ist.
+Dieser Fall zeigt, wie komplex der Übergang zwischen Beratung und Therapie sein kann. Lebensberater:innen sind in der wichtigen Position, Orientierung, Stabilisierung und Struktur zu geben – aber auch, Klient:innen respektvoll weiterzuleiten, wenn psychotherapeutische oder psychiatrische Behandlung erforderlich ist.
 
 Die Kunst liegt darin, zu erkennen, *was* im Rahmen der Beratung möglich ist – und *was* nicht.

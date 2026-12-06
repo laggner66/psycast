@@ -60,11 +60,11 @@ Menschen brauchen eine verlässliche Struktur, um kreativ und leistungsfähig zu
 
 #### **c) Selbstwert entsteht, wenn innere und äußere Haltung übereinstimmen.**
 
-Anna fand im Gespräch eine neue Sprache: Nicht mehr „Ich möchte“, sondern „Ich will“. Nicht mehr „Ich hoffe, man sieht mich“, sondern „Ich weiß, was ich wert bin.“Diese sprachliche Wende ist mehr als Semantik – sie ist ein Akt der Selbstermächtigung.
+Anna fand im Gespräch eine neue Sprache: Nicht mehr „Ich möchte“, sondern „Ich will“. Nicht mehr „Ich hoffe, man sieht mich“, sondern „Ich weiß, was ich wert bin.“ Diese sprachliche Wende ist mehr als Semantik – sie ist ein Akt der Selbstermächtigung.
 
 ### **4. Die Gruppe als Resonanzraum**
 
-Die Dynamik im Raum war fast therapeutisch. Während Anna sprach, spürten viele: *Auch ich kenne diese Ohnmacht.*Diese Resonanz war kein Mitleid, sondern Mitgefühl – im ursprünglichen Sinne des Wortes: *Mit-Fühlen, um daraus Mit-Erkennen zu machen.*
+Die Dynamik im Raum war fast therapeutisch. Während Anna sprach, spürten viele: *Auch ich kenne diese Ohnmacht.* Diese Resonanz war kein Mitleid, sondern Mitgefühl – im ursprünglichen Sinne des Wortes: *Mit-Fühlen, um daraus Mit-Erkennen zu machen.*
 
 Wir erlebten, was der Psychologe **Irvin Yalom** beschreibt:
 
@@ -80,7 +80,7 @@ Am Ende formulierte sie klar:
 
 > „Ich will das so nicht mehr. Ich will Stabilität. Und ich weiß, was ich dafür leiste.“
 
-In diesem Satz liegt der Keim einer neuen beruflichen Identität:nicht mehr die „Verfügbare“, sondern die „Verlässliche“. Nicht mehr das Opfer der Strukturen, sondern die Frau, die die Strukturen an ihre Grenzen erinnert.
+In diesem Satz liegt der Keim einer neuen beruflichen Identität: nicht mehr die „Verfügbare“, sondern die „Verlässliche“. Nicht mehr das Opfer der Strukturen, sondern die Frau, die die Strukturen an ihre Grenzen erinnert.
 
 ### **6. Die universelle Lehre**
 

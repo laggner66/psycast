@@ -1,5 +1,5 @@
 ---
-title: "Fallanalyse"
+title: "Fallanalyse: Folgegespräch nach Klopftechnik (Julia und Lukas)"
 category: "Fallgeschichten"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/fallanalyse"

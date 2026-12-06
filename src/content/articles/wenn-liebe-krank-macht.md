@@ -173,7 +173,7 @@ Nicht alle toxischen Verhaltensweisen sind Ausdruck tiefer psychischer Störunge
 
 ### 🧩 Fazit
 
-Täter:innen in toxischen Beziehungen leiden oft selbst – aber **anders** als die Opfer. Ihr Leid ist häufig **unsichtbar**, **verdrängt**, **umgelenkt** – oder wird durch **Kontrolle, Rückzug oder Abwertung**kompensiert.
+Täter:innen in toxischen Beziehungen leiden oft selbst – aber **anders** als die Opfer. Ihr Leid ist häufig **unsichtbar**, **verdrängt**, **umgelenkt** – oder wird durch **Kontrolle, Rückzug oder Abwertung** kompensiert.
 
 #### Eine zentrale therapeutische Aufgabe lautet:
 

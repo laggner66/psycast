@@ -24,7 +24,7 @@ Diese Fragen sind zentral – für alle, die im psychosozialen Feld arbeiten ode
 
 Der sogenannte **„erste Schritt“** zur Hilfe ist für Betroffene häufig mit Angst, Unsicherheit und Scham behaftet. Depression, Angststörung, Burnout oder Suizidgedanken sind noch immer stark stigmatisiert – das gilt nicht nur gesellschaftlich, sondern teils auch im medizinischen Alltag.
 
-Wenn in so einem Moment auf eine ehrliche Offenbarung ein **flapsiger Witz** oder eine **bagatellisierende Bemerkung**folgt, entsteht das Gegenteil von Hilfe:
+Wenn in so einem Moment auf eine ehrliche Offenbarung ein **flapsiger Witz** oder eine **bagatellisierende Bemerkung** folgt, entsteht das Gegenteil von Hilfe:
 
 > **Rückzug. Entwürdigung. Vertrauensverlust.**
 
@@ -42,7 +42,7 @@ Sprachliche Entgleisungen – oft aus Unsicherheit, Stress oder Überforderung �
 
 In der psychosozialen Arbeit gilt: **Die Beziehung heilt – nicht der Ratschlag.** Auch bei kurzen Kontakten oder Überweisungen ist es möglich, mit einem einfachen Satz Sicherheit zu geben:
 
-> „Danke, dass Sie das ansprechen. Ich nehme das ernst – und gemeinsam finden wir einen nächsten guten Schritt.“Ein solcher Satz kann mehr bewirken als jede Verordnung.
+> „Danke, dass Sie das ansprechen. Ich nehme das ernst – und gemeinsam finden wir einen nächsten guten Schritt.“ Ein solcher Satz kann mehr bewirken als jede Verordnung.
 
 ### **Für Ausbildung und Praxis: Worauf sollten wir achten?**
 
@@ -55,7 +55,7 @@ In der Ausbildung psychosozialer Berufe (Psychotherapie, Beratung, Pflege, Sozia
 
 ### **Fazit: Helfen beginnt mit Menschlichkeit**
 
-Psychische Erstversorgung braucht **keine großen Worte, keine Diagnosen, keine schnellen Lösungen**. Sie braucht:**Haltung, Sprache, Zeit – und das Wissen um die Wirkung jedes Kontakts.**
+Psychische Erstversorgung braucht **keine großen Worte, keine Diagnosen, keine schnellen Lösungen**. Sie braucht: **Haltung, Sprache, Zeit – und das Wissen um die Wirkung jedes Kontakts.**
 
 Ob wir in einem Gespräch Leben retten oder Vertrauen verlieren, entscheidet sich oft in einem einzigen Moment.
 

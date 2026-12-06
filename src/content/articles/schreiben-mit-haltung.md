@@ -15,11 +15,11 @@ Texte werden heute nicht mehr nur von Menschen gelesen – sie werden auch von K
 
 **Beratung & Selbsterfahrung:** Texte im personzentrierten Stil nach Carl Rogers, die Menschen in Krisen berühren und stärken sollen – klar, warm, ohne Fachjargon, mit einem abschließenden Gedanken zur Selbstreflexion.
 
-**Coaching & Supervision:** Texte im personzentrierten und systemischen Stil für Führungskräfte, Teams und Berater*innen – partnerschaftlich, entwicklungsfördernd, mit praxisnahen Impulsen.
+**Coaching & Supervision:** Texte im personzentrierten und systemischen Stil für Führungskräfte, Teams und Berater:innen – partnerschaftlich, entwicklungsfördernd, mit praxisnahen Impulsen.
 
 **Unternehmens- und Gesundheitsberatung:** Fachtexte im organisationspsychologischen Stil, die Organisationen für seelische Gesundheit und respektvolle Führung sensibilisieren – lösungsorientiert und ethisch fundiert.
 
-**Content-Marketing & Blog:** Blogartikel im philosophisch-psychologischen Stil für Leser*innen, die sich für Psychologie und persönliche Entwicklung interessieren – berührend, reflektiert, mit erzählerischem Fluss.
+**Content-Marketing & Blog:** Blogartikel im philosophisch-psychologischen Stil für Leser:innen, die sich für Psychologie und persönliche Entwicklung interessieren – berührend, reflektiert, mit erzählerischem Fluss.
 
 ## Die gemeinsame Struktur
 

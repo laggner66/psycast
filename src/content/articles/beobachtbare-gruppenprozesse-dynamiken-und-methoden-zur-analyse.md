@@ -67,7 +67,7 @@ Die Beobachtung und Analyse von Gruppenprozessen ist in zahlreichen Bereichen vo
 - **Therapie und Coaching**: Analyse und Unterstützung von Gruppen in therapeutischen oder beratenden Kontexten.
 - **Organisationsentwicklung**: Verbesserung von Führungs- und Kommunikationsstrukturen.
 
-**Zusammenfassung:v**Beobachtbare Gruppenprozesse liefern wertvolle Informationen über Dynamiken, die das Funktionieren und die Effektivität von Gruppen beeinflussen. Ein tiefes Verständnis dieser Prozesse ermöglicht es, gezielte Maßnahmen zur Verbesserung der Zusammenarbeit und des Gruppenerfolgs zu ergreifen.
+**Zusammenfassung: v** Beobachtbare Gruppenprozesse liefern wertvolle Informationen über Dynamiken, die das Funktionieren und die Effektivität von Gruppen beeinflussen. Ein tiefes Verständnis dieser Prozesse ermöglicht es, gezielte Maßnahmen zur Verbesserung der Zusammenarbeit und des Gruppenerfolgs zu ergreifen.
 
 ---
 

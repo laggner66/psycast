@@ -16,7 +16,7 @@ Aggression und Wut sind häufig **erste Schutzreaktionen**, wenn ein Mensch sich
 
 **Wut schützt den verletzlichen Teil, der gerade nicht berührt werden möchte.** Der Angriff lenkt ab vom inneren Schmerz.
 
-Innen:→ „Ich bin getroffen.“Außen:→ „Ich schlage zurück.“
+Innen:→ „Ich bin getroffen.“ Außen:→ „Ich schlage zurück.“
 
 Diese Dynamik ist zutiefst menschlich.
 
@@ -26,7 +26,7 @@ Wut entsteht nicht dort, wo uns der Andere egal ist. Sie entsteht dort, wo die B
 
 **Je wichtiger der Mensch oder die Rolle, desto stärker die Kränkung – und desto heftiger die Wut.**
 
-Wut sagt: „Du hast Macht über meine Gefühle.“„Du hast eine Grenze berührt, die mir wichtig ist.“
+Wut sagt: „Du hast Macht über meine Gefühle.“ „Du hast eine Grenze berührt, die mir wichtig ist.“
 
 ### **3. Die Aggression schützt die Würde**
 
@@ -74,7 +74,7 @@ Die Wut ist der Rauch. Wir schauen ins Feuer.
 
 #### **2. Die Würde spiegeln**
 
-„Etwas in dir fühlt sich hier tief verletzt.“„Hier geht es um Respekt.“
+„Etwas in dir fühlt sich hier tief verletzt.“ „Hier geht es um Respekt.“
 
 #### **3. Den Körper entschleunigen**
 
@@ -82,7 +82,7 @@ Atem, Präsenz, Erdung. Nicht als Technik, sondern als gemeinsame Wahrnehmung.
 
 #### **4. Die Bedeutung sichtbar machen**
 
-„Was genau wurde berührt?“„Welche Grenze war dir hier wichtig?“
+„Was genau wurde berührt?“ „Welche Grenze war dir hier wichtig?“
 
 #### **5. Die Beziehung halten**
 
@@ -92,9 +92,9 @@ Diese Haltung wirkt entlastend. Sie schützt die Würde – und damit das verlet
 
 ### **7. Was in der Tiefe geschieht**
 
-Wut ist die erste Bewegung,Schmerz ist die zweite,Würde ist die dritte.
+Wut ist die erste Bewegung, Schmerz ist die zweite, Würde ist die dritte.
 
-Wenn der Mensch sich sicher fühlt,fällt die Wut ab –und der innere Schmerz kann auftauchen.
+Wenn der Mensch sich sicher fühlt, fällt die Wut ab –und der innere Schmerz kann auftauchen.
 
 Dort beginnt die eigentliche Arbeit: Kränkung ernst nehmen. Würde wiederherstellen. Grenzen klären. Erwartungen sichtbar machen. Verbindung oder Distanz definieren.
 

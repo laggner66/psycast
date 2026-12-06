@@ -11,7 +11,7 @@ metaDescription: "Einleitung In der psychotherapeutischen Arbeit stehen Beziehun
 publishDate: "2024-11-16T20:34:32.379Z"
 ---
 
-**Einleitung**In der psychotherapeutischen Arbeit stehen Beziehungsthemen häufig im Mittelpunkt. Partnerschaften sind eine Quelle von Unterstützung, können aber auch Spannungsfelder offenbaren, die beide Partner belasten. Dieser Blogbeitrag beleuchtet die Fallanalyse eines Paars, das mit Kommunikationsproblemen, emotionaler Dysregulation und Alltagsstress zu kämpfen hat. Dabei wird die therapeutische Herangehensweise, inklusive möglicher Interventionen und Perspektiven, vorgestellt.
+**Einleitung** In der psychotherapeutischen Arbeit stehen Beziehungsthemen häufig im Mittelpunkt. Partnerschaften sind eine Quelle von Unterstützung, können aber auch Spannungsfelder offenbaren, die beide Partner belasten. Dieser Blogbeitrag beleuchtet die Fallanalyse eines Paars, das mit Kommunikationsproblemen, emotionaler Dysregulation und Alltagsstress zu kämpfen hat. Dabei wird die therapeutische Herangehensweise, inklusive möglicher Interventionen und Perspektiven, vorgestellt.
 
 #### **Der Fall**
 
@@ -25,7 +25,7 @@ Das Paar, beide um die 50 Jahre alt, kam mit dem Wunsch nach Unterstützung in i
 
 #### **Therapeutische Herangehensweise**
 
-**1. Diagnostische Einschätzung**Auf Basis der geschilderten Symptome könnten Diagnosen wie F41.1 (Generalisierte Angststörung) und F32.0 (Depressive Episode, leicht) bei den beiden Partnern zutreffen. Zusätzlich wurde die Dynamik im Beziehungskontext unter Z63.0 (Probleme in der Beziehung zu Partner) betrachtet.
+**1. Diagnostische Einschätzung** Auf Basis der geschilderten Symptome könnten Diagnosen wie F41.1 (Generalisierte Angststörung) und F32.0 (Depressive Episode, leicht) bei den beiden Partnern zutreffen. Zusätzlich wurde die Dynamik im Beziehungskontext unter Z63.0 (Probleme in der Beziehung zu Partner) betrachtet.
 
 **2. Kurz- und langfristige Ziele**
 

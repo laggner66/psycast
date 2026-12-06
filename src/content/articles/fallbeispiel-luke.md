@@ -77,7 +77,7 @@ Die Trainerin reagiert nicht mit „Du darfst dir das erlauben“, sondern mit:
 
 Danach folgt ein Satzangebot:
 
-> *„Auch das darf da sein.“„Es ist mutig, gerade genau das zu fühlen.“*
+> *„Auch das darf da sein.“ „Es ist mutig, gerade genau das zu fühlen.“*
 
 ### 🌱 **Nachbesprechung in der Reflexionsrunde**
 

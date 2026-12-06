@@ -14,7 +14,7 @@ Zucker ist ein schnell verfügbarer Energielieferant, der uns kurzfristig glück
 
 Zucker ist ein wichtiger Energielieferant für unseren Körper. Er wird in Form von Glukose im Blut transportiert und kann so von den Zellen aufgenommen werden. Glukose ist unter anderem wichtig für das Gehirn, das sie als Energiequelle für seine Funktionen benötigt.
 
-Kurzfristig kann Zucker auch die Stimmung verbessern. Das liegt daran, dass er die Ausschüttung von Serotonin und Dopamin im Gehirn anregt. Serotonin ist ein Botenstoff, der für Wohlbefinden und Glücksgefühle verantwortlich ist. Dopamin ist ein Botenstoff, der für Motivation und Belohnungsgefühle zuständig ist.
+Kurzfristig kann Zucker auch die Stimmung verbessern. Viele erleben Süßes als tröstlich und belohnend; eine Metaanalyse von 31 Studien fand allerdings keine echte Stimmungsverbesserung durch Zucker, sondern binnen einer Stunde eher mehr Müdigkeit und weniger Wachheit (Mantantzis u. a. 2019). Serotonin ist ein Botenstoff, der unter anderem an der Regulation von Stimmung, Schlaf und Appetit beteiligt ist. Dopamin ist ein Botenstoff, der für Motivation und Belohnungsgefühle zuständig ist.
 
 Wenn wir also etwas Süßes essen, erleben wir eine kurzfristige Belohnung. Dies kann dazu führen, dass wir uns nach immer mehr Zucker sehnen und dass wir es schwerer haben, uns zu kontrollieren.
 

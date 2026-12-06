@@ -5,8 +5,8 @@ tags: ["fallsupervision"]
 originalUrl: "https://www.counselorakademie.com/post/falldarstellung-beispiel"
 readingTime: "2 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_a27ddd0cac734e80ab283f55a94a7594~mv2.webp"
-excerpt: "Stammdaten :Geschlecht: WeiblichAlter: 42 JahreBeruf: Selbständige UnternehmerinLebensform: Alleinerziehend, ein Kind im Teenageralter..."
-metaDescription: "Stammdaten :Geschlecht: WeiblichAlter: 42 JahreBeruf: Selbständige UnternehmerinLebensform: Alleinerziehend, ein Kind im Teenageralter..."
+excerpt: "Stammdaten :Geschlecht: WeiblichAlter: 42 Jahre Beruf: Selbständige UnternehmerinLebensform: Alleinerziehend, ein Kind im Teenageralter..."
+metaDescription: "Stammdaten :Geschlecht: WeiblichAlter: 42 Jahre Beruf: Selbständige UnternehmerinLebensform: Alleinerziehend, ein Kind im Teenageralter..."
 publishDate: "2024-10-22T20:09:30.877Z"
 ---
 

@@ -196,7 +196,7 @@ Die **Z-Diagnosen** werden häufig verwendet, um psychosoziale Probleme oder and
 - Die beschriebenen Schwierigkeiten im Umgang mit der **Tochter** und die angesprochene Belastung durch den Partner könnten mit einer **Z63.0** gekennzeichnet werden.
 1. **Z60.0 - Anpassungsprobleme in Verbindung mit Lebensveränderungen**:
 
-- Das Thema **berufliche Überforderung** und die Frage, wie es weitergeht, könnten ebenfalls mit einer **Z60.0**beschrieben werden, da es sich um Anpassungsprobleme handelt.
+- Das Thema **berufliche Überforderung** und die Frage, wie es weitergeht, könnten ebenfalls mit einer **Z60.0** beschrieben werden, da es sich um Anpassungsprobleme handelt.
 1. **Z56.3 - Stress durch die Arbeitssituation**:
 
 - Da die berufliche Situation mit langen Arbeitszeiten und belastenden Arbeitsbedingungen explizit als Ursache von Beschwerden genannt wird, wäre auch die **Z56.3** eine passende Diagnose.

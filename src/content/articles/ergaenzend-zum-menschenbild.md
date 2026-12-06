@@ -1,5 +1,5 @@
 ---
-title: "Ergänzend zum 22.09.2024"
+title: "Ergänzendes Material zum Menschenbild (Lehrgangstag 22.09.2024)"
 category: "Sonstiges"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/ergänzend-zum-menschenbild"

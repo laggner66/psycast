@@ -57,7 +57,7 @@ Gemeinsames Muster:**Starke äußere Figuren treffen auf verletzbare innere Ante
 
 #### **6. Teamdynamiken & Organisationen**
 
-Ein großes Thema:**Wie Kränkungen ganze Systeme blockieren.** Ein Beispiel: Eine Pflegedienstleiterin kämpft mit einer spaltenden Primaria,fehlender Unterstützung, emotionalen Zumutungen und Grenzüberschreitungen.
+Ein großes Thema:**Wie Kränkungen ganze Systeme blockieren.** Ein Beispiel: Eine Pflegedienstleiterin kämpft mit einer spaltenden Primaria, fehlender Unterstützung, emotionalen Zumutungen und Grenzüberschreitungen.
 
 Der Workshop zeigt:**Kränkung ist nie nur individuell – sie ist immer systemisch.**
 

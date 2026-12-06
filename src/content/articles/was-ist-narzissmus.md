@@ -91,11 +91,11 @@ Eine **narzisstische Kränkung** entsteht, wenn das Selbstwertgefühl massiv bed
 
 ### 🎭 Mögliche Reaktionen narzisstisch gekränkter Menschen:
 
-1. **Narzisstische Rage**Wutausbrüche, Entwertung anderer, Sarkasmus, Angriff
-1. **Silent Treatment**Rückzug, emotionales Schweigen, „Du bist mir egal“
-1. **Selbstidealisierung**Flucht in Fantasien von Erfolg, Größe, Einzigartigkeit
-1. **Intrigen & Rufschädigung**Manipulation Dritter, Aufbau von Allianzen („Flying Monkeys“)
-1. **Opferhaltung & Selbstmitleid**Dramatisierung, Umkehrung der Täter-Opfer-Rolle
+1. **Narzisstische Rage** Wutausbrüche, Entwertung anderer, Sarkasmus, Angriff
+1. **Silent Treatment** Rückzug, emotionales Schweigen, „Du bist mir egal“
+1. **Selbstidealisierung** Flucht in Fantasien von Erfolg, Größe, Einzigartigkeit
+1. **Intrigen & Rufschädigung** Manipulation Dritter, Aufbau von Allianzen („Flying Monkeys“)
+1. **Opferhaltung & Selbstmitleid** Dramatisierung, Umkehrung der Täter-Opfer-Rolle
 
 💡 *Tieferpsychologisch gesehen*: All diese Reaktionen schützen ein unsicheres, verletzliches Selbst, das oft aus einer Kindheit mit Vernachlässigung, unrealistischen Erwartungen oder mangelnder emotionaler Bindung stammt.
 
@@ -177,7 +177,7 @@ Du bist nicht „zu empfindlich“. Du bist fühlend. Das ist Stärke.
 #### 🗣 Stopp-Satz-Training
 
 - „Ich möchte respektvoll angesprochen werden.“
-- „Ich brauche jetzt Abstand.“Laut vor dem Spiegel üben – wirkt Wunder.
+- „Ich brauche jetzt Abstand.“ Laut vor dem Spiegel üben – wirkt Wunder.
 
 #### 📜 Brief an das innere Kind
 

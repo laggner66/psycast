@@ -111,8 +111,18 @@ function parseArticle(raw) {
 // Emojis und Bildzeichen tragen im Blog Stimmung, im Druck erscheinen sie als
 // leere Kästchen. Pfeile (→) und typografische Zeichen bleiben erhalten.
 const EMOJI = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{2B00}-\u{2BFF}\u{1F1E6}-\u{1F1FF}\u{23E9}-\u{23FA}\u{231A}\u{231B}\u{2328}\u{24C2}\u{3030}\u{303D}]\u{FE0F}?|\u{FE0F}|\u{200D}|\u{20E3}/gu;
-const stripEmoji = (s) =>
-  s.replace(EMOJI, "").replace(/[【]/g, "[").replace(/[】]/g, "]").replace(/[ \t]{2,}/g, " ");
+const stripEmoji = (s) => {
+  const E = `(?:${EMOJI.source})+`;
+  return s
+    // öffnende Fett-/Kursivmarke direkt vor einem Emoji: Emoji samt Leerraum weg, Marke bleibt gültig
+    .replace(new RegExp(`(^|[\\s(>„"])(\\*{2,3}|_{2})[ \\t]*${E}[ \\t]*`, "gmu"), "$1$2")
+    // Emoji vor Satzzeichen: samt Leerraum davor weg
+    .replace(new RegExp(`[ \\t]*${E}(?=[.,;:!?])`, "gu"), "")
+    // Emoji als Trenner zwischen Zeichen: durch Leerzeichen ersetzen (sonst kleben Wörter/Marken)
+    .replace(new RegExp(`(?<=\\S)${E}(?=[\\p{L}„"*])`, "gu"), " ")
+    .replace(EMOJI, "")
+    .replace(/[【]/g, "[").replace(/[】]/g, "]").replace(/[ \t]{2,}/g, " ");
+};
 
 function cleanTitle(t) {
   return stripEmoji(t).replace(/\s+/g, " ").trim();
@@ -263,6 +273,10 @@ p { margin: 0; }
 .body th, .body td { border-bottom: 0.5pt solid #999; padding: 0.03in 0.05in; vertical-align: top; }
 .body th { font-weight: 600; border-bottom: 1pt solid #111; }
 .body pre { white-space: pre-wrap; font-size: 8pt; text-align: left; }
+/* Nichts darf breiter als der Satzspiegel werden – sonst verkleinert Chrome den ganzen Band. */
+.body, .body * { overflow-wrap: anywhere; max-width: 100%; }
+.body table { table-layout: fixed; }
+.body img, .body svg, .body iframe { max-width: 100%; height: auto; }
 .body code { font-family: inherit; }
 
 /* Über den Autor */
@@ -369,6 +383,20 @@ async function renderPdf(html, name, opts = {}) {
   page.setDefaultTimeout(0);
   await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle0", timeout: 0 });
   await page.evaluate(() => document.fonts.ready);
+  // Messung: Ragt etwas über den Satzspiegel hinaus, verkleinert Chrome beim Drucken
+  // den ganzen Band. Dann abbrechen statt ein zu klein gesetztes PDF zu liefern.
+  await page.emulateMediaType("print");
+  const zuBreit = await page.evaluate(() => {
+    const out = [];
+    for (const body of document.querySelectorAll(".body")) {
+      const r = body.getBoundingClientRect().right + 1;
+      for (const el of body.querySelectorAll("*")) {
+        if (el.getBoundingClientRect().right > r) { out.push(`${el.tagName}: ${(el.textContent || "").trim().slice(0, 60)}`); break; }
+      }
+    }
+    return out;
+  });
+  if (zuBreit.length) throw new Error(`Inhalt breiter als der Satzspiegel (${zuBreit.length}):\n` + zuBreit.slice(0, 10).join("\n"));
   await page.pdf({ path: pdfPath, timeout: 0, printBackground: true, preferCSSPageSize: true, tagged: true, ...opts.pdf });
   await page.close();
   return pdfPath;

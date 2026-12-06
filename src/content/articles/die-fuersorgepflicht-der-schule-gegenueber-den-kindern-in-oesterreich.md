@@ -22,7 +22,7 @@ Die Fürsorgepflicht der Schule gegenüber Kindern ergibt sich aus mehreren wich
 
 - [**Schulunterrichtsgesetz (SchUG)**](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&FassungVom=2025-01-05&Artikel=&Paragraf=51&Anlage=&Uebergangsrecht=)[, insbesondere § 51:](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&FassungVom=2025-01-05&Artikel=&Paragraf=51&Anlage=&Uebergangsrecht=)
 
-["Die Erziehungsberechtigten der Schüler haben Anspruch darauf, dass die Schule für das körperliche, geistige und seelische Wohl der Schüler in angemessener Weise sorgt."](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&FassungVom=2025-01-05&Artikel=&Paragraf=51&Anlage=&Uebergangsrecht=)
+[§ 51 Abs. 3 SchUG: Die Lehrperson hat die Schüler:innen vor Unterrichtsbeginn, in den Pausen, beim Verlassen der Schule sowie bei Schulveranstaltungen und schulbezogenen Veranstaltungen zu beaufsichtigen, soweit dies nach Alter und geistiger Reife erforderlich ist, und dabei „insbesondere auf die körperliche Sicherheit und auf die Gesundheit der Schüler zu achten und Gefahren nach Kräften abzuwehren“.](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&FassungVom=2025-01-05&Artikel=&Paragraf=51&Anlage=&Uebergangsrecht=)
 - **Schulpflichtgesetz** (speziell für die Grundpflicht, Bildung UND Schutz sicherzustellen).
 - **Allgemeines Bürgerliches Gesetzbuch (ABGB)**, § 1295 ff.: Hier geht es um Schadenersatz bei Pflichtverletzungen, etwa wenn mangelnde Aufsicht zu einem Schaden führt.
 
@@ -54,7 +54,7 @@ In der Praxis bedeutet die Fürsorgepflicht eine ganze Reihe an Aufgaben:
 
 ### ⚖️ Was passiert bei Pflichtverletzungen?
 
-Kommt es trotz dieser Verpflichtungen zu einem Vorfall, weil eine Pflicht nicht erfüllt wurde, kann eine **Amtshaftung** des Bundes oder der jeweiligen Gemeinde entstehen. Das bedeutet: Eltern können Schadenersatzforderungen geltend machen, wenn eine Verletzung der Fürsorgepflicht nachweislich vorliegt.
+Kommt es trotz dieser Verpflichtungen zu einem Schaden, weil Lehrpersonen oder Schulleitung rechtswidrig und schuldhaft gehandelt haben, kann eine **Amtshaftung** des zuständigen Rechtsträgers (§ 1 AHG; je nach Vollziehungsbereich Bund oder Land) entstehen. Das bedeutet: Eltern können Schadenersatzforderungen geltend machen, wenn eine Verletzung der Fürsorgepflicht nachweislich vorliegt.
 
 **Typische Beispiele aus der Praxis:**
 
@@ -142,7 +142,7 @@ Wenn die Direktion nicht handelt oder abwehrend reagiert:
 
 ## 🧠 Psychologisch wichtig: Den Fokus behalten
 
-Eltern sollten sich von Aussagen wie „Das Opfer hat provoziert“ **nicht verunsichern lassen**. Kinder tragen niemals die Hauptverantwortung für Gewalt oder Mobbingdynamiken –**Verantwortlich bleiben immer die Erwachsenen**, die für die Rahmenbedingungen sorgen.
+Eltern sollten sich von Aussagen wie „Das Opfer hat provoziert“ **nicht verunsichern lassen**. Kinder tragen niemals die Hauptverantwortung für Gewalt oder Mobbingdynamiken – **Verantwortlich bleiben immer die Erwachsenen**, die für die Rahmenbedingungen sorgen.
 
 Wertvoll ist:
 
@@ -194,8 +194,8 @@ Die Direktion hat – genauso wie alle Lehrkräfte – eine **gesetzlich veranke
 Gesetzliche Fundamente:
 
 - **§ 51 Schulunterrichtsgesetz (SchUG)** → Fürsorgepflicht
-- **§ 44 SchUG** → Verantwortung für Ordnung und Sicherheit im Schulbetrieb
-- **§ 48 SchUG** → Maßnahmen bei Disziplinarproblemen
+- § 44 SchUG → Verordnungsermächtigung für Verhaltensregeln und Maßnahmen zur Sicherheit einschließlich Kinderschutz sowie Hausordnung
+- § 47 SchUG → Erziehungsmittel; § 48 SchUG → Verständigungspflichten gegenüber Erziehungsberechtigten und Kinder- und Jugendhilfe; § 49 SchUG → Ausschluss von der Schule
 - **Allgemeines Bürgerliches Gesetzbuch (ABGB), § 1295 ff.** → Schadenersatzpflicht bei Pflichtverletzungen
 
 Das bedeutet: **Die Schulleitung trägt die Gesamtverantwortung**, dass innerhalb der Schule ein sicherer, respektvoller und gewaltfreier Rahmen gegeben ist.
@@ -248,7 +248,7 @@ Schulpsycholog:innen, Beratungsstellen oder externe Mediator:innen einbinden.
 
 ### 4. 🏛️ **Welche rechtlichen Konsequenzen drohen bei Pflichtverletzung?**
 
-- **Amtshaftung:** Wenn ein Kind durch schulisches Versagen zu Schaden kommt, kann die Bildungsdirektion oder das Land haftbar gemacht werden (§ 2 Amtshaftungsgesetz).
+- Amtshaftung: Wenn ein Kind durch ein rechtswidriges und schuldhaftes Verhalten von Lehrpersonen oder Schulleitung zu Schaden kommt, haftet nach § 1 Amtshaftungsgesetz der zuständige Rechtsträger (je nach Vollziehungsbereich Bund oder Land), nicht die Lehrperson persönlich.
 - **Disziplinarverfahren:** Gegen Direktor:innen kann ein Verfahren eingeleitet werden, wenn sie grob fahrlässig handeln.
 - **Verlust der Vertrauensbasis:** Schulen können massiv an Reputation und innerer Stabilität verlieren, wenn Schutzpflichten ignoriert werden.
 

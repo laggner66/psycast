@@ -91,7 +91,7 @@ Die **Familienaufstellung** ist ein bewährtes Werkzeug, um die Dynamiken innerh
 #### 4.4 Nachbesprechung und Ableitung von Maßnahmen
 
 - **Nachbesprechung der Ergebnisse**: In der Nachbesprechung sollten Anna und Michael die Erkenntnisse aus der Aufstellung reflektieren und **konkrete Maßnahmen** ableiten. Ein wichtiger Punkt könnte sein, wie Michael weiterhin seine stabilisierende Rolle wahrnehmen kann, ohne sich emotional zu überfordern.
-- **Handlungspläne entwickeln**: Die Ergebnisse der Familienaufstellung können als Basis für **Handlungspläne**dienen. Beispielsweise könnten neue Kommunikationsregeln mit Johannes entwickelt werden, um den Kontakt sachlicher und weniger konfrontativ zu gestalten.
+- **Handlungspläne entwickeln**: Die Ergebnisse der Familienaufstellung können als Basis für **Handlungspläne** dienen. Beispielsweise könnten neue Kommunikationsregeln mit Johannes entwickelt werden, um den Kontakt sachlicher und weniger konfrontativ zu gestalten.
 
 **5. Therapie- und Beratungsansätze für das Paar**
 

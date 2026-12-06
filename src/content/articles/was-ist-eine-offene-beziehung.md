@@ -29,7 +29,7 @@ Offene Beziehungen entstehen oft aus dem Bedürfnis heraus:
 - **Ehrlichkeit zu leben**, statt Seitensprünge zu verheimlichen.
 - **sexuelle Bedürfnisse** auszuleben, die der Partner/die Partnerin nicht teilt.
 
-🔍 Laut Forschung (Conley et al., 2013) berichten viele Menschen in offenen Beziehungen von **mehr sexueller Zufriedenheit** und **weniger Betrug** als in monogamen Beziehungen – vorausgesetzt, **klare Regeln** und **emotionale Reife**sind gegeben.
+🔍 Laut Forschung sind Menschen in einvernehmlich offenen Beziehungen im Schnitt ähnlich zufrieden wie Monogame und berichten eher weniger Eifersucht und mehr Vertrauen; einen generellen Vorteil eines Beziehungsmodells gibt es nicht (Conley u. a. 2013; Conley u. a. 2017) – entscheidend sind klare Absprachen und emotionale Reife.
 
 ### 🧠 Neuropsychologie & Bindung: Was braucht es?
 
@@ -150,5 +150,5 @@ Doch Freiheit ohne emotionale Reifung führt leicht ins Chaos. Nur wer sich selb
 ### 📚 Quellen
 
 - Conley, T. D., Ziegler, A., Moors, A. C., Matsick, J. L., & Valentine, B. A. (2013). A critical examination of popular assumptions about the benefits and outcomes of monogamous relationships. *Personality and Social Psychology Review*, 17(2), 124–141.
-- Moors, A. C., Conley, T. D., Edelstein, R. S. (2015). Beyond the dyad: Exploring attachment in consensually non-monogamous relationships. *Journal of Social and Personal Relationships*, 32(5), 574–596.
+- Conley, T. D., Matsick, J. L., Moors, A. C., & Ziegler, A. (2017). Investigation of consensually nonmonogamous relationships: Theories, methods, and new directions. *Perspectives on Psychological Science*, 12(2), 205–232.
 - Fisher, H. E., Aron, A., & Brown, L. L. (2006). Romantic love: A mammalian brain system for mate choice. *Philosophical Transactions of the Royal Society B*, 361(1476), 2173–2186.

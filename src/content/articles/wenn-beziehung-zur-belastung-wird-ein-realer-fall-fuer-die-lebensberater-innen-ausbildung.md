@@ -139,7 +139,7 @@ Die psychodynamische Analyse hilft uns, die sichtbaren Konflikte hinter den Wort
 
 Der Begriff **Psychodynamik** beschreibt die inneren Kräfte, Konflikte und Bewegungen in der Psyche eines Menschen – **besonders in Bezug auf unbewusste Motive, emotionale Grundkonflikte und die Art, wie sich diese in Beziehungen zeigen**.
 
-Der Begriff stammt ursprünglich aus der **Tiefenpsychologie**, wurde von **Sigmund Freud** geprägt und später von vielen wie **C.G. Jung, Alfred Adler, Melanie Klein** oder in der heutigen Zeit von **Kernberg, Horowitz, Mentzos**weiterentwickelt.
+Der Begriff stammt ursprünglich aus der **Tiefenpsychologie**, wurde von **Sigmund Freud** geprägt und später von vielen wie **C.G. Jung, Alfred Adler, Melanie Klein** oder in der heutigen Zeit von **Kernberg, Horowitz, Mentzos** weiterentwickelt.
 
 #### 🎭 Zentral geht es um:
 
@@ -238,7 +238,7 @@ Ein mögliches Ziel in der Beratung wäre nicht sofort die Lösung – sondern:
 
 ### 🌿 Impuls für Ausbildungsteilnehmer:innen:
 
-> *„In welcher inneren Rolle höre ich gerade zu – als Retter, als Richter oder als Resonanzraum?“„Und wo in meinem eigenen Leben kenne ich ähnliche Dynamiken?“*
+> *„In welcher inneren Rolle höre ich gerade zu – als Retter, als Richter oder als Resonanzraum?“ „Und wo in meinem eigenen Leben kenne ich ähnliche Dynamiken?“*
 
 ### 🧩 Reflexionsfragen für die Ausbildung
 

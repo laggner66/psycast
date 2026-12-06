@@ -11,7 +11,7 @@ publishDate: "2025-05-06"
 
 *Das Fokus-Denken als Werkzeug in der psychosozialen Beratung*
 
-In der psychosozialen Beratung begegnet ein Thema besonders häufig: ständiges Grübeln. Was zunächst als „Nachdenken" beginnt, wird bei manchen zur Gedankenspirale ohne Ausgang – das Denken kreist um dieselben Themen, oft stundenlang, besonders nachts. Für Berater*innen stellt sich die Frage, wie sie Menschen in solchen Gedankenschleifen begleiten können, ohne zu pathologisieren oder zu überfordern.
+In der psychosozialen Beratung begegnet ein Thema besonders häufig: ständiges Grübeln. Was zunächst als „Nachdenken" beginnt, wird bei manchen zur Gedankenspirale ohne Ausgang – das Denken kreist um dieselben Themen, oft stundenlang, besonders nachts. Für Berater:innen stellt sich die Frage, wie sie Menschen in solchen Gedankenschleifen begleiten können, ohne zu pathologisieren oder zu überfordern.
 
 ## Was Grübeln von Reflexion unterscheidet
 
@@ -19,7 +19,7 @@ Während Reflexion zu Einsicht, Handlung oder innerer Ruhe führen kann, ist Gr�
 
 ## Der Beratungsansatz: Fokus-Denken
 
-Fokus-Denken ist ein alltagstauglicher Zugang zur Gedankenklärung, der mentalen Druck mindert, Handlungsspielräume aufzeigt und Selbstverantwortung aktiviert. Kern ist ein tägliches Fünf-Spalten-Protokoll: Was geht mir durch den Kopf? Wie bewerte ich das (belastend, neutral, positiv)? Ist es beeinflussbar? Was kann ich konkret tun? Wie geht es mir damit? So lernen Klient*innen, zwischen Gedanken und Realität zu unterscheiden – zwischen dem, was gestaltbar ist, und dem, was losgelassen werden kann.
+Fokus-Denken ist ein alltagstauglicher Zugang zur Gedankenklärung, der mentalen Druck mindert, Handlungsspielräume aufzeigt und Selbstverantwortung aktiviert. Kern ist ein tägliches Fünf-Spalten-Protokoll: Was geht mir durch den Kopf? Wie bewerte ich das (belastend, neutral, positiv)? Ist es beeinflussbar? Was kann ich konkret tun? Wie geht es mir damit? So lernen Klient:innen, zwischen Gedanken und Realität zu unterscheiden – zwischen dem, was gestaltbar ist, und dem, was losgelassen werden kann.
 
 ## Praxisbeispiele
 
@@ -27,4 +27,4 @@ Bei einer alleinerziehenden Mutter mit dem Gedanken „Ich werde meinen Kindern 
 
 ## Für die Ausbildung
 
-Das Fokus-Denken eignet sich gut als Hausaufgabe nach stabilisierenden Gesprächen und lässt sich mit Methoden wie dem Inneren Team, Symbolarbeit oder ressourcenorientierten Fragen kombinieren. Für Lebens- und Sozialberater*innen ist es ein einfach umsetzbares Werkzeug – im Einzelsetting wie in Gruppen.
+Das Fokus-Denken eignet sich gut als Hausaufgabe nach stabilisierenden Gesprächen und lässt sich mit Methoden wie dem Inneren Team, Symbolarbeit oder ressourcenorientierten Fragen kombinieren. Für Lebens- und Sozialberater:innen ist es ein einfach umsetzbares Werkzeug – im Einzelsetting wie in Gruppen.

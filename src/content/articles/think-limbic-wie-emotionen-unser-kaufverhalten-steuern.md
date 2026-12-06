@@ -51,7 +51,7 @@ Zusätzlich zu den Hauptmotiven beschreibt Häusel spezifische Konsumententypen,
 
 Die Erkenntnisse aus "Think Limbic" lassen sich hervorragend im Marketing anwenden. Anstatt sich nur auf rationale Produktmerkmale zu konzentrieren, sollten Marken die emotionalen Bedürfnisse ihrer Zielgruppen ansprechen. Ein Produkt kann noch so viele Funktionen haben – wenn es nicht die Emotionen der potenziellen Käufer anspricht, bleibt der Erfolg oft aus.
 
-Beispielsweise sollten Werbekampagnen für **Stimulanz-orientierte** Menschen aufregend und innovativ wirken. **Balance-orientierte** Menschen sollten durch Geborgenheit und Beständigkeit überzeugt werden, während **Dominanz-orientierte**Zielgruppen durch Erfolgsgeschichten und exklusive Produkte angesprochen werden.
+Beispielsweise sollten Werbekampagnen für **Stimulanz-orientierte** Menschen aufregend und innovativ wirken. **Balance-orientierte** Menschen sollten durch Geborgenheit und Beständigkeit überzeugt werden, während **Dominanz-orientierte** Zielgruppen durch Erfolgsgeschichten und exklusive Produkte angesprochen werden.
 
 #### Think Limbic als Werkzeug für Berater, Coaches und Therapeuten
 

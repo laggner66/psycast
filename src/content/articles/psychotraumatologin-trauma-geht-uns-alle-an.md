@@ -33,7 +33,7 @@ Dr. Schauer ist nicht nur in der praktischen Psychotraumatologie tätig, sondern
 
 #### Schlüsselbeiträge von Dr. Schauer
 
-1. **Therapeutische Innovation**: Die NET hat sich als eine der wirksamsten Methoden zur Behandlung von Traumata etabliert.
+1. Therapeutische Innovation: Die NET gilt als gut untersuchte traumafokussierte Methode; eine Meta-Analyse fand deutliche Verbesserungen bei posttraumatischen Beschwerden im Vergleich zu keiner Behandlung, während der Vergleich mit anderen bewährten Traumatherapien noch offen ist (Lely u. a. 2019).
 1. **Globales Engagement**: Ihr Einsatz in Krisengebieten unterstreicht ihre praktische und humanitäre Arbeit.
 1. **Bildung und Training**: Ihre Rolle als Dozentin und Ausbilderin zeigt ihr Engagement für die nachhaltige Entwicklung des Fachgebiets.
 
@@ -65,7 +65,7 @@ NET wird vor allem bei Menschen mit komplexen Traumafolgestörungen eingesetzt, 
 
 #### Besonderheiten der NET
 
-- **Evidenzbasiert**: Die Wirksamkeit der NET wurde in zahlreichen Studien belegt, insbesondere bei der Behandlung von Menschen in Krisen- und Kriegsgebieten.
+- Evidenzbasiert: Die Wirksamkeit der NET wurde in mehreren randomisierten Studien untersucht, vor allem bei Menschen aus Krisen- und Kriegsgebieten; eine Meta-Analyse über 16 Studien fand anhaltende Verbesserungen gegenüber keiner Behandlung (Lely u. a. 2019).
 - **Erinnerungsstrukturierung**: Anders als andere Therapieformen konzentriert sich die NET nicht nur auf die Traumata selbst, sondern legt besonderen Wert darauf, diese in den gesamten Lebenskontext einzubetten.
 - **Humanitärer Ansatz**: Die NET wird häufig in Zusammenarbeit mit internationalen Hilfsorganisationen eingesetzt, um Überlebenden von Katastrophen und Konflikten eine therapeutische Versorgung zu ermöglichen.
 

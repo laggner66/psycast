@@ -19,7 +19,7 @@ Geprägt von früher Vernachlässigung und familiärer Überlastung, chronisch h
 
 ## F-Diagnose oder Z-Diagnose?
 
-Die Lebensrealität bewegt sich zwischen einer mittelgradigen depressiven Episode (F32.1) und Schwierigkeiten der Lebensbewältigung im Sinne einer Z73.0-Kodierung. Lebens- und Sozialberater*innen dürfen keine F-Diagnosen stellen, sollten diese Unterscheidung aber verstehen und in der Praxis eng mit Fachärzt*innen zusammenarbeiten.
+Die Lebensrealität bewegt sich zwischen einer mittelgradigen depressiven Episode (F32.1) und Schwierigkeiten der Lebensbewältigung im Sinne einer Z73.0-Kodierung. Lebens- und Sozialberater:innen dürfen keine F-Diagnosen stellen, sollten diese Unterscheidung aber verstehen und in der Praxis eng mit Fachärzt:innen zusammenarbeiten.
 
 ## Therapeutische Mikroprozesse
 
@@ -31,4 +31,4 @@ Ressourcenaktivierung über einfache, positiv besetzte Tätigkeiten, das Definie
 
 ## Fazit
 
-Viele Klient*innen, die nach außen funktionieren, tragen eine jahrzehntelange Überlebensleistung in sich. Statt vorschnell zu motivieren, hilft es, den inneren Schmerz als wertvolles biografisches Signal anzuerkennen – und die Maske des Funktionierens achtsam ablegen zu lassen, statt sie zu verstärken.
+Viele Klient:innen, die nach außen funktionieren, tragen eine jahrzehntelange Überlebensleistung in sich. Statt vorschnell zu motivieren, hilft es, den inneren Schmerz als wertvolles biografisches Signal anzuerkennen – und die Maske des Funktionierens achtsam ablegen zu lassen, statt sie zu verstärken.

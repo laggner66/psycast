@@ -41,7 +41,7 @@ Für Start-ups, die neue Technologien entwickeln oder bestehende Innovationen ve
 - **aws Innovationsschutz**: Diese Förderung unterstützt Start-ups bei der Sicherung ihrer geistigen Eigentumsrechte. Dazu gehören Kosten für Patente und Schutzrechte, die für innovative Unternehmen eine wichtige Grundlage sind.
 
 - Website: [aws.at](http://aws.at)
-- **FFG Innovationsscheck**: Der Innovationsscheck ermöglicht es Start-ups, kleinere Forschungs- und Entwicklungsprojekte gemeinsam mit einer Forschungseinrichtung umzusetzen. Diese Art der Förderung richtet sich an junge Unternehmen, die Zugang zu externem Wissen benötigen.
+- FFG Innovationsscheck: Mit dem Innovationsscheck mit Selbstbehalt können kleine und mittlere Unternehmen, auch Start-ups, einmal pro Jahr Forschungs- und Innovationsleistungen einer Universität, Fachhochschule oder Forschungseinrichtung im Wert von bis zu 12.500 Euro einkaufen; die FFG übernimmt 80 Prozent, also bis zu 10.000 Euro. Diese Art der Förderung richtet sich an junge Unternehmen, die Zugang zu externem Wissen benötigen.
 
 - Website: [ffg.at](http://ffg.at)
 

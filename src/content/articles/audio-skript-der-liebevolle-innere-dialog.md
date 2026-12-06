@@ -26,7 +26,7 @@ publishDate: "2025-04-18T20:58:00.558Z"
 
 > Und nun lausche dem inneren Kritiker. Was sagt er? Welche Sätze hörst du?
 
-> Vielleicht etwas wie:*„Du bist nicht gut genug.“„Du hättest dich mehr anstrengen sollen.“„Warum bist du so empfindlich?“*
+> Vielleicht etwas wie:*„Du bist nicht gut genug.“ „Du hättest dich mehr anstrengen sollen.“ „Warum bist du so empfindlich?“*
 
 > Achte darauf, nicht zu kämpfen – sondern nur zu **beobachten**.
 
@@ -49,7 +49,7 @@ publishDate: "2025-04-18T20:58:00.558Z"
 
 > Lege, wenn du möchtest, deine Hand auf dein Herz. Spüre deinen Atem… deinen Brustkorb… deinen Herzraum.
 
-> Sage dir innerlich:*„Ich darf gut mit mir sein.“„Ich bin nicht allein.“„Ich bin genug.“*
+> Sage dir innerlich:*„Ich darf gut mit mir sein.“ „Ich bin nicht allein.“ „Ich bin genug.“*
 
 #### 🌱 **4. Rückkehr & Integration (1–2 Min)**
 

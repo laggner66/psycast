@@ -47,7 +47,7 @@ Frühzeitige Prävention und klare Grenzen sind der beste Schutz vor eskalierend
 1. **Klar und deutlich Grenzen setzen:** Stelle unmissverständlich klar, dass der Kontakt nicht erwünscht ist. Oft ist dies der erste wichtige Schritt, um sich abzugrenzen.
 1. **Dokumentiere alle Vorfälle:** Notiere Datum, Uhrzeit und Art der Belästigung. Diese Dokumentation kann bei einer späteren Anzeige sehr nützlich sein und dir helfen, den Verlauf der Ereignisse besser nachzuvollziehen.
 1. **Vertraue dich anderen an:** Hole dir Hilfe von vertrauten Personen oder Beratungsstellen. Es kann sehr hilfreich sein, mit jemandem darüber zu sprechen, um nicht das Gefühl zu haben, alleine damit umgehen zu müssen.
-1. **Rechtliche Schritte einleiten:** Wenn du dich bedroht fühlst, zögere nicht, Anzeige zu erstatten. Die Polizei kann bei Bedarf Kontaktverbote verhängen und dich über Schutzmaßnahmen informieren.
+1. **Rechtliche Schritte einleiten:** Wenn du dich bedroht fühlst, zögere nicht, Anzeige zu erstatten. Die Polizei kann bei drohender Gewalt ein Betretungs- und Annäherungsverbot aussprechen (§ 38a SPG); ein längerfristiges Kontakt- und Annäherungsverbot kannst du beim Bezirksgericht mit einer einstweiligen Verfügung beantragen (§§ 382c, 382d EO).
 
 ##### Was tun, wenn du gestalkt wirst?
 

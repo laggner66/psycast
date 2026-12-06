@@ -83,7 +83,7 @@ Hier die Übersicht:
 
 - **Prof. Sachse** betont, dass **Persönlichkeitsstile fließend sind** – viele Menschen tragen *Anteile mehrerer Stile* in sich.
 - Entscheidend für die therapeutische Arbeit ist es, die dahinterliegenden **Bedürfnisse und Überzeugungen**("Schemata") aufzudecken und zu klären.
-- Diese Stile spielen eine wichtige Rolle in der **klientenzentrierten Gesprächsführung**, bei **Motivationsklärung**und in der **Beziehungsdiagnostik**.
+- Diese Stile spielen eine wichtige Rolle in der **klientenzentrierten Gesprächsführung**, bei **Motivationsklärung** und in der **Beziehungsdiagnostik**.
 - Stile können je nach Kontext **ressourcenhaft** oder **problematisch** sein.
 
 ## 📚 Falls du noch tiefer eintauchen willst

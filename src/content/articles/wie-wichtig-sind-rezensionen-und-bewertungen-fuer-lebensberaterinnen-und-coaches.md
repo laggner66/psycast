@@ -56,7 +56,7 @@ Bewertungen spielen eine wichtige Rolle bei der Suchmaschinenoptimierung (SEO) f
 
 ### Einfluss auf das lokale Ranking
 
-Bewertungen sind ein bedeutender Faktor für das lokale SEO-Ranking von Coaches. Laut einer Studie von Whitespark machen Kundenbewertungen etwa 17 Prozent des Rankings im Local Pack aus. Dies bedeutet, dass Coaches mit mehr und besseren Bewertungen eine höhere Chance haben, in den lokalen Suchergebnissen prominent platziert zu werden.
+Bewertungen sind ein bedeutender Faktor für das lokale SEO-Ranking von Coaches. In der jährlichen Expertenbefragung von Whitespark zu lokalen Rankingfaktoren gehören Kundenbewertungen seit Jahren zu den wichtigsten Signalen für das Local Pack (2023 rund 16 Prozent der Gewichtung); in der Ausgabe 2026 haben sie noch an Bedeutung gewonnen. Dies bedeutet, dass Coaches mit mehr und besseren Bewertungen eine höhere Chance haben, in den lokalen Suchergebnissen prominent platziert zu werden.
 
 ### Relevante Bewertungsfaktoren
 

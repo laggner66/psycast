@@ -18,7 +18,7 @@ In dieser Ausbildungsgruppe zur Lebens- und Sozialberatung brachte **Marcel** ei
 
 Sein Satz
 
-> „Ich war die Firma.“fasste alles zusammen:die Verschmelzung von Selbstwert und Funktion.
+> „Ich war die Firma.“fasste alles zusammen: die Verschmelzung von Selbstwert und Funktion.
 
 Jetzt, in der neuen Anstellung, fühlte er sich leer, überfordert, fehl am Platz. Er sprach von Stress, Orientierungslosigkeit und dem Gefühl, „keinen Boden zu haben“.
 
@@ -43,7 +43,7 @@ Das ist ein klassischer Ausbildungsmoment. Wenn Empathie nicht bewusst gehalten 
 
 Der Gruppenleiter – erfahren, personzentriert, bewusst zurückhaltend –entscheidet sich, **nichts zu tun**.
 
-Diese Nicht-Intervention war keine Passivität, sondern ein bewusster Versuch,die Selbstorganisation der Gruppe zu ermöglichen.
+Diese Nicht-Intervention war keine Passivität, sondern ein bewusster Versuch, die Selbstorganisation der Gruppe zu ermöglichen.
 
 Doch was geschah? Die Teilnehmenden begannen, die Rolle des Leiters zu übernehmen –ohne es zu merken. Sie suchten Struktur durch Handlung, weil der emotionale Raum zu weit offen war.
 
@@ -75,7 +75,7 @@ Das wirkte: Die Gruppe lehnte sich innerlich an den Leiter an – über Marcel. 
 „Ich muss ja irgendwie funktionieren.“
 - Das *Muss* aktiviert seine Skriptstruktur.
 
-Die Gruppe spürt die Diskrepanz,doch niemand benennt sie. Der Leiter bleibt ruhig, aufmerksam, lässt Raum. Er hält die Beziehung, statt sie zu erklären.
+Die Gruppe spürt die Diskrepanz, doch niemand benennt sie. Der Leiter bleibt ruhig, aufmerksam, lässt Raum. Er hält die Beziehung, statt sie zu erklären.
 
 Das ist personzentrierte Leitung in Reinform:**Kongruenz durch Präsenz, nicht durch Kommentar.**
 
@@ -128,13 +128,13 @@ Sekundäres Skript
 
 Vollständige Identifikation mit Arbeit.
 
-Der Konflikt: Marcel kämpft gegen seine Erschöpfung,weil „Schwäche“ sein Selbstbild bedroht.
+Der Konflikt: Marcel kämpft gegen seine Erschöpfung, weil „Schwäche“ sein Selbstbild bedroht.
 
 Seine neue Arbeit – unklar, chaotisch, emotional leer –spiegelt genau das Thema: **Selbstwert ohne Leistung**.
 
 #### 🌀 Das Resilienz-Thema: Von Kontrolle zu Vertrauen
 
-Resilienz zeigte sich in dieser Gruppe nicht als Stärke,sondern als **Fähigkeit, in Verbindung zu bleiben, während es unklar ist.**
+Resilienz zeigte sich in dieser Gruppe nicht als Stärke, sondern als **Fähigkeit, in Verbindung zu bleiben, während es unklar ist.**
 
 Am Vormittag herrschte Chaos, Rat, Spannung. Am Nachmittag – nach dem Moment der Transparenz –herrschte Ruhe, Vertrauen, Humor.
 
@@ -150,9 +150,9 @@ Daniela stellte später eine zentrale Ausbildungsfrage:
 
 Die Antwort liegt in diesem Prozess: Struktur entsteht nicht durch Inhalt, sondern durch Haltung.
 
-Die Leitung hielt den **Rahmen (Zeit, Raum, Aufmerksamkeit)**,ließ aber den **Prozess** sich selbst finden. Sie gab keinen Auftrag, keine Lösung,aber sie blieb – präsent, ruhig, authentisch.
+Die Leitung hielt den **Rahmen (Zeit, Raum, Aufmerksamkeit)**,ließ aber den **Prozess** sich selbst finden. Sie gab keinen Auftrag, keine Lösung, aber sie blieb – präsent, ruhig, authentisch.
 
-So entsteht **metastrukturelle Sicherheit**: Die Gruppe spürt, dass jemand „da ist“,ohne dass jemand „führt“.
+So entsteht **metastrukturelle Sicherheit**: Die Gruppe spürt, dass jemand „da ist“, ohne dass jemand „führt“.
 
 #### 🔍 Mikroprozess: Leitungskompetenz in der Personzentrierung
 
@@ -192,9 +192,9 @@ Diese Haltung ist kein „Nichtstun“ –es ist **aktives Halten des Feldes**,w
 
 #### ✨ Fazit
 
-Dieser Tag mit Marcel war kein „idealer“ Gruppenprozess –aber ein wahrhaftiger. Er zeigte, wie leicht Helfen zum Widerstand wird,wie Beziehung heilt, wenn sie ausgesprochen wird,und wie Resilienz entsteht,wenn Menschen sich im Chaos nicht verlieren.
+Dieser Tag mit Marcel war kein „idealer“ Gruppenprozess –aber ein wahrhaftiger. Er zeigte, wie leicht Helfen zum Widerstand wird, wie Beziehung heilt, wenn sie ausgesprochen wird, und wie Resilienz entsteht, wenn Menschen sich im Chaos nicht verlieren.
 
-Für die Ausbildung bleibt er ein Lehrbeispiel:für Mut zur Leere,für Vertrauen in Beziehung,und für die Kunst, Struktur nicht zu machen – sondern zu sein.
+Für die Ausbildung bleibt er ein Lehrbeispiel: für Mut zur Leere, für Vertrauen in Beziehung, und für die Kunst, Struktur nicht zu machen – sondern zu sein.
 
 #### 🔗 SEO-Metabeschreibung (für Webseite / Blog)
 

@@ -1,5 +1,5 @@
 ---
-title: "Krise(n)"
+title: "Krise und Krisenintervention aus vier therapeutischen Perspektiven"
 category: "Sonstiges"
 tags: ["Krisenhilfe", "Krise", "Krisenintervention"]
 originalUrl: "https://www.counselorakademie.com/post/krise-n"

@@ -297,7 +297,7 @@ Doch dieser Funke entpuppte sich schnell als eine Flamme, die sie zu verbrennen 
 
 Während sie sprach, konnte ich sehen, wie tief diese Verstrickung sie in ihren alten Schmerz zurückversetzte. Es war, als ob sie ihr ganzes Leben lang immer wieder dieselbe Lektion lernte – die Lektion, dass ihre eigenen Bedürfnisse weniger wichtig waren, dass sie sich verbiegen und anpassen musste, um von anderen akzeptiert zu werden. Sie hatte sich selbst verloren, indem sie sich für andere aufgab.
 
-Ich versuchte, Frau G. dabei zu helfen, die verschiedenen Teile ihrer Selbst zu entdecken, die unter dieser Last verborgen lagen. Ich fragte sie: „Was würde diese Frau, die du wirklich bist, am liebsten tun? Was würdest du tun, wenn du wüsstest, dass es in Ordnung ist, für dich selbst einzustehen?“ Diese Frage schien sie zu überraschen. Sie sah mich an, als hätte sie eine Sprache gehört, die sie lange vergessen hatte.
+Ich versuchte, Frau G. dabei zu helfen, die verschiedenen Teile ihres Selbst zu entdecken, die unter dieser Last verborgen lagen. Ich fragte sie: „Was würde diese Frau, die du wirklich bist, am liebsten tun? Was würdest du tun, wenn du wüsstest, dass es in Ordnung ist, für dich selbst einzustehen?“ Diese Frage schien sie zu überraschen. Sie sah mich an, als hätte sie eine Sprache gehört, die sie lange vergessen hatte.
 
 „Ich weiß nicht,“ sagte sie leise. „Ich glaube, ich habe nie gelernt, für mich selbst zu sprechen.“
 
@@ -397,7 +397,7 @@ Nun hatte sie vor einigen Monaten einen anderen Mann kennengelernt. Der Neue, wi
 
 Hier saß sie nun, gefangen zwischen einem Ehemann, dessen Kälte ihr das Leben schwer machte, und einem Liebhaber, dessen Hitze sie erstickte. Sie wollte sich aus diesem paradoxen Geflecht befreien, doch jede mögliche Lösung schien sie nur tiefer in das Problem hineinzuziehen.
 
-Ich fragte sie: „Wenn du eine Entscheidung treffen würdest – entweder bei deinem Mann zu bleiben oder mit dem neuen Mann zu gehen –, was würdest du verlieren?“ Frau G. hielt inne und antwortete schließlich: „Bei meinem Mann verliere ich meine Freiheit, bei dem anderen verliere ich meine Sicherheit.“ So, da war es. Sie war auf der Suche nach einer Lösung, die beides vereinen würde: Freiheit und Sicherheit. Ein klassisches Beispiel für eine „double bind“-Situation – ein Dilemma, in dem jede Option eine wichtige Grundbedürfnis von ihr bedrohte.
+Ich fragte sie: „Wenn du eine Entscheidung treffen würdest – entweder bei deinem Mann zu bleiben oder mit dem neuen Mann zu gehen –, was würdest du verlieren?“ Frau G. hielt inne und antwortete schließlich: „Bei meinem Mann verliere ich meine Freiheit, bei dem anderen verliere ich meine Sicherheit.“ So, da war es. Sie war auf der Suche nach einer Lösung, die beides vereinen würde: Freiheit und Sicherheit. Ein klassisches Beispiel für eine „double bind“-Situation – ein Dilemma, in dem jede Option ein wichtiges Grundbedürfnis von ihr bedrohte.
 
 Ich fragte sie weiter: „Und was wäre, wenn du einfach beides bleiben lässt? Wenn du weder gehst noch bleibst?“ Diese Idee schien ihr vollkommen absurd. „Das kann ich doch nicht machen,“ sagte sie, „dann verliere ich ja alles!“ Ah, dachte ich, hier sind wir bei einem Grundprinzip: der Überzeugung, dass eine Entscheidung unvermeidlich ist, dass sie „etwas tun“ muss, um das Problem zu lösen.
 

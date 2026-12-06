@@ -89,6 +89,6 @@ Für mich ist dieses Gleichnis mehr als ein Modell:
 
 #### Schlussimpuls – Call-to-Resonance
 
-> „Welche Schatten hast du heute erkannt?“„Vielleicht ist genau jetzt der richtige Moment für eine innere Wende.“
+> „Welche Schatten hast du heute erkannt?“ „Vielleicht ist genau jetzt der richtige Moment für eine innere Wende.“
 
-Wenn du tiefer einsteigen möchtest: Ich begleite dich gerne – in **2442 Unterwaltersdorf, Wienerstrasse 17**. Infos, Termine und Kontakt: [www.thomaslaggner.at](http://www.thomaslaggner.at/)📞 0699-12169080 | 🗓 [www.etermin.net/thomaslaggner](http://www.etermin.net/thomaslaggner)
+Wenn du tiefer einsteigen möchtest: Ich begleite dich gerne – in **2442 Unterwaltersdorf, Wienerstrasse 17**. Infos, Termine und Kontakt: [www.thomaslaggner.at](http://www.thomaslaggner.at/)📞 0699-12169080 | 🗓 [www.professionellehilfe.at](https://www.professionellehilfe.at)

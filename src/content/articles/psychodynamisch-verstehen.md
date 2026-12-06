@@ -58,7 +58,7 @@ Psychodynamisches Arbeiten bedeutet oft: **Man weiß nicht genau, was los ist �
 
 ### 📘 Inspiration aus der Lektüre
 
-Das Buch *„Psychodynamik“* von Michael Köppner zeigt auf poetische und praxisnahe Weise, wie psychodynamisches Denken funktioniert – nicht als Technik, sondern als **Haltung**. Es ermutigt, sich selbst als Resonanzkörper zu verstehen und dem Unklaren mit Präsenz zu begegnen.
+Das Buch „Die Dynamik des Psychischen“ von Michael Klöpper zeigt anschaulich und praxisnah, wie psychodynamisches Denken funktioniert – nicht als Technik, sondern als Haltung. Es ermutigt, sich selbst als Resonanzkörper zu verstehen und dem Unklaren mit Präsenz zu begegnen.
 
 ### 💬 Fazit: Einfühlen bleibt – tiefer verstehen kommt dazu
 
@@ -109,14 +109,14 @@ Unbewusste Muster äußern sich nicht in Worten, sondern im Verhalten, in der Ar
 
 #### Wie gehst du damit um?
 
-- **Nicht deuten**, sondern beschreiben, was du spürst: „Ich merke, dass ich mich gerade unsicher fühle – geht es Ihnen auch so?“„Irgendetwas fühlt sich im Moment angespannt an – wollen wir einen Moment hinschauen?“
+- **Nicht deuten**, sondern beschreiben, was du spürst: „Ich merke, dass ich mich gerade unsicher fühle – geht es Ihnen auch so?“ „Irgendetwas fühlt sich im Moment angespannt an – wollen wir einen Moment hinschauen?“
 - **Bleib beim Erleben – nicht bei der Erklärung.**
 
 #### Übung zur Selbsterfahrung:
 
 Stell dir einen Klienten vor, der oft betont: „Ich will nicht zur Last fallen.“
 
-Spür in dich hinein: *Wie reagierst du darauf? Was willst du tun? *Vielleicht übernimmst du Verantwortung – unbewusst wiederholt sich hier ein Beziehungsmuster.
+Spür in dich hinein: *Wie reagierst du darauf? Was willst du tun?* Vielleicht übernimmst du Verantwortung – unbewusst wiederholt sich hier ein Beziehungsmuster.
 
 ### 🎯 Fazit: Resonanz ist nicht Interpretation – sondern Wahrnehmung
 
@@ -258,7 +258,7 @@ Forscher des Unbewussten mit hoher Reflexivität
 
 Authentischer, empathischer Begleiter ohne interpretative Absicht
 
-**Wichtig:** Auch im personzentrierten Ansatz treten Übertragungsphänomene auf – etwa, wenn ein Klient den Berater idealisiert oder abwertet. Doch Rogers betont **Kongruenz und Echtheit** über Analyse: Das Beziehungserleben *wird*wichtig – aber nicht „gedeutet“, sondern mit empathischer Präsenz begleitet.
+**Wichtig:** Auch im personzentrierten Ansatz treten Übertragungsphänomene auf – etwa, wenn ein Klient den Berater idealisiert oder abwertet. Doch Rogers betont **Kongruenz und Echtheit** über Analyse: Das Beziehungserleben *wird* wichtig – aber nicht „gedeutet“, sondern mit empathischer Präsenz begleitet.
 
 ### 💬 Fazit
 
@@ -359,7 +359,7 @@ Echtheit, empathisch, nicht-direktiv
 - die eigene **Resonanz als Hinweis** auf abgewehrte Inhalte nutzen (z. B. plötzliche Müdigkeit als Fluchtimpuls)
 - **tiefer zuhören**, wenn Klienten „ablenken“, „sachlich bleiben“ oder schnell „Lösungen präsentieren“
 
-> **Beispiel:** Ein Klient spricht über seine Scheidung ohne Gefühl, betont Fakten, wirkt aber innerlich taub. Personzentriert: *„Ich spüre gerade wenig Nähe zu deinen Gefühlen – darf ich fragen, was du in dir wahrnimmst?“*Psychodynamisch: Es könnte sich um **Affektisolierung** oder Verleugnung handeln – was in der Beziehung erlebbar wird.
+> **Beispiel:** Ein Klient spricht über seine Scheidung ohne Gefühl, betont Fakten, wirkt aber innerlich taub. Personzentriert: *„Ich spüre gerade wenig Nähe zu deinen Gefühlen – darf ich fragen, was du in dir wahrnimmst?“* Psychodynamisch: Es könnte sich um **Affektisolierung** oder Verleugnung handeln – was in der Beziehung erlebbar wird.
 
 ### 🧾 Fazit
 

@@ -17,7 +17,7 @@ Genau darum geht es bei der offenen, phänomenologischen Fragestellung, wie sie 
 
 #### 🌿 Was ist eine "phänomenologische Frage"?
 
-Eine phänomenologische Frage versucht nicht zu interpretieren oder zu bewerten. Sie richtet sich darauf, das Erleben der Klient*in zu erforschen, **ohne es zu verändern** oder in eine Schublade zu stecken.
+Eine phänomenologische Frage versucht nicht zu interpretieren oder zu bewerten. Sie richtet sich darauf, das Erleben der Klient:in zu erforschen, **ohne es zu verändern** oder in eine Schublade zu stecken.
 
 Beispiele dafür sind:
 
@@ -25,7 +25,7 @@ Beispiele dafür sind:
 - "Was zeigt sich, wenn du tiefer hineinspürst?"
 - "Welche Farben, Bilder oder Empfindungen entstehen, wenn du davon sprichst?"
 
-Das Ziel ist: **ein Zwischenraum** zwischen Berater*in und Klient*in, in dem neue Bedeutungen auftauchen dürfen.
+Das Ziel ist: **ein Zwischenraum** zwischen Berater:in und Klient:in, in dem neue Bedeutungen auftauchen dürfen.
 
 #### 💭 Warum Zwischenräume in Beratungsgesprächen so kraftvoll sind
 

@@ -16,7 +16,7 @@ publishDate: "2025-04-19T16:20:26.542Z"
 
 #### 🧘‍♂️ **Ankommen**
 
-🫧Wähle nun eine bequeme Position,in der du in aller Ruhe und angenehm sitzen oder liegen kannst.⏸️
+🫧Wähle nun eine bequeme Position, in der du in aller Ruhe und angenehm sitzen oder liegen kannst.⏸️
 
 Erlaube dir mit ein paar ruhigen Atemzügen …… ganz in diesem Moment anzukommen.🫧
 
@@ -34,7 +34,7 @@ Bitte wähle ein eher leichtes bis mittelschweres Problem –kein großes oder �
 
 #### 🌧️ **1. Achtsamkeit – Das ist ein schwieriger Moment.**
 
-Wenn du deine Situation gefunden hast,dann lass sie lebendig werden … 
+Wenn du deine Situation gefunden hast, dann lass sie lebendig werden … 
 fühle dich hinein.🫧
 
 Was sind die Umstände?
@@ -43,11 +43,11 @@ Was ist passiert – oder was könnte passieren?⏸️
 
 Spürst du das Unbehagen im Körper?
 Vielleicht eine Enge … ein Druck … ein Ziehen?
-🫧Wenn nichts zu spüren ist,wähle ruhig ein Thema, das etwas greifbarer ist.⏸️
+🫧Wenn nichts zu spüren ist, wähle ruhig ein Thema, das etwas greifbarer ist.⏸️
 
 Mit all diesem Unbehagen, sag dir nun innerlich:
 
-> *„Das ist ein Augenblick des Leidens.“ *🫧
+> *„Das ist ein Augenblick des Leidens.“* 🫧
 > *„Das ist schwer.“*
 > *„Das tut weh.“*
 > *„Autsch.“*⏸️
@@ -60,7 +60,7 @@ Das ist Achtsamkeit: die Bereitschaft, das, was ist, ehrlich wahrzunehmen.🫧
 Sag dir jetzt in Gedanken:
 
 > *„Leid gehört zum Leben dazu.“*
-> *„Ich bin damit nicht allein.“*🫧
+> *„Ich bin damit nicht allein.“* 🫧
 > *„Andere erleben Ähnliches.“*
 > *„So fühlt es sich an, wenn Menschen durch schwere Zeiten gehen.“*⏸️
 
@@ -92,7 +92,7 @@ Schenke dir selbst die Freundlichkeit, die du verdienst.⏸️
 Lass die Situation nun langsam in den Hintergrund treten … und spüre, wie es dir jetzt geht.
 🫧Erlaube jeder Empfindung, da zu sein. Und dir selbst – genauso zu sein, wie du gerade bist.⏸️
 
-Wenn du soweit bist,öffne in deinem eigenen Tempo wieder die Augen.
+Wenn du soweit bist, öffne in deinem eigenen Tempo wieder die Augen.
 🫧Nimm ein, zwei tiefere Atemzüge …… und komm ganz sanft ins Hier und Jetzt zurück.⏸️
 
 #### 🙏 *Danke, dass du dir diesen Moment der Freundlichkeit geschenkt hast.*

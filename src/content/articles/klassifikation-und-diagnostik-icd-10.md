@@ -583,7 +583,7 @@ Diagnostik und Behandlung durch Psychotherapeuten, Psychiater oder Fachärzte.
 
 - Belastungssymptome führen zu Einschränkungen, aber keine **pathologischen** Veränderungen.
 
-- Symptome verursachen **erhebliche Beeinträchtigungen**im sozialen, beruflichen oder persönlichen Bereich.
+- Symptome verursachen **erhebliche Beeinträchtigungen** im sozialen, beruflichen oder persönlichen Bereich.
 
 - Kein direkter Krankheitswert; unterstützende Maßnahmen wie Stressmanagement oder Coaching können helfen.
 
@@ -991,7 +991,7 @@ Diagnostische Dimensionen sind nützlich, um die Schwere, Dauer, und Variabilit�
 - **Instrumente**: Alcohol Use Disorders Identification Test (AUDIT), Severity of Dependence Scale (SDS).
 - **Beispielskala**:
 
-- AUDIT-Score: 0–7 = Kein Risiko, 8–15 = Riskanter Konsum, 16–19 = Missbrauch, 20+ = Abhängigkeit.
+- AUDIT-Score (Screening, keine Diagnose; WHO, Babor u. a. 2001): 0–7 = geringes Risiko, 8–15 = riskanter Konsum, 16–19 = schädlicher Konsum, mögliche Abhängigkeit, ab 20 = Abhängigkeit wahrscheinlich – fachärztliche Abklärung empfohlen.
 
 #### **7. Dimensionen bei Belastungsstörungen (F43)**
 
@@ -1153,7 +1153,7 @@ Es gibt mehrere Skalen, die Angstdimensionen messen, um Schweregrad, Häufigkeit
 
 ##### **1.3. State-Trait Anxiety Inventory (STAI)**
 
-- **Anwendung**: Differenziert zwischen situativer Angst (**State**) und genereller Ängstlichkeit (**Trait**).
+- **Anwendung**: Differenziert zwischen situativer Angst ( **State**) und genereller Ängstlichkeit ( **Trait**).
 - **Dimensionen**:
 
 - **State-Angst (situativ)**: Angst als Reaktion auf aktuelle Ereignisse.

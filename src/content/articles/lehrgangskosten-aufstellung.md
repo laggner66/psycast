@@ -12,6 +12,8 @@ publishDate: "2024-10-04T11:48:41.636Z"
 
 Lehrgangskosten-Aufstellung für die Teilnehmer der Counselorakademie
 
+> **Hinweis:** Diese Aufstellung gibt den Stand vom Oktober 2024 wieder. Aktuelle Preise und Bedingungen bitte direkt bei der Counselorakademie erfragen.
+
 Liebes Mitglied der Counselorakademie,
 
 wir freuen uns sehr, dich auf deinem Ausbildungsweg begleiten zu dürfen und möchten dir hiermit eine transparente Übersicht der anfallenden Kosten geben. Uns ist es wichtig, dass du von Anfang an Klarheit über alle Ausgaben hast, damit du dich ganz auf deine persönliche und berufliche Entwicklung konzentrieren kannst.
@@ -33,7 +35,7 @@ Während der Ausbildung sind auch Einzelsupervisionen und Selbsterfahrungen vorg
 
 ##### 3. **Praktikum beim Verein Sonnenkind:**
 
-Wenn du dein **Praktikum beim Verein Sonnenkind** absolvierst, musst du zusätzliche **10 Stunden Einzelsupervision**und **10 Stunden Einzelselbsterfahrung** machen, die jeweils **€ 1.200,00 (inkl. MwSt.)** kosten. Diese Stunden kannst du direkt bei mir, **Thomas Laggner**, oder bei **Claudia Laggner** absolvieren. Wir freuen uns darauf, dich dabei zu begleiten.
+Wenn du dein **Praktikum beim Verein Sonnenkind** absolvierst, musst du zusätzliche **10 Stunden Einzelsupervision** und **10 Stunden Einzelselbsterfahrung** machen, die jeweils **€ 1.200,00 (inkl. MwSt.)** kosten. Diese Stunden kannst du direkt bei mir, **Thomas Laggner**, oder bei **Claudia Laggner** absolvieren. Wir freuen uns darauf, dich dabei zu begleiten.
 
 ##### 4. **Gesamtkostenaufstellung:**
 
@@ -206,7 +208,7 @@ Der Prozentsatz gilt jeweils nur für den Teil des Einkommens innerhalb der Stuf
 
 Nehmen wir an, dein steuerpflichtiges Jahreseinkommen beträgt **€ 45.000**. Auch nach Abzug der Ausbildungskosten liegt es noch über € 36.458, also vollständig im Bereich mit **40 % Grenzsteuersatz**. Dann würde die Steuerersparnis für die absetzbaren **€ 6.480,00** folgendermaßen aussehen:
 
-- **Steuerersparnis**: € 6.480,00 * 40 % = **€ 2.592,00** pro Jahr.
+- **Steuerersparnis**: € 6.480,00 × 40 % = **€ 2.592,00** pro Jahr.
 
 #### Fazit:
 
@@ -275,7 +277,7 @@ Wenn du als Unternehmer einen Gewinn von **€ 45.000** hast, liegst du auch nac
 
 - **Steuerersparnis für € 5.400,00 (netto) an Betriebsausgaben:**
 
-- **€ 5.400,00 * 40 % = € 2.160,00 Steuerersparnis**.
+- **€ 5.400,00 × 40 % = € 2.160,00 Steuerersparnis**.
 
 #### 5. **Vorsteuererstattung:**
 

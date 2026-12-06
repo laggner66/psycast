@@ -29,7 +29,7 @@ Das Werte- und Entwicklungsquadrat von Bernd A. Nieke ist eine Erweiterung des W
 
 #### 1.3 Rokeach Value Survey (RVS)
 
-Die Rokeach Value Survey von Milton Rokeach ist ein Instrument zur Analyse von Werten. Es unterscheidet zwischen terminalen Werten (Lebensziele, z. B. „Frieden“, „Freiheit“) und instrumentellen Werten (Verhaltensweisen, die zu diesen Lebenszielen beitragen, z. B. „Ehrlichkeit“, „Verantwortungsbewusstsein“). Forschungen zeigen, dass Menschen ihre Werte im Laufe der Zeit oft neu priorisieren – so kann sich zum Beispiel materielle Sicherheit im jungen Erwachsenenalter in Richtung Selbstverwirklichung und sozialer Gerechtigkeit im späteren Leben verschieben.
+Die Rokeach Value Survey von Milton Rokeach ist ein Instrument zur Analyse von Werten. Es unterscheidet zwischen terminalen Werten (Lebensziele, z. B. „Frieden“, „Freiheit“) und instrumentellen Werten (Verhaltensweisen, die zu diesen Lebenszielen beitragen, z. B. „Ehrlichkeit“, „Verantwortungsbewusstsein“). Werte können sich im Lauf des Lebens verschieben: Große europäische Befragungen zeigen, dass ältere Menschen Sicherheit, Tradition und Verlässlichkeit im Durchschnitt wichtiger finden, Jüngere dagegen eher Abwechslung, Genuss und Leistung (Robinson 2013) – wobei jeder Mensch seinen eigenen Weg geht.
 
 #### 1.4 Werte-Modell von Shalom Schwartz
 
@@ -74,7 +74,7 @@ Das Reiss Profile von Steven Reiss beschreibt 16 grundlegende Lebensmotive, die 
 
 #### 1.9 Human Values Scale (nach Inglehart)
 
-Die Human Values Scale basiert auf der Forschung von Ronald Inglehart und unterscheidet zwischen materialistischen (z. B. Sicherheitsbedürfnis, wirtschaftliche Stabilität) und postmaterialistischen Werten (z. B. Selbstverwirklichung, Partizipation). Das Modell untersucht, wie sich Werte in einer Gesellschaft durch wirtschaftlichen Fortschritt verändern.
+Ronald Inglehart unterscheidet in seiner Wertewandelforschung (World Values Survey) zwischen materialistischen Werten (z. B. Sicherheitsbedürfnis, wirtschaftliche Stabilität) und postmaterialistischen Werten (z. B. Selbstverwirklichung, Mitbestimmung); davon zu trennen ist die Human Values Scale des European Social Survey, die auf Shalom H. Schwartz zurückgeht. B. Sicherheitsbedürfnis, wirtschaftliche Stabilität) und postmaterialistischen Werten (z. B. Selbstverwirklichung, Partizipation). Das Modell untersucht, wie sich Werte in einer Gesellschaft durch wirtschaftlichen Fortschritt verändern.
 
 #### 1.10 Persönliche Wertelisten (z. B. als Coaching-Übung)
 

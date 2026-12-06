@@ -99,7 +99,7 @@ Achtsamkeit, Körperwahrnehmung, Abgrenzungsübungen
 ### 📚 Literatur und Quellen
 
 - Maaz, Hans-Joachim (2017): *Das falsche Leben. Ursachen und Folgen unserer normopathischen Gesellschaft*. München: C.H. Beck.
-- Wulff, Erich (1972): *Psychiatrie und Gesellschaft*. Frankfurt: Suhrkamp.
+- Wulff, Erich (1972): Psychiatrie und Klassengesellschaft. Zur Begriffs- und Sozialkritik der Psychiatrie und Medizin. Frankfurt am Main: Athenäum.
 - Maaz, H.-J. (Interview): *„Gute Eltern sein? Die meisten können es nicht mehr“*, [corrigenda.online](http://corrigenda.online)
 - Wikipedia-Eintrag zu [Normopathie](https://de.wikipedia.org/wiki/Normopathie)
 - YouTube: Vorträge von H.-J. Maaz u.a. zum Thema „Die gestörte Gesellschaft“
@@ -121,7 +121,7 @@ Das **Größenselbst** (nach Maaz) ist eine narzisstische Überkompensation:
 - Das Selbstbild wird durch Leistung, Kontrolle und Macht stabilisiert.
 - Typisch sind Führungspersönlichkeiten, Selbstdarsteller:innen oder Ideal-Söhne/-Töchter.
 
-🧩 **Beispiel aus der Praxis:** Ein Mann, 48, erfolgreicher Unternehmer, Burnout. Er sagt: *„Ich muss funktionieren, Schwäche ist keine Option.“*Hinter dem Größenselbst steckt oft das verletzte **innere Kind**, das glaubt:*„Nur wenn ich perfekt bin, werde ich geliebt.“*
+🧩 **Beispiel aus der Praxis:** Ein Mann, 48, erfolgreicher Unternehmer, Burnout. Er sagt: *„Ich muss funktionieren, Schwäche ist keine Option.“* Hinter dem Größenselbst steckt oft das verletzte **innere Kind**, das glaubt:*„Nur wenn ich perfekt bin, werde ich geliebt.“*
 
 ### 🐚 Was ist das „Größenklein“?
 

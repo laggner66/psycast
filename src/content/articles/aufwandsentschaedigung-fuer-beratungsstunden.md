@@ -20,7 +20,7 @@ Als Lebensberater in Ausbildung unter Supervision bist du verpflichtet, während
 #### 2. **Finanzrechtliche und rechtliche Grundlagen**
 
 - Da du dich in Ausbildung befindest, musst du dich nach den Vorgaben des österreichischen **Finanzrechts** richten. Jede Einnahme, auch eine Aufwandsentschädigung, ist meldepflichtig. Du musst daher diese Einnahmen bei deiner Einkommenssteuererklärung berücksichtigen.
-- Solltest du die **Kleinunternehmerregelung** in Anspruch nehmen (das heißt, deine jährlichen Umsätze liegen unter 35.000 Euro), musst du keine Umsatzsteuer in Rechnung stellen. In diesem Fall sollte auf deiner Rechnung der Hinweis "Kleinunternehmer gemäß § 6 Abs. 1 Z 27 UStG, keine Umsatzsteuer ausgewiesen" stehen.
+- Solltest du die **Kleinunternehmerregelung** in Anspruch nehmen (das heißt, deine Umsätze haben im Vorjahr 55.000 Euro nicht überschritten und überschreiten sie im laufenden Jahr noch nicht, § 6 Abs. 1 Z 27 UStG), musst du keine Umsatzsteuer in Rechnung stellen. In diesem Fall sollte auf deiner Rechnung der Hinweis "Kleinunternehmer gemäß § 6 Abs. 1 Z 27 UStG, keine Umsatzsteuer ausgewiesen" stehen.
 
 #### 3. **Rechnung oder Honorarnote**
 
@@ -40,7 +40,7 @@ Ein Beispiel für eine **Honorarnote** könnte so aussehen:
 
 **Honorarnote Nr. 001**
 
-**Dein Name** Deine AdressePLZ, Ort
+**Dein Name** Deine Adresse PLZ, Ort
 
 **Name des Klienten** Adresse des Klienten PLZ, Ort
 

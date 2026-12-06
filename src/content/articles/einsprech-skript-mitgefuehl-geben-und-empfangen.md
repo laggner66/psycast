@@ -19,7 +19,7 @@ Finde eine bequeme Position –im Sitzen oder im Liegen.⏸️
 
 Schließe sanft deine Augen …oder lass sie weich geöffnet.🫧
 
-Wenn du möchtest,lege eine Hand auf dein Herz …oder auf eine andere Stelle,die dir gut tut.⏸️
+Wenn du möchtest, lege eine Hand auf dein Herz …oder auf eine andere Stelle, die dir gut tut.⏸️
 
 Spüre die Berührung. Die Wärme.🫧Erinnere dich: Du darfst dir jetzt in freundlicher Präsenz begegnen.⏸️
 
@@ -41,15 +41,15 @@ Richte jetzt deine Aufmerksamkeit auf das Einatmen.🫧Mit jedem Einatmen: Nähr
 
 Vielleicht mit einem Bild …einem Wort …einer Qualität, die du jetzt brauchst: Wärme. Liebe. Stille.🫧
 
-Lass mit jedem Atemzug genau das in dich hineinströmen,was dich stärkt.⏸️
+Lass mit jedem Atemzug genau das in dich hineinströmen, was dich stärkt.⏸️
 
 #### 🌊 **Ausatmen: Mitgefühl weitergeben**
 
-Nun wende dich der Ausatmung zu.🫧Stell dir einen Menschen vor,dem du liebevoll verbunden bist …⏸️
+Nun wende dich der Ausatmung zu.🫧Stell dir einen Menschen vor, dem du liebevoll verbunden bist …⏸️
 
-… oder jemanden,der gerade besonders Mitgefühl braucht.🫧
+… oder jemanden, der gerade besonders Mitgefühl braucht.🫧
 
-Mit jedem Ausatmen schenkst du ihm etwas,das dir gerade wohltut: Liebe, Ruhe, Trost, Kraft, Mut …⏸️
+Mit jedem Ausatmen schenkst du ihm etwas, das dir gerade wohltut: Liebe, Ruhe, Trost, Kraft, Mut …⏸️
 
 Ein für dich. Aus für ihn.🫧
 
@@ -59,9 +59,9 @@ Lass daraus einen fließenden Rhythmus entstehen:
 
 > *Ein – für mich. Aus – für dich.*🫧
 
-Vielleicht brauchst du gerade viel Fürsorge …Dann: mehrere Male ein für dich …… und einmal aus für ihn.⏸️
+Vielleicht brauchst du gerade viel Fürsorge … Dann: mehrere Male ein für dich …… und einmal aus für ihn.⏸️
 
-Vielleicht fühlst du dich kraftvoll …Dann: gib häufiger nach außen.🫧Wichtig ist: Die Quelle des Mitgefühls darf immer wieder gefüllt werden.⏸️
+Vielleicht fühlst du dich kraftvoll … Dann: gib häufiger nach außen.🫧Wichtig ist: Die Quelle des Mitgefühls darf immer wieder gefüllt werden.⏸️
 
 Lass es fließen …wie ein Strom: Ein … für mich. Aus … für dich.🫧
 
@@ -75,13 +75,13 @@ Kehre mit deiner Aufmerksamkeit zurück zu deinem Körper …zu deinem Atem …z
 
 Spüre dich. Spüre das Leben in dir.🫧
 
-Du darfst jetzt genau so sein,wie du bist.⏸️
+Du darfst jetzt genau so sein, wie du bist.⏸️
 
 Voller Güte. Voller Mitgefühl.🫧
 
 #### 🌟 **Abschluss**
 
-Wenn du soweit bist …beginne sanft, deinen Körper zu bewegen.🫧Vielleicht mit kleinen Bewegungen …… einem tiefen Atemzug …⏸️und dann:öffne langsam wieder deine Augen.🫧
+Wenn du soweit bist …beginne sanft, deinen Körper zu bewegen.🫧Vielleicht mit kleinen Bewegungen …… einem tiefen Atemzug …⏸️und dann: öffne langsam wieder deine Augen.🫧
 
 #### 🙏 *Danke, dass du Teil dieses Stroms des Mitgefühls warst.*
 

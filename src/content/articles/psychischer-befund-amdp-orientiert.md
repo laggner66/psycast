@@ -17,7 +17,7 @@ Der psychische Befund ist eine professionelle, objektive und wertungsfreie Besch
 
 ## Warum AMDP?
 
-Das AMDP-System ist der deutschsprachige Standard zur Beschreibung psychischer Symptome. Es sichert einheitliche, präzise und nachvollziehbare Dokumentation, dient der interprofessionellen Verständlichkeit, der Diagnosevorbereitung, der Verlaufsbeobachtung und der Dokumentationspflicht gemäß Psychotherapiegesetz.
+Das AMDP-System ist der deutschsprachige Standard zur Beschreibung psychischer Symptome. Es sichert einheitliche, präzise und nachvollziehbare Dokumentation, dient der interprofessionellen Verständlichkeit, der Diagnosevorbereitung, der Verlaufsbeobachtung und der Dokumentationspflicht nach § 44 Psychotherapiegesetz 2024 (PThG 2024).
 
 ## Die zehn wichtigsten Kategorien
 
@@ -29,7 +29,7 @@ Beschreibend statt interpretierend („wirkt ängstlich" statt „ist feige"), i
 
 ## Übungsfälle für die Ausbildung
 
-Die Übungssammlung enthält fünf fiktive Trainingsfälle für die Praxis – etwa einen Lehrling mit Prüfungsangst, eine erschöpfte Mutter oder einen zurückgezogenen Studenten – jeweils mit der Aufgabe, einen AMDP-orientierten Befund in fünf bis acht Sätzen zu formulieren, sowie knapp gehaltenen Musterlösungen für Trainer*innen, die als Ausgangspunkt für eigene Formulierungsübungen dienen.
+Die Übungssammlung enthält fünf fiktive Trainingsfälle für die Praxis – etwa einen Lehrling mit Prüfungsangst, eine erschöpfte Mutter oder einen zurückgezogenen Studenten – jeweils mit der Aufgabe, einen AMDP-orientierten Befund in fünf bis acht Sätzen zu formulieren, sowie knapp gehaltenen Musterlösungen für Trainer:innen, die als Ausgangspunkt für eigene Formulierungsübungen dienen.
 
 ## Ziel des Befundes
 

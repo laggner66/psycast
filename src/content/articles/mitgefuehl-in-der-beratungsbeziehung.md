@@ -56,7 +56,7 @@ Diese drei Dimensionen gehören zu den **zentralen Beziehungskompetenzen** in de
 
 **Satzbeispiel für Beratung:**
 
-> „Es ist okay, dass es sich gerade so anfühlt.“„Ich bin hier – auch wenn du es noch nicht glauben kannst.“
+> „Es ist okay, dass es sich gerade so anfühlt.“ „Ich bin hier – auch wenn du es noch nicht glauben kannst.“
 
 ### 🧘 **2. Therapeutische Präsenz (nach Geller)**
 

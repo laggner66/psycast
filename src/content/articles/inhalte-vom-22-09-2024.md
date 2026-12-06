@@ -1,5 +1,5 @@
 ---
-title: "Inhalte vom 22.09.2024"
+title: "Menschenbilder in Beratung und Therapie (Lehrgangstag 22.09.2024)"
 category: "Sonstiges"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/inhalte-vom-22-09-2024"

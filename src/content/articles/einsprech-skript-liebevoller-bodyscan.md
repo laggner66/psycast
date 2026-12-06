@@ -11,21 +11,21 @@ publishDate: "2025-04-19T17:50:07.204Z"
 
 *(für Audio oder Gruppenanleitung)*
 
-**Willkommen zum liebevollen Bodyscan.** 🫧Dies ist eine Reise durch deinen Körper,eine Einladung, ihm mit Achtsamkeit und Mitgefühl zu begegnen.⏸️
+**Willkommen zum liebevollen Bodyscan.** 🫧Dies ist eine Reise durch deinen Körper, eine Einladung, ihm mit Achtsamkeit und Mitgefühl zu begegnen.⏸️
 
 Du darfst dich einfach spüren –so wie du gerade bist.🫧
 
 #### 🪶 **Ankommen & Position finden**
 
-Finde eine angenehme Position. Vielleicht liegst du auf dem Rücken,vielleicht sitzt du bequem.⏸️
+Finde eine angenehme Position. Vielleicht liegst du auf dem Rücken, vielleicht sitzt du bequem.⏸️
 
 Sorge gut für dich: Polster, Decke, das, was dir jetzt guttut.🫧
 
-Wenn du magst,lege eine oder beide Hände auf dein Herz… oder eine andere Körperstelle, die dich stärkt.⏸️
+Wenn du magst, lege eine oder beide Hände auf dein Herz… oder eine andere Körperstelle, die dich stärkt.⏸️
 
 Spüre den Kontakt. Die Wärme.🫧Atme nun drei ruhige, tiefe Atemzüge. Einatmen – dich füllen. Ausatmen – loslassen.⏸️
 
-Dann lass deinen Atem einfach fließen,so wie er von selbst kommt und geht.🫧
+Dann lass deinen Atem einfach fließen, so wie er von selbst kommt und geht.🫧
 
 #### 👣 **Linkes Bein – von den Zehen zur Hüfte**
 
@@ -43,7 +43,7 @@ Vielleicht ist da ein Hauch von Dankbarkeit –oder einfach nur Stille.🫧
 
 Nun richte deine Aufmerksamkeit auf deinen **rechten Fuß**. Spüre die Zehen – vom großen bis zum kleinen.🫧Bewege sie vielleicht ein wenig. Sende ein Lächeln.⏸️
 
-Dann zur Fußsohle, dem Spann,dem Gelenk, dem ganzen rechten Fuß. Auch hier: Was trägt dich? Was braucht Zuwendung?🫧
+Dann zur Fußsohle, dem Spann, dem Gelenk, dem ganzen rechten Fuß. Auch hier: Was trägt dich? Was braucht Zuwendung?🫧
 
 Wandere weiter zu **Wade, Schienbein, Knie, Oberschenkel, Hüfte**. Vielleicht sind Empfindungen da –vielleicht auch nicht. Alles darf sein.⏸️
 
@@ -59,7 +59,7 @@ Ohne Pause. Seit deiner Geburt.🫧Vielleicht kannst du hier Dankbarkeit empfind
 
 #### 💓 **Brust & Herzraum**
 
-Wandere weiter zum **Brustkorb** …zum **Zentrum deiner Atmung**und deines **Herzens**.🫧Vielleicht spürst du den Herzschlag …oder legst deine Hand auf diesen Bereich.⏸️
+Wandere weiter zum **Brustkorb** …zum **Zentrum deiner Atmung** und deines **Herzens**.🫧Vielleicht spürst du den Herzschlag …oder legst deine Hand auf diesen Bereich.⏸️
 
 Schenke deinem Herzen Zuwendung. Anerkenne, was es Tag für Tag für dich leistet.🫧
 
@@ -77,7 +77,7 @@ Dann spüre die **rechte Schulter**, den **rechten Arm**,bis hin zu den Fingern.
 
 Richte dein Gewahrsein nun auf deinen **Hals**. Ort der Stimme, der Verbindung.⏸️
 
-Dann weiter zum **Kopf** –zum Hinterkopf, zur Stirn …zu deinen **Augen, Ohren, Nase, Lippen**.🫧Vielleicht bemerkst du,wie viele Sinne hier beheimatet sind. Spüre dein **Gesicht als Ganzes**.⏸️
+Dann weiter zum **Kopf** –zum Hinterkopf, zur Stirn …zu deinen **Augen, Ohren, Nase, Lippen**.🫧Vielleicht bemerkst du, wie viele Sinne hier beheimatet sind. Spüre dein **Gesicht als Ganzes**.⏸️
 
 Wenn du magst, schenke dir ein inneres Lächeln.🫧
 
@@ -89,7 +89,7 @@ Vielleicht ist Dankbarkeit da …… oder einfach Ruhe.🫧
 
 Mit jedem Atemzug: Freundlichkeit. Mit jedem Atemzug: Mitgefühl.⏸️
 
-Und wenn du möchtest,beginne nun sanft mit kleinen Bewegungen.🫧Strecken, recken, dehnen …Vielleicht gähnen …⏸️
+Und wenn du möchtest, beginne nun sanft mit kleinen Bewegungen.🫧Strecken, recken, dehnen … Vielleicht gähnen …⏸️
 
 Und wenn du soweit bist: Öffne langsam deine Augen.🫧
 

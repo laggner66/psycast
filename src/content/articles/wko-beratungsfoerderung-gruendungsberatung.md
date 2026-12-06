@@ -39,7 +39,7 @@ Im Anschluss an dein Gespräch mit dem Beratungsunternehmen übermittelst du das
 
 **Beratungsumfang**:
 
-20 Stunden**Zielgruppe**: Existenzgründer**Kosten**: 2.000 € netto
+20 Stunden **Zielgruppe**: Existenzgründer **Kosten**: 2.000 € netto
 
 ##### **1. Strategische Geschäftsplanung (8 Stunden)**
 

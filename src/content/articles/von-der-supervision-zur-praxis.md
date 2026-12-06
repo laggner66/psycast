@@ -33,13 +33,13 @@ Neue Kolleg:innen fühlten sich *nicht zugehörig*, Dienstpläne wirkten willkü
 Die Diagnose wurde konsequent an drei Prinzipien ausgerichtet und operativ übersetzt:
 
 - **Zugehörigkeit:** Gesicherter Platz ab Tag 1.  
-**Praxis:** Strukturiertes Onboarding mit 2 Mentor:innen, Check-ins in **Woche 1/4/7**, „**Stimme der Neuen**“ eröffnet Reviews.
+**Praxis:** Strukturiertes Onboarding mit 2 Mentor:innen, Check-ins in **Woche 1/4/7**, „ **Stimme der Neuen**“ eröffnet Reviews.
 - **Reihenfolge:** Erfahrung wird **gewürdigt** – und **verpflichtet** zu Mentoring.  
 **Praxis:** Senior:innen planen Lernschichten, berichten regelmäßig über Mentoring-Fortschritte.
 - **Leistung/Ausgleich:** Beiträge werden sichtbar und fair verteilt.  
 **Praxis:** **Fairness-Index** (±10 % Toleranz) mit **Ampel** (GRÜN/GELB/ROT) und transparenten Kriterien.
 
-**Kernnutzen:** Die Prinzipien bleiben nicht moralisch, sondern werden als **Prozesse mit Terminen und Indikatoren**geführt.
+**Kernnutzen:** Die Prinzipien bleiben nicht moralisch, sondern werden als **Prozesse mit Terminen und Indikatoren** geführt.
 
 ### 3) Kommunikationskodex – Struktur schafft Sicherheit
 
@@ -80,9 +80,9 @@ Statt Hoffen: **Monatsreview** und **Quartalsblick** mit Onboarding-Fortschritt,
 
 ### 8) Praxisfälle – vom Wissen ins Handeln
 
-**Fall 1: Unfaire Dienstplanverteilung**ROT im Index → Neuplanung nach Kriterien, Transparenz, Coaching für Planungsverantwortliche, Double-Check weiterer Pläne.
+**Fall 1: Unfaire Dienstplanverteilung** ROT im Index → Neuplanung nach Kriterien, Transparenz, Coaching für Planungsverantwortliche, Double-Check weiterer Pläne.
 
-**Fall 2: Ausgrenzung einer Neuen**Kodex-Verstoß → Stopp-Regel, Moderation + Reflecting Team, Mentor:innen sichern Schutz, Auflage mit Termin.
+**Fall 2: Ausgrenzung einer Neuen** Kodex-Verstoß → Stopp-Regel, Moderation + Reflecting Team, Mentor:innen sichern Schutz, Auflage mit Termin.
 
 **Transferfrage für Klient:innen:** *„Wenn X wieder passiert, wer macht was binnen 10 Minuten? Woran messen wir in 4 Wochen, dass es besser ist?“*
 
@@ -108,7 +108,7 @@ Zum Ende nennt jede Person **einen konkreten Beitrag** bis zum Review („Mein n
 
 ### 12) Haltung, die trägt
 
-> „Ich bin Teil der Geschichte dieses Systems – und ich darf sie mitgestalten.“Gestalten heißt: **Rahmen setzen, Regeln halten, Menschen sehen.** Dann wird Supervision das, was sie sein soll: **Sinnstifterin statt Konfliktverstärkerin.**
+> „Ich bin Teil der Geschichte dieses Systems – und ich darf sie mitgestalten.“ Gestalten heißt: **Rahmen setzen, Regeln halten, Menschen sehen.** Dann wird Supervision das, was sie sein soll: **Sinnstifterin statt Konfliktverstärkerin.**
 
 #### Materialien (optional beilegen)
 

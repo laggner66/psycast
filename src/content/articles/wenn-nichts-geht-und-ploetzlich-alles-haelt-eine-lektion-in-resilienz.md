@@ -46,7 +46,7 @@ Der Durchbruch entsteht, als die Gruppe das Problem nicht mehr linear, sondern s
 
 #### e) Soziale Verbundenheit
 
-> „Ich glaube, ich hätte es ohne die Gruppe nicht geschafft.“„Ich habe mich für dich gefreut – in dem Moment hat’s bei mir Glück gemacht.“
+> „Ich glaube, ich hätte es ohne die Gruppe nicht geschafft.“ „Ich habe mich für dich gefreut – in dem Moment hat’s bei mir Glück gemacht.“
 
 Resilienz ist keine isolierte Eigenschaft. Sie entsteht in Beziehungen, im gemeinsamen Denken, im geteilten Erfolg und im Erleben von Sicherheit. Das Team spürt: Kooperation und emotionale Resonanz stabilisieren, während Konkurrenz und Isolation schwächen.
 
@@ -54,7 +54,7 @@ Resilienz ist keine isolierte Eigenschaft. Sie entsteht in Beziehungen, im gemei
 
 Die Gruppe erkennt selbst:
 
-> „Wenn ich die alten Schlüssel nicht mehr anwenden kann, muss ich neue Lösungen finden.“„Ich kann keinen neuen Weg gehen, wenn ich nicht akzeptiere, was jetzt da ist.“
+> „Wenn ich die alten Schlüssel nicht mehr anwenden kann, muss ich neue Lösungen finden.“ „Ich kann keinen neuen Weg gehen, wenn ich nicht akzeptiere, was jetzt da ist.“
 
 Diese Aussagen zeigen eine reife, selbstreflexive Resilienzkompetenz. Das Bewusstsein, dass Resilienz bedeutet, aus der aktuellen Lage – nicht aus Wunschdenken – zu handeln, wird explizit formuliert.
 

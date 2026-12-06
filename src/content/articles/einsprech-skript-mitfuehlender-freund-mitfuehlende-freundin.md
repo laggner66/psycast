@@ -11,7 +11,7 @@ publishDate: "2025-04-19T17:58:30.715Z"
 
 *(sanfte Visualisierungsmeditation zur inneren Begleitung)*
 
-**Willkommen zu dieser Meditation:** 🫧 **„Mitfühlender Freund – mitfühlende Freundin“.** ⏸️In dieser Übung begegnest du einem inneren Wesen,das dir tief verbunden ist –mit Weisheit, Wärme und Mitgefühl.🫧
+**Willkommen zu dieser Meditation:** 🫧 **„Mitfühlender Freund – mitfühlende Freundin“.** ⏸️In dieser Übung begegnest du einem inneren Wesen, das dir tief verbunden ist –mit Weisheit, Wärme und Mitgefühl.🫧
 
 #### 🪶 **Ankommen**
 
@@ -29,7 +29,7 @@ Erinnere dich: Du darfst dir jetzt liebevoll begegnen.🫧
 
 #### 🌿 **Ein sicherer Ort**
 
-Stell dir nun einen Ort vor,an dem du dich ganz und gar wohl fühlst.⏸️
+Stell dir nun einen Ort vor, an dem du dich ganz und gar wohl fühlst.⏸️
 
 Ein Ort, an dem du dich sicher fühlst …geborgen …friedlich.🫧
 
@@ -41,9 +41,9 @@ Nimm dir Zeit. Spüre die Atmosphäre. Lass dich ankommen.⏸️
 
 #### 💗 **Ein mitfühlendes Wesen erscheint**
 
-Nun lade ein Wesen ein,das dir liebevoll zugewandt ist.🫧Ein mitfühlender Freund. Eine weise Freundin. Vielleicht auch ein Tier …oder ein Fantasiewesen.⏸️
+Nun lade ein Wesen ein, das dir liebevoll zugewandt ist.🫧Ein mitfühlender Freund. Eine weise Freundin. Vielleicht auch ein Tier …oder ein Fantasiewesen.⏸️
 
-Dieses Wesen ist erfüllt von Wärme, Kraft und Mitgefühl. Es kennt deinen Weg. Und es will nur,dass du glücklich bist und frei von Leid.🫧
+Dieses Wesen ist erfüllt von Wärme, Kraft und Mitgefühl. Es kennt deinen Weg. Und es will nur, dass du glücklich bist und frei von Leid.🫧
 
 Lass ein inneres Bild entstehen. Vielleicht nähert es sich …oder wartet schon an deinem Ort.⏸️
 
@@ -57,13 +57,13 @@ Dein mitfühlendes Wesen möchte dir jetzt etwas mitteilen –etwas, das du gera
 
 Lausche. Empfange. Lass es geschehen.🫧
 
-Wenn du magst,kannst auch du etwas sagen. Etwas teilen …eine Bitte …eine Dankbarkeit.⏸️
+Wenn du magst, kannst auch du etwas sagen. Etwas teilen …eine Bitte …eine Dankbarkeit.⏸️
 
-Vielleicht überreicht dir dein Wesen ein Geschenk –einen Gegenstand,ein Symbol,etwas Kostbares.🫧Du darfst es annehmen. Und wissen: Du kannst es jederzeit wieder hervorholen.⏸️
+Vielleicht überreicht dir dein Wesen ein Geschenk –einen Gegenstand, ein Symbol, etwas Kostbares.🫧Du darfst es annehmen. Und wissen: Du kannst es jederzeit wieder hervorholen.⏸️
 
 #### 🌟 **Integration**
 
-Während du die Gegenwart deines Wesens spürst,wird dir bewusst: Dieses Wesen lebt in dir.🫧Sein Mitgefühl ist Teil deines inneren Reichtums. Seine Stimme ist auch deine Stimme.⏸️
+Während du die Gegenwart deines Wesens spürst, wird dir bewusst: Dieses Wesen lebt in dir.🫧Sein Mitgefühl ist Teil deines inneren Reichtums. Seine Stimme ist auch deine Stimme.⏸️
 
 All das, was du erlebt hast –kommt aus deiner eigenen inneren Weisheit.🫧
 
@@ -75,6 +75,6 @@ Spüre deine Atmung. Die Auflageflächen deines Körpers.🫧
 
 Was ist jetzt da? Welche Empfindung? Welche Stimmung?⏸️
 
-Wenn du möchtest,bewege dich ganz sanft. Beginne mit kleinen Bewegungen …strecke dich …🫧und wenn du soweit bist: Öffne sanft deine Augen.⏸️
+Wenn du möchtest, bewege dich ganz sanft. Beginne mit kleinen Bewegungen …strecke dich …🫧und wenn du soweit bist: Öffne sanft deine Augen.⏸️
 
 #### 🙏 *Mögest du dich erinnern, dass dein mitfühlendes Wesen immer bei dir ist – in dir lebt – und dich jederzeit begleiten kann.*

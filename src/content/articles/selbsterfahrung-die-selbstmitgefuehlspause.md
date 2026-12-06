@@ -50,7 +50,7 @@ Die Selbstmitgefühlspause hilft dir, in belastenden Momenten innezuhalten, dich
 
 - Verwende deinen eigenen Satz, z. B.:
 
-„Ich halte zu mir.“„Ich darf weich werden.“„Ich bin sicher – und darf fühlen.“
+„Ich halte zu mir.“ „Ich darf weich werden.“ „Ich bin sicher – und darf fühlen.“
 
 ### ✍️ **Reflexion nach der Übung**
 

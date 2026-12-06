@@ -16,7 +16,7 @@ Die Methode wurde von **Dr. David Berceli** entwickelt und ist unter dem Namen *
 
 #### 🌀 Wie funktioniert das?
 
-Beim neurogenen Zittern wird durch spezielle Übungen (meist Dehnungen und Haltepositionen) die tiefe Muskulatur – insbesondere der **Psoas-Muskel** – aktiviert. Danach kommt es oft ganz natürlich zu einem Zittern oder Wellenbewegungen im Körper. Das ist kein pathologisches Zittern, sondern ein **"heilsames Vibrieren"**, das gespeicherte Stressenergie entlädt.
+Beim neurogenen Zittern wird durch spezielle Übungen (meist Dehnungen und Haltepositionen) die tiefe Muskulatur – insbesondere der **Psoas-Muskel** – aktiviert. Danach kommt es oft ganz natürlich zu einem Zittern oder Wellenbewegungen im Körper. Das ist kein krankhaftes Zittern; nach dem Erklärungsmodell der Methode hilft dieses Vibrieren, angestaute Anspannung loszulassen – wissenschaftlich gesichert ist dieser Mechanismus bisher nicht.
 
 Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch intensiver durchgeführt werden – je nachdem, wie reguliert und bereit das Nervensystem ist.
 

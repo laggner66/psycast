@@ -16,7 +16,7 @@ Eine junge Frau, 15 Jahre alt, erzählt in einem therapeutischen Gespräch von b
 
 #### Hochsensibilität im Schulkontext
 
-Besonders auffällig ist die sensorische und emotionale Reizoffenheit der Jugendlichen. Sie beschreibt sich selbst als introvertiert, empfindlich gegenüber Lärm, braucht Rückzug und Ruhe, um wieder Energie zu tanken. Lehrer*innen mit lauter Stimme, hektischer Sprache oder theatralischer Mimik rauben ihr Energie.
+Besonders auffällig ist die sensorische und emotionale Reizoffenheit der Jugendlichen. Sie beschreibt sich selbst als introvertiert, empfindlich gegenüber Lärm, braucht Rückzug und Ruhe, um wieder Energie zu tanken. Lehrer:innen mit lauter Stimme, hektischer Sprache oder theatralischer Mimik rauben ihr Energie.
 
 Abgrenzung fällt ihr schwer – die ständige Reizflut führt zu Erschöpfung, Blackouts in Prüfungen und einem Gefühl innerer Leere.
 
@@ -50,7 +50,7 @@ Wenn Jugendliche keinen Raum zur Selbstregulation und Autonomie bekommen, entste
 
 ##### 4. **Schule kann systemischer Stressor sein**
 
-Mobbing, ambivalente Lehrer*innenbeziehungen und ein rigider Schulbetrieb sind nicht bloß „unangenehm“, sondern können gravierende Auswirkungen auf die psychische Entwicklung haben – besonders bei hochsensiblen Jugendlichen.
+Mobbing, ambivalente Lehrer:innenbeziehungen und ein rigider Schulbetrieb sind nicht bloß „unangenehm“, sondern können gravierende Auswirkungen auf die psychische Entwicklung haben – besonders bei hochsensiblen Jugendlichen.
 
 ##### 5. **Therapeutische Methoden wie Klopfen (EFT) oder Meditation können effektive Selbsthilfewerkzeuge sein**
 
@@ -64,7 +64,7 @@ Ein Gefühl von „Ich werde gesehen und ernst genommen“ kann heilsamer sein a
 
 ##### **1. Ressourcenstärkung und Empowerment**
 
-Die Lebensberater*in kann mit der Jugendlichen ihre Stärken und Ressourcen herausarbeiten, sie in ihrer Selbstwirksamkeit bestärken und gemeinsam Wege entwickeln, wie sie schwierige Situationen besser bewältigen kann (z. B. Umgang mit belastenden Lehrpersonen oder Mobbing).
+Die Lebensberater:in kann mit der Jugendlichen ihre Stärken und Ressourcen herausarbeiten, sie in ihrer Selbstwirksamkeit bestärken und gemeinsam Wege entwickeln, wie sie schwierige Situationen besser bewältigen kann (z. B. Umgang mit belastenden Lehrpersonen oder Mobbing).
 
 ##### **2. Kommunikationsstrategien erarbeiten**
 
@@ -80,12 +80,12 @@ LSB kann helfen, gemeinsam Strategien zu entwickeln, wie die Jugendliche trotz E
 
 ##### **5. Psychoedukation über Hochsensibilität**
 
-Lebensberater*innen können über das Konzept Hochsensibilität aufklären und helfen, dieses Persönlichkeitsmerkmal zu verstehen – als Stärke, nicht als Störung.
+Lebensberater:innen können über das Konzept Hochsensibilität aufklären und helfen, dieses Persönlichkeitsmerkmal zu verstehen – als Stärke, nicht als Störung.
 
 #### 🧭 **Wo die Lebensberatung an Grenzen stößt**
 
 - **Keine Behandlung von psychosomatischen oder psychischen Symptomen:** Die beschriebenen Blackouts, die emotionale Erschöpfung, der Eisenmangel mit psychovegetativer Symptomatik – all das verlangt fachlich psychotherapeutische oder medizinische Abklärung.
 - **Keine Traumabearbeitung oder tiefenpsychologische Prozesse:** Wenn das Mobbing, familiäre Einschränkungen oder schulische Erfahrungen tiefer liegende emotionale Verletzungen auslösen (was hier sehr wahrscheinlich ist), muss eine Psychotherapie hinzugezogen werden.
-- **Keine Diagnosestellung:** Die Einschätzung zu ICD-10-F-Diagnosen bleibt dem Fachpersonal (Psychotherapeut*in, Psychiater*in) vorbehalten.
+- **Keine Diagnosestellung:** Die Einschätzung zu ICD-10-F-Diagnosen bleibt dem Fachpersonal (Psychotherapeut:in, Psychiater:in) vorbehalten.
 
 **Fazit:** Lebensberatung kann in diesem Fall **begleitend, stabilisierend und klärend** wirken – etwa in Form eines ressourcenorientierten Coachings. Für die **tiefergehende emotionale Bearbeitung** ist jedoch **eine psychotherapeutische Behandlung** indiziert.

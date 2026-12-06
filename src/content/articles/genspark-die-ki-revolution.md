@@ -9,7 +9,7 @@ metaDescription: "Genspark als KI-Workspace für Therapeuten und Berater: Dokume
 publishDate: "2025-10-31"
 ---
 
-In einer Welt, die sich immer schneller dreht, stehen Therapeuten, Coaches und Berater vor der Herausforderung, Klient*innen die bestmögliche Unterstützung zu bieten, während administrative Aufgaben, Dokumentation und Recherche wertvolle Zeit beanspruchen. Genspark ist ein KI-Workspace, der genau hier ansetzt.
+In einer Welt, die sich immer schneller dreht, stehen Therapeuten, Coaches und Berater vor der Herausforderung, Klient:innen die bestmögliche Unterstützung zu bieten, während administrative Aufgaben, Dokumentation und Recherche wertvolle Zeit beanspruchen. Genspark ist ein KI-Workspace, der genau hier ansetzt.
 
 ## Was ist Genspark?
 

@@ -15,7 +15,7 @@ publishDate: "2025-04-19T17:53:25.467Z"
 
 #### 🪶 **Ankommen**
 
-Finde eine angenehme Haltung. Vielleicht im Sitzen …vielleicht im Liegen.⏸️Wenn du möchtest,schließe sanft deine Augen.🫧
+Finde eine angenehme Haltung. Vielleicht im Sitzen …vielleicht im Liegen.⏸️Wenn du möchtest, schließe sanft deine Augen.🫧
 
 Nimm nun ein paar tiefe, ruhige Atemzüge. Ein … und aus …⏸️Und erinnere dich: Du brauchst nichts zu leisten.🫧Du darfst einfach da sein –mit dem, was gerade ist.⏸️
 
@@ -23,19 +23,19 @@ Vielleicht magst du eine Hand auf dein Herz legen… oder an eine Stelle, die di
 
 #### 💭 **Eine herausfordernde Situation erinnern**
 
-Rufe dir nun eine Situation in Erinnerung,die gerade leicht bis mittelmäßig schwierig für dich ist.🫧Nicht zu schwer …aber auch nicht zu banal.⏸️
+Rufe dir nun eine Situation in Erinnerung, die gerade leicht bis mittelmäßig schwierig für dich ist.🫧Nicht zu schwer …aber auch nicht zu banal.⏸️
 
-Etwas, das dich innerlich beschäftigt. Ein Konflikt, eine Sorge,etwas, das ein wenig Druck auslöst,wenn du daran denkst.🫧
+Etwas, das dich innerlich beschäftigt. Ein Konflikt, eine Sorge, etwas, das ein wenig Druck auslöst, wenn du daran denkst.🫧
 
-Wähle eine Situation,mit der du jetzt arbeiten möchtest.⏸️Und dann stelle sie dir innerlich so plastisch wie möglich vor. Was ist geschehen? Wer war beteiligt? Was wurde gesagt oder getan?🫧
+Wähle eine Situation, mit der du jetzt arbeiten möchtest.⏸️Und dann stelle sie dir innerlich so plastisch wie möglich vor. Was ist geschehen? Wer war beteiligt? Was wurde gesagt oder getan?🫧
 
 #### 💓 **Gefühle erkennen und benennen**
 
-Welche Gefühle tauchen auf,wenn du an diese Situation denkst?⏸️Vielleicht Wut …Traurigkeit …Unsicherheit …Sehnsucht …🫧
+Welche Gefühle tauchen auf, wenn du an diese Situation denkst?⏸️Vielleicht Wut … Traurigkeit … Unsicherheit … Sehnsucht …🫧
 
-Oder einfach ein unbehagliches Etwas. Wenn du magst,benenne das Gefühl für dich.
+Oder einfach ein unbehagliches Etwas. Wenn du magst, benenne das Gefühl für dich.
 
-> *„Das ist … Angst.“„Ah … da ist Trauer.“*⏸️
+> *„Das ist … Angst.“ „Ah … da ist Trauer.“*⏸️
 
 Sprich es innerlich in einer freundlichen Stimme. Wie du es zu einem geliebten Menschen sagen würdest.🫧
 
@@ -49,29 +49,29 @@ Erlaube dir, innerlich weich zu werden. So, als würdest du ein warmes Tuch um d
 
 #### 👐 **Sich selbst umsorgen**
 
-Vielleicht magst du deine Hand auf diese Stelle legen …und dir vorstellen,dass Wärme und Mitgefühl durch die Berührung in dich hineinfließen.🫧So, als würdest du ein Kind umsorgen, das Trost braucht.⏸️
+Vielleicht magst du deine Hand auf diese Stelle legen …und dir vorstellen, dass Wärme und Mitgefühl durch die Berührung in dich hineinfließen.🫧So, als würdest du ein Kind umsorgen, das Trost braucht.⏸️
 
 Vielleicht willst du dir sagen:
 
-> *„Ich bin da für dich.“„Möge ich liebevoll mit mir umgehen.“„Das ist gerade schwer … und ich bin trotzdem hier.“*🫧
+> *„Ich bin da für dich.“ „Möge ich liebevoll mit mir umgehen.“ „Das ist gerade schwer … und ich bin trotzdem hier.“* 🫧
 
 Was immer dir guttut –was du einem guten Freund sagen würdest –schenke es jetzt dir selbst.⏸️
 
 #### 🌊 **Zulassen & Raum geben**
 
-Erlaube deinem Gefühl, da zu sein. Wenn möglich:gib ihm Raum.🫧Du musst es nicht mögen. Nur einladen, da zu sein –so wie es gerade ist.⏸️
+Erlaube deinem Gefühl, da zu sein. Wenn möglich: gib ihm Raum.🫧Du musst es nicht mögen. Nur einladen, da zu sein –so wie es gerade ist.⏸️
 
-Wenn es zu viel wird,lenke deine Aufmerksamkeit einfach auf den Atem. Ein … und aus …🫧Du darfst dir selbst freundlich begegnen –gerade jetzt.⏸️
+Wenn es zu viel wird, lenke deine Aufmerksamkeit einfach auf den Atem. Ein … und aus …🫧Du darfst dir selbst freundlich begegnen –gerade jetzt.⏸️
 
 Wiederhole innerlich die Worte:
 
-> *„Umsorgen …“„Weicher werden …“„Zulassen …“*🫧So wie Wellen, die sanft über dich hinwegrollen.⏸️
+> *„Umsorgen …“ „Weicher werden …“ „Zulassen …“* 🫧So wie Wellen, die sanft über dich hinwegrollen.⏸️
 
 #### 🌟 **Abschluss**
 
 Löse dich jetzt langsam von der inneren Situation. Richte deine Aufmerksamkeit wieder auf deinen Körper als Ganzes.🫧Spüre den Atem. Spüre das Hier.⏸️
 
-Was ist gerade da? Welche Empfindung, welche Stimmung?🫧Und kannst du dir erlauben,genau so zu sein, wie du jetzt bist?⏸️
+Was ist gerade da? Welche Empfindung, welche Stimmung?🫧Und kannst du dir erlauben, genau so zu sein, wie du jetzt bist?⏸️
 
 #### 🙏 *Danke, dass du dir diesen Moment geschenkt hast.*
 

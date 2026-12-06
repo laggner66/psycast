@@ -36,11 +36,11 @@ In der Ausbildung kommen unter anderem Lebensflussdiagramme und Zeitstrahlen, bi
 
 ## Warum Biografiearbeit unverzichtbar ist
 
-Wer biografisch arbeitet, denkt nicht in Symptomen, sondern in Lebenswegen. Das verändert die Tiefe, mit der Berater*innen Menschen begegnen können – denn wer sich selbst kennt, kann andere besser begleiten.
+Wer biografisch arbeitet, denkt nicht in Symptomen, sondern in Lebenswegen. Das verändert die Tiefe, mit der Berater:innen Menschen begegnen können – denn wer sich selbst kennt, kann andere besser begleiten.
 
 ## Reflexionsfragen für die Ausbildung
 
-Welche Geschichte erzähle ich über mein Leben, und warum gerade so? Welche Kapitel fehlen in meiner Erzählung? Wie würden andere meine Geschichte erzählen? Welche Erfahrungen prägen mein Selbstbild als Berater*in?
+Welche Geschichte erzähle ich über mein Leben, und warum gerade so? Welche Kapitel fehlen in meiner Erzählung? Wie würden andere meine Geschichte erzählen? Welche Erfahrungen prägen mein Selbstbild als Berater:in?
 
 ## Fazit
 

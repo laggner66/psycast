@@ -65,7 +65,7 @@ In den letzten Jahrzehnten haben sich innerhalb der personzentrierten Tradition 
 - Methode zur gezielten Aktivierung emotionaler Verarbeitungsprozesse
 - Primär psychotherapeutisch und wissenschaftlich fundiert
 
-Alle drei Zugänge wurzeln in der Idee, dass der Mensch über **eine ihm innewohnende Kraft zur Selbstaktualisierung**verfügt – und dass Beziehung der Katalysator ist.
+Alle drei Zugänge wurzeln in der Idee, dass der Mensch über **eine ihm innewohnende Kraft zur Selbstaktualisierung** verfügt – und dass Beziehung der Katalysator ist.
 
 ### 💬 Was heißt das für die Beratungspraxis?
 

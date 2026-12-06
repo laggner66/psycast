@@ -10,7 +10,7 @@ metaDescription: "Einleitung: Die Geschichte einer jungen Frau Die psychotherape
 publishDate: "2024-11-16T20:13:40.968Z"
 ---
 
-**Einleitung: Die Geschichte einer jungen Frau**Die psychotherapeutische Arbeit ist immer einzigartig, da sie auf die individuellen Geschichten und Herausforderungen der Klient
+**Einleitung: Die Geschichte einer jungen Frau** Die psychotherapeutische Arbeit ist immer einzigartig, da sie auf die individuellen Geschichten und Herausforderungen der Klient
 
 eingeht. In diesem Beitrag werfen wir einen Blick auf eine Fallanalyse, die die Reise einer 20-jährigen Klientin dokumentiert, die mit den Nachwirkungen von familiärer Misshandlung und emotionaler Vernachlässigung kämpft. Gleichzeitig zeigt sie beeindruckende Resilienz und eine klare Motivation zur Veränderung.
 
@@ -80,4 +80,4 @@ Dieser Fall zeigt, wie wichtig es ist, eine Therapie individuell zu gestalten un
 
 zu fördern. Die Klientin hat bereits einen großen Teil der Arbeit geleistet, indem sie ihre Themen reflektiert und sich aktiv mit ihren Herausforderungen auseinandergesetzt hat. Mit therapeutischer Unterstützung hat sie die Möglichkeit, ihre Vergangenheit weiter zu bewältigen und ein selbstbestimmtes, erfülltes Leben zu führen.
 
-Die Fallanalyse erinnert uns daran, wie kraftvoll Resilienz und Eigeninitiative sein können – und wie wichtig es ist, Klient in ihrem Tempo zu begleiten.
+Die Fallanalyse erinnert uns daran, wie kraftvoll Resilienz und Eigeninitiative sein können – und wie wichtig es ist, Klient:innen in ihrem Tempo zu begleiten.

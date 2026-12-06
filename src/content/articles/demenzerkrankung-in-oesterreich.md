@@ -100,14 +100,14 @@ Lebensberatung ist nicht krankheitsorientiert, sondern ressourcen- und lösungsf
 
 Unbedingt – gerade sie profitieren von der empathischen, nicht pathologisierenden Haltung der Lebensberatung.
 
-> *„Vielleicht ist genau jetzt der Moment, einen Beruf zu erlernen, der andere stärkt – und dich selbst verwandelt.“„Welche Szene aus diesem Text hat in dir nachgeklungen?“*
+> *„Vielleicht ist genau jetzt der Moment, einen Beruf zu erlernen, der andere stärkt – und dich selbst verwandelt.“ „Welche Szene aus diesem Text hat in dir nachgeklungen?“*
 
 📍 **Praxisadressen für Selbsterfahrung oder Ausbildungsbegleitung:**
 
 - 2442 Unterwaltersdorf, Wienerstrasse 17
 
-🌐 **Web:** [www.professionelle-hilfe.at](http://www.professionelle-hilfe.at) | [www.thomaslaggner.at](http://www.thomaslaggner.at)
+🌐 **Web:** [www.professionellehilfe.at](https://www.professionellehilfe.at) | [www.thomaslaggner.at](http://www.thomaslaggner.at)
 
 📱 **Handy:** 0699-12169080🗓️
 
-**Online-Termin:** [www.etermin.net/thomaslaggner](http://www.etermin.net/thomaslaggner)
+**Online-Termin:** [www.professionellehilfe.at](https://www.professionellehilfe.at)

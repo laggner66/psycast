@@ -100,4 +100,4 @@ Hier eine Übersicht über einige relevante Z-Diagnosen:
 
 Z-Diagnosen sind daher eine wichtige Ergänzung zu den klassischen Diagnosen, da sie die psychosozialen Umstände der Patienten berücksichtigen, die erheblichen Einfluss auf deren Wohlbefinden und die Therapie haben können. Sie unterstützen Berater
 
-und Therapeutdabei, ein umfassenderes Bild der Lebenssituation eines Klienten zu bekommen, was eine gezieltere Intervention ermöglicht.
+und Therapeut dabei, ein umfassenderes Bild der Lebenssituation eines Klienten zu bekommen, was eine gezieltere Intervention ermöglicht.

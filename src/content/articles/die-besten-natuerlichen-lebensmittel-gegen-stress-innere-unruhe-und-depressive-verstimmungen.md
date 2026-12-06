@@ -14,7 +14,7 @@ In einer hektischen und stressgeladenen Welt suchen viele Menschen nach natürli
 
 #### 1. Bananen
 
-Bananen sind reich an **Tryptophan**, einer Aminosäure, die im Gehirn zu Serotonin umgewandelt wird, dem "Glückshormon". Sie enthalten auch viel Vitamin B6, das zur Serotoninproduktion beiträgt.
+Bananen liefern Kohlenhydrate, Kalium und Vitamin B6, das der Körper unter anderem zur Bildung von Serotonin braucht; dass eine Banane die Stimmung über mehr Serotonin im Gehirn hebt, ist allerdings nicht belegt. Sie enthalten auch viel Vitamin B6, das zur Serotoninproduktion beiträgt.
 
 #### 2. **Dunkle Schokolade**
 
@@ -22,15 +22,15 @@ Dunkle Schokolade (mit hohem Kakaoanteil) enthält **Flavonoide**, die den Blutf
 
 #### 3. **Nüsse und Samen**
 
-Insbesondere **Mandeln, Walnüsse und Leinsamen** sind reich an Omega-3-Fettsäuren, die nachweislich die Gehirnfunktion unterstützen und bei depressiven Verstimmungen eine Rolle spielen können. Sie enthalten auch Magnesium, das stressmindernd wirkt.
+Vor allem Walnüsse und Leinsamen liefern pflanzliche Omega-3-Fettsäuren (Alpha-Linolensäure), die für Herz und Gehirn wichtig sind; Mandeln enthalten dagegen kaum Omega-3, dafür aber Magnesium. Sie enthalten auch Magnesium, das stressmindernd wirkt.
 
 #### 4. **Fettreicher Fisch (z.B. Lachs, Makrele, Hering)**
 
-Diese Fische sind reich an **Omega-3-Fettsäuren**, die helfen, Entzündungen im Gehirn zu reduzieren und den Serotoninspiegel zu erhöhen. Regelmäßiger Verzehr kann das Risiko für Depressionen senken.
+Diese Fische sind reich an den Omega-3-Fettsäuren EPA und DHA; in Beobachtungsstudien hatten Menschen, die viel Fisch essen, ein etwas geringeres Depressionsrisiko (Li u. a. 2016, 26 Studien), was allerdings noch keinen ursächlichen Schutz beweist. Regelmäßiger Verzehr kann das Risiko für Depressionen senken.
 
 #### 5. **Haferflocken**
 
-Haferflocken haben einen niedrigen glykämischen Index, was bedeutet, dass sie den Blutzucker stabil halten und so Stimmungsschwankungen verhindern können. Außerdem fördern sie die Produktion von Serotonin.
+Haferflocken haben einen niedrigen glykämischen Index, was bedeutet, dass sie den Blutzucker stabil halten und so Stimmungsschwankungen verhindern können. Außerdem liefern sie Ballaststoffe, B-Vitamine und Magnesium und sättigen lange.
 
 #### 6. **Spinat und grünes Blattgemüse**
 
@@ -110,7 +110,7 @@ Schafgarbe wird traditionell verwendet, um die **Nerven zu stärken** und die V
 
 #### 8. **Hopfen (Humulus lupulus)**
 
-Hopfen ist ein weiteres beruhigendes Kraut, das oft in Kombination mit Baldrian verwendet wird. Er fördert den **Schlaf**und hilft bei **innerer Unruhe** und Anspannung. Hopfentee hat einen leicht bitteren Geschmack, der jedoch sehr entspannend wirkt.
+Hopfen ist ein weiteres beruhigendes Kraut, das oft in Kombination mit Baldrian verwendet wird. Er fördert den **Schlaf** und hilft bei **innerer Unruhe** und Anspannung. Hopfentee hat einen leicht bitteren Geschmack, der jedoch sehr entspannend wirkt.
 
 #### 9. **Gänsefingerkraut (Potentilla anserina)**
 
@@ -128,7 +128,7 @@ Der **Darm** und die **Darmflora** (auch **Mikrobiom** genannt) spielen eine 
 
 #### 1. **Darm-Hirn-Achse**
 
-Der Darm und das Gehirn kommunizieren über das **nervöse System** (vor allem über den Vagusnerv), das **Hormonsystem**und das **Immunsystem** miteinander. Eine gesunde Darmflora kann die Freisetzung von **Neurotransmittern** wie Serotonin und GABA beeinflussen, die beide entscheidend für die Regulierung der Stimmung sind. Tatsächlich werden etwa **90 % des Serotonins** im Darm produziert.
+Der Darm und das Gehirn kommunizieren über das **nervöse System** (vor allem über den Vagusnerv), das **Hormonsystem** und das **Immunsystem** miteinander. Eine gesunde Darmflora kann die Freisetzung von **Neurotransmittern** wie Serotonin und GABA beeinflussen, die beide entscheidend für die Regulierung der Stimmung sind. Tatsächlich werden etwa **90 % des Serotonins** im Darm produziert.
 
 #### 2. **Einfluss der Darmbakterien auf die Psyche**
 

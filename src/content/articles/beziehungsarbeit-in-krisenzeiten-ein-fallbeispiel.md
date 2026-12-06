@@ -22,10 +22,10 @@ Anna (34, Grundschullehrerin) und Lukas (28, Krankenpfleger) befinden sich in ei
 
 ##### **1. Die Problemfelder**
 
-1. **Vertrauensverlust**Der Kuss hat Annas bestehende Unsicherheiten verstärkt und tieferliegende Probleme ans Licht gebracht. Lukas’ Verhalten wird von Anna als Geheimnistuerei interpretiert, was ihr Misstrauen nährt.
-1. **Kommunikationsmuster**Anna neigt zu Vorwürfen und sucht nach emotionaler Bestätigung, während Lukas defensiv reagiert und Konflikten ausweicht. Dies führt zu einer Spirale aus Anschuldigungen und Rückzug.
-1. **Psychische Belastungen**Anna kämpft mit Suizidgedanken und fühlt sich von Lukas nicht unterstützt. Ihre Medikation und die Verantwortung für Haushalt und Hunde verstärken ihre Überforderung.
-1. **Emotionale Distanz**Lukas zieht sich zurück und gibt Anna das Gefühl, abgelehnt zu werden. Gleichzeitig empfindet Lukas Annas Kontrollverhalten als einengend.
+1. **Vertrauensverlust** Der Kuss hat Annas bestehende Unsicherheiten verstärkt und tieferliegende Probleme ans Licht gebracht. Lukas’ Verhalten wird von Anna als Geheimnistuerei interpretiert, was ihr Misstrauen nährt.
+1. **Kommunikationsmuster** Anna neigt zu Vorwürfen und sucht nach emotionaler Bestätigung, während Lukas defensiv reagiert und Konflikten ausweicht. Dies führt zu einer Spirale aus Anschuldigungen und Rückzug.
+1. **Psychische Belastungen** Anna kämpft mit Suizidgedanken und fühlt sich von Lukas nicht unterstützt. Ihre Medikation und die Verantwortung für Haushalt und Hunde verstärken ihre Überforderung.
+1. **Emotionale Distanz** Lukas zieht sich zurück und gibt Anna das Gefühl, abgelehnt zu werden. Gleichzeitig empfindet Lukas Annas Kontrollverhalten als einengend.
 
 ##### **2. Ansätze für die Beziehungsarbeit**
 

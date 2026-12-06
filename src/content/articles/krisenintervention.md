@@ -23,7 +23,7 @@ Psychosoziale Interventionen sollten vor allem fördern: Sicherheit (Reduktion v
 
 ## Multiprofessionalität als Schlüssel
 
-Die erfolgreiche Umsetzung erfordert ein multiprofessionelles Team: geschulte Kriseninterventionsmitarbeiter*innen vor Ort, Notfallseelsorger*innen mit spirituellen und rituellen Kompetenzen sowie psychosoziale Fachkräfte für weiterführende Maßnahmen.
+Die erfolgreiche Umsetzung erfordert ein multiprofessionelles Team: geschulte Kriseninterventionsmitarbeiter:innen vor Ort, Notfallseelsorger:innen mit spirituellen und rituellen Kompetenzen sowie psychosoziale Fachkräfte für weiterführende Maßnahmen.
 
 ## Indikationen
 

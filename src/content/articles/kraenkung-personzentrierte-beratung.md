@@ -26,7 +26,7 @@ Empathie bedeutet nach Rogers, sich nicht nur auf die Worte des Gegenübers einz
 
 ### **4. Bedingungsfreie Wertschätzung als Gegenkraft zur Entwertung**
 
-Kränkung rührt häufig an der Frage nach der eigenen Bedeutung: „Bin ich wertvoll? Sehe ich mich selbst noch?“ Menschen zweifeln in solchen Momenten nicht nur am Anderen, sondern tief an ihrer eigenen wesentlichen Gültigkeit. Genau hier wirkt bedingungsfreie Wertschätzung so kraftvoll, weil sie einen Boden schafft, auf dem die Person wieder Halt findet, da sie spürt: „Meine Erfahrung hat Bedeutung, auch wenn sie schwer, widersprüchlich oder ungeordnet ist.“Rogers beschreibt diese Haltung nicht als Methode, sondern als innere Orientierung, die dem Menschen zeigt, dass sein Erleben ernst genommen wird – und diese Erfahrung löst die Angst, im eigenen Gefühl allein zu bleiben.
+Kränkung rührt häufig an der Frage nach der eigenen Bedeutung: „Bin ich wertvoll? Sehe ich mich selbst noch?“ Menschen zweifeln in solchen Momenten nicht nur am Anderen, sondern tief an ihrer eigenen wesentlichen Gültigkeit. Genau hier wirkt bedingungsfreie Wertschätzung so kraftvoll, weil sie einen Boden schafft, auf dem die Person wieder Halt findet, da sie spürt: „Meine Erfahrung hat Bedeutung, auch wenn sie schwer, widersprüchlich oder ungeordnet ist.“ Rogers beschreibt diese Haltung nicht als Methode, sondern als innere Orientierung, die dem Menschen zeigt, dass sein Erleben ernst genommen wird – und diese Erfahrung löst die Angst, im eigenen Gefühl allein zu bleiben.
 
 ### **5. Kongruenz – die Echtheit im Begleiten**
 
@@ -54,13 +54,13 @@ Jede Auseinandersetzung mit Kränkung führt zurück zu der Frage nach der eigen
 
 ### **11. Bedeutung des Themas in Beratung & Begleitung**
 
-Kränkung ist eines der häufigsten Motive in Beratung und Begleitung, sichtbar oder verborgen. Sie prägt Familien, Paare, Teams, Freundschaften und Organisationen und beeinflusst Selbstwert, Bindungsfähigkeit, Handlungsspielräume und innere Stabilität. Für Lebens- und Sozialberater*innen ist es wesentlich, Kränkung zu erkennen und ihre Dynamik zu verstehen, da sie Beziehungen blockieren, Entscheidungen erschweren, Selbstwert untergraben, Konflikte verstärken, alte Verletzungen reaktivieren und Rollen verzerren kann. Personzentriert beraten heißt daher, dieses Erleben ernst zu nehmen, ohne zu pathologisieren, ohne zu moralisieren und ohne therapeutische Zuschreibungen vorzunehmen.
+Kränkung ist eines der häufigsten Motive in Beratung und Begleitung, sichtbar oder verborgen. Sie prägt Familien, Paare, Teams, Freundschaften und Organisationen und beeinflusst Selbstwert, Bindungsfähigkeit, Handlungsspielräume und innere Stabilität. Für Lebens- und Sozialberater:innen ist es wesentlich, Kränkung zu erkennen und ihre Dynamik zu verstehen, da sie Beziehungen blockieren, Entscheidungen erschweren, Selbstwert untergraben, Konflikte verstärken, alte Verletzungen reaktivieren und Rollen verzerren kann. Personzentriert beraten heißt daher, dieses Erleben ernst zu nehmen, ohne zu pathologisieren, ohne zu moralisieren und ohne therapeutische Zuschreibungen vorzunehmen.
 
 ### **12. Die drei Ebenen einer Kränkung**
 
-1. **Das äußere Ereignis**Ein Satz, eine Handlung, eine Unterlassung – etwas Sichtbares.
-1. **Die innere Bedeutung**Was das Ereignis *in mir* auslöst, welche Geschichte es berührt, welcher alte Schmerz anklingt.
-1. **Die Selbstbeziehung**Die Frage: „Bin ich wertvoll, auch wenn ich verletzt bin?“
+1. **Das äußere Ereignis** Ein Satz, eine Handlung, eine Unterlassung – etwas Sichtbares.
+1. **Die innere Bedeutung** Was das Ereignis *in mir* auslöst, welche Geschichte es berührt, welcher alte Schmerz anklingt.
+1. **Die Selbstbeziehung** Die Frage: „Bin ich wertvoll, auch wenn ich verletzt bin?“
 
 Beratung setzt vor allem an Ebene 2 und 3 an, weil dort die emotionale Wahrheit liegt.
 

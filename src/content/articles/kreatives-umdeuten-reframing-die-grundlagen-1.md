@@ -1,5 +1,5 @@
 ---
-title: "1. Kreatives Umdeuten (Reframing) - Die Grundlagen"
+title: "Kreatives Umdeuten (Reframing), Teil 1: Teilemodell, Vorannahmen, Kontext- und Bedeutungsreframing"
 category: "Mentaltraining & NLP"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/kreatives-umdeuten-reframing-die-grundlagen-1"
@@ -98,7 +98,7 @@ Ein Beispiel hierfür ist die Umdeutung der Aussage "Ich bin immer derjenige, de
 
 In der **kognitiven Verhaltenstherapie wird Reframing genutzt**, um dysfunktionale Gedankenmuster zu hinterfragen und durch realistischere, adaptivere Kognitionen zu ersetzen. Der Gedanke "Ich werde niemals erfolgreich sein" kann etwa durch "Ich habe bereits viele kleine Erfolge erzielt, und jeder Schritt bringt mich weiter" ersetzt werden.
 
-*Der Reframing-Ansatz basiert auf der Prämisse, dass Ereignisse oder Verhaltensweisen an sich weder objektiv gut noch schlecht sind. Es sind die individuellen Interpretationen, die solchen Ereignissen ihre Bedeutung verleihen. *
+*Der Reframing-Ansatz basiert auf der Prämisse, dass Ereignisse oder Verhaltensweisen an sich weder objektiv gut noch schlecht sind. Es sind die individuellen Interpretationen, die solchen Ereignissen ihre Bedeutung verleihen.* 
 
 Ziel des Reframings ist es, die Interpretation zu verändern, sodass eine neue, konstruktivere Perspektive auf die Situation eingenommen werden kann.
 

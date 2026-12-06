@@ -18,7 +18,7 @@ publishDate: "2025-11-22T20:58:10.670Z"
 
 In der beraterischen Praxis begegnen uns Paare, die sich nicht mehr verstehen, obwohl sie sich lieben. Paare, die jahrelang miteinander kämpfen, ohne zu erkennen, dass nicht der andere das Problem ist –sondern das **Muster**, das sie gemeinsam erzeugen.
 
-Der folgende Fall ist vollständig anonymisiert. Die Inhalte stammen aus zwei Erstgesprächen und eignen sich hervorragend,um zentrale beraterische Kompetenzen zu erklären:
+Der folgende Fall ist vollständig anonymisiert. Die Inhalte stammen aus zwei Erstgesprächen und eignen sich hervorragend, um zentrale beraterische Kompetenzen zu erklären:
 
 - Umgang mit Misstrauen und Verlustangst
 - Umgang mit emotionaler Erschöpfung
@@ -96,11 +96,11 @@ Sie drängt auf Verbindung –er zieht sich in Logik, Argumentation und Kontroll
 
 #### **2. Bindungsorientierte Reaktionen**
 
-Er zeigt unsichere Bindung (ängstlich),sie zeigt ambivalente Bindung (Überlastung vs. Nähewunsch).
+Er zeigt unsichere Bindung (ängstlich), sie zeigt ambivalente Bindung (Überlastung vs. Nähewunsch).
 
 #### **3. Eskalationsspirale nach Watzlawick**
 
-Inhalts- vs. Beziehungsebene kollidieren. Er hört Inhalte,sie sendet Beziehungssignale.
+Inhalts- vs. Beziehungsebene kollidieren. Er hört Inhalte, sie sendet Beziehungssignale.
 
 #### **4. Narzisstische Kränkung vs. emotionale Überflutung**
 
@@ -126,11 +126,11 @@ Beide Muster sind **verständlich**, nicht pathologisch.
 - soziale Abwertung durch Außenkommentare
 - Angst vor Trennung und Alleinsein
 
-Diese Kränkungen sind so schwer,weil sie nicht über *Fehler* sprechen, sondern über *Identität*.
+Diese Kränkungen sind so schwer, weil sie nicht über *Fehler* sprechen, sondern über *Identität*.
 
 ## **5. Was Heilung in solchen Fällen bedeutet**
 
-Heilung beginnt nicht dort,wo der Konflikt endet,sondern dort,wo **Verstehen** beginnt.
+Heilung beginnt nicht dort, wo der Konflikt endet, sondern dort, wo **Verstehen** beginnt.
 
 Die Schritte:
 
@@ -154,7 +154,7 @@ Loslassen alter Zuschreibungen. Neues Erleben ermöglichen.
 
 #### **1. Verlangsamung (De-Eskalation)**
 
-Einführung klarer Pausen.„Wir halten jetzt kurz an.“
+Einführung klarer Pausen. „Wir halten jetzt kurz an.“
 
 #### **2. Gefühls-Spiegelung**
 

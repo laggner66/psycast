@@ -47,7 +47,7 @@ Der Klient spricht über zentrale Themen wie:
 
 - **Empathisches Zuhören:** Wichtig, die Erzählungen des Klienten nicht zu unterbrechen, um ihm Raum für seine Selbstreflexion zu geben.
 - **Somatische Ansätze:** Unterstützung, um seine Kopflastigkeit zu reduzieren, beispielsweise durch Atemtechniken oder Achtsamkeitsübungen.
-- **Arbeit mit inneren Anteilen:** Der Klient könnte von einer Arbeit profitieren, die zwischen seinen selbstkritischen und seinem fürsorglichen Anteilen vermittelt.
+- **Arbeit mit inneren Anteilen:** Der Klient könnte von einer Arbeit profitieren, die zwischen seinen selbstkritischen und seinen fürsorglichen Anteilen vermittelt.
 - **Auftragsklärung:** Klärung, ob es um Persönlichkeitsentwicklung, Beziehungsaufarbeitung oder um ein tiefergehendes Trauma geht.
 
 #### **2. Auswahl zentraler Dialoge für Ausbildungszwecke**

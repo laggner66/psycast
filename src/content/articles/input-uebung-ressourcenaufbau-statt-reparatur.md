@@ -100,4 +100,4 @@ Gruppentraining mit Lehrer:innenhaltung
 
 ### 🧭 Fazit & Gruppenintegration
 
-> *„Ressourcenaufbau bedeutet, dem inneren Schmerz zu begegnen, ohne ihn weghaben zu wollen.“„Beratung heißt nicht: dem Klienten die Lösung zeigen – sondern: ihn einladen, in sich etwas zu entdecken.“*
+> *„Ressourcenaufbau bedeutet, dem inneren Schmerz zu begegnen, ohne ihn weghaben zu wollen.“ „Beratung heißt nicht: dem Klienten die Lösung zeigen – sondern: ihn einladen, in sich etwas zu entdecken.“*

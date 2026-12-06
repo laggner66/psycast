@@ -27,7 +27,7 @@ Das Setting enthält:
 
 Zu Beginn dominiert **Verwirrung und Regelklärung**:
 
-> „Dürfen wir das Klebeband verwenden?“„Es geht nur um die zwölf Nägel.“
+> „Dürfen wir das Klebeband verwenden?“ „Es geht nur um die zwölf Nägel.“
 
 Hier entstehen Unsicherheit, Nachfragen, Klärungsversuche. Typisch: Die Gruppe sucht **Autorität und Struktur**, der Fokus liegt auf *Regeln statt Lösung*.
 
@@ -35,7 +35,7 @@ Hier entstehen Unsicherheit, Nachfragen, Klärungsversuche. Typisch: Die Gruppe 
 
 Es kommt zu **Verhandlungen und Mikrokonflikten** über Bedeutung und Strategie:
 
-> „Das geht ja sowieso nicht.“„Aber man darf es nicht anbinden!“„Ich hab gedacht, durch das Verkanten entsteht die Position…“
+> „Das geht ja sowieso nicht.“ „Aber man darf es nicht anbinden!“ „Ich hab gedacht, durch das Verkanten entsteht die Position…“
 
 Unterschiedliche Denkstile prallen aufeinander:
 
@@ -62,7 +62,7 @@ Der Moment der Lösung („Verhaken der Nägel“ – sichtbar im Foto) erzeugt:
 
 Das Erfolgserlebnis ist **geteilte Freude, nicht individueller Triumph**. Es entsteht *Wir-Bewusstsein*, Sinn und Stolz. Zugleich beginnt sofort die **Metareflexion** – typisch für Lern- und Therapiegruppen:
 
-> „Ich weiß nicht, ob ich es ohne die Gruppe geschafft hätte.“„Das Soziale, das Miteinander, nichts ist wertlos.“
+> „Ich weiß nicht, ob ich es ohne die Gruppe geschafft hätte.“ „Das Soziale, das Miteinander, nichts ist wertlos.“
 
 ### 3. Psychologische Tiefenanalyse
 

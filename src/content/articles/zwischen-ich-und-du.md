@@ -46,7 +46,7 @@ Ziel: emotionale Aktivierung, Zugang zu Affekt und Körperempfindung
 
 Der Klient bleibt auf seinem Stuhl und spricht **in der Du-Form**:
 
-> *„Ich ärgere mich so über dich, weil du dich nie um etwas kümmerst...“„Ich wünschte, du würdest mir endlich zeigen, dass ich dir wichtig bin.“*
+> *„Ich ärgere mich so über dich, weil du dich nie um etwas kümmerst...“ „Ich wünschte, du würdest mir endlich zeigen, dass ich dir wichtig bin.“*
 
 👉 **Erlaubt sind alle Emotionen**: Wut, Enttäuschung, Sehnsucht, Schuld, Rückzug. Der Therapeut hält den Raum – ohne Bewertung.
 
@@ -54,7 +54,7 @@ Der Klient bleibt auf seinem Stuhl und spricht **in der Du-Form**:
 
 Der Klient wechselt auf den gegenüberliegenden Stuhl und übernimmt nun – so gut es geht – die Perspektive des Bruders:
 
-> *„Ich weiß, dass ich dich oft enttäuscht habe. Aber ich hatte nie die Kraft...“„Ich verstehe gar nicht, was du von mir willst.“*
+> *„Ich weiß, dass ich dich oft enttäuscht habe. Aber ich hatte nie die Kraft...“ „Ich verstehe gar nicht, was du von mir willst.“*
 
 Ziel: Zugang zu verborgenen Perspektiven, Übernahme des „fremden“ Anteils, symbolisches Selbstgespräch
 
@@ -125,4 +125,4 @@ Die Stuhlübung ist weit mehr als eine psychodramatische Technik. Sie ist ein **
 
 Gerade im Kontext von familiären Bindungen – wie etwa der Beziehung zu einem Bruder – kann sie helfen, alte Rollenbilder zu lösen, projizierte Anteile zu erkennen und den Weg zu einem selbstbestimmteren Umgang zu ebnen.
 
-> „Ich darf mich lösen – ohne zu entwerten.“„Ich darf sehen – ohne alles verstehen zu müssen.“„Ich darf fühlen – ohne verloren zu gehen.“
+> „Ich darf mich lösen – ohne zu entwerten.“ „Ich darf sehen – ohne alles verstehen zu müssen.“ „Ich darf fühlen – ohne verloren zu gehen.“

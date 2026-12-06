@@ -34,11 +34,11 @@ Felix ist ein 44-jähriger Familienvater und beruflich in der Baubranche tätig.
 
 - **Dialog über Überforderung und Schuld:**
 
-Klient: "Man möchte am liebsten davon. Alles hinschmeißen, Zigaretten holen gehen."Therapeut: "Das ist die Überlastung. Und das ist die Frage: Wie kannst du für dich Entlastungen schaffen?"  
+Klient: "Man möchte am liebsten davon. Alles hinschmeißen, Zigaretten holen gehen." Therapeut: "Das ist die Überlastung. Und das ist die Frage: Wie kannst du für dich Entlastungen schaffen?"  
 **Mikroprozess:** Verdeutlicht, wie Stress zur Flucht führt und wie Reflexion über kleine entlastende Maßnahmen helfen kann.
 - **Familienrollen und Wertschätzung:**
 
-Klient: "Zu Hause fühle ich mich wie ein Nichts."Therapeut: "Das ist ein Gefühl, das aus deiner Unerfüllung kommt. Wo fehlt dir die Wertschätzung?"  
+Klient: "Zu Hause fühle ich mich wie ein Nichts." Therapeut: "Das ist ein Gefühl, das aus deiner Unerfüllung kommt. Wo fehlt dir die Wertschätzung?"  
 **Mikroprozess:** Thematisiert Selbstwahrnehmung und Bedeutung von Anerkennung in familiären Beziehungen.
 
 #### **3. ICD-10-Diagnosen**

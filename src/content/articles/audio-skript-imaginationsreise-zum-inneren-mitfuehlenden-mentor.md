@@ -45,7 +45,7 @@ publishDate: "2025-04-18T20:34:46.835Z"
 
 > Was möchte dir dein innerer Mentor heute mitgeben? Welche Worte, welche Haltung, welches Bild?
 
-> Vielleicht sagt er dir: „Ich sehe dich.“„Du bist genug.“„Ich bin immer in dir – du kannst mich jederzeit rufen.“
+> Vielleicht sagt er dir: „Ich sehe dich.“ „Du bist genug.“ „Ich bin immer in dir – du kannst mich jederzeit rufen.“
 
 > Lass diese Worte – oder dein eigenes inneres Wissen – ganz in dich einsinken… Spüre, wie sie wirken.
 

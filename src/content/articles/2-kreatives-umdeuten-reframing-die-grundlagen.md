@@ -1,5 +1,5 @@
 ---
-title: "2. Kreatives Umdeuten (Reframing) - Die Grundlagen"
+title: "Kreatives Umdeuten (Reframing), Teil 2: Anwendung und Beispiele im Alltag"
 category: "Mentaltraining & NLP"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/2-kreatives-umdeuten-reframing-die-grundlagen"

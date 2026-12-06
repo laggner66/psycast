@@ -24,7 +24,7 @@ Mit begrenztem Budget ist es wichtig, kostengünstige und effiziente Lösungen z
 
 ### 3. KI-gestützte Call-Automatisierung
 
-- **Virtuelle Assistenten mit geringerem Kostenaufwand**: Tools wie **Twilio** oder der **Basic-Plan von JustCall**bieten kostengünstige Optionen für kleine Unternehmer, um einfache Outbound Calls zu automatisieren. Diese Tools können verwendet werden, um Termine zu vereinbaren oder eine erste Vorqualifikation vorzunehmen. Es ist dabei wichtig, sich an das Gesetz gegen unerwünschte Telefonwerbung zu halten – das bedeutet, dass ohne vorheriges Einverständnis keine Kaltakquise betrieben werden darf. Verstöße gegen diese Vorschriften können zu hohen Geldstrafen führen und das Vertrauen der potenziellen Kunden nachhaltig schädigen.
+- **Virtuelle Assistenten mit geringerem Kostenaufwand**: Tools wie **Twilio** oder der **Basic-Plan von JustCall** bieten kostengünstige Optionen für kleine Unternehmer, um einfache Outbound Calls zu automatisieren. Diese Tools können verwendet werden, um Termine zu vereinbaren oder eine erste Vorqualifikation vorzunehmen. Es ist dabei wichtig, § 174 Telekommunikationsgesetz 2021 einzuhalten: Anrufe zu Werbezwecken ohne vorherige Einwilligung sind unzulässig – auch gegenüber Unternehmen –, Kaltakquise am Telefon ist also verboten. Verstöße gegen diese Vorschriften können zu hohen Geldstrafen führen und das Vertrauen der potenziellen Kunden nachhaltig schädigen.
 
 ### 4. Terminvereinbarung per KI
 
@@ -36,11 +36,11 @@ Mit begrenztem Budget ist es wichtig, kostengünstige und effiziente Lösungen z
 
 ### Gesetzliche Bestimmungen für Outbound Calls in Österreich
 
-In Österreich gibt es strenge Regeln für unerwünschte Telefonwerbung. **Kaltakquise ohne ausdrückliches Einverständnis** (Opt-in) ist nicht erlaubt. Daher sollten KI-Lösungen nur für **warme Leads** genutzt werden, also für Personen, die bereits Interesse gezeigt oder eine Beziehung zum Unternehmen aufgebaut haben. Auch die Verarbeitung personenbezogener Daten muss DSGVO-konform sein.
+In Österreich gibt es strenge Regeln für unerwünschte Telefonwerbung. **Kaltakquise ohne ausdrückliches Einverständnis** (Opt-in) ist nicht erlaubt. Daher sollten KI-Lösungen für Werbeanrufe nur bei Personen eingesetzt werden, die vorher ausdrücklich eingewilligt haben, angerufen zu werden; bloßes Interesse oder eine bestehende Kundenbeziehung reicht dafür nicht aus. Auch die Verarbeitung personenbezogener Daten muss DSGVO-konform sein.
 
 ### Fazit
 
-Für kleine Unternehmer, die ihr Budget im Blick haben, gibt es einige günstige Möglichkeiten, KI für Outbound Calls und Lead-Generierung einzusetzen. CRM-Systeme wie **HubSpot Free**, **E-Mail-Marketing-Tools** wie **Mailchimp**, **Chatbots**wie **Tidio** und **Terminplanungstools** wie **Calendly** bieten eine kostengünstige Basis, um die Kundenakquise zu automatisieren und effizienter zu gestalten.
+Für kleine Unternehmer, die ihr Budget im Blick haben, gibt es einige günstige Möglichkeiten, KI für Outbound Calls und Lead-Generierung einzusetzen. CRM-Systeme wie **HubSpot Free**, **E-Mail-Marketing-Tools** wie **Mailchimp**, **Chatbots** wie **Tidio** und **Terminplanungstools** wie **Calendly** bieten eine kostengünstige Basis, um die Kundenakquise zu automatisieren und effizienter zu gestalten.
 
 **Empfohlene Tools für kleine Budgets:**
 

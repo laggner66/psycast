@@ -28,13 +28,13 @@ Geeignet für: Führungskräfte, Selbstständige, Sinnsuchende, Menschen in priv
 
 #### 🔍 Was dich erwartet
 
-**1. Standortbestimmung – innen & außen**Wo stehst du gerade im Leben? Was funktioniert, was nicht mehr? Was drückt, zieht, irritiert?
+**1. Standortbestimmung – innen & außen** Wo stehst du gerade im Leben? Was funktioniert, was nicht mehr? Was drückt, zieht, irritiert?
 
-**2. Klärung deines Themas – präzise & achtsam**Wir finden heraus, was hinter deinem Anliegen steckt: Ein innerer Konflikt? Eine biografische Wiederholung? Eine emotionale Blockade?
+**2. Klärung deines Themas – präzise & achtsam** Wir finden heraus, was hinter deinem Anliegen steckt: Ein innerer Konflikt? Eine biografische Wiederholung? Eine emotionale Blockade?
 
 **3. Tiefenfokus: der Engpass deiner Lebensgeschichte**
 
-Mit psychologischer Tiefe, achtsamer Körperwahrnehmung und analytischer Klarheitspüren wir dein zentrales Lebensthema auf. Das Muster, das dich in vielen Situationen unbewusst lenkt.
+Mit psychologischer Tiefe, achtsamer Körperwahrnehmung und analytischer Klarheit spüren wir dein zentrales Lebensthema auf. Das Muster, das dich in vielen Situationen unbewusst lenkt.
 
 **4. Perspektivenwechsel: neue Wege sehen & ausprobieren**
 

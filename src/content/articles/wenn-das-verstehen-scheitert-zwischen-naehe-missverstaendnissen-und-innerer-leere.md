@@ -18,7 +18,7 @@ Besonders belastend empfindet sie wiederholte kommunikative Missverständnisse i
 
 **„Ich will es einfach nur gut machen.“** Ein Satz, der hängen bleibt. Eine Klientin, 31 Jahre alt, sitzt in der Praxis. Sie arbeitet, sie plant Urlaub, sie hat Freunde. Und doch: Sie fühlt sich grundlos traurig, innerlich leer und zunehmend missverstanden.
 
-Was sie erzählt, trifft viele: „Ich stelle eine Frage – und plötzlich herrscht dicke Luft.“„Ich erkläre mich – und werde unterbrochen.“„Ich versuche, niemanden zu verletzen – und stehe am Ende als die Schuldige da.“
+Was sie erzählt, trifft viele: „Ich stelle eine Frage – und plötzlich herrscht dicke Luft.“ „Ich erkläre mich – und werde unterbrochen.“ „Ich versuche, niemanden zu verletzen – und stehe am Ende als die Schuldige da.“
 
 In ihrer Stimme liegt keine Wut, sondern Erschöpfung. Eine stille Verzweiflung, die sich nicht durch laute Vorwürfe entlädt, sondern in einem verzweifelten „Warum?“ feststeckt. Warum reicht es nicht, einfach Interesse zu zeigen? Warum wird Hinterfragen als Angriff erlebt?
 

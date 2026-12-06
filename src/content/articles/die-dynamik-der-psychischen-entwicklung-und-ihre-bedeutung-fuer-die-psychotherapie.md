@@ -67,7 +67,7 @@ Coaching zielt oft auf die **emotionale Reifung** des Coachees ab. Das bedeutet,
 
 #### 4. **Neue Erfahrungen ermöglichen**
 
-Genau wie in der Psychotherapie kann der Coach dem Coachee helfen, **neue emotionale Erfahrungen** zu machen, die alte Muster überschreiben. Diese neuen Erfahrungen können beispielsweise durch **Rollenübungen**, **Visualisierungen**oder **konstruktives Feedback** in Coaching-Sitzungen entstehen. Diese „Ersatzschaltungen“, wie es in der Neurobiologie heißt, ermöglichen es dem Coachee, neue Verhaltensweisen auszuprobieren und sie im Alltag umzusetzen.
+Genau wie in der Psychotherapie kann der Coach dem Coachee helfen, **neue emotionale Erfahrungen** zu machen, die alte Muster überschreiben. Diese neuen Erfahrungen können beispielsweise durch **Rollenübungen**, **Visualisierungen** oder **konstruktives Feedback** in Coaching-Sitzungen entstehen. Diese „Ersatzschaltungen“, wie es in der Neurobiologie heißt, ermöglichen es dem Coachee, neue Verhaltensweisen auszuprobieren und sie im Alltag umzusetzen.
 
 #### 5. **Verbindung von emotionalem und rationalem Verständnis**
 

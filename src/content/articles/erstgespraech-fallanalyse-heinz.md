@@ -76,7 +76,7 @@ Therapeut: *"Sehr gut. Es ist ein großer Schritt, dass Sie sich darauf einlasse
 
 Die Erarbeitung von Selbstberuhigungsstrategien ist ein wesentlicher Prozess, der durch spezifische Interventionstechniken unterstützt wird. **Kognitive Verhaltenstherapie (KVT)-Techniken** wie das Erkennen und Umstrukturieren negativer Gedanken könnten Martin helfen, seine selbstkritischen Muster zu durchbrechen. Eine **Reframing-Technik** aus dem NLP (Neuro-Linguistisches Programmieren) könnte dazu beitragen, belastende Situationen aus einer neuen Perspektive zu betrachten und so die emotionalen Reaktionen zu verändern. Aus dem
 
-**Mentaltraining**könnte eine Visualisierungsübung sinnvoll sein, bei der Martin sich eine erfolgreiche Bewältigung einer schwierigen Situation vorstellt, um Vertrauen in seine eigenen Fähigkeiten zu stärken. Atemübungen sind hier eine der Techniken, die unmittelbar helfen können, das Nervensystem zu beruhigen und Stress zu reduzieren.
+**Mentaltraining** könnte eine Visualisierungsübung sinnvoll sein, bei der Martin sich eine erfolgreiche Bewältigung einer schwierigen Situation vorstellt, um Vertrauen in seine eigenen Fähigkeiten zu stärken. Atemübungen sind hier eine der Techniken, die unmittelbar helfen können, das Nervensystem zu beruhigen und Stress zu reduzieren.
 
 **Fazit**
 
