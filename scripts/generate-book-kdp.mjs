@@ -61,6 +61,8 @@ const VOLUMES = [
     title: "Aus der Praxis",
     subtitle: "Fallgeschichten, psychische Gesundheit und Beziehungen",
     parts: ["Fallgeschichten aus der Praxis", "Psychische Gesundheit & Krisen", "Beziehung, Bindung & Familie"],
+    note:
+      "Diagnostische Einschätzungen nach ICD in den Fallgeschichten geben die psychotherapeutische bzw. ärztliche Perspektive wieder und dienen der Aus- und Weiterbildung. Lebens- und Sozialberater:innen stellen keine Diagnosen; sie arbeiten bei Verdacht auf eine psychische Erkrankung mit Psychotherapie, Klinischer Psychologie und Medizin zusammen.",
     blurb:
       "Anonymisierte Fallgeschichten und Gesprächsanalysen aus Beratung, Supervision und Psychotherapie, dazu Grundlagen zu Belastung, Krise und Trauma sowie zu Bindung, Paarbeziehung und Familie.",
   },
@@ -335,6 +337,7 @@ ${p.articles.map((a) => articleHtml(a, p, a.id)).join("\n")}`,
   <p>Über mehrere Jahre sind im Blog der Counselorakademie Beiträge aus der täglichen Arbeit in Beratung, Psychotherapie, Supervision, Mediation und Ausbildung entstanden. Das psycast-Archiv sichert sie dauerhaft. Für das Buch wurden sie aus den ursprünglichen Blog-Kategorien in zehn thematische Teile überführt und auf drei Bände verteilt.</p>
   <p>Dieser Band enthält ${totalArticles} Beiträge in ${parts.length} Teilen: ${esc(vol.blurb)}</p>
   <p>Die Beiträge stehen innerhalb jedes Teils alphabetisch und lassen sich einzeln lesen. Die Jahreszahl im Kopf jedes Beitrags nennt das Jahr der Erstveröffentlichung.</p>
+  ${vol.note ? `<p>${esc(vol.note)}</p>` : ""}
   <p class="note">Gesundheitsbezogene Aussagen wurden für diese Ausgabe mit Übersichtsarbeiten und Primärquellen abgeglichen; wo die Studienlage unsicher ist, steht das im Text.</p>
 </section>
 <section class="plain recto toc"><h2>Inhalt</h2>${toc}</section>

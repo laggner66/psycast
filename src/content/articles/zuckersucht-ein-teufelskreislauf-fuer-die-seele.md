@@ -26,7 +26,7 @@ Zudem kann Zuckerkonsum zu einer Verringerung der Selbstkontrolle führen. Das l
 
 **Zuckersucht als Teufelskreislauf:**
 
-Zuckerkonsum kann also zu einer Steigerung des Stresslevels und zu einer Verringerung der Selbstkontrolle führen. In großen Beobachtungsstudien gingen hohe Zuckermengen mit einem höheren Depressionsrisiko einher (z. B. Knüppel u. a. 2017, Whitehall-II-Studie); ob Zucker die Ursache ist, lässt sich daraus nicht sicher ableiten. Die Depression wiederum kann zu einem noch stärkeren Zuckerkonsum führen, was den Teufelskreislauf weiter verstärkt.
+Zuckerkonsum kann also zu einer Steigerung des Stresslevels und zu einer Verringerung der Selbstkontrolle führen. In der britischen Whitehall-II-Studie hatten Männer mit dem höchsten Zuckerkonsum nach fünf Jahren ein um etwa ein Viertel höheres Risiko für häufige psychische Störungen wie Angst und Depression; bei Frauen zeigte sich dieser Zusammenhang nicht (Knüppel u. a. 2017). Ob Zucker die Ursache ist, lässt sich aus solchen Beobachtungsstudien nicht sicher ableiten.
 
 **Tipps zur Reduzierung des Zuckerkonsums:**
 

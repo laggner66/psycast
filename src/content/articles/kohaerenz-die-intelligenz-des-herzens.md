@@ -29,7 +29,7 @@ Dieses Skript basiert auf den Arbeiten von Joseph Chilton Pearce, insbesondere a
 
 **1.2 Elektromagnetisches Feld des Herzens**
 
-• Das Herz erzeugt das stärkste elektrische Feld im Körper (daher lässt sich das EKG ableiten); das HeartMath-Institut gibt an, sein Magnetfeld sei mit empfindlichen Geräten in bis zu etwa drei Metern Abstand messbar.
+• Das Herz erzeugt das stärkste elektrische Feld im Körper (daher lässt sich das EKG ableiten); das HeartMath-Institut gibt an, sein Magnetfeld sei mit sehr empfindlichen Geräten noch in einiger Entfernung vom Körper messbar.
 
 • Dass dieses Feld die Wahrnehmung oder andere Menschen beeinflusst, wird in HeartMath-nahen Veröffentlichungen vertreten, ist aber wissenschaftlich nicht belegt.
 
@@ -53,7 +53,6 @@ Dieses Skript basiert auf den Arbeiten von Joseph Chilton Pearce, insbesondere a
 
 • Entwicklungsspielraum liegt nicht in „ungenutztem“ Gewebe, sondern in der Fähigkeit des Gehirns, sich durch Erfahrung und Übung zu verändern (Neuroplastizität).
 
-• Diese Aktivierung ermöglicht die Lösung globaler Probleme und die Entfaltung des individuellen Potenzials .
 
 **2.2 Integration von Herz und Gehirn**
 
@@ -197,7 +196,7 @@ Herzkohärenz beschreibt einen Zustand, in dem Herz, Gehirn und das autonome Ner
 
 • **Herz-Kreislauf-Gesundheit**: Einzelne Studien berichten leicht gesenkten Blutdruck; dass Kohärenztraining das Risiko von Herz-Kreislauf-Erkrankungen senkt, ist bisher nicht nachgewiesen.
 
-• **Immunsystem**: Kohärente Herzrhythmen stärken die Immunabwehr durch die Harmonisierung hormoneller Prozesse.
+• **Immunsystem**: Ein Einfluss auf die Immunabwehr wird in HeartMath-nahen Veröffentlichungen beschrieben, ist aber nicht ausreichend belegt.
 
 **4.2 Psychische Gesundheit**
 

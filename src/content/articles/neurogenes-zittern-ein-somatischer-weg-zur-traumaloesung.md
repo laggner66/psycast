@@ -20,7 +20,7 @@ Beim neurogenen Zittern wird durch spezielle Übungen (meist Dehnungen und Halte
 
 Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch intensiver durchgeführt werden – je nachdem, wie reguliert und bereit das Nervensystem ist.
 
-**Zur Studienlage:** TRE (Tension & Trauma Releasing Exercises) wurde von David Berceli entwickelt. Bisher gibt es nur wenige, meist kleine Studien mit unterschiedlicher Qualität; eine Übersichtsarbeit (Scoping Review, Universität Pretoria 2023) beschreibt mögliche Verbesserungen bei Stimmung, Schlaf und Anspannung, aber keine gesicherten Wirksamkeitsnachweise. Bei Traumafolgestörungen ersetzt TRE keine traumatherapeutische Behandlung.
+**Zur Studienlage:** TRE (Tension & Trauma Releasing Exercises) wurde von David Berceli entwickelt. Bisher gibt es nur wenige, meist kleine Studien mit unterschiedlicher Qualität; ein Scoping Review im Rahmen einer Masterarbeit (Universität Pretoria 2023) beschreibt mögliche Verbesserungen bei Stimmung, Schlaf und Anspannung, aber keine gesicherten Wirksamkeitsnachweise. Bei Traumafolgestörungen ersetzt TRE keine traumatherapeutische Behandlung.
 
 #### 🎯 Therapeutische Wirkung
 
@@ -35,7 +35,7 @@ Die Übungen dauern meist 15–30 Minuten und können sehr sanft oder auch inten
 - Im limbischen System, v. a. in der Amygdala und im Hypothalamus, werden traumatische Erfahrungen "geparkt", wenn sie nicht verarbeitet werden können.
 - Das autonome Nervensystem bleibt dadurch oft in einem Übererregungszustand (Hypervigilanz).
 - Das **Zittern** hilft, diesen Zustand zu verlassen – ähnlich wie Tiere, die sich nach Gefahr schütteln, um wieder in die Balance zu kommen.
-- Die Polyvagal-Theorie nach **Stephen Porges** wird oft als Erklärung herangezogen; ihre physiologischen Grundannahmen sind in der Fachwelt allerdings stark umstritten (Grossman 2023 sowie eine internationale Expertenbewertung 2025/26).
+- Die Polyvagal-Theorie nach **Stephen Porges** wird oft als Erklärung herangezogen; ihre physiologischen Grundannahmen sind in der Fachwelt allerdings stark umstritten (Grossman 2023, Biological Psychology; Grossman u. a., „Why the Polyvagal Theory is Untenable“, Clinical Neuropsychiatry, mit 39 Fachleuten).
 
 #### 🛠️ Einsatz in deiner Praxis
 

@@ -33,7 +33,7 @@ Die Prävalenz der Bindungsstile ist ein wichtiger Faktor, um gesellschaftliche 
 
 ##### **4. Desorganisierter Bindungsstil**
 
-- **Häufigkeit:** Bei Kleinkindern rund 24 % (Madigan u. a. 2023), in belasteten Lebenslagen deutlich mehr. Frühere Schätzungen von 5 bis 15 % beruhten auf kleineren Stichproben.
+- **Häufigkeit:** Über alle untersuchten Kleinkinder rund 24 % (Madigan u. a. 2023); dieser Gesamtwert schließt Risikogruppen ein, etwa misshandelte Kinder oder Kinder psychisch kranker Eltern. In Familien mit geringer Belastung liegt der Anteil deutlich niedriger, frühere Schätzungen aus solchen Stichproben nannten 5 bis 15 %.
 - **Verhaltenshintergrund:** Dieser Stil ist häufig mit Traumata oder Vernachlässigung in der Kindheit verbunden und daher ein Schwerpunkt in der klinischen Therapie.
 - **Kulturelle Unterschiede:** In stark kollektivistischen Gesellschaften könnten die Auswirkungen von Traumata durch gemeinschaftliche Unterstützung teilweise gemildert werden, während in individualistischen Kulturen die Isolation diese Probleme verschärfen kann.
 

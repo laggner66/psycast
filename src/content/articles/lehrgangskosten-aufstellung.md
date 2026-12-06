@@ -190,7 +190,7 @@ Wenn man die Ausbildung auf mehrere Jahre verteilt und ein jährliches Budget be
 
 Die Steuerersparnis hängt von deinem individuellen **Einkommenssteuersatz** ab, der in Österreich progressiv ist. Die Einkommenssteuerstufen betragen:
 
-*Tarifstufen 2026 (§ 33 EStG, jährlich an die Inflation angepasst):*
+*Tarifstufen 2026 (§ 33 EStG; die Grenzen werden jährlich um zwei Drittel der Inflation angehoben, die 55-%-Stufe gilt befristet):*
 
 - **0 %** für Einkommen bis € 13.539
 - **20 %** für Einkommensteile über € 13.539 bis € 21.992
@@ -241,7 +241,7 @@ Nehmen wir an, du absolvierst die Ausbildung in mehreren Jahren und die Kosten v
 
 #### 3. **Mehrwertsteuer (Vorsteuerabzug):**
 
-Wenn du als Unternehmer **umsatzsteuerpflichtig** bist (also nicht unter die Kleinunternehmerregelung fällst, die seit 2025 bis € 55.000 Jahresumsatz gilt), kannst du die in den Ausbildungskosten enthaltene **Mehrwertsteuer (20 %) als Vorsteuer** geltend machen. Das bedeutet, dass du den **Netto-Betrag** der Ausbildungskosten absetzen kannst und die MwSt. vom Finanzamt zurückerstattet bekommst.
+Wenn du als Unternehmer **umsatzsteuerpflichtig** bist (also nicht unter die Kleinunternehmerregelung fällst, die seit 2025 bis € 55.000 Bruttojahresumsatz gilt), kannst du die in den Ausbildungskosten enthaltene **Mehrwertsteuer (20 %) als Vorsteuer** geltend machen. Das bedeutet, dass du den **Netto-Betrag** der Ausbildungskosten absetzen kannst und die MwSt. vom Finanzamt zurückerstattet bekommst. Achtung: Psychotherapeut:innen und Klinische Psycholog:innen sind von der Umsatzsteuer unecht befreit (§ 6 Abs. 1 Z 19 UStG) und haben deshalb keinen Vorsteuerabzug.
 
 ##### Berechnung der Netto-Kosten:
 
@@ -257,7 +257,7 @@ Wenn du als Unternehmer **umsatzsteuerpflichtig** bist (also nicht unter die Kle
 
 Die Steuerersparnis hängt von deinem **Gewinnsteuersatz** ab, der bei einem Einzelunternehmer mit Einkünften aus selbstständiger Arbeit in Österreich ebenfalls nach dem progressiven Einkommensteuertarif berechnet wird. Hier sind die Steuersätze:
 
-*Tarifstufen 2026 (§ 33 EStG, jährlich an die Inflation angepasst):*
+*Tarifstufen 2026 (§ 33 EStG; die Grenzen werden jährlich um zwei Drittel der Inflation angehoben, die 55-%-Stufe gilt befristet):*
 
 - **0 %** für Einkommen bis € 13.539
 - **20 %** für Einkommensteile über € 13.539 bis € 21.992

@@ -44,11 +44,11 @@ Einfach ausgedrückt, handelt es sich bei der Technik "EFT" um eine Art Akupunkt
 
 Als Mittel der Selbstheilung und in der Hand des erfahrenen Therapeuten ergeben sich vielfältige Möglichkeiten eines sanften Ansatzes, um emotionale Belastung im Alltag zu regulieren.
 
-Im Frühjahr des Jahres 2012 ist EFT als "Evidenzbasierte Methode" von der APA (American Psychological Association) als wissenschaftlich fundierte Therapiemethode anerkannt worden.
+Anders als in manchen Quellen behauptet, hat die American Psychological Association (APA) EFT nicht als evidenzbasierte Therapiemethode anerkannt.
 
 Seiten der [**Textbibliothek**](https://eft-info.com/text-bibliothek/eft--forschung/index.html), die sich mit der klinischen Dokumentation von EFT beschäftigen.
 
-Bereits tausende Menschen haben eine Erleichterung von Belastungen erlebt, die sich bei ihnen als körperliche Schmerzen, seelische Störungen oder gar akute und chronische Erkrankungen manifestierten.
+Viele Menschen berichten, dass ihnen EFT hilft, mit Anspannung, belastenden Gefühlen und Schmerzen besser umzugehen.
 
 In der Hand des professionellen Anwenders ist diese Technik ein hilfreiches Werkzeug, das in eine fachgerechte Behandlung von Ängsten, Phobien und Traumafolgen eingebettet werden kann.
 
