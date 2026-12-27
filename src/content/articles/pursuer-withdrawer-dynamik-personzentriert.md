@@ -14,7 +14,7 @@ In vielen Paarbeziehungen begegnen wir einem wiederkehrenden Muster, das sich ni
 
 ## Der Pursuer
 
-Wer in diesem Muster als „Pursuer" handelt, tut dies nicht aus einem Wunsch, zu dominieren, sondern aus einer schmerzlichen Wahrnehmung von Distanz, die sich wie ein Verlust des emotionalen Bodens anfühlt. In Rogers' Begrifflichkeit erlebt der Pursuer eine Inkongruenz zwischen dem organismischen Bedürfnis nach Nähe und einem verinnerlichten Selbstbild, das verlangt, ruhig zu bleiben. Diese Spannung erzeugt das Drängen nach außen.
+Wer in diesem Muster als „Pursuer“ handelt, tut dies nicht aus einem Wunsch, zu dominieren, sondern aus einer schmerzlichen Wahrnehmung von Distanz, die sich wie ein Verlust des emotionalen Bodens anfühlt. In Rogers' Begrifflichkeit erlebt der Pursuer eine Inkongruenz zwischen dem organismischen Bedürfnis nach Nähe und einem verinnerlichten Selbstbild, das verlangt, ruhig zu bleiben. Diese Spannung erzeugt das Drängen nach außen.
 
 ## Der Withdrawer
 

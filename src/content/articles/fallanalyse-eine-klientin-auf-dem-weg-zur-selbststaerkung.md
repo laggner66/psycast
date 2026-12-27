@@ -36,7 +36,7 @@ Die Herausforderungen der Klientin lassen sich durch folgende diagnostische Kate
 **F-Diagnosen (psychische Störungen):**
 
 - **F43.1 – Posttraumatische Belastungsstörung (PTBS):** Belastende Kindheitserfahrungen, Misshandlung, emotionale Dysregulation und das Gefühl permanenter innerer Anspannung.
-- **F60.6 – Emotional instabile Persönlichkeitsstörung (Borderline-Typ):** Schwierigkeiten in der Affektregulation, episodischer Selbsthass und impulsive Verhaltensmuster, die aus familiären Dynamiken resultieren.
+- **F60.3 – Emotional instabile Persönlichkeitsstörung (Borderline-Typ):** Schwierigkeiten in der Affektregulation, episodischer Selbsthass und impulsive Verhaltensmuster, die aus familiären Dynamiken resultieren.
 - **F32.1 – Mittelgradige depressive Episode:** Rückzug, Einsamkeit, frühere Selbsthassphase und andauernde emotionale Belastung durch vergangene Erfahrungen.
 
 **Z-Diagnosen (Faktoren, die das Wohlbefinden beeinflussen):**

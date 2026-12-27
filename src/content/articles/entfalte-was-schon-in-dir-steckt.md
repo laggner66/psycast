@@ -12,7 +12,7 @@ publishDate: "2025-05-20"
 
 *Her-Ausbildung im personzentrierten Ansatz*
 
-„Her-Ausbildung" ist kein leeres Buzzword, sondern ein Ansatz, der sich grundlegend von klassischen Trainings unterscheidet. Während ein Training darauf abzielt, fremde Techniken Schritt für Schritt einzuüben, setzt die Her-Ausbildung an den bereits vorhandenen Stärken und Persönlichkeitsanteilen an – man kann ein Individuum nicht zur Person trainieren, man kann es nur darin unterstützen, die eigene Persönlichkeit zu entfalten.
+„Her-Ausbildung“ ist kein leeres Buzzword, sondern ein Ansatz, der sich grundlegend von klassischen Trainings unterscheidet. Während ein Training darauf abzielt, fremde Techniken Schritt für Schritt einzuüben, setzt die Her-Ausbildung an den bereits vorhandenen Stärken und Persönlichkeitsanteilen an – man kann ein Individuum nicht zur Person trainieren, man kann es nur darin unterstützen, die eigene Persönlichkeit zu entfalten.
 
 ## Die vier Säulen
 

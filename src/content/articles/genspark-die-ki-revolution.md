@@ -17,7 +17,7 @@ Genspark ist ein All-in-One-Arbeitsbereich, der mehrere leistungsstarke KI-Model
 
 ## Anwendungsbereiche in psychosozialen Berufen
 
-Mit AI Docs lassen sich strukturierte Berichte, Therapiepläne oder Fallzusammenfassungen als Entwürfe erstellen. Die Recherchefunktion durchsucht mehrere Quellen gleichzeitig und fasst sie in kompakten „Sparkpages" zusammen, etwa zu neuen Therapieansätzen. AI Slides unterstützt bei Präsentationen für Workshops und Fortbildungen, AI Sheets bei der Organisation von Evaluationsdaten oder Supervisionsnotizen. Der „Super Agent" kann darüber hinaus autonom an mehrstufigen Rechercheprojekten arbeiten.
+Mit AI Docs lassen sich strukturierte Berichte, Therapiepläne oder Fallzusammenfassungen als Entwürfe erstellen. Die Recherchefunktion durchsucht mehrere Quellen gleichzeitig und fasst sie in kompakten „Sparkpages“ zusammen, etwa zu neuen Therapieansätzen. AI Slides unterstützt bei Präsentationen für Workshops und Fortbildungen, AI Sheets bei der Organisation von Evaluationsdaten oder Supervisionsnotizen. Der „Super Agent“ kann darüber hinaus autonom an mehrstufigen Rechercheprojekten arbeiten.
 
 ## Datenschutz und ethische Überlegungen
 

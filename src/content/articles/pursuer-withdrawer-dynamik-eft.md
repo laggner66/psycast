@@ -29,8 +29,8 @@ Die EFT unterscheidet zwischen strategischen Verhaltensmustern (Protest, Rückzu
 
 ## Wie die EFT diese Dynamik auflöst
 
-Die Therapie setzt nicht primär am Verhalten an, sondern an der emotionalen Sicherheit. In einem strukturierten Prozess wird der Kreislauf verlangsamt, sekundäre Reaktionen werden zu primären Emotionen heruntergebrochen, beide Partner validieren die Beweggründe des anderen, und neue Reaktionswege werden eingeübt – etwa weniger Druck beim Pursuer und frühere Selbstmitteilung beim Withdrawer, bis hin zu offenen Bindungsbotschaften wie „Ich bin bei dir" oder „Ich brauche Nähe".
+Die Therapie setzt nicht primär am Verhalten an, sondern an der emotionalen Sicherheit. In einem strukturierten Prozess wird der Kreislauf verlangsamt, sekundäre Reaktionen werden zu primären Emotionen heruntergebrochen, beide Partner validieren die Beweggründe des anderen, und neue Reaktionswege werden eingeübt – etwa weniger Druck beim Pursuer und frühere Selbstmitteilung beim Withdrawer, bis hin zu offenen Bindungsbotschaften wie „Ich bin bei dir“ oder „Ich brauche Nähe“.
 
 ## Warum dieses Modell so wertvoll ist
 
-Es entlastet beide Partner, indem es Schuld durch Verständlichkeit ersetzt: Der Pursuer erkennt, dass er nicht „zu intensiv" ist, sondern seine Bindung schützt; der Withdrawer erkennt, dass er nicht gefühllos ist, sondern sich vor Überforderung schützt. Pursuer und Withdrawer sind keine Gegensätze, sondern zwei Arten, mit Angst umzugehen – und zwei Arten, Bindung zu bewahren.
+Es entlastet beide Partner, indem es Schuld durch Verständlichkeit ersetzt: Der Pursuer erkennt, dass er nicht „zu intensiv“ ist, sondern seine Bindung schützt; der Withdrawer erkennt, dass er nicht gefühllos ist, sondern sich vor Überforderung schützt. Pursuer und Withdrawer sind keine Gegensätze, sondern zwei Arten, mit Angst umzugehen – und zwei Arten, Bindung zu bewahren.

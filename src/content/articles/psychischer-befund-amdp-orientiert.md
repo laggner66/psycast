@@ -25,7 +25,7 @@ Bewusstsein und Orientierung, Aufmerksamkeit und Konzentration, formales Denken 
 
 ## Leitprinzipien für Formulierungen
 
-Beschreibend statt interpretierend („wirkt ängstlich" statt „ist feige"), in der Gegenwart formuliert, neutral und wertschätzend, auf Beobachtbarem basierend (Körpersprache, Tonfall, Inhalt) sowie kurz und klar – oft reicht ein Satz pro Kategorie.
+Beschreibend statt interpretierend („wirkt ängstlich“ statt „ist feige“), in der Gegenwart formuliert, neutral und wertschätzend, auf Beobachtbarem basierend (Körpersprache, Tonfall, Inhalt) sowie kurz und klar – oft reicht ein Satz pro Kategorie.
 
 ## Übungsfälle für die Ausbildung
 
