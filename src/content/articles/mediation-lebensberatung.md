@@ -24,7 +24,7 @@ Diese drei Haltungen sind keine Technik, sondern gelebte Grundhaltung. Sie schaf
 
 ## Dialog statt Diagnose
 
-Im Zentrum steht nicht die Frage „Was stimmt mit dir nicht?", sondern „Was brauchst du?". In der Mediation ist der Konflikt selten das eigentliche Problem – sondern die Art, wie darüber (nicht) gesprochen wird.
+Im Zentrum steht nicht die Frage „Was stimmt mit dir nicht?“, sondern „Was brauchst du?“. In der Mediation ist der Konflikt selten das eigentliche Problem – sondern die Art, wie darüber (nicht) gesprochen wird.
 
 ## Gesellschaftliche Relevanz
 

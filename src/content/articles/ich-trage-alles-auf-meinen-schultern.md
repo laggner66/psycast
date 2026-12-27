@@ -11,7 +11,7 @@ publishDate: "2025-04-09"
 
 *Einblicke in ein psychotherapeutisches Erstgespräch – anonymisiert für Ausbildungszwecke*
 
-Eine Klientin Mitte 50 kommt in psychischer Erschöpfung in die Praxis. Äußerlich gefasst, kippt sie im Gespräch schnell in eine Mischung aus Überforderung, Ohnmacht und innerer Leere: „Ich funktioniere einfach nur." „Ich war immer die, die stark war."
+Eine Klientin Mitte 50 kommt in psychischer Erschöpfung in die Praxis. Äußerlich gefasst, kippt sie im Gespräch schnell in eine Mischung aus Überforderung, Ohnmacht und innerer Leere: „Ich funktioniere einfach nur.“ „Ich war immer die, die stark war.“
 
 ## Biografischer Hintergrund
 
@@ -27,7 +27,7 @@ Im Gespräch werden mehrere für die Ausbildung relevante Muster sichtbar: die A
 
 ## Praxis-Tools
 
-Ressourcenaktivierung über einfache, positiv besetzte Tätigkeiten, das Definieren kleiner Mini-Ziele, systemische Fragetechniken wie „Was passiert, wenn Sie heute zum ersten Mal Nein sagen würden?" sowie körperbasierte Regulation durch progressive Muskelentspannung und Atemübungen.
+Ressourcenaktivierung über einfache, positiv besetzte Tätigkeiten, das Definieren kleiner Mini-Ziele, systemische Fragetechniken wie „Was passiert, wenn Sie heute zum ersten Mal Nein sagen würden?“ sowie körperbasierte Regulation durch progressive Muskelentspannung und Atemübungen.
 
 ## Fazit
 

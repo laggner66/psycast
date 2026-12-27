@@ -9,7 +9,7 @@ metaDescription: "Vortragshinweis: Prof. Dr. Thomas Bliesener über frühkindlic
 publishDate: "2024-11-09"
 ---
 
-Prof. Dr. Thomas Bliesener (Hannover/Göttingen) hielt am 21. Mai 2019 im Rahmen der öffentlichen Ringvorlesung „Das sogenannte Böse – Das Verbrechen aus interdisziplinärer Perspektive" an der Universität Göttingen einen Vortrag mit dem Titel „Beschädigte Seelen – Frühkindliche Sozialisationsstörungen und spätere Verhaltensstörungen".
+Prof. Dr. Thomas Bliesener (Hannover/Göttingen) hielt am 21. Mai 2019 im Rahmen der öffentlichen Ringvorlesung „Das sogenannte Böse – Das Verbrechen aus interdisziplinärer Perspektive“ an der Universität Göttingen einen Vortrag mit dem Titel „Beschädigte Seelen – Frühkindliche Sozialisationsstörungen und spätere Verhaltensstörungen“.
 
 Das Verbrechen ist allgegenwärtig in unserer Gesellschaft – täglich werden wir medial mit fiktionalen und realen Fällen von Kriminalität konfrontiert, und auch im politischen Raum wird das Thema verstärkt wahrgenommen. Die Ringvorlesung setzte dieser oft von momentanen Stimmungen geprägten öffentlichen Debatte eine grundlegendere, interdisziplinäre Betrachtung entgegen.
 

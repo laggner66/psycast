@@ -34,7 +34,7 @@ Stress entsteht oft dann, wenn die Anforderungen des Lebens die persönlichen Re
 
 ## Persönliche Stressverstärker
 
-Denkmuster wie „Sei perfekt!" oder „Sei stark!" verstärken empfundenen Stress oft erheblich. Der erste Schritt zur Veränderung ist, sich dieser Muster bewusst zu werden und eine realistischere, weniger belastende Perspektive einzunehmen.
+Denkmuster wie „Sei perfekt!“ oder „Sei stark!“ verstärken empfundenen Stress oft erheblich. Der erste Schritt zur Veränderung ist, sich dieser Muster bewusst zu werden und eine realistischere, weniger belastende Perspektive einzunehmen.
 
 ## Fazit
 

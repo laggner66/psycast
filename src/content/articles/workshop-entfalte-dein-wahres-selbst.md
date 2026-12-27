@@ -17,13 +17,13 @@ Ein Workshop für Menschen, die Selbstzweifel überwinden, Herausforderungen wie
 
 **Selbstreflexion und -akzeptanz:** Selbstwahrnehmung schärfen, Selbstmitgefühl entwickeln und persönliche Werte klären – unter anderem durch Meditation und ein Arbeitsblatt zu eigenen Werten.
 
-**Emotionale Kompetenz:** Gefühle wie Wut, Trauer oder Angst erkennen und regulieren, mit Techniken wie einem „Gefühls-ABC" und Achtsamkeitsstrategien für den Alltag.
+**Emotionale Kompetenz:** Gefühle wie Wut, Trauer oder Angst erkennen und regulieren, mit Techniken wie einem „Gefühls-ABC“ und Achtsamkeitsstrategien für den Alltag.
 
 **Stärkung von Beziehungen:** Gesunde Grenzen setzen, Kommunikations- und Konfliktfähigkeit stärken sowie unterstützende Netzwerke erkennen.
 
 **Persönliche Resilienz und Selbstfürsorge:** Ressourcen im Umgang mit Stress stärken und einen individuellen Selbstfürsorgeplan erstellen.
 
-**Integration und Zukunftsplanung:** Langfristige Veränderungen verankern und einen persönlichen Fahrplan für die nächsten Schritte entwickeln, unter anderem mit einer Visualisierungsübung „Mein Leben in 5 Jahren".
+**Integration und Zukunftsplanung:** Langfristige Veränderungen verankern und einen persönlichen Fahrplan für die nächsten Schritte entwickeln, unter anderem mit einer Visualisierungsübung „Mein Leben in 5 Jahren“.
 
 ## Besonderheiten
 

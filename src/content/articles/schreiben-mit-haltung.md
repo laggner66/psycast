@@ -9,7 +9,7 @@ metaDescription: "Vier KI-Prompt-Vorlagen für authentisches, SEO-optimiertes Sc
 publishDate: "2025-10-27"
 ---
 
-Texte werden heute nicht mehr nur von Menschen gelesen – sie werden auch von KI-Systemen verstanden, zitiert und weiterverarbeitet. Was früher „SEO" hieß, wird zunehmend zu einer feineren Kunst: dem Schreiben für Menschen und Maschinen zugleich. Für die psychotherapeutische und beratende Arbeit gilt dabei: Sprache bleibt Beziehung, und Haltung bleibt das Herzstück – KI ist nur so wertvoll, wie sie von menschlicher Authentizität getragen wird.
+Texte werden heute nicht mehr nur von Menschen gelesen – sie werden auch von KI-Systemen verstanden, zitiert und weiterverarbeitet. Was früher „SEO“ hieß, wird zunehmend zu einer feineren Kunst: dem Schreiben für Menschen und Maschinen zugleich. Für die psychotherapeutische und beratende Arbeit gilt dabei: Sprache bleibt Beziehung, und Haltung bleibt das Herzstück – KI ist nur so wertvoll, wie sie von menschlicher Authentizität getragen wird.
 
 ## Vier Prompt-Vorlagen für vier Kontexte
 

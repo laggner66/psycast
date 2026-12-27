@@ -76,7 +76,7 @@ bd) mindestens 80 AE „Krisenintervention“
 
 be) mindestens 24 AE "Rechtliche Fragen im Zusammenhang mit Lebens- und Sozialberatung" und
 
-bf) mindestens 16 AE „Betriebswirtschaftliche Grundlagen" und
+bf) mindestens 16 AE „Betriebswirtschaftliche Grundlagen“ und
 
 bg) mindestens 24 AE „Berufsethik und Berufsidentität“
 

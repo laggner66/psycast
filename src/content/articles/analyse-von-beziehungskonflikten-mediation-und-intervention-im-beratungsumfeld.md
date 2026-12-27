@@ -212,7 +212,7 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 
 ##### **2. Potenzielle Diagnosen des Ex-Partners (Markus)**
 
-- **F60.2 - Emotional instabile Persönlichkeitsstörung, impulsiver Typ**: Impulsives und manipulierendes Verhalten, das zu einer Verstärkung der Spannungen führt.
+- **F60.3 - Emotional instabile Persönlichkeitsstörung, impulsiver Typ**: Impulsives und manipulierendes Verhalten, das zu einer Verstärkung der Spannungen führt.
 - **Z73.4 - Unzulängliche soziale Fähigkeiten**: Schwierigkeiten im Umgang mit sozialen Beziehungen, insbesondere in der gemeinsamen Elternschaft.
 
 ##### **3. Potenzielle Diagnosen des neuen Partners (Alexander)**
@@ -220,5 +220,5 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 - **Z63.8 - Sonstige spezifizierte Probleme in Verbindung mit Bezugspersonen**: Die Konfliktsituation der Klientin mit ihrem Ex-Partner führt zu emotionaler Belastung in der neuen Partnerschaft.
 - **Z73.3 - Stress im Zusammenhang mit einer Lebensveränderung**: Die neue Lebenssituation durch die Partnerschaft und die Konflikte mit dem Ex-Partner führen zu Stress.
 - **F41.1 - Generalisierte Angststörung**: Alexander zeigt Anzeichen von Sorgen und Nervosität, die auf die instabile Situation mit der Klientin zurückzuführen sind, insbesondere wenn er unsicher ist, wie er mit den Konflikten umgehen soll.- **Z73.3 - Stress im Zusammenhang mit einer Lebensveränderung**: Die neue Lebenssituation durch die Partnerschaft und die Konflikte mit dem Ex-Partner führen zu Stress.
-- **F60.2 - Emotional instabile Persönlichkeitsstörung, impulsiver Typ**: Impulsives und manipulierendes Verhalten, das zu einer Verstärkung der Spannungen führt.
+- **F60.3 - Emotional instabile Persönlichkeitsstörung, impulsiver Typ**: Impulsives und manipulierendes Verhalten, das zu einer Verstärkung der Spannungen führt.
 - **Z73.4 - Unzulängliche soziale Fähigkeiten**: Schwierigkeiten im Umgang mit sozialen Beziehungen, insbesondere in der gemeinsamen Elternschaft.

@@ -10,9 +10,9 @@ metaDescription: "LRS verstehen statt sich klein fühlen: Warum eine Lese-Rechts
 publishDate: "2025-11-22"
 ---
 
-*Du bist nicht „gestört". Dein Gehirn arbeitet anders – und das hat Stärken.*
+*Du bist nicht „gestört“. Dein Gehirn arbeitet anders – und das hat Stärken.*
 
-Viele Jugendliche mit der Diagnose LRS (Lese- und Rechtschreibstörung, ICD-11 F81.0) erleben zunächst vor allem Selbstzweifel: „Etwas stimmt mit mir nicht", „die anderen können das, warum ich nicht?" Ein Blick auf das, was wirklich stimmt, kann diese Last nehmen.
+Viele Jugendliche mit der Diagnose LRS (Lese- und Rechtschreibstörung, ICD-11 F81.0) erleben zunächst vor allem Selbstzweifel: „Etwas stimmt mit mir nicht“, „die anderen können das, warum ich nicht?“ Ein Blick auf das, was wirklich stimmt, kann diese Last nehmen.
 
 ## LRS sagt nichts über Intelligenz aus
 
@@ -24,7 +24,7 @@ Viele Jugendliche mit LRS sind besonders gut darin, sich Dinge bildlich vorzuste
 
 ## Woher Stigmatisierung kommt
 
-Wenn jemand irritiert reagiert, sagt das etwas über dessen Wissensstand aus – nicht über den eigenen Wert. Klarheit schafft Respekt: „Ich lese anders, ich brauche manchmal länger, sonst passt alles."
+Wenn jemand irritiert reagiert, sagt das etwas über dessen Wissensstand aus – nicht über den eigenen Wert. Klarheit schafft Respekt: „Ich lese anders, ich brauche manchmal länger, sonst passt alles.“
 
 ## Bekannte Beispiele
 
@@ -36,4 +36,4 @@ Texte hören statt lesen, Rechtschreib-Tools nutzen, Lernpausen anders setzen, W
 
 ## Fazit
 
-Mit LRS ist man vollwertig, normal und trägt Fähigkeiten in sich, die andere oft übersehen. Es braucht keine Anpassung, um „richtig" zu sein – der eigene Weg darf ein anderer sein.
+Mit LRS ist man vollwertig, normal und trägt Fähigkeiten in sich, die andere oft übersehen. Es braucht keine Anpassung, um „richtig“ zu sein – der eigene Weg darf ein anderer sein.

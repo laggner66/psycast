@@ -205,7 +205,7 @@ Die Analyse des Gesprächs zwischen Aylin und Jonas ermöglicht es, verschiedene
 - „Liebe bedeutet, Opfer zu bringen und durchzuhalten, auch wenn ich unglücklich bin.“
 - „Es wäre selfish, meine Bedürfnisse in den Vordergrund zu stellen.“
 - „Wenn ich mich öffne, werde ich verletzt.“
-- „Ich bin alleine verantwortlich für den Fortbestand dieser Familie."
+- „Ich bin alleine verantwortlich für den Fortbestand dieser Familie.“
 
 ### 6. Psychotherapeutische Ansätze und Zeitrahmen
 

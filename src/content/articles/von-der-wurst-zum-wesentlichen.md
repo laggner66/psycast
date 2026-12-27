@@ -9,7 +9,7 @@ metaDescription: "Praxisimpuls für Ausbildungsgruppen: Körpersignale, Essverha
 publishDate: "2025-05-22"
 ---
 
-*Für Klient:innen, die „eigentlich eh alles wissen", aber nicht ins Tun kommen – und für Berater:innen, die ihren eigenen Alltag bewusster gestalten möchten.*
+*Für Klient:innen, die „eigentlich eh alles wissen“, aber nicht ins Tun kommen – und für Berater:innen, die ihren eigenen Alltag bewusster gestalten möchten.*
 
 ## Körperliche Signale ernst nehmen
 

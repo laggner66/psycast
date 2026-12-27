@@ -12,11 +12,11 @@ publishDate: "2025-05-05"
 
 *Mehr als nur Geschichten erzählen*
 
-„Ich bin, was ich geworden bin – durch das, was ich erlebt, erinnert, verstanden und verwandelt habe." In kaum einem Feld ist das eigene Leben so bedeutend wie in der psychosozialen Beratung – nicht nur als Ressource, sondern als Werkzeug zur Empathie und Selbsterkenntnis. Biografiearbeit ist die strukturierte, achtsame Beschäftigung mit der eigenen Lebensgeschichte: Sie hilft, Sinnzusammenhänge zu entdecken, Ressourcen zu erkennen und Brüche zu integrieren.
+„Ich bin, was ich geworden bin – durch das, was ich erlebt, erinnert, verstanden und verwandelt habe.“ In kaum einem Feld ist das eigene Leben so bedeutend wie in der psychosozialen Beratung – nicht nur als Ressource, sondern als Werkzeug zur Empathie und Selbsterkenntnis. Biografiearbeit ist die strukturierte, achtsame Beschäftigung mit der eigenen Lebensgeschichte: Sie hilft, Sinnzusammenhänge zu entdecken, Ressourcen zu erkennen und Brüche zu integrieren.
 
 ## Im Licht von Carl Rogers
 
-Carl Rogers sah den Menschen als ein Wesen, das sich aus sich selbst heraus in Richtung Wachstum und Authentizität entfalten möchte. Sein Konzept der Selbstaktualisierung findet in der Biografiearbeit einen Resonanzraum: Durch bewusstes Nachspüren und Deuten persönlicher Erfahrungen können Menschen ihre Lebensmuster erkennen und neue Perspektiven auf die Gegenwart entwickeln. Rogers formulierte es so: „The curious paradox is that when I accept myself just as I am, then I can change."
+Carl Rogers sah den Menschen als ein Wesen, das sich aus sich selbst heraus in Richtung Wachstum und Authentizität entfalten möchte. Sein Konzept der Selbstaktualisierung findet in der Biografiearbeit einen Resonanzraum: Durch bewusstes Nachspüren und Deuten persönlicher Erfahrungen können Menschen ihre Lebensmuster erkennen und neue Perspektiven auf die Gegenwart entwickeln. Rogers formulierte es so: „The curious paradox is that when I accept myself just as I am, then I can change.“
 
 ## Fünf Perspektiven
 

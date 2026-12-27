@@ -13,6 +13,6 @@ TurboScribe ist ein KI-gestützter Transkriptionsdienst, der Audio- und Videodat
 
 Das Tool eignet sich gut für die Transkription von Meetings, Interviews und Podcasts, da es auch Sprechererkennung bietet. Alle Dateien und Transkriptionen bleiben verschlüsselt und privat.
 
-TurboScribe bietet eine kostenlose Version mit bis zu drei 30-minütigen Dateien pro Tag sowie eine „Unlimited"-Version für 10 USD pro Monat (bzw. 120 USD jährlich), die Dateien bis zu 10 Stunden Länge transkribiert und Exporte in PDF, DOCX und SRT ermöglicht.
+TurboScribe bietet eine kostenlose Version mit bis zu drei 30-minütigen Dateien pro Tag sowie eine „Unlimited“-Version für 10 USD pro Monat (bzw. 120 USD jährlich), die Dateien bis zu 10 Stunden Länge transkribiert und Exporte in PDF, DOCX und SRT ermöglicht.
 
 Insgesamt ist TurboScribe ein kostengünstiges, flexibles und sicheres Werkzeug für Nutzer:innen mit hohem Transkriptionsbedarf, ob geschäftlich oder akademisch.

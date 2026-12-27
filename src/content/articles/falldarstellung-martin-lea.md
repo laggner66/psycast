@@ -11,7 +11,7 @@ publishDate: "2024-10-19"
 
 *Falldarstellung für die Lebensberaterausbildung (anonymisiert)*
 
-Ein anonymisiertes Paar – hier „Martin" und „Lea" genannt – befindet sich in einer tiefen Beziehungskrise und sucht Unterstützung durch Mediation beziehungsweise Lebensberatung. Im Zentrum steht die ungeklärte Zukunft der Beziehung und der Umgang mit einer gemeinsamen Immobilie samt Kreditverpflichtung.
+Ein anonymisiertes Paar – hier „Martin“ und „Lea“ genannt – befindet sich in einer tiefen Beziehungskrise und sucht Unterstützung durch Mediation beziehungsweise Lebensberatung. Im Zentrum steht die ungeklärte Zukunft der Beziehung und der Umgang mit einer gemeinsamen Immobilie samt Kreditverpflichtung.
 
 ## Hintergrund und Dynamik
 

@@ -11,11 +11,11 @@ publishDate: "2025-05-06"
 
 *Das Fokus-Denken als Werkzeug in der psychosozialen Beratung*
 
-In der psychosozialen Beratung begegnet ein Thema besonders häufig: ständiges Grübeln. Was zunächst als „Nachdenken" beginnt, wird bei manchen zur Gedankenspirale ohne Ausgang – das Denken kreist um dieselben Themen, oft stundenlang, besonders nachts. Für Berater:innen stellt sich die Frage, wie sie Menschen in solchen Gedankenschleifen begleiten können, ohne zu pathologisieren oder zu überfordern.
+In der psychosozialen Beratung begegnet ein Thema besonders häufig: ständiges Grübeln. Was zunächst als „Nachdenken“ beginnt, wird bei manchen zur Gedankenspirale ohne Ausgang – das Denken kreist um dieselben Themen, oft stundenlang, besonders nachts. Für Berater:innen stellt sich die Frage, wie sie Menschen in solchen Gedankenschleifen begleiten können, ohne zu pathologisieren oder zu überfordern.
 
 ## Was Grübeln von Reflexion unterscheidet
 
-Während Reflexion zu Einsicht, Handlung oder innerer Ruhe führen kann, ist Grübeln unproduktiv: dieselben Inhalte wiederholen sich, verbunden mit dem Wunsch nach Kontrolle („Wenn ich nur genug nachdenke, finde ich die Lösung"), Selbstabwertung und emotionaler Erschöpfung. Die Beratung sollte dabei nicht pathologisieren, sondern die Funktion hinter dem Grübeln verstehen – es schützt oft vor emotionaler Überflutung oder Schuldgefühlen.
+Während Reflexion zu Einsicht, Handlung oder innerer Ruhe führen kann, ist Grübeln unproduktiv: dieselben Inhalte wiederholen sich, verbunden mit dem Wunsch nach Kontrolle („Wenn ich nur genug nachdenke, finde ich die Lösung“), Selbstabwertung und emotionaler Erschöpfung. Die Beratung sollte dabei nicht pathologisieren, sondern die Funktion hinter dem Grübeln verstehen – es schützt oft vor emotionaler Überflutung oder Schuldgefühlen.
 
 ## Der Beratungsansatz: Fokus-Denken
 
@@ -23,7 +23,7 @@ Fokus-Denken ist ein alltagstauglicher Zugang zur Gedankenklärung, der mentalen
 
 ## Praxisbeispiele
 
-Bei einer alleinerziehenden Mutter mit dem Gedanken „Ich werde meinen Kindern nicht gerecht" half der Fokus auf eine konkret machbare Handlung heute – etwa zehn Minuten bewusstes Spielen – und stärkte das Gefühl von Selbstwirksamkeit. Bei Trennungsschmerz und dem Gedanken „Ich hätte mich anders verhalten müssen" (als nicht beeinflussbar bewertet) brachte ein Gespräch mit einer Freundin und ein symbolischer Abschluss Entlastung durch Handlung statt weiterem Grübeln.
+Bei einer alleinerziehenden Mutter mit dem Gedanken „Ich werde meinen Kindern nicht gerecht“ half der Fokus auf eine konkret machbare Handlung heute – etwa zehn Minuten bewusstes Spielen – und stärkte das Gefühl von Selbstwirksamkeit. Bei Trennungsschmerz und dem Gedanken „Ich hätte mich anders verhalten müssen“ (als nicht beeinflussbar bewertet) brachte ein Gespräch mit einer Freundin und ein symbolischer Abschluss Entlastung durch Handlung statt weiterem Grübeln.
 
 ## Für die Ausbildung
 

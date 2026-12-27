@@ -9,7 +9,7 @@ metaDescription: "Die Dialektik-Übung: eine körperorientierte Methode aus dem 
 publishDate: "2025-05-29"
 ---
 
-Viele Menschen kennen das Gefühl, zwischen zwei Polen hin- und hergerissen zu sein – zwischen Sicherheit und Abenteuer, zwischen Karriere und Familie, zwischen dem Wunsch anzukommen und dem Drang aufzubrechen. Carl Rogers formulierte dazu: „Der Organismus weiß mehr, als der Verstand begreift."
+Viele Menschen kennen das Gefühl, zwischen zwei Polen hin- und hergerissen zu sein – zwischen Sicherheit und Abenteuer, zwischen Karriere und Familie, zwischen dem Wunsch anzukommen und dem Drang aufzubrechen. Carl Rogers formulierte dazu: „Der Organismus weiß mehr, als der Verstand begreift.“
 
 ## Die Grundidee
 

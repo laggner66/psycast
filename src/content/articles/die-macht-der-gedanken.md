@@ -16,7 +16,7 @@ Unsere Gedanken beeinflussen unser Leben, unser Handeln und sogar unsere Gesundh
 
 Bis in die Mitte des 20. Jahrhunderts ging man davon aus, dass das Gehirn ab dem Erwachsenenalter eine feste Struktur besitzt. Tatsächlich ist es sehr formbar und passt sich permanent an neue Erfahrungen an – ein Prozess namens Neuroplastizität. Häufig genutzte Gedankenpfade werden gestärkt, ähnlich einer oft befahrenen Straße, während seltener genutzte verkümmern.
 
-## Die „innere Apotheke"
+## Die „innere Apotheke“
 
 Je nach Gedanken schütten wir unterschiedliche Botenstoffe aus: belastende Gedanken können die Stressachse aktivieren (Adrenalin, Cortisol), angenehme Vorstellungen und Erwartungen können Belohnungs- und Beruhigungssysteme ansprechen. Ganz so einfach wie „positiver Gedanke gleich Serotonin“ ist es allerdings nicht. Der Placebo-Effekt zeigt eindrücklich, wie Erwartungen selbst ohne Wirkstoffzufuhr Linderung auslösen können – ein Beispiel dafür, wie Gedanken auf körperliche Prozesse einwirken.
 
@@ -30,7 +30,7 @@ Achtsamkeit – bewusst im Moment zu sein – aktiviert das Gehirn und stärkt n
 
 ## Ausblick: Gehirn-Maschine-Schnittstellen
 
-Neue Technologien wandeln Hirnaktivität zunehmend in digitale Befehle um – etwa um gelähmten Menschen mehr Selbstbestimmung zu ermöglichen. Diese Entwicklungen werfen zugleich ethische Fragen auf, mit denen sich einzelne Länder bereits im Rahmen von „Neurorechten" auseinandersetzen.
+Neue Technologien wandeln Hirnaktivität zunehmend in digitale Befehle um – etwa um gelähmten Menschen mehr Selbstbestimmung zu ermöglichen. Diese Entwicklungen werfen zugleich ethische Fragen auf, mit denen sich einzelne Länder bereits im Rahmen von „Neurorechten“ auseinandersetzen.
 
 ## Fazit
 
