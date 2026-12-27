@@ -96,25 +96,12 @@ Was wir von Herrn B. lernen können: Dass Nähe nicht bedeutet, alles miteinande
 
 #### 🧘‍♂️ Praxisnahe Tools
 
-Übung
-
-Ziel
-
-10-Minuten-Protokoll
-
-Selbstfürsorge sichtbar machen
-
-Atem-Stopp-Technik
-
-Sofortintervention bei Kritik
-
-Körperwahrnehmung
-
-Spannungsregulation
-
-Humor-Tagebuch
-
-Leichtigkeit & Perspektivenwechsel
+| Übung | Ziel |
+| --- | --- |
+| 10-Minuten-Protokoll | Selbstfürsorge sichtbar machen |
+| Atem-Stopp-Technik | Sofortintervention bei Kritik |
+| Körperwahrnehmung | Spannungsregulation |
+| Humor-Tagebuch | Leichtigkeit & Perspektivenwechsel |
 
 **Didaktischer Hinweis:** Der Fall eignet sich gut zur Diskussion folgender Ausbildungsthemen:
 
@@ -168,25 +155,12 @@ Leichtigkeit & Perspektivenwechsel
 
 #### 🤝 **Abgrenzung zur Psychotherapie**
 
-Lebensberatung
-
-Psychotherapie
-
-Fokus auf Gegenwart und Zukunft
-
-Integration biografischer & unbewusster Anteile
-
-Keine Krankheitsbehandlung
-
-Arbeit an Störungen & innerpsychischen Konflikten
-
-Lösungs- & ressourcenorientiert
-
-Prozess- und tiefenorientiert
-
-Klar strukturiert, zeitlich begrenzt
-
-Offen in Tiefe und Dauer
+| Lebensberatung | Psychotherapie |
+| --- | --- |
+| Fokus auf Gegenwart und Zukunft | Integration biografischer & unbewusster Anteile |
+| Keine Krankheitsbehandlung | Arbeit an Störungen & innerpsychischen Konflikten |
+| Lösungs- & ressourcenorientiert | Prozess- und tiefenorientiert |
+| Klar strukturiert, zeitlich begrenzt | Offen in Tiefe und Dauer |
 
 #### 💬 Fazit
 

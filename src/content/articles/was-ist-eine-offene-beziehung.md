@@ -45,85 +45,31 @@ Damit eine offene Beziehung gelingen kann, braucht es:
 
 #### ✅ Chancen
 
-Bereich
-
-Potenzial
-
-**Sexuelle Freiheit**
-
-Lust leben ohne Heimlichkeit; neue Körperlichkeit erleben
-
-**Ehrlichkeit**
-
-Keine Doppelmoral – alles ist abgesprochen
-
-**Persönliches Wachstum**
-
-Auseinandersetzung mit Eifersucht, Besitzdenken und Autonomie
-
-**Langzeit-Paarbindung**
-
-Öffnung als Impuls gegen sexuelle Routine
+| Bereich | Potenzial |
+| --- | --- |
+| **Sexuelle Freiheit** | Lust leben ohne Heimlichkeit; neue Körperlichkeit erleben |
+| **Ehrlichkeit** | Keine Doppelmoral – alles ist abgesprochen |
+| **Persönliches Wachstum** | Auseinandersetzung mit Eifersucht, Besitzdenken und Autonomie |
+| **Langzeit-Paarbindung** | Öffnung als Impuls gegen sexuelle Routine |
 
 #### ❌ Risiken
 
-Bereich
-
-Schwierigkeit
-
-**Eifersucht & Unsicherheit**
-
-Was, wenn Gefühle entstehen? Was, wenn Vergleiche auftauchen?
-
-**Unausgesprochene Erwartungen**
-
-Oft fehlt ein gemeinsames „Regelwerk“
-
-**"Tarnmodell" bei Beziehungskrisen**
-
-Öffnung als Versuch, Untreue zu legitimieren – ohne wirkliche Beziehungsarbeit
-
-**Unbewusste Machtspiele**
-
-Wer darf mehr? Wer kontrolliert? Das kann toxisch werden
+| Bereich | Schwierigkeit |
+| --- | --- |
+| **Eifersucht & Unsicherheit** | Was, wenn Gefühle entstehen? Was, wenn Vergleiche auftauchen? |
+| **Unausgesprochene Erwartungen** | Oft fehlt ein gemeinsames „Regelwerk“ |
+| **"Tarnmodell" bei Beziehungskrisen** | Öffnung als Versuch, Untreue zu legitimieren – ohne wirkliche Beziehungsarbeit |
+| **Unbewusste Machtspiele** | Wer darf mehr? Wer kontrolliert? Das kann toxisch werden |
 
 ### 🧩 Offene Beziehung vs. Polyamorie – Was ist der Unterschied?
 
-Merkmal
-
-Offene Beziehung
-
-Polyamorie
-
-**Zentrale Beziehung**
-
-Ja, emotional exklusiv
-
-Nicht zwingend
-
-**Sexuelle Offenheit**
-
-Im Vordergrund
-
-Teilaspekt
-
-**Emotionale Beziehungen zu Dritten**
-
-meist ausgeschlossen
-
-erlaubt und gewünscht
-
-**Hierarchien**
-
-meist deutlich („wir zwei sind das Paar“)
-
-variabel – egalitär oder mit Prioritäten
-
-**Beziehungsarbeit**
-
-Fokus auf Paarabsprachen
-
-Fokus auf Netzwerkdynamik
+| Merkmal | Offene Beziehung | Polyamorie |
+| --- | --- | --- |
+| **Zentrale Beziehung** | Ja, emotional exklusiv | Nicht zwingend |
+| **Sexuelle Offenheit** | Im Vordergrund | Teilaspekt |
+| **Emotionale Beziehungen zu Dritten** | meist ausgeschlossen | erlaubt und gewünscht |
+| **Hierarchien** | meist deutlich („wir zwei sind das Paar“) | variabel – egalitär oder mit Prioritäten |
+| **Beziehungsarbeit** | Fokus auf Paarabsprachen | Fokus auf Netzwerkdynamik |
 
 ### 🧭 Therapeutische Erfahrung: Wann funktioniert’s – wann nicht?
 

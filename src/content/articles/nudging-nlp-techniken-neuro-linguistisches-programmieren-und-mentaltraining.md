@@ -38,53 +38,13 @@ Nudging, NLP-Techniken (Neuro-Linguistisches Programmieren) und Mentaltraining s
 
 #### Vergleich und Zusammenspiel
 
-Aspekt
-
-Nudging
-
-NLP-Techniken
-
-Mentaltraining
-
-**Ansatz**
-
-Äußere Umgebung wird verändert
-
-Veränderung innerer Gedankenmuster
-
-Aufbau mentaler Stärke und Resilienz
-
-**Einfluss**
-
-Subtil, meist unbewusst
-
-Direkt, mit Fokus auf Kommunikation
-
-Bewusst, oft durch Visualisierung
-
-**Anwendung**
-
-Gesundheit, Marketing, Politik
-
-Coaching, Therapie, Verkauf
-
-Sport, persönliche Entwicklung
-
-**Nachhaltigkeit**
-
-Eher kurzfristig, umfeldabhängig
-
-Individuell, kann langfristig wirken
-
-Langfristig, erfordert Übung
-
-**Wissenschaftliche Grundlage**
-
-Verhaltensökonomik
-
-Umstritten, variierende Evidenz
-
-Starke psychologische Grundlage
+| Aspekt | Nudging | NLP-Techniken | Mentaltraining |
+| --- | --- | --- | --- |
+| **Ansatz** | Äußere Umgebung wird verändert | Veränderung innerer Gedankenmuster | Aufbau mentaler Stärke und Resilienz |
+| **Einfluss** | Subtil, meist unbewusst | Direkt, mit Fokus auf Kommunikation | Bewusst, oft durch Visualisierung |
+| **Anwendung** | Gesundheit, Marketing, Politik | Coaching, Therapie, Verkauf | Sport, persönliche Entwicklung |
+| **Nachhaltigkeit** | Eher kurzfristig, umfeldabhängig | Individuell, kann langfristig wirken | Langfristig, erfordert Übung |
+| **Wissenschaftliche Grundlage** | Verhaltensökonomik | Umstritten, variierende Evidenz | Starke psychologische Grundlage |
 
 #### Fazit
 

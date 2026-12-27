@@ -97,53 +97,15 @@ Der physikalische Trick – Nägel, die sich gegenseitig tragen – wird zum Sym
 
 ### 7. Zusammenfassung der Lernaspekte
 
-Resilienzfaktor
-
-Erfahrung in der Übung
-
-Erkenntnis
-
-Akzeptanz
-
-Unklare Regeln annehmen
-
-Realität statt Wunschdenken
-
-Selbstwirksamkeit
-
-Handeln statt Warten
-
-Ich kann gestalten
-
-Emotionale Regulation
-
-Frust durchleben
-
-Gefühle halten lernen
-
-Kognitive Flexibilität
-
-Perspektivenwechsel
-
-Neues Denken ermöglicht Lösungen
-
-Beziehung
-
-Miteinander statt Allein
-
-Wir tragen einander
-
-Optimismus
-
-„Wenn er uns die Aufgabe stellt, wird’s gehen“
-
-Vertrauen ins Gelingen
-
-Sinn
-
-„Man weiß nie, ob man beim Rohr oder beim Diamanten ist“
-
-Sinn entsteht im Nachhinein
+| Resilienzfaktor | Erfahrung in der Übung | Erkenntnis |
+| --- | --- | --- |
+| Akzeptanz | Unklare Regeln annehmen | Realität statt Wunschdenken |
+| Selbstwirksamkeit | Handeln statt Warten | Ich kann gestalten |
+| Emotionale Regulation | Frust durchleben | Gefühle halten lernen |
+| Kognitive Flexibilität | Perspektivenwechsel | Neues Denken ermöglicht Lösungen |
+| Beziehung | Miteinander statt Allein | Wir tragen einander |
+| Optimismus | „Wenn er uns die Aufgabe stellt, wird’s gehen“ | Vertrauen ins Gelingen |
+| Sinn | „Man weiß nie, ob man beim Rohr oder beim Diamanten ist“ | Sinn entsteht im Nachhinein |
 
 ### 8. Fazit
 

@@ -30,29 +30,13 @@ Selten, aber tiefgreifend. Menschen mit NPS weisen ein fragiles Selbstwertsystem
 
 ### 🧠 Narzissmus verstehen: Außen vs. Innen
 
-**Außenwirkung**
-
-**Innere Realität**
-
-Großspurigkeit, Geltungsdrang
-
-Tiefer Selbstwertmangel
-
-Kritikempfindlichkeit
-
-Angst vor Entwertung
-
-Mangel an echter Empathie
-
-Unfähigkeit, andere emotional zu erfassen
-
-Manipulatives Verhalten
-
-Bedürfnis nach Kontrolle & Sicherheit
-
-Abwertung anderer (z. B. im Streit)
-
-Schutz vor eigener Scham oder innerer Leere
+| Außenwirkung | Innere Realität |
+| --- | --- |
+| Großspurigkeit, Geltungsdrang | Tiefer Selbstwertmangel |
+| Kritikempfindlichkeit | Angst vor Entwertung |
+| Mangel an echter Empathie | Unfähigkeit, andere emotional zu erfassen |
+| Manipulatives Verhalten | Bedürfnis nach Kontrolle & Sicherheit |
+| Abwertung anderer (z. B. im Streit) | Schutz vor eigener Scham oder innerer Leere |
 
 ### 🔄 Narzisstische Dynamiken in Beziehungen
 
@@ -101,21 +85,11 @@ Eine **narzisstische Kränkung** entsteht, wenn das Selbstwertgefühl massiv bed
 
 ### 🧬 Gesund vs. ungesund: Eine wichtige Unterscheidung
 
-**Gesunder Narzissmus**
-
-**Ungesunder Narzissmus**
-
-Selbstwert & Stolz
-
-Selbstüberschätzung
-
-Grenzen & Selbstfürsorge
-
-Kontrolle & Manipulation
-
-Empathie vorhanden
-
-Mangel an echter Resonanz
+| Gesunder Narzissmus | Ungesunder Narzissmus |
+| --- | --- |
+| Selbstwert & Stolz | Selbstüberschätzung |
+| Grenzen & Selbstfürsorge | Kontrolle & Manipulation |
+| Empathie vorhanden | Mangel an echter Resonanz |
 
 Jeder Mensch trägt narzisstische Anteile in sich – das ist normal. Problematisch wird es, wenn:
 

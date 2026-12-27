@@ -84,21 +84,11 @@ Er sagt also:👉 **Das Problem liegt nicht nur im Verhalten, sondern in einem t
 
 ### 2. Vergleich zu Watzlawick
 
-Watzlawick
-
-Kopp-Wichmann
-
-Betonung auf Kommunikation und Systemdynamik.
-
-Betonung auf unbewusste psychische Schutzmuster.
-
-Fokus: „Was verschlimmert das Problem von außen?“
-
-Fokus: „Was in dir selbst hält das Problem am Leben?“
-
-Typisch systemischer, interaktionaler Ansatz.
-
-Typisch tiefenpsychologisch geprägter Ansatz.
+| Watzlawick | Kopp-Wichmann |
+| --- | --- |
+| Betonung auf Kommunikation und Systemdynamik. | Betonung auf unbewusste psychische Schutzmuster. |
+| Fokus: „Was verschlimmert das Problem von außen?“ | Fokus: „Was in dir selbst hält das Problem am Leben?“ |
+| Typisch systemischer, interaktionaler Ansatz. | Typisch tiefenpsychologisch geprägter Ansatz. |
 
 Beide haben Recht – sie schauen nur aus verschiedenen Ebenen auf dasselbe menschliche Phänomen: **Wir lösen Probleme manchmal auf eine Weise, die neue oder tiefere Probleme schafft.**
 
@@ -181,21 +171,11 @@ Deshalb bringt es nichts, immer neue Theorien zu bauen oder neue Lösungen zu su
 
 Das passt wunderschön zu unserem bisherigen Bogen:
 
-Perspektive
-
-Bild
-
-Watzlawick
-
-Mehr vom Gleichen verschärft das Problem
-
-Kopp-Wichmann
-
-Schutzmuster blockieren echte Veränderung
-
-Wittgenstein
-
-Denk- und Sprachmuster verhindern Klarheit und Freiheit
+| Perspektive | Bild |
+| --- | --- |
+| Watzlawick | Mehr vom Gleichen verschärft das Problem |
+| Kopp-Wichmann | Schutzmuster blockieren echte Veränderung |
+| Wittgenstein | Denk- und Sprachmuster verhindern Klarheit und Freiheit |
 
 Wittgenstein geht noch radikaler:
 
@@ -244,21 +224,11 @@ Kurz gesagt:➡️ **Lösungen sind da – wir müssen lernen, sie zu entdecken,
 
 Jetzt wird es richtig schön rund:
 
-Name
-
-Haltung zur Lösung
-
-**Watzlawick**
-
-Mehr desselben verschärft das Problem. Lösung braucht ein Umdenken.
-
-**Wittgenstein**
-
-Denk- und Sprachmuster verstellen die Sicht. Lösung liegt im Perspektivwechsel.
-
-**Isert**
-
-Lösungen sind schon überall da – wenn du deinen Blick weitest.
+| Name | Haltung zur Lösung |
+| --- | --- |
+| **Watzlawick** | Mehr desselben verschärft das Problem. Lösung braucht ein Umdenken. |
+| **Wittgenstein** | Denk- und Sprachmuster verstellen die Sicht. Lösung liegt im Perspektivwechsel. |
+| **Isert** | Lösungen sind schon überall da – wenn du deinen Blick weitest. |
 
 **Alle drei eint:** Nicht Anstrengung und Wiederholung bringen uns weiter, sondern **ein neues, offenes Sehen**.
 
@@ -415,29 +385,13 @@ Roland Kopp beschreibt treffend, dass diese Mechanismen **unbewusst** ablaufen:
 
 Diese Betrachtung lässt sich auf viele Lebensbereiche anwenden:
 
-Symptom
-
-Unbewusste Schutzfunktion
-
-Angststörung
-
-Schutz vor unkontrollierbaren Situationen
-
-Depression
-
-Rückzug als Schutz vor Überforderung
-
-Essstörung
-
-Kontrolle über eigene Grenzen
-
-Süchte
-
-Flucht aus unerträglichen Gefühlen
-
-Perfektionismus
-
-Vermeidung von Kritik und Ablehnung
+| Symptom | Unbewusste Schutzfunktion |
+| --- | --- |
+| Angststörung | Schutz vor unkontrollierbaren Situationen |
+| Depression | Rückzug als Schutz vor Überforderung |
+| Essstörung | Kontrolle über eigene Grenzen |
+| Süchte | Flucht aus unerträglichen Gefühlen |
+| Perfektionismus | Vermeidung von Kritik und Ablehnung |
 
 **In allen Fällen** ist das Symptom **nicht „böse“ oder „dumm“, sondern sinnvoll** – wenn auch auf eine für das Leben limitierende Weise.
 

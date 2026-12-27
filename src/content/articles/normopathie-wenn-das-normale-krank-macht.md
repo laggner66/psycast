@@ -69,25 +69,12 @@ Maaz sieht die Ursache in der frühen Kindheit:
 
 ### 🔧 Methoden-Impulse für die Ausbildung & Praxis
 
-Ebene
-
-Interventionen
-
-Kognitiv
-
-Wertearbeit, Glaubenssätze hinterfragen („Ich muss immer stark sein“)
-
-Emotional
-
-Inneres Kind-Arbeit, Trauer um das Verlorene Selbst
-
-Systemisch
-
-Herkunftsfamilienanalyse: Wer durfte echt sein? Wer musste sich anpassen?
-
-Körperlich
-
-Achtsamkeit, Körperwahrnehmung, Abgrenzungsübungen
+| Ebene | Interventionen |
+| --- | --- |
+| Kognitiv | Wertearbeit, Glaubenssätze hinterfragen („Ich muss immer stark sein“) |
+| Emotional | Inneres Kind-Arbeit, Trauer um das Verlorene Selbst |
+| Systemisch | Herkunftsfamilienanalyse: Wer durfte echt sein? Wer musste sich anpassen? |
+| Körperlich | Achtsamkeit, Körperwahrnehmung, Abgrenzungsübungen |
 
 ### 🧠 Reflexionsfragen für Ausbildung & Supervision
 
@@ -137,15 +124,11 @@ Das **Größenklein** ist die gegenteilige Ausprägung – aber mit gleicher Wur
 
 Hier schließt sich der Kreis:
 
-**Kernidee**
-
-**Normopathie = gesellschaftlich akzeptierte Störung der Selbstregulation**
-
-Das Größenselbst wird **bewundert**: Leistung, Disziplin, Erfolg – „normal“
-
-Das Größenklein wird **toleriert**: Anpassung, Rückzug, Unterordnung – „unauffällig“
-
-Beides verhindert echte Selbstbegegnung, Bedürfnisäußerung, Entwicklung
+| Kernidee | Normopathie = gesellschaftlich akzeptierte Störung der Selbstregulation |
+| --- | --- |
+| Das Größenselbst wird **bewundert**: Leistung, Disziplin, Erfolg – „normal“ |  |
+| Das Größenklein wird **toleriert**: Anpassung, Rückzug, Unterordnung – „unauffällig“ |  |
+| Beides verhindert echte Selbstbegegnung, Bedürfnisäußerung, Entwicklung |  |
 
 > **Normopathie ist die kollektive Bühne**, auf der das Größenselbst und das Größenklein als „funktional“ gelten – obwohl sie Zeichen einer tiefen inneren Not sind.
 
@@ -169,21 +152,11 @@ Beides verhindert echte Selbstbegegnung, Bedürfnisäußerung, Entwicklung
 
 ### 🧩 Zusammenfassung
 
-**Begriff**
-
-**Beschreibung**
-
-Größenselbst
-
-Narzisstisch überhöht, kompensierend, leistungsgetrieben
-
-Größenklein
-
-Unterwürfig, selbstentwertend, abhängig
-
-Normopathie
-
-Gesellschaftlich getragene Pathologie – beide Muster gelten als „normal“
+| Begriff | Beschreibung |
+| --- | --- |
+| Größenselbst | Narzisstisch überhöht, kompensierend, leistungsgetrieben |
+| Größenklein | Unterwürfig, selbstentwertend, abhängig |
+| Normopathie | Gesellschaftlich getragene Pathologie – beide Muster gelten als „normal“ |
 
 👉 **Beide sind Überlebensreaktionen** auf emotionale Mangelzustände, besonders in der frühen Kindheit – und Ausdruck eines gestörten Selbstbezugs.
 

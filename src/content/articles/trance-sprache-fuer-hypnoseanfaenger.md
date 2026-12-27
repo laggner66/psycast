@@ -77,59 +77,16 @@ Hier sind einige Beispiele:
 - **Frei**: Dieses Wort unterstützt das Gefühl, dass der Zuhörer sich von Belastungen löst. Beispiel: "Du fühlst dich frei von allen Sorgen und Spannungen."
 - **Ruhe**: Ein starkes Wort, das sofortige Entspannung und Gelassenheit vermittelt. Beispiel: "Tiefe Ruhe durchströmt deinen Körper und Geist."
 
-Eigenschaftswort
-
-Wirkung
-
-Beispiel
-
-**Tief**
-
-Fördert das Gefühl des Hineinsinkens
-
-"Du sinkst immer tiefer in die Entspannung."
-
-**Sanft**
-
-Vermittelt Sicherheit und Behutsamkeit
-
-"Eine sanfte Welle der Ruhe breitet sich in dir aus."
-
-**Vollständig**
-
-Verstärkt das Gefühl der umfassenden Entspannung
-
-"Du fühlst dich vollständig entspannt und sicher."
-
-**Schwer**
-
-Betont die körperliche Entspannung durch das Gefühl der Schwere
-
-"Deine Arme und Beine werden schwerer und schwerer."
-
-**Leicht**
-
-Erzeugt ein Gefühl der Freiheit und Losgelöstheit
-
-"Du fühlst dich leicht, als würdest du schweben."
-
-**Warm**
-
-Assoziiert mit Geborgenheit und Wohlgefühl
-
-"Eine angenehme Wärme breitet sich in deinem ganzen Körper aus."
-
-**Frei**
-
-Unterstützt das Loslassen von Belastungen
-
-"Du fühlst dich frei von allen Sorgen und Spannungen."
-
-**Ruhe**
-
-Vermittelt Entspannung und Gelassenheit
-
-"Tiefe Ruhe durchströmt deinen Körper und Geist."
+| Eigenschaftswort | Wirkung | Beispiel |
+| --- | --- | --- |
+| **Tief** | Fördert das Gefühl des Hineinsinkens | "Du sinkst immer tiefer in die Entspannung." |
+| **Sanft** | Vermittelt Sicherheit und Behutsamkeit | "Eine sanfte Welle der Ruhe breitet sich in dir aus." |
+| **Vollständig** | Verstärkt das Gefühl der umfassenden Entspannung | "Du fühlst dich vollständig entspannt und sicher." |
+| **Schwer** | Betont die körperliche Entspannung durch das Gefühl der Schwere | "Deine Arme und Beine werden schwerer und schwerer." |
+| **Leicht** | Erzeugt ein Gefühl der Freiheit und Losgelöstheit | "Du fühlst dich leicht, als würdest du schweben." |
+| **Warm** | Assoziiert mit Geborgenheit und Wohlgefühl | "Eine angenehme Wärme breitet sich in deinem ganzen Körper aus." |
+| **Frei** | Unterstützt das Loslassen von Belastungen | "Du fühlst dich frei von allen Sorgen und Spannungen." |
+| **Ruhe** | Vermittelt Entspannung und Gelassenheit | "Tiefe Ruhe durchströmt deinen Körper und Geist." |
 
 Die bewusste Auswahl und gezielte Verwendung dieser Eigenschaftswörter hilft dir, die Wirkung deiner Suggestionen zu verstärken und den Zuhörer in eine tiefe, erholsame Trance zu führen.
 

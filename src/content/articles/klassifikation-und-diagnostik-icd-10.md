@@ -35,77 +35,19 @@ publishDate: "2024-11-23T11:23:59.297Z"
 
 **Übersichtstabelle der ICD-10-Diagnosen**
 
-**ICD-10 Code**
-
-**Diagnosegruppe**
-
-**Beispiele für spezifische Diagnosen**
-
-**F00-F09**
-
-Organische, einschließlich symptomatischer psychischer Störungen
-
-Demenz (F00), Delir (F05)
-
-**F10-F19**
-
-Psychische und Verhaltensstörungen durch psychotrope Substanzen
-
-Alkoholabhängigkeit (F10), Cannabisabhängigkeit (F12)
-
-**F20-F29**
-
-Schizophrenie, schizotype und wahnhafte Störungen
-
-Schizophrenie (F20), Akute vorübergehende psychotische Störung (F23)
-
-**F30-F39**
-
-Affektive Störungen
-
-Bipolare Störung (F31), Depression (F32)
-
-**F40-F48**
-
-Neurotische, Belastungs- und somatoforme Störungen
-
-Angststörungen (F40), PTBS (F43.1), Somatisierungsstörung (F45.0)
-
-**F50-F59**
-
-Verhaltensauffälligkeiten mit körperlichen Störungen
-
-Anorexia nervosa (F50.0), Schlafstörungen (F51)
-
-**F60-F69**
-
-Persönlichkeits- und Verhaltensstörungen
-
-Borderline-Persönlichkeitsstörung (F60.31), Paraphilien (F65)
-
-**F70-F79**
-
-Intelligenzminderung
-
-Leichte Intelligenzminderung (F70), schwere Intelligenzminderung (F72)
-
-**F80-F89**
-
-Entwicklungsstörungen
-
-Autismus (F84.0), Sprachentwicklungsstörung (F80.1)
-
-**F90-F98**
-
-Verhaltens- und emotionale Störungen mit Beginn in der Kindheit
-
-ADHS (F90.0), Enuresis (F98.0)
-
-**F99**
-
-Nicht näher bezeichnete psychische Störungen
-
-Psychische Störung, nicht näher bezeichnet (F99)
+| ICD-10 Code | Diagnosegruppe | Beispiele für spezifische Diagnosen |
+| --- | --- | --- |
+| **F00-F09** | Organische, einschließlich symptomatischer psychischer Störungen | Demenz (F00), Delir (F05) |
+| **F10-F19** | Psychische und Verhaltensstörungen durch psychotrope Substanzen | Alkoholabhängigkeit (F10), Cannabisabhängigkeit (F12) |
+| **F20-F29** | Schizophrenie, schizotype und wahnhafte Störungen | Schizophrenie (F20), Akute vorübergehende psychotische Störung (F23) |
+| **F30-F39** | Affektive Störungen | Bipolare Störung (F31), Depression (F32) |
+| **F40-F48** | Neurotische, Belastungs- und somatoforme Störungen | Angststörungen (F40), PTBS (F43.1), Somatisierungsstörung (F45.0) |
+| **F50-F59** | Verhaltensauffälligkeiten mit körperlichen Störungen | Anorexia nervosa (F50.0), Schlafstörungen (F51) |
+| **F60-F69** | Persönlichkeits- und Verhaltensstörungen | Borderline-Persönlichkeitsstörung (F60.31), Paraphilien (F65) |
+| **F70-F79** | Intelligenzminderung | Leichte Intelligenzminderung (F70), schwere Intelligenzminderung (F72) |
+| **F80-F89** | Entwicklungsstörungen | Autismus (F84.0), Sprachentwicklungsstörung (F80.1) |
+| **F90-F98** | Verhaltens- und emotionale Störungen mit Beginn in der Kindheit | ADHS (F90.0), Enuresis (F98.0) |
+| **F99** | Nicht näher bezeichnete psychische Störungen | Psychische Störung, nicht näher bezeichnet (F99) |
 
 **Anwendung in der Praxis**
 
@@ -499,105 +441,42 @@ Die ICD-10-Codes **Z73** (Probleme in Verbindung mit Lebensbewältigung) und **F
 
 #### **1. Definition und Schwerpunkt**
 
-**Z73 – Probleme in Verbindung mit Lebensbewältigung**
-
-**F32 – Depressive Episode**
-
-Beschreibt **situative Belastungen** und Schwierigkeiten, die keine spezifische psychische Erkrankung darstellen.
-
-Diagnose einer **psychischen Störung**, bei der spezifische klinische Kriterien erfüllt sein müssen.
-
-Wird oft als Kontextfaktor genutzt, z. B. bei Überarbeitung, Stress oder Burnout.
-
-Bezieht sich auf eine Erkrankung mit krankheitswertigen Symptomen wie Traurigkeit und Anhedonie.
+| Z73 – Probleme in Verbindung mit Lebensbewältigung | F32 – Depressive Episode |
+| --- | --- |
+| Beschreibt **situative Belastungen** und Schwierigkeiten, die keine spezifische psychische Erkrankung darstellen. | Diagnose einer **psychischen Störung**, bei der spezifische klinische Kriterien erfüllt sein müssen. |
+| Wird oft als Kontextfaktor genutzt, z. B. bei Überarbeitung, Stress oder Burnout. | Bezieht sich auf eine Erkrankung mit krankheitswertigen Symptomen wie Traurigkeit und Anhedonie. |
 
 #### **2. Anwendungsbereich**
 
-**Z73**
-
-**F32**
-
-Einsatz bei **vorübergehenden Belastungen**, die keine psychische Erkrankung sind, z. B.:
-
-- **Z73.0** Burnout
-
-- **Z73.2** Mangel an Entspannungsmöglichkeiten
-
-Einsatz bei **psychischen Störungen** mit klinischer Relevanz und Behandlungsbedarf, z. B.:
-
-- leichte depressive Episode (F32.0)
-
-- mittelschwere depressive Episode (F32.1)
-
-Wird häufig in **Coaching-, Beratungs- und Präventionskontexten** verwendet.
-
-Diagnostik und Behandlung durch Psychotherapeuten, Psychiater oder Fachärzte.
+| Z73 | F32 |
+| --- | --- |
+| Einsatz bei **vorübergehenden Belastungen**, die keine psychische Erkrankung sind, z. B.:<br>– **Z73.0** Burnout<br>– **Z73.2** Mangel an Entspannungsmöglichkeiten | Einsatz bei **psychischen Störungen** mit klinischer Relevanz und Behandlungsbedarf, z. B.:<br>– leichte depressive Episode (F32.0)<br>– mittelschwere depressive Episode (F32.1) |
+| Wird häufig in **Coaching-, Beratungs- und Präventionskontexten** verwendet. | Diagnostik und Behandlung durch Psychotherapeuten, Psychiater oder Fachärzte. |
 
 #### **3. Symptome**
 
-**Z73**
-
-**F32**
-
-- Gefühl der Überforderung
-
-- Müdigkeit, Reizbarkeit
-
-- Verminderte Leistungsfähigkeit
-
-- Stressbedingte Schlafprobleme
-
-- Kein nachhaltiger Verlust von Freude oder Interesse
-
-- Anhaltende depressive Stimmung
-
-- Verlust von Freude/Interesse (Anhedonie)
-
-- Erhebliche Müdigkeit
-
-- Konzentrationsprobleme
-
-- Selbstwertverlust
-
-- Suizidgedanken (bei schweren Fällen)
+| Z73 | F32 |
+| --- | --- |
+| – Gefühl der Überforderung<br>– Müdigkeit, Reizbarkeit<br>– Verminderte Leistungsfähigkeit<br>– Stressbedingte Schlafprobleme<br>– Kein nachhaltiger Verlust von Freude oder Interesse | – Anhaltende depressive Stimmung<br>– Verlust von Freude/Interesse (Anhedonie)<br>– Erhebliche Müdigkeit<br>– Konzentrationsprobleme<br>– Selbstwertverlust<br>– Suizidgedanken (bei schweren Fällen) |
 
 #### **4. Zeitlicher Verlauf**
 
-**Z73**
-
-**F32**
-
-- **Vorübergehend** und an situative Belastungen gekoppelt.
-
-- Symptome bessern sich, wenn die Belastung nachlässt oder bewältigt wird.
-
-- Symptome müssen mindestens **2 Wochen** anhalten, unabhängig von äußeren Belastungen.
-
-- Kann chronisch oder rezidivierend sein (F33 für wiederkehrende Episoden).
+| Z73 | F32 |
+| --- | --- |
+| – **Vorübergehend** und an situative Belastungen gekoppelt.<br>– Symptome bessern sich, wenn die Belastung nachlässt oder bewältigt wird. | – Symptome müssen mindestens **2 Wochen** anhalten, unabhängig von äußeren Belastungen.<br>– Kann chronisch oder rezidivierend sein (F33 für wiederkehrende Episoden). |
 
 #### **5. Schweregrad und Auswirkungen**
 
-**Z73**
-
-**F32**
-
-- Belastungssymptome führen zu Einschränkungen, aber keine **pathologischen** Veränderungen.
-
-- Symptome verursachen **erhebliche Beeinträchtigungen** im sozialen, beruflichen oder persönlichen Bereich.
-
-- Kein direkter Krankheitswert; unterstützende Maßnahmen wie Stressmanagement oder Coaching können helfen.
-
-- Krankheitswert liegt vor; Behandlung erfordert oft Psychotherapie, Medikamente oder beides.
+| Z73 | F32 |
+| --- | --- |
+| Belastungssymptome führen zu Einschränkungen, aber keine **pathologischen** Veränderungen. | Symptome verursachen **erhebliche Beeinträchtigungen** im sozialen, beruflichen oder persönlichen Bereich. |
+| Kein direkter Krankheitswert; unterstützende Maßnahmen wie Stressmanagement oder Coaching können helfen. | Krankheitswert liegt vor; Behandlung erfordert oft Psychotherapie, Medikamente oder beides. |
 
 #### **6. Diagnostische Abgrenzung**
 
-**Z73**
-
-**F32**
-
-Wird genutzt, wenn die Symptome eindeutig durch **Stressfaktoren** erklärbar sind und keine nachhaltigen Veränderungen im Denken, Fühlen oder Verhalten vorliegen.
-
-Wird diagnostiziert, wenn Symptome unabhängig von äußeren Umständen bestehen und mit Kriterien des DSM-5 oder ICD-10 übereinstimmen.
+| Z73 | F32 |
+| --- | --- |
+| Wird genutzt, wenn die Symptome eindeutig durch **Stressfaktoren** erklärbar sind und keine nachhaltigen Veränderungen im Denken, Fühlen oder Verhalten vorliegen. | Wird diagnostiziert, wenn Symptome unabhängig von äußeren Umständen bestehen und mit Kriterien des DSM-5 oder ICD-10 übereinstimmen. |
 
 #### **Beispiel zur Differenzierung**
 

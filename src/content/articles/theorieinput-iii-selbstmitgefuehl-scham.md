@@ -50,21 +50,11 @@ Scham ist ein **sozial-emotionaler Affekt**, der entsteht, wenn wir glauben, **n
 
 #### 🔁 **Neff's Modell als Gegenspieler zur Scham:**
 
-Scham-Modus
-
-Selbstmitgefühls-Modus
-
-Ich bin falsch.
-
-Ich bin menschlich.
-
-Ich ziehe mich zurück.
-
-Ich darf mich verbinden.
-
-Ich verurteile mich.
-
-Ich bin freundlich zu mir.
+| Scham-Modus | Selbstmitgefühls-Modus |
+| --- | --- |
+| Ich bin falsch. | Ich bin menschlich. |
+| Ich ziehe mich zurück. | Ich darf mich verbinden. |
+| Ich verurteile mich. | Ich bin freundlich zu mir. |
 
 ### 🧩 **3. Gruppenarbeit: Fallbeispiel TOBIAS – Was macht die Intervention so wirksam?**
 

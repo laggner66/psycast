@@ -120,29 +120,11 @@ Spür in dich hinein: *Wie reagierst du darauf? Was willst du tun?* Vielleicht �
 
 ### 🎯 Fazit: Resonanz ist nicht Interpretation – sondern Wahrnehmung
 
-Was du beobachtest
-
-Was es sein könnte
-
-Wie du damit umgehst
-
-Du wirst plötzlich müde
-
-Abwehr, emotionale Distanz
-
-Raum geben, benennen
-
-Du fühlst dich gedrängt
-
-Kontrolle, Angst vor Autonomie
-
-Grenzen spürbar machen
-
-Du willst „helfen“
-
-Projektion von Hilflosigkeit
-
-Innerlich zurücktreten, reflektieren
+| Was du beobachtest | Was es sein könnte | Wie du damit umgehst |
+| --- | --- | --- |
+| Du wirst plötzlich müde | Abwehr, emotionale Distanz | Raum geben, benennen |
+| Du fühlst dich gedrängt | Kontrolle, Angst vor Autonomie | Grenzen spürbar machen |
+| Du willst „helfen“ | Projektion von Hilflosigkeit | Innerlich zurücktreten, reflektieren |
 
 ### 🛠 Was du brauchst
 
@@ -228,35 +210,12 @@ Der Therapeut muss seine eigene innere Reaktion reflektieren und mit **Abstinenz
 
 ### 🤝 Vergleich zum **personzentrierten Ansatz**
 
-Aspekt
-
-Psychodynamische Therapie
-
-Personzentrierte Beratung
-
-**Beziehung**
-
-Intersubjektives Feld mit Übertragungs-Gegenübertragungs-Dynamik
-
-Beziehung als echte Begegnung zwischen zwei Personen
-
-**Übertragung**
-
-Zentrale Quelle für Einsicht; wird bewusst gemacht und bearbeitet
-
-Wird nicht systematisch bearbeitet, aber implizit gespürt
-
-**Gegenübertragung**
-
-Diagnostisches Werkzeug, bewusst reflektiert
-
-Als „Empathiefehler“ oder Beziehungsirritation erfahrbar, aber nicht konzeptualisiert
-
-**Therapeutische Haltung**
-
-Forscher des Unbewussten mit hoher Reflexivität
-
-Authentischer, empathischer Begleiter ohne interpretative Absicht
+| Aspekt | Psychodynamische Therapie | Personzentrierte Beratung |
+| --- | --- | --- |
+| **Beziehung** | Intersubjektives Feld mit Übertragungs-Gegenübertragungs-Dynamik | Beziehung als echte Begegnung zwischen zwei Personen |
+| **Übertragung** | Zentrale Quelle für Einsicht; wird bewusst gemacht und bearbeitet | Wird nicht systematisch bearbeitet, aber implizit gespürt |
+| **Gegenübertragung** | Diagnostisches Werkzeug, bewusst reflektiert | Als „Empathiefehler“ oder Beziehungsirritation erfahrbar, aber nicht konzeptualisiert |
+| **Therapeutische Haltung** | Forscher des Unbewussten mit hoher Reflexivität | Authentischer, empathischer Begleiter ohne interpretative Absicht |
 
 **Wichtig:** Auch im personzentrierten Ansatz treten Übertragungsphänomene auf – etwa, wenn ein Klient den Berater idealisiert oder abwertet. Doch Rogers betont **Kongruenz und Echtheit** über Analyse: Das Beziehungserleben *wird* wichtig – aber nicht „gedeutet“, sondern mit empathischer Präsenz begleitet.
 
@@ -288,67 +247,21 @@ Der personzentrierte Ansatz spricht nicht explizit von „Abwehrmechanismen“, 
 
 ### 2️⃣ Beispiele & Gemeinsamkeiten
 
-Mechanismus
-
-Psychodynamisch
-
-Personzentriert
-
-**Verleugnung**
-
-Eine Realität (z. B. Krankheit, Verlust) wird abgespalten, nicht anerkannt.
-
-Erfahrung wird **nicht symbolisiert**, bleibt außerhalb des Bewusstseins.
-
-**Projektion**
-
-Eigene Gefühle werden anderen zugeschrieben („Du bist wütend auf mich!“).
-
-Die Erfahrung wird externalisiert, weil sie **nicht mit dem Selbstbild** vereinbar ist.
-
-**Rationalisierung**
-
-Affektive Inhalte werden mit scheinbar logischen Erklärungen verdeckt.
-
-Inhalt wird **kognitiv überformt**, um das Selbstbild zu schützen.
-
-**Reaktionsbildung**
-
-Ein unakzeptables Gefühl wird in sein Gegenteil verkehrt (z. B. übertriebene Fürsorge statt Aggression).
-
-Inkongruenz zwischen Erlebnis und Selbstkonzept führt zur **Verzerrung des Ausdrucks**.
+| Mechanismus | Psychodynamisch | Personzentriert |
+| --- | --- | --- |
+| **Verleugnung** | Eine Realität (z. B. Krankheit, Verlust) wird abgespalten, nicht anerkannt. | Erfahrung wird **nicht symbolisiert**, bleibt außerhalb des Bewusstseins. |
+| **Projektion** | Eigene Gefühle werden anderen zugeschrieben („Du bist wütend auf mich!“). | Die Erfahrung wird externalisiert, weil sie **nicht mit dem Selbstbild** vereinbar ist. |
+| **Rationalisierung** | Affektive Inhalte werden mit scheinbar logischen Erklärungen verdeckt. | Inhalt wird **kognitiv überformt**, um das Selbstbild zu schützen. |
+| **Reaktionsbildung** | Ein unakzeptables Gefühl wird in sein Gegenteil verkehrt (z. B. übertriebene Fürsorge statt Aggression). | Inkongruenz zwischen Erlebnis und Selbstkonzept führt zur **Verzerrung des Ausdrucks**. |
 
 ### 3️⃣ Zentrale Unterschiede
 
-Perspektive
-
-Psychodynamik
-
-Personzentriert
-
-**Theoretischer Fokus**
-
-Strukturelle Modelle (Ich, Über-Ich, Es); Konflikt- und Triebtheorie
-
-Selbstkonzept, organismisches Erleben, Inkongruenz
-
-**Funktion der Abwehr**
-
-Schutz vor innerem Konflikt & Triebangst
-
-Schutz des Selbstkonzepts bei fehlender Bedingungen positiver Beachtung
-
-**Bewältigung im Prozess**
-
-Durch Interpretation, Bewusstmachung & Durcharbeiten
-
-Durch sichere Beziehung & empathisches Verstehen → Integration ins Selbst
-
-**Therapeutische Haltung**
-
-Beobachtend, verstehend, abstinent
-
-Echtheit, empathisch, nicht-direktiv
+| Perspektive | Psychodynamik | Personzentriert |
+| --- | --- | --- |
+| **Theoretischer Fokus** | Strukturelle Modelle (Ich, Über-Ich, Es); Konflikt- und Triebtheorie | Selbstkonzept, organismisches Erleben, Inkongruenz |
+| **Funktion der Abwehr** | Schutz vor innerem Konflikt & Triebangst | Schutz des Selbstkonzepts bei fehlender Bedingungen positiver Beachtung |
+| **Bewältigung im Prozess** | Durch Interpretation, Bewusstmachung & Durcharbeiten | Durch sichere Beziehung & empathisches Verstehen → Integration ins Selbst |
+| **Therapeutische Haltung** | Beobachtend, verstehend, abstinent | Echtheit, empathisch, nicht-direktiv |
 
 ### 4️⃣ Integration beider Sichtweisen – was kann man lernen?
 
@@ -406,41 +319,13 @@ Die nicht-symbolisierte Erfahrung bleibt **unterhalb der bewussten Wahrnehmung**
 
 ### 🧾 3. **Vergleich – Gemeinsamkeiten und Unterschiede**
 
-Merkmal
-
-Konfliktdynamik (psychodynamisch)
-
-Inkongruenz (personzentriert)
-
-**Modell**
-
-Innerer Konflikt zwischen unbewussten Motiven, Abwehr, Struktur
-
-Diskrepanz zwischen organismischem Erleben und Selbstkonzept
-
-**Ursprung**
-
-Meist frühe Beziehungserfahrungen und unbewusste Triebwidersprüche
-
-Erfahrung von fehlender Wertschätzung oder Inkonsistenz
-
-**Symptom**
-
-Affektstau, Ambivalenz, Übertragung, Abwehr
-
-Unklarheit, Unentschlossenheit, Selbstentfremdung
-
-**Verarbeitung**
-
-Bewusstmachung des Konflikts und Reflexion in der Beziehung
-
-Empathisches Verstehen → Symbolisierung → Integration
-
-**Therapeutische Haltung**
-
-reflektierend, deutend, haltend
-
-akzeptierend, nicht-direktiv, authentisch
+| Merkmal | Konfliktdynamik (psychodynamisch) | Inkongruenz (personzentriert) |
+| --- | --- | --- |
+| **Modell** | Innerer Konflikt zwischen unbewussten Motiven, Abwehr, Struktur | Diskrepanz zwischen organismischem Erleben und Selbstkonzept |
+| **Ursprung** | Meist frühe Beziehungserfahrungen und unbewusste Triebwidersprüche | Erfahrung von fehlender Wertschätzung oder Inkonsistenz |
+| **Symptom** | Affektstau, Ambivalenz, Übertragung, Abwehr | Unklarheit, Unentschlossenheit, Selbstentfremdung |
+| **Verarbeitung** | Bewusstmachung des Konflikts und Reflexion in der Beziehung | Empathisches Verstehen → Symbolisierung → Integration |
+| **Therapeutische Haltung** | reflektierend, deutend, haltend | akzeptierend, nicht-direktiv, authentisch |
 
 ### 🎯 4. Integration: Was kann man voneinander lernen?
 
@@ -468,29 +353,13 @@ Die OPD soll helfen, **psychodynamische Zusammenhänge verständlich, beobachtba
 
 ### 🧩 Die 5 Achsen der OPD (Version OPD-2)
 
-Achse
-
-Inhalt
-
-**I. Beziehung**
-
-Wie gestaltet der Mensch Beziehungen? (z. B. distanziert, abhängig, idealisierend)
-
-**II. Konflikt**
-
-Welche unbewussten inneren Konflikte prägen ihn? (z. B. Autonomie vs. Abhängigkeit)
-
-**III. Struktur**
-
-Wie gut kann er Affekte regulieren, sich selbst wahrnehmen, sich steuern?
-
-**IV. Behandlungsvoraussetzungen**
-
-Motivation, Krankheitseinsicht, Erwartungen an Therapie
-
-**V. ICD-10-Diagnose**
-
-Klassifikation der Symptomatik gemäß medizinischem Manual
+| Achse | Inhalt |
+| --- | --- |
+| **I. Beziehung** | Wie gestaltet der Mensch Beziehungen? (z. B. distanziert, abhängig, idealisierend) |
+| **II. Konflikt** | Welche unbewussten inneren Konflikte prägen ihn? (z. B. Autonomie vs. Abhängigkeit) |
+| **III. Struktur** | Wie gut kann er Affekte regulieren, sich selbst wahrnehmen, sich steuern? |
+| **IV. Behandlungsvoraussetzungen** | Motivation, Krankheitseinsicht, Erwartungen an Therapie |
+| **V. ICD-10-Diagnose** | Klassifikation der Symptomatik gemäß medizinischem Manual |
 
 ### 🎯 Wofür wird OPD genutzt?
 
@@ -528,33 +397,14 @@ Erfassung der **Ich-Funktionen**: Wie gut ist jemand in der Lage, sich selbst zu
 
 #### 🧱 Kernbereiche:
 
-Funktionsbereich
-
-Beschreibung
-
-**Selbstwahrnehmung**
-
-Spürt die Person sich innerlich? Kennt sie ihre Gefühle, Bedürfnisse?
-
-**Objektwahrnehmung**
-
-Kann sie andere als eigenständige Personen mit eigenen Gefühlen wahrnehmen?
-
-**Selbststeuerung**
-
-Kann sie Impulse kontrollieren, Ziele verfolgen, sich motivieren?
-
-**Affektregulation**
-
-Wie gut kann sie mit Angst, Wut, Scham usw. umgehen?
-
-**Kommunikation**
-
-Ist sprachlicher Ausdruck differenziert, authentisch und situationsangemessen?
-
-**Bindung**
-
-Kann Nähe aufgebaut, gehalten, beendet werden – ohne Angst oder Kontrollverhalten?
+| Funktionsbereich | Beschreibung |
+| --- | --- |
+| **Selbstwahrnehmung** | Spürt die Person sich innerlich? Kennt sie ihre Gefühle, Bedürfnisse? |
+| **Objektwahrnehmung** | Kann sie andere als eigenständige Personen mit eigenen Gefühlen wahrnehmen? |
+| **Selbststeuerung** | Kann sie Impulse kontrollieren, Ziele verfolgen, sich motivieren? |
+| **Affektregulation** | Wie gut kann sie mit Angst, Wut, Scham usw. umgehen? |
+| **Kommunikation** | Ist sprachlicher Ausdruck differenziert, authentisch und situationsangemessen? |
+| **Bindung** | Kann Nähe aufgebaut, gehalten, beendet werden – ohne Angst oder Kontrollverhalten? |
 
 > Je nach Ausprägung spricht man von **guter, mäßiger oder geringer Struktur**. Ziel der Therapie: **Stärkung und Nachreifung** dieser Fähigkeiten.
 
@@ -568,75 +418,26 @@ Verstehen, wie das **Selbstbild eines Menschen sich entwickelt und schützt** �
 
 #### 🧱 Zentrale Begriffe:
 
-Begriff
-
-Bedeutung
-
-**Selbstkonzept**
-
-Die bewusste Vorstellung davon, wer ich bin („Ich bin stark, vernünftig, hilfsbereit...“)
-
-**organismisches Erleben**
-
-Der unmittelbare, leiblich-emotionale Erfahrungsvollzug („Ich bin traurig, verwirrt, leer...“)
-
-**Kongruenz / Inkongruenz**
-
-Stimmt das, was ich erlebe, mit dem überein, was ich von mir denke – oder nicht?
-
-**Abwehr / Verzerrung**
-
-Schutzprozesse, um nicht zur Inkongruenz gezwungen zu werden
-
-**Wachstumstendenz**
-
-Die natürliche Fähigkeit zur Selbstregulation und Entwicklung, wenn Bedingungen positiver Beachtung vorhanden sind
+| Begriff | Bedeutung |
+| --- | --- |
+| **Selbstkonzept** | Die bewusste Vorstellung davon, wer ich bin („Ich bin stark, vernünftig, hilfsbereit...“) |
+| **organismisches Erleben** | Der unmittelbare, leiblich-emotionale Erfahrungsvollzug („Ich bin traurig, verwirrt, leer...“) |
+| **Kongruenz / Inkongruenz** | Stimmt das, was ich erlebe, mit dem überein, was ich von mir denke – oder nicht? |
+| **Abwehr / Verzerrung** | Schutzprozesse, um nicht zur Inkongruenz gezwungen zu werden |
+| **Wachstumstendenz** | Die natürliche Fähigkeit zur Selbstregulation und Entwicklung, wenn Bedingungen positiver Beachtung vorhanden sind |
 
 > Ziel der Therapie: **Selbstakzeptanz fördern**, sodass mehr Erleben ins Selbstkonzept integriert werden kann.
 
 ### 🔍 Vergleichstabelle
 
-Aspekt
-
-Psychodynamisches Strukturmodell
-
-Personzentrierter Ansatz
-
-**Grundannahme**
-
-Psyche besteht aus funktionsfähigen Ich-Anteilen mit Entwicklungsstufen
-
-Mensch ist von Natur aus wachstumsorientiert – Entwicklung wird durch Bedingungen gehemmt
-
-**Kernstruktur**
-
-Selbst- und Objektwahrnehmung, Affektregulation, Steuerung
-
-Selbstkonzept im Spannungsverhältnis zum organismischen Erleben
-
-**Störung**
-
-Funktionsdefizite: z. B. keine Affektkontrolle, diffuse Selbstwahrnehmung
-
-Inkongruenz: Erleben passt nicht zum Selbstbild
-
-**Beziehung**
-
-Als Entwicklungsraum, in dem Funktionen nachreifen können
-
-Als Resonanzraum, in dem Erleben symbolisiert und integriert wird
-
-**Ziel**
-
-Reifung und Stärkung der psychischen Struktur
-
-Kongruenz, Selbstakzeptanz, symbolisiertes Erleben
-
-**Diagnostik**
-
-differenziert durch OPD-Strukturachse
-
-implizit über Ausdruck, Beziehung, Stimmigkeit im Kontakt
+| Aspekt | Psychodynamisches Strukturmodell | Personzentrierter Ansatz |
+| --- | --- | --- |
+| **Grundannahme** | Psyche besteht aus funktionsfähigen Ich-Anteilen mit Entwicklungsstufen | Mensch ist von Natur aus wachstumsorientiert – Entwicklung wird durch Bedingungen gehemmt |
+| **Kernstruktur** | Selbst- und Objektwahrnehmung, Affektregulation, Steuerung | Selbstkonzept im Spannungsverhältnis zum organismischen Erleben |
+| **Störung** | Funktionsdefizite: z. B. keine Affektkontrolle, diffuse Selbstwahrnehmung | Inkongruenz: Erleben passt nicht zum Selbstbild |
+| **Beziehung** | Als Entwicklungsraum, in dem Funktionen nachreifen können | Als Resonanzraum, in dem Erleben symbolisiert und integriert wird |
+| **Ziel** | Reifung und Stärkung der psychischen Struktur | Kongruenz, Selbstakzeptanz, symbolisiertes Erleben |
+| **Diagnostik** | differenziert durch OPD-Strukturachse | implizit über Ausdruck, Beziehung, Stimmigkeit im Kontakt |
 
 ### 💬 Fazit
 
@@ -693,41 +494,13 @@ Diese Beziehungserfahrungen sind oft **nicht bewusst erinnerbar**, aber sie wirk
 
 ### 🌱 3. Vergleich: Affekt- und Beziehungstheorie in beiden Ansätzen
 
-Aspekt
-
-Psychodynamik
-
-Personzentrierter Ansatz
-
-**Grundlage**
-
-Affekte sind unbewusst wirksam, spiegeln innere Konflikte und Beziehungserfahrungen
-
-Affekte zeigen organismisches Erleben – wichtig für Kongruenz und Selbstakzeptanz
-
-**Beziehung**
-
-Internalisierte Beziehungsmuster (z. B. Übertragung) werden unbewusst aktiviert
-
-Die Beziehung *jetzt* ist das Feld, in dem sich emotionale Entwicklung vollzieht
-
-**Störung**
-
-Wenn Affekte abgewehrt oder nicht integriert sind → Symptome
-
-Wenn Affekte nicht akzeptiert oder symbolisiert werden → Inkongruenz
-
-**Ziel**
-
-Affekte benennen, erleben, in Beziehung integrieren
-
-Affekte zulassen, symbolisieren, in das Selbst aufnehmen
-
-**Therapeutische Haltung**
-
-Affektthemen bewusst machen, wiederholen, gemeinsam durchleben
-
-Affekte bedingungslos annehmen, empathisch spiegeln, Selbstverstehen fördern
+| Aspekt | Psychodynamik | Personzentrierter Ansatz |
+| --- | --- | --- |
+| **Grundlage** | Affekte sind unbewusst wirksam, spiegeln innere Konflikte und Beziehungserfahrungen | Affekte zeigen organismisches Erleben – wichtig für Kongruenz und Selbstakzeptanz |
+| **Beziehung** | Internalisierte Beziehungsmuster (z. B. Übertragung) werden unbewusst aktiviert | Die Beziehung *jetzt* ist das Feld, in dem sich emotionale Entwicklung vollzieht |
+| **Störung** | Wenn Affekte abgewehrt oder nicht integriert sind → Symptome | Wenn Affekte nicht akzeptiert oder symbolisiert werden → Inkongruenz |
+| **Ziel** | Affekte benennen, erleben, in Beziehung integrieren | Affekte zulassen, symbolisieren, in das Selbst aufnehmen |
+| **Therapeutische Haltung** | Affektthemen bewusst machen, wiederholen, gemeinsam durchleben | Affekte bedingungslos annehmen, empathisch spiegeln, Selbstverstehen fördern |
 
 ### 🧰 4. Praktische Anwendung: Was du tun kannst
 

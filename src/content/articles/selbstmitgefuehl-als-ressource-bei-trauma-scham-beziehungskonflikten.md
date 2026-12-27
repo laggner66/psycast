@@ -19,21 +19,11 @@ Brené Brown beschreibt Scham als schmerzhaftes Gefühl, fehlerhaft und deshalb 
 
 #### 💡 **Selbstmitgefühl als Gegengift zur Scham**
 
-Scham-Modus
-
-Selbstmitgefühls-Modus
-
-„Ich bin falsch.“
-
-„Ich bin menschlich.“
-
-„Ich muss mich verstecken.“
-
-„Ich darf mich zeigen.“
-
-„Niemand darf das wissen.“
-
-„Ich kann mich mir selbst zuwenden.“
+| Scham-Modus | Selbstmitgefühls-Modus |
+| --- | --- |
+| „Ich bin falsch.“ | „Ich bin menschlich.“ |
+| „Ich muss mich verstecken.“ | „Ich darf mich zeigen.“ |
+| „Niemand darf das wissen.“ | „Ich kann mich mir selbst zuwenden.“ |
 
 #### 🌊 **Backdraft verstehen & begleiten**
 

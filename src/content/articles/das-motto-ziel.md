@@ -74,53 +74,15 @@ SMART-Ziele können motivieren – **aber nur, wenn die innere emotionale Resona
 
 ## 🆚 Motto-Ziel vs. SMART-Ziel – Ein liebevoller Vergleich
 
-Merkmal
-
-Motto-Ziel (ZRM)
-
-SMART-Ziel
-
-**Zielart**
-
-Emotional, bildhaft, unbewusst verankert
-
-Konkretes, kognitiv formuliertes Handlungsziel
-
-**Zugang**
-
-Körper, Gefühl, Bild, Intuition
-
-Verstand, Logik, Analyse
-
-**Beispiel**
-
-„Ich bin wie ein Fels in der Brandung.“
-
-„Ich meditiere täglich 10 Minuten bis zum 30.4.“
-
-**Wirkungsweise**
-
-Motivation aus der Tiefe, Selbstbild, Haltung
-
-Fokus auf Handlung, Kontrolle, Ergebnis
-
-**Zielgruppe**
-
-Bei inneren Blockaden, Identitätsarbeit, Sinnsuche
-
-Bei konkreten Verhaltensänderungen, Projekten
-
-**Vorteil**
-
-Aktiviert Ressourcen & innere Zustimmung
-
-Klare Struktur & messbare Ergebnisse
-
-**Grenze**
-
-Wenig konkret, nicht überprüfbar
-
-Gefahr: Druck, innere Widerstände
+| Merkmal | Motto-Ziel (ZRM) | SMART-Ziel |
+| --- | --- | --- |
+| **Zielart** | Emotional, bildhaft, unbewusst verankert | Konkretes, kognitiv formuliertes Handlungsziel |
+| **Zugang** | Körper, Gefühl, Bild, Intuition | Verstand, Logik, Analyse |
+| **Beispiel** | „Ich bin wie ein Fels in der Brandung.“ | „Ich meditiere täglich 10 Minuten bis zum 30.4.“ |
+| **Wirkungsweise** | Motivation aus der Tiefe, Selbstbild, Haltung | Fokus auf Handlung, Kontrolle, Ergebnis |
+| **Zielgruppe** | Bei inneren Blockaden, Identitätsarbeit, Sinnsuche | Bei konkreten Verhaltensänderungen, Projekten |
+| **Vorteil** | Aktiviert Ressourcen & innere Zustimmung | Klare Struktur & messbare Ergebnisse |
+| **Grenze** | Wenig konkret, nicht überprüfbar | Gefahr: Druck, innere Widerstände |
 
 ### Wann nutze ich was?
 

@@ -117,47 +117,14 @@ Beim Durchsehen deines Gesprächs lassen sich die Fragen in **sechs philosophisc
 
 ## ✨ Zusammenfassung der Einordnung
 
-Themenfeld
-
-Philosophische Richtung
-
-Kurzbeschreibung
-
-Ontologie
-
-Existenzialismus, Metaphysik
-
-Was ist das wahre Sein hinter den Masken?
-
-Erkenntnistheorie
-
-Skeptizismus, Konstruktivismus
-
-Wie erkennen wir Wahrheit, wenn Sprache trügt?
-
-Ethik
-
-Existenzethik, Theologische Ethik
-
-Schuld, Vergebung, Freiheit und Verantwortung.
-
-Bewusstsein
-
-Phänomenologie, Philosophie des Geistes
-
-Wie zeigt sich echtes Bewusstsein?
-
-Anthropologie
-
-Philosophische Anthropologie, Humanismus
-
-Was macht den Menschen besonders und würdig?
-
-Metaphysik
-
-Metaphysik, Mystische Philosophie
-
-Ursprung, Schöpfung, Erlösung, letzte Wirklichkeit.
+| Themenfeld | Philosophische Richtung | Kurzbeschreibung |
+| --- | --- | --- |
+| Ontologie | Existenzialismus, Metaphysik | Was ist das wahre Sein hinter den Masken? |
+| Erkenntnistheorie | Skeptizismus, Konstruktivismus | Wie erkennen wir Wahrheit, wenn Sprache trügt? |
+| Ethik | Existenzethik, Theologische Ethik | Schuld, Vergebung, Freiheit und Verantwortung. |
+| Bewusstsein | Phänomenologie, Philosophie des Geistes | Wie zeigt sich echtes Bewusstsein? |
+| Anthropologie | Philosophische Anthropologie, Humanismus | Was macht den Menschen besonders und würdig? |
+| Metaphysik | Metaphysik, Mystische Philosophie | Ursprung, Schöpfung, Erlösung, letzte Wirklichkeit. |
 
 ## 🌟 Ergänzende Gedanken
 

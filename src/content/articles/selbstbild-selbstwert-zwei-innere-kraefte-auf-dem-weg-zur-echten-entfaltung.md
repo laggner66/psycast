@@ -46,29 +46,11 @@ Die **Selbstaktualisierung** hingegen bezieht sich auf das individuelle Bestrebe
 
 #### **Unterschiede und Zusammenhänge**
 
-**Aspekt**
-
-**Aktualisierungstendenz**
-
-**Selbstaktualisierung**
-
-**Definition**
-
-Grundlegender Drang zur Erhaltung und Entfaltung der eigenen Fähigkeiten.
-
-Individuelles Bestreben, das eigene Potenzial zu erkennen und zu entfalten.
-
-**Fokus**
-
-Allgemeine Antriebskraft des Organismus.
-
-Spezifische Weiterentwicklung und Entfaltung des eigenen Potenzials.
-
-**Beispiel**
-
-Kind lernt laufen trotz Rückschlägen.
-
-Person entwickelt kreative Fähigkeiten, um sich selbst auszudrücken.
+| Aspekt | Aktualisierungstendenz | Selbstaktualisierung |
+| --- | --- | --- |
+| **Definition** | Grundlegender Drang zur Erhaltung und Entfaltung der eigenen Fähigkeiten. | Individuelles Bestreben, das eigene Potenzial zu erkennen und zu entfalten. |
+| **Fokus** | Allgemeine Antriebskraft des Organismus. | Spezifische Weiterentwicklung und Entfaltung des eigenen Potenzials. |
+| **Beispiel** | Kind lernt laufen trotz Rückschlägen. | Person entwickelt kreative Fähigkeiten, um sich selbst auszudrücken. |
 
 #### **Bedeutung für die Beratungspraxis**
 
