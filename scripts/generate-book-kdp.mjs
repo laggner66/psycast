@@ -276,6 +276,7 @@ p { margin: 0; }
 /* Nichts darf breiter als der Satzspiegel werden – sonst verkleinert Chrome den ganzen Band. */
 .body, .body * { overflow-wrap: anywhere; max-width: 100%; }
 .body table { table-layout: fixed; }
+.body th:first-child, .body td:first-child { width: 0.75in; }
 .body img, .body svg, .body iframe { max-width: 100%; height: auto; }
 .body code { font-family: inherit; }
 
