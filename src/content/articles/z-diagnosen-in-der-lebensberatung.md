@@ -69,7 +69,7 @@ Diese Kategorie umfasst viele der Z-Diagnosen, die häufig in Beratung und Coach
 - **Relevanz**: Anpassungsprobleme nach Umzügen oder Migration, soziale Integration, Überwindung von Einsamkeit, Unterstützung bei der sozialen Eingliederung.
 1. **Z61: Probleme im Zusammenhang mit negativen Kindheitserfahrungen**
 
-- **Z61.4** - Andauernde familiäre Streitigkeiten.
+- **Z61.2** - Veränderung der Struktur der Familienbeziehungen in der Kindheit. Achtung: Z61.4 bis Z61.6 betreffen vermuteten sexuellen Missbrauch und vermutete körperliche Misshandlung. Hier geht Kinderschutz vor.
 - **Relevanz**: Bearbeitung von familiären Konflikten und Auswirkungen auf die Gegenwart.
 1. **Z62: Andere Probleme im Zusammenhang mit der Betreuung durch die Familie**
 
