@@ -42,7 +42,7 @@ Dieser Dialogausschnitt veranschaulicht die Zwickmühle, in der sich viele Angeh
 
 - F43.2: Anpassungsstörung – für Michael, der offenbar stark unter der psychischen Gewalt leidet und Symptome von erhöhter Belastung zeigt.
 - F34.1: Dysthyme Störung – bei Maria, die durchgehend Anzeichen einer emotionalen Instabilität und Stimmungsschwankungen aufweist.
-- Z63.1: Probleme in der Beziehung zu Partner oder Eltern – Anna und Maria betreffend, um die zwischenmenschlichen Konflikte zu dokumentieren.
+- Z63.1: Probleme in der Beziehung zu den Eltern – Anna und Maria betreffend, um die zwischenmenschlichen Konflikte zu dokumentieren.
 - F62.0: Andauernde Persönlichkeitsveränderung nach Extrembelastung – für Maria, als Folge früherer Erfahrungen mit Kontrolle und Manipulation.
 - **ICD-11 (im Vergleich zu ICD-10):**
 

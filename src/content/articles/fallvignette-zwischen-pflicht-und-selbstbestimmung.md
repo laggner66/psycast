@@ -55,13 +55,13 @@ publishDate: "2025-04-03T14:38:35.802Z"
 
 #### 👥 **ICD-10 Z-Diagnosen (Kontext- und Belastungsfaktoren)**
 
-##### **1. Z56.3 Arbeitslosigkeit, Probleme mit beruflicher Rolle**
+##### **1. Z56.0 und Z56.7 Arbeitslosigkeit (Z56.0), Probleme mit beruflicher Rolle (Z56.7)**
 
 **Begründung:**
 
 - Die Klientin berichtet über Arbeitslosigkeit, Schwierigkeiten mit Anerkennung im Beruf, Unterforderung und Probleme mit dem Kollektivvertrag.
 
-##### **2. Z63.0 Probleme in der Beziehung zur primären Bezugsperson (Mutter)**
+##### **2. Z63.1 Probleme in der Beziehung zu den Eltern (Mutter)**
 
 **Begründung:**
 

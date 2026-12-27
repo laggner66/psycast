@@ -33,8 +33,8 @@ Basierend auf den erlebten und beschriebenen Herausforderungen von Günther kön
 Z-Diagnosen können in Günthers Fall ebenfalls zutreffen, da sie psychosoziale Probleme umfassen, die nicht in den F-Kategorien abgebildet sind:
 
 - **Z63.0 Probleme in der Beziehung zum Partner**: Günthers Ehe zeigt Spannungen, die durch unterschiedliche Stressbewältigungsstrategien und Erwartungshaltungen verstärkt werden.
-- **Z63.5 Belastung durch Krankheit oder Tod eines Familienangehörigen**: Der Tod seiner Mutter und die schwere Erkrankung des Vaters hatten für Günther tiefgreifende psychische und emotionale Folgen.
-- **Z63.4 Abwesenheit eines Familienmitglieds**: Die nicht vorhandene, emotional unterstützende Vaterfigur wirkt als ständige Belastung.
+- **Z63.4 und Z63.7 Belastung durch Tod (Z63.4) oder Krankheit (Z63.7) eines Familienangehörigen**: Der Tod seiner Mutter und die schwere Erkrankung des Vaters hatten für Günther tiefgreifende psychische und emotionale Folgen.
+- **Z63.3 Abwesenheit eines Familienmitglieds**: Die nicht vorhandene, emotional unterstützende Vaterfigur wirkt als ständige Belastung.
 
 #### Abschnitt B: Analyse des Therapeuten und des therapeutischen Ansatzes
 

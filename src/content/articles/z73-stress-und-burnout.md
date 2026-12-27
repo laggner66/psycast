@@ -22,7 +22,7 @@ Das moderne Leben stellt hohe Anforderungen an die Menschen – sei es durch ber
 - **Ressourcenaufbau und Resilienzförderung**: Hilf deinen Klienten, ihre persönlichen Ressourcen zu stärken, ihre Resilienz zu verbessern und zu lernen, in stressigen Phasen flexibel zu bleiben. Hierbei können Übungen zur Selbstfürsorge und Achtsamkeit eine wichtige Rolle spielen.
 - **Workshops zum Thema Burnout-Prävention**: Biete Gruppensitzungen an, bei denen die Teilnehmer Strategien zur Vermeidung von Burnout entwickeln, wie etwa das Setzen von Grenzen und das Einüben von Nein-Sagen.
 
-#### **Z73.1 - Unfähigkeit, sich zu entspannen**
+#### **Z73.2 - Mangel an Entspannung oder Freizeit**
 
 Viele Menschen haben Schwierigkeiten, nach der Arbeit abzuschalten und Entspannung zu finden. Dies kann zu langfristigen gesundheitlichen Beeinträchtigungen führen. Als Lebensberater kannst du hier folgende Angebote gestalten:
 
@@ -30,7 +30,7 @@ Viele Menschen haben Schwierigkeiten, nach der Arbeit abzuschalten und Entspannu
 - **Achtsamkeitstrainings**: Biete Achtsamkeitstrainings an, die darauf abzielen, das Bewusstsein für den gegenwärtigen Moment zu schärfen und die Fähigkeit zu verbessern, sich zu entspannen und stressige Gedanken loszulassen.
 - **Abendkurse zur Stressbewältigung**: Biete Gruppenkurse an, die nach der Arbeit stattfinden, um Entspannungsübungen gemeinsam zu praktizieren und den Übergang von der Arbeit zur Freizeit bewusst zu gestalten.
 
-#### **Z73.2 - Arbeits- und Lebensüberlastung**
+#### **Z73.3 - Stress und Überlastung**
 
 Viele Menschen kämpfen damit, die Anforderungen der Arbeit und des Privatlebens unter einen Hut zu bekommen, was zu Überlastung führt. Als Lebensberater kannst du hier mit verschiedenen Maßnahmen unterstützen:
 

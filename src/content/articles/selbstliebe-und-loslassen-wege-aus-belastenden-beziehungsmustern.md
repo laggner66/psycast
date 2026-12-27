@@ -72,4 +72,4 @@ Maria spricht reflektiert über ihre Belastungen, zeigt jedoch immer wieder Ambi
 ##### **Relevante Z-Diagnosen:**
 
 - **Z63.0 Probleme in der Partnerschaft.**
-- **Z63.2 Abwesenheit eines Elternteils (verstorbener Mann).**
+- **Z63.4 Tod eines Familienangehörigen (verstorbener Mann).**

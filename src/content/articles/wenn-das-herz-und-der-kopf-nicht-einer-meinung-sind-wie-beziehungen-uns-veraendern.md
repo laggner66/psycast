@@ -72,7 +72,7 @@ Der Klient spricht über zentrale Themen wie:
 ##### **Mögliche Diagnosen:**
 
 - **F34.1 Dysthymia:** Hinweise auf langanhaltende gedrückte Stimmung und Selbstzweifel, die den Klienten belasten.
-- **Z63.5 Probleme in der Beziehung zu Partnern:** Belastungen durch die Dynamik der Trennung und die interkulturelle Beziehung.
+- **Z63.5 Familienzerrüttung durch Trennung oder Scheidung:** Belastungen durch die Dynamik der Trennung und die interkulturelle Beziehung.
 - **F43.22 Anpassungsstörung mit längerer depressiver Reaktion:** Die Trennung hat erhebliche emotionale Auswirkungen, was eine vorübergehende Anpassungsstörung nahelegt.
 
 ##### **Abgrenzung zu Lebensberatung:**

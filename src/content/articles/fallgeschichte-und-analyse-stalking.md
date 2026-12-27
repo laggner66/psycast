@@ -53,7 +53,7 @@ Basierend auf der ICD-10-Klassifikation ergeben sich folgende mögliche Diagnose
 - **F32.1**: Mittelgradige depressive Episode – insbesondere bei der weiblichen Person deutet das Gespräch auf depressive Verstimmungen, Gefühle der Hoffnungslosigkeit und emotionale Überforderung hin.
 - **F41.1**: Generalisierte Angststörung – die beschriebenen Angstzustände, die bis hin zu einem Verfolgungswahn reichen, passen in das Bild einer generalisierten Angststörung.
 - **F43.1**: Posttraumatische Belastungsstörung – Es gibt Hinweise darauf, dass die weibliche Person unter PTBS-Symptomen leidet, insbesondere aufgrund der anhaltenden Bedrohung und dem Gefühl, verfolgt zu werden.
-- **Z63.1**: Probleme in der Partnerschaft – die Schwierigkeiten im Umgang miteinander, fehlende Kommunikation und gegenseitige Aggressionen passen zu dieser Diagnose.
+- **Z63.0**: Probleme in der Partnerschaft – die Schwierigkeiten im Umgang miteinander, fehlende Kommunikation und gegenseitige Aggressionen passen zu dieser Diagnose.
 - **F60.8**: Andere spezifische Persönlichkeitsstörungen – Hinweise auf rigide und problematische Verhaltensmuster, die in Interaktionen sichtbar werden.
 
 #### Interventionsplanung

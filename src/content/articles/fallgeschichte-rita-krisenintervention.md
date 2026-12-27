@@ -63,7 +63,7 @@ Basierend auf der Fallbeschreibung könnten folgende ICD-10-Diagnosen zutreffen:
 1. **F41.0 Panikstörung**:
 
 - Die intensiven Zustände von Panik, das Gefühl, nicht atmen zu können, und die starke körperliche Reaktion (Schwitzen, Zittern) deuten auf Panikattacken hin, die sich mit der PTBS überschneiden könnten.
-1. **Z63.5 Probleme im Zusammenhang mit einem abhängigen Familienmitglied**:
+1. **Z63.1 Probleme in der Beziehung zu den Eltern**:
 
 - Ihre belastende Beziehung zu den Eltern, insbesondere die Verantwortung für ihre Mutter, könnte als psychosozialer Faktor gemäß einer Z-Diagnose eingestuft werden.
 1. **F43.2 Anpassungsstörungen**:

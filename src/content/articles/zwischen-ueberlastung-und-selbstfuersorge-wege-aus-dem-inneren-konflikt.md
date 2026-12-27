@@ -51,4 +51,4 @@ Klient: "Zu Hause fühle ich mich wie ein Nichts." Therapeut: "Das ist ein Gefü
 **Mögliche Z-Diagnosen:**
 
 - **Z63.0:** Probleme in der Beziehung zu Ehepartnern – Konflikte in der Ehe und das Gefühl mangelnder Wertschätzung.
-- **Z56.6:** Belastung durch Arbeitsunzufriedenheit – Bericht über anhaltenden beruflichen Stress und Rollenkonflikte.
+- **Z56.6:** Körperliche oder psychische Belastung durch die Arbeit – Bericht über anhaltenden beruflichen Stress und Rollenkonflikte.

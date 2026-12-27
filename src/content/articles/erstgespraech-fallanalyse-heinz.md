@@ -48,9 +48,9 @@ Im Rahmen des Erstgesprächs mit Martin könnten folgende ICD-10-Diagnosen relev
 - **F60.8**: Sonstige Persönlichkeitsstörungen (z. B. narzisstische Muster) – Martins Schwierigkeiten, sich selbst anzuerkennen, weisen auf mögliche Persönlichkeitsprobleme hin.
 - **Z-Diagnosen (psychosoziale Faktoren)**:
 
-- **Z63.8**: Andere spezifizierte Probleme im Zusammenhang mit der primären Bezugsperson – Die Beziehung zu seinem Vater und das damit verbundene Schuldgefühl sind belastende Faktoren.
+- **Z63.1**: Probleme in der Beziehung zu den Eltern – Die Beziehung zu seinem Vater und das damit verbundene Schuldgefühl sind belastende Faktoren.
 - **Z73.0**: Burnout-Zustand – Martins berufliche Überforderung könnte auf einen drohenden Burnout hindeuten.
-- **Z59.6**: Niedriger sozioökonomischer Status – Falls relevant, könnte dies zur Belastung beitragen.
+- **Z59.6**: Niedriges Einkommen – Falls relevant, könnte dies zur Belastung beitragen.
 
 
 

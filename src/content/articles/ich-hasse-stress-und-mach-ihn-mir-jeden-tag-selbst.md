@@ -90,7 +90,7 @@ Lena ist eine reflektierte, engagierte Mutter mit hoher Selbstverantwortung. Doc
 
 - **F43.1**: Posttraumatische Belastungsstörung
 - **Z63.5**: Belastung durch Scheidung
-- **Z62.8**: Überfürsorgliches Elternverhalten
+- **Z62.1**: Überfürsorgliches Elternverhalten (elterliche Überprotektion)
 - **F32.0**: Leichte depressive Episode
 - **Z61.8**: Sonstige negative Kindheitserlebnisse (belastete frühe Bindung)
 

@@ -191,14 +191,12 @@ Die **Z-Diagnosen** werden häufig verwendet, um psychosoziale Probleme oder and
 1. **Z73.0 - Burn-out**:
 
 - Die Klientin berichtet von **anhaltendem beruflichen Stress** und Überforderung im privaten Bereich. Dies könnte auf eine **Burn-out-Symptomatik** hindeuten.
-1. **Z63.0 - Probleme in der Beziehung zu Partner oder Eltern**:
+1. **Z63.0 und Z63.8 - Probleme in der Beziehung zum Partner (Z63.0) und im engeren Familienkreis (Z63.8)**:
 
-- Die beschriebenen Schwierigkeiten im Umgang mit der **Tochter** und die angesprochene Belastung durch den Partner könnten mit einer **Z63.0** gekennzeichnet werden.
-1. **Z60.0 - Anpassungsprobleme in Verbindung mit Lebensveränderungen**:
+- Die beschriebenen Schwierigkeiten im Umgang mit der **Tochter** und die angesprochene Belastung durch den Partner könnten mit **Z63.8** (Tochter) und **Z63.0** (Partner) gekennzeichnet werden.
 
-- Das Thema **berufliche Überforderung** und die Frage, wie es weitergeht, könnten ebenfalls mit einer **Z60.0** beschrieben werden, da es sich um Anpassungsprobleme handelt.
-1. **Z56.3 - Stress durch die Arbeitssituation**:
+1. **Z56.6 - Stress durch die Arbeitssituation**:
 
-- Da die berufliche Situation mit langen Arbeitszeiten und belastenden Arbeitsbedingungen explizit als Ursache von Beschwerden genannt wird, wäre auch die **Z56.3** eine passende Diagnose.
+- Da die berufliche Situation mit langen Arbeitszeiten und belastenden Arbeitsbedingungen explizit als Ursache von Beschwerden genannt wird, wäre auch die **Z56.6** eine passende Diagnose.
 
 Diese Klassifizierungen geben Hinweise darauf, welche diagnostischen Überlegungen im Verlauf der Therapie relevant sein könnten. Natürlich muss die genaue Diagnose im Kontext einer vollständigen Diagnostik, inklusive Anamnese und eventuell standardisierter Testverfahren, gestellt werden. Die hier genannten Diagnosen dienen als mögliche Orientierung.
