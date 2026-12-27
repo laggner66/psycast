@@ -35,7 +35,7 @@ In der gemeinsamen Sitzung wird deutlich:
 - L. hat jahrelang *mehr gegeben, als gut für sie war* – aus Pflichtgefühl, aus Liebe, aus Gewohnheit.
 - M. hat *weniger gezeigt, als nötig gewesen wäre* – aus Angst, aus Unsicherheit, aus Vermeidung.
 
-Das fatale Muster: **Sie überverantwortet – er entzieht sich. **Und je mehr sie verlangt, desto starrer wird er, je weniger er spricht, desto lauter wird sie.
+Das fatale Muster: **Sie überverantwortet – er entzieht sich.** Und je mehr sie verlangt, desto starrer wird er, je weniger er spricht, desto lauter wird sie.
 
 ### 🎓 Was lernen wir daraus?
 
@@ -69,4 +69,4 @@ In der Ausbildung zur Lebensberatung lernen wir, **nicht zu urteilen, sondern zu
 
 Als Berater:in bist du keine Schiedsrichter:in, keine Therapeut:in und kein Reparaturdienst. Du bist Raumhalter:in. Zuhörer:in. Übersetzer:in. Resonanzkörper.
 
-> Beziehungen scheitern nicht an Streit – sondern an Sprachlosigkeit.Und Beratung beginnt genau dort, wo wieder Sprache entstehen darf.
+> Beziehungen scheitern nicht an Streit – sondern an Sprachlosigkeit. Und Beratung beginnt genau dort, wo wieder Sprache entstehen darf.

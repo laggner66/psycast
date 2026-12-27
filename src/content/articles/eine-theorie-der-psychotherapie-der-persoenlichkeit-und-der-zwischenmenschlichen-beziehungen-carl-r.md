@@ -14,7 +14,7 @@ publishDate: "2024-09-20T08:57:42.871Z"
 
 **Videos von Carl R. Rogers**
 
-#### **Die systematische Darstellung der Persönlichkeitstheorie **
+#### **Die systematische Darstellung der Persönlichkeitstheorie** 
 
 #### **des Personzentrierten Ansatzes**
 

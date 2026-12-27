@@ -81,7 +81,7 @@ Was wir von Herrn B. lernen können: Dass Nähe nicht bedeutet, alles miteinande
 
 ##### 4. **(Optional) Paartherapie**
 
-**Nur bei Kooperationsbereitschaft der PartnerinFokus:**
+**Nur bei Kooperationsbereitschaft der Partnerin Fokus:**
 
 - Mustererkennung und Deeskalation
 - Grenzen und Bedürfnisse kommunizieren
@@ -116,7 +116,7 @@ Humor-Tagebuch
 
 Leichtigkeit & Perspektivenwechsel
 
-**Didaktischer Hinweis:**Der Fall eignet sich gut zur Diskussion folgender Ausbildungsthemen:
+**Didaktischer Hinweis:** Der Fall eignet sich gut zur Diskussion folgender Ausbildungsthemen:
 
 - Nähe-Distanz-Konflikte im Alter
 - Selbstfürsorge unter psychischer Fremdbesetzung

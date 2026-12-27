@@ -1,5 +1,5 @@
 ---
-title: "Ergänzend zum 22.09.2024"
+title: "Ergänzendes Material zum Menschenbild (Lehrgangstag 22.09.2024)"
 category: "Sonstiges"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/ergänzend-zum-menschenbild"
@@ -16,7 +16,7 @@ publishDate: "2024-09-23T00:06:46.548Z"
 
 ---
 
-**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen. **
+**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen.** 
 
 **Herzlichen Dank!**
 

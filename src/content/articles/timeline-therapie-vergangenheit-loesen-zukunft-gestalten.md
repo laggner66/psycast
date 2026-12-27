@@ -26,14 +26,9 @@ Diese Technik, als "Walking the Time Line" bezeichnet, wurde später durch tiefe
 
 **Quellen:**
 
-1. James, Tad. "The Secret of Creating Your Future." Meta Publications, 1989.
+1. James, Tad, und Wyatt Woodsmall. "Time Line Therapy and the Basis of Personality." Meta Publications, 1988.
+1. James, Tad. "The Secret of Creating Your Future." Advanced Neuro Dynamics, 1989.
 1. Bandler, Richard, und John Grinder. "Frogs into Princes: Neuro Linguistic Programming." Real People Press, 1979.
-1. Stöger, Werner. "NLP: Neuro-Linguistisches Programmieren - Eine Einführung." Junfermann Verlag, 2016.
-
-**Weiterführende Videolinks:**
-
-- [Tad James - Introduction to TimeLine Therapy](https://www.youtube.com/watch?v=examplelink1)
-- [Visualisierungstechniken für die Zukunft](https://www.youtube.com/watch?v=examplelink2)
 
 #### Die Wirkung der TimeLine-Therapie
 
@@ -43,11 +38,11 @@ Die TimeLine-Therapie ermöglicht es, die Verbindung zwischen vergangenen Erlebn
 
 Um seelische Blockaden aufzulösen, kann die TimeLine-Methode eigenständig angewendet werden. Die folgenden Schritte dienen als Leitfaden:
 
-1. **Identifiziere das Problem**Überlege dir, welche Situation in deinem Leben immer wieder negative Emotionen auslöst. Dies könnte ein ständiges Gefühl der Schuld, der Wut oder der Angst sein. Notiere dir dieses Gefühl und beschreibe es so konkret wie möglich: Wo im Körper spürst du es? Wie intensiv ist es auf einer Skala von 1 bis 10?
-1. **Reise zurück in der Zeit**Schließe die Augen und stelle dir deine Zeitachse vor, die alle wichtigen Ereignisse deines Lebens umfasst. Gehe mental entlang dieser Zeitachse zu einem früheren Ereignis, das möglicherweise mit diesem Gefühl in Verbindung steht. Oft kommen spontane Erinnerungen aus der Kindheit hoch – die erste Erinnerung, die auftaucht, ist oft die richtige.
-1. **Beobachte das Ereignis von oben**Stelle dir vor, dass du hoch über der Szene schwebst und das Ereignis aus der Vogelperspektive betrachtest. Dieser Perspektivwechsel ermöglicht es dir, eine emotionale Distanz zu schaffen und eine neue, objektivere Sichtweise auf die Situation zu entwickeln. Du bist sicher und außerhalb des Geschehens. Nimm wahr, welche Emotionen in diesem Moment aufgetreten sind, und erkenne, dass diese Gefühle nicht die vollständige Wahrheit über dich selbst darstellen.
-1. **Loslassen der Emotionen**Atme tief ein und aus und stelle dir vor, dass die negativen Emotionen mit jedem Atemzug schwächer werden. Lasse die Emotionen nach und nach los, bis sie vollständig verschwunden sind. Fülle die Szene und die beteiligten Personen mit Licht und Liebe. Diese Visualisierung hilft dabei, die negativen Emotionen zu neutralisieren und positive Gefühle zu verankern, sodass die Erinnerung mit heilenden Emotionen verbunden wird. Dies unterstützt die Verankerung der Erinnerung in einer neuen, positiven Weise und befreit dich von der negativen Last.
-1. **Testen der Veränderung**Gehe mental in die ursprüngliche Situation zurück, die das negative Gefühl ausgelöst hatte. Versuche, das alte Gefühl erneut hervorzurufen. Wenn die TimeLine-Methode erfolgreich war, wirst du feststellen, dass dein Körper neutral bleibt und das Gefühl nicht mehr auftritt. Stattdessen kannst du die Situation objektiv und distanziert betrachten.
+1. **Identifiziere das Problem** Überlege dir, welche Situation in deinem Leben immer wieder negative Emotionen auslöst. Dies könnte ein ständiges Gefühl der Schuld, der Wut oder der Angst sein. Notiere dir dieses Gefühl und beschreibe es so konkret wie möglich: Wo im Körper spürst du es? Wie intensiv ist es auf einer Skala von 1 bis 10?
+1. **Reise zurück in der Zeit** Schließe die Augen und stelle dir deine Zeitachse vor, die alle wichtigen Ereignisse deines Lebens umfasst. Gehe mental entlang dieser Zeitachse zu einem früheren Ereignis, das möglicherweise mit diesem Gefühl in Verbindung steht. Oft kommen spontane Erinnerungen aus der Kindheit hoch – die erste Erinnerung, die auftaucht, ist oft die richtige.
+1. **Beobachte das Ereignis von oben** Stelle dir vor, dass du hoch über der Szene schwebst und das Ereignis aus der Vogelperspektive betrachtest. Dieser Perspektivwechsel ermöglicht es dir, eine emotionale Distanz zu schaffen und eine neue, objektivere Sichtweise auf die Situation zu entwickeln. Du bist sicher und außerhalb des Geschehens. Nimm wahr, welche Emotionen in diesem Moment aufgetreten sind, und erkenne, dass diese Gefühle nicht die vollständige Wahrheit über dich selbst darstellen.
+1. **Loslassen der Emotionen** Atme tief ein und aus und stelle dir vor, dass die negativen Emotionen mit jedem Atemzug schwächer werden. Lasse die Emotionen nach und nach los, bis sie vollständig verschwunden sind. Fülle die Szene und die beteiligten Personen mit Licht und Liebe. Diese Visualisierung hilft dabei, die negativen Emotionen zu neutralisieren und positive Gefühle zu verankern, sodass die Erinnerung mit heilenden Emotionen verbunden wird. Dies unterstützt die Verankerung der Erinnerung in einer neuen, positiven Weise und befreit dich von der negativen Last.
+1. **Testen der Veränderung** Gehe mental in die ursprüngliche Situation zurück, die das negative Gefühl ausgelöst hatte. Versuche, das alte Gefühl erneut hervorzurufen. Wenn die TimeLine-Methode erfolgreich war, wirst du feststellen, dass dein Körper neutral bleibt und das Gefühl nicht mehr auftritt. Stattdessen kannst du die Situation objektiv und distanziert betrachten.
 
 #### Beispiel: Die Geschichte von Markus
 
@@ -59,7 +54,7 @@ Nachdem die Vergangenheit bearbeitet wurde, ist es essenziell, sich auch mit der
 
 #### Schlussfolgerung
 
-Die TimeLine-Therapie ist eine kraftvolle Methode, um alte seelische Wunden zu heilen, emotionale Blockaden aufzulösen und Platz für neue, positive Erfahrungen zu schaffen. Beispielsweise kann sie dazu beitragen, tief verankerte Ängste, die durch schwierige Kindheitserlebnisse entstanden sind, zu transformieren und dadurch ein Gefühl innerer Freiheit und Gelassenheit zu entwickeln. Durch die gezielte Bearbeitung der Vergangenheit und die aktive Gestaltung der Zukunft lässt sich ein neues Lebensgefühl erreichen – mehr Leichtigkeit, Erfolg und innere Ruhe. Probiere die Technik selbst aus und erlebe, wie sich dein Leben auf positive Weise verändern kann.
+Die TimeLine-Therapie ist eine Methode der Vorstellungsarbeit, die manche Menschen als hilfreich erleben, um belastende Erinnerungen mit Abstand zu betrachten; wissenschaftlich ist ihre Wirksamkeit bisher nicht belegt. Beispielsweise kann sie dazu beitragen, tief verankerte Ängste, die durch schwierige Kindheitserlebnisse entstanden sind, zu transformieren und dadurch ein Gefühl innerer Freiheit und Gelassenheit zu entwickeln. Durch die gezielte Bearbeitung der Vergangenheit und die aktive Gestaltung der Zukunft lässt sich ein neues Lebensgefühl erreichen – mehr Leichtigkeit, Erfolg und innere Ruhe. Probiere die Technik selbst aus und erlebe, wie sich dein Leben auf positive Weise verändern kann.
 
 #### Praktische Übungen zur Vertiefung
 

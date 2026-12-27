@@ -5,8 +5,8 @@ tags: ["fallsupervision", "Fallbeispiel"]
 originalUrl: "https://www.counselorakademie.com/post/alex-fallgeschichte-zum-erstgespräch"
 readingTime: "6 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_6b55c0bded8f4ebb814660cfeace1210~mv2.webp"
-excerpt: "Vorbereitung für die Lebensberaterausbildungsgruppe Hintergrund des Klienten Der Klient, den wir im Folgenden \"Alex\" nennen, kam zu mir..."
-metaDescription: "Vorbereitung für die Lebensberaterausbildungsgruppe Hintergrund des Klienten Der Klient, den wir im Folgenden \"Alex\" nennen, kam zu mir..."
+excerpt: "Vorbereitung für die Lebensberaterausbildungsgruppe Hintergrund des Klienten Der Klient, den wir im Folgenden „Alex“ nennen, kam zu mir..."
+metaDescription: "Vorbereitung für die Lebensberaterausbildungsgruppe Hintergrund des Klienten Der Klient, den wir im Folgenden „Alex“ nennen, kam zu mir..."
 publishDate: "2024-11-12T13:59:49.540Z"
 ---
 
@@ -18,7 +18,7 @@ Der Klient, den wir im Folgenden "Alex" nennen, kam zu mir mit dem Wunsch, alte 
 
 #### Das erste Gespräch
 
-Im Erstgespräch berichtet Alex über eine tiefe emotionale Belastung, die auf Kindheitserfahrungen mit seiner Mutter zurückzuführen ist. Diese Erfahrungen sind von stark widersprücklichem Verhalten seiner Mutter geprägt. Einerseits war sie fürsorglich, andererseits wurde Alex oft wegen vermeintlicher Fehler angeschrien, was bei ihm ein Gefühl von Unsicherheit und Unverständnis ausgelöst hat. Diese Erinnerungen begleiten ihn bis heute und sorgen immer wieder für aggressive Impulse und das Bedürfnis, sich selbst durch kratzen am Kopf zu beruhigen.
+Im Erstgespräch berichtet Alex über eine tiefe emotionale Belastung, die auf Kindheitserfahrungen mit seiner Mutter zurückzuführen ist. Diese Erfahrungen sind von stark widersprüchlichem Verhalten seiner Mutter geprägt. Einerseits war sie fürsorglich, andererseits wurde Alex oft wegen vermeintlicher Fehler angeschrien, was bei ihm ein Gefühl von Unsicherheit und Unverständnis ausgelöst hat. Diese Erinnerungen begleiten ihn bis heute und sorgen immer wieder für aggressive Impulse und das Bedürfnis, sich selbst durch kratzen am Kopf zu beruhigen.
 
 Alex beschreibt zudem, dass ihm das Fehlen einer festen Struktur im Alltag Probleme bereitet. Der Verlust eines geregelten beruflichen Lebens führt dazu, dass er sich sinnlos fühlt und keinen klaren Fokus mehr hat. Die finanzielle Unabhängigkeit hätte ihm theoretisch viele neue Möglichkeiten gegeben, aber tatsächlich hat sie die Leere, die er in seinem Inneren verspürt, eher verstärkt.
 

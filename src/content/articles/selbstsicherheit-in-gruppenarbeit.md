@@ -66,7 +66,7 @@ Rogers beschreibt, dass **Gruppendynamik** einen starken Einfluss auf das Wachst
 
 Ein wichtiger Aspekt ist die **Selbstverantwortung** jedes Teilnehmers. Jeder übernimmt Verantwortung für sein eigenes Verhalten und seine Reaktionen. Rogers sieht es als entscheidend an, dass die Gruppenmitglieder ehrlich und authentisch kommunizieren, um tiefe Veränderungen zu ermöglichen.
 
-#### ****Schlüsselkonzepte aus „Encounter Groups“:****
+#### Schlüsselkonzepte aus „Encounter Groups“:
 
 1. **Authentizität**: Wahres Wachstum entsteht durch authentisches Verhalten, das bedeutet, dass wir unsere Masken fallen lassen und uns so zeigen, wie wir wirklich sind.
 
@@ -78,7 +78,7 @@ Ein wichtiger Aspekt ist die **Selbstverantwortung** jedes Teilnehmers. Jeder ü
 
 5. **Tiefe Interaktion**: Rogers betont den Wert von tiefen, emotionalen Interaktionen im Gegensatz zu oberflächlichen Gesprächen, die zu echten Begegnungen führen.
 
-**Fazit: **Verhaltenskodex und Encounter-Gruppen
+**Fazit:** Verhaltenskodex und Encounter-Gruppen
 
 Der von Rogers beschriebene Prozess zeigt, dass ein Verhaltenskodex als Leitlinie für **Respekt und Authentizität** in der Gruppe dienen kann. Die Prinzipien von Empathie und Akzeptanz, die in Encounter-Gruppen eine Rolle spielen, passen gut zu einem Verhaltenskodex, der Klarheit schafft und gleichzeitig Raum für tiefere Begegnungen bietet.
 

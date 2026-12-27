@@ -12,11 +12,11 @@ publishDate: "2025-04-04T12:37:49.165Z"
 
 ### *Ein Erfahrungsbericht und eine professionelle Einordnung für Ausbildung, Praxis und Bewusstseinsbildung*
 
-> *„Gestern wollte ich den ersten richtigen Schritt zur Besserung machen.Ich war beim Hausarzt und habe zum ersten Mal das Wort ****Depression**** ausgesprochen.Die Reaktion des Arztes?****‚Na geh. Springens ma eh ned von da Bruckn?‘****Ich war sprachlos. Dann fragte er:****‚Sans gestresst? Is wer gstorm?‘****Ich verneinte.Antwort: ****‚Na dann. Is eh nix.‘****Ich habe zwar die Überweisung zur Psychotherapie bekommen –aber geblieben ist vor allem eines:****eine tiefe, lähmende ***[***Scham.***](http://Scham.Ist)[*Ist*](http://Scham.Ist)* das normal? Ist das professionell?“*
+> *„Gestern wollte ich den ersten richtigen Schritt zur Besserung machen. Ich war beim Hausarzt und habe zum ersten Mal das Wort Depression ausgesprochen. Die Reaktion des Arztes? ‚Na geh. Springens ma eh ned von da Bruckn?‘ Ich war sprachlos. Dann fragte er: ‚Sans gestresst? Is wer gstorm?‘ Ich verneinte. Antwort: ‚Na dann. Is eh nix.‘ Ich habe zwar die Überweisung zur Psychotherapie bekommen – aber geblieben ist vor allem eines: eine tiefe, lähmende **Scham**. Ist das normal? Ist das professionell?“*
 
 #### **Ein anonym geteilter Erfahrungsbericht – und eine Frage, die uns alle betrifft:**
 
-Wie gehen wir mit Menschen um, die in psychischer Not erstmals Hilfe suchen?Was passiert im **entscheidenden Moment des Öffnens**, wenn Betroffene sich überwinden und ihre innere Not benennen – oft zum ersten Mal?Und wie wirken Worte, Gestik und Haltung in genau diesem Augenblick?
+Wie gehen wir mit Menschen um, die in psychischer Not erstmals Hilfe suchen? Was passiert im **entscheidenden Moment des Öffnens**, wenn Betroffene sich überwinden und ihre innere Not benennen – oft zum ersten Mal? Und wie wirken Worte, Gestik und Haltung in genau diesem Augenblick?
 
 Diese Fragen sind zentral – für alle, die im psychosozialen Feld arbeiten oder sich in Ausbildung befinden.
 
@@ -24,7 +24,7 @@ Diese Fragen sind zentral – für alle, die im psychosozialen Feld arbeiten ode
 
 Der sogenannte **„erste Schritt“** zur Hilfe ist für Betroffene häufig mit Angst, Unsicherheit und Scham behaftet. Depression, Angststörung, Burnout oder Suizidgedanken sind noch immer stark stigmatisiert – das gilt nicht nur gesellschaftlich, sondern teils auch im medizinischen Alltag.
 
-Wenn in so einem Moment auf eine ehrliche Offenbarung ein **flapsiger Witz** oder eine **bagatellisierende Bemerkung**folgt, entsteht das Gegenteil von Hilfe:
+Wenn in so einem Moment auf eine ehrliche Offenbarung ein **flapsiger Witz** oder eine **bagatellisierende Bemerkung** folgt, entsteht das Gegenteil von Hilfe:
 
 > **Rückzug. Entwürdigung. Vertrauensverlust.**
 
@@ -42,7 +42,7 @@ Sprachliche Entgleisungen – oft aus Unsicherheit, Stress oder Überforderung �
 
 In der psychosozialen Arbeit gilt: **Die Beziehung heilt – nicht der Ratschlag.** Auch bei kurzen Kontakten oder Überweisungen ist es möglich, mit einem einfachen Satz Sicherheit zu geben:
 
-> „Danke, dass Sie das ansprechen. Ich nehme das ernst – und gemeinsam finden wir einen nächsten guten Schritt.“Ein solcher Satz kann mehr bewirken als jede Verordnung.
+> „Danke, dass Sie das ansprechen. Ich nehme das ernst – und gemeinsam finden wir einen nächsten guten Schritt.“ Ein solcher Satz kann mehr bewirken als jede Verordnung.
 
 ### **Für Ausbildung und Praxis: Worauf sollten wir achten?**
 
@@ -55,7 +55,7 @@ In der Ausbildung psychosozialer Berufe (Psychotherapie, Beratung, Pflege, Sozia
 
 ### **Fazit: Helfen beginnt mit Menschlichkeit**
 
-Psychische Erstversorgung braucht **keine großen Worte, keine Diagnosen, keine schnellen Lösungen**. Sie braucht:**Haltung, Sprache, Zeit – und das Wissen um die Wirkung jedes Kontakts.**
+Psychische Erstversorgung braucht **keine großen Worte, keine Diagnosen, keine schnellen Lösungen**. Sie braucht: **Haltung, Sprache, Zeit – und das Wissen um die Wirkung jedes Kontakts.**
 
 Ob wir in einem Gespräch Leben retten oder Vertrauen verlieren, entscheidet sich oft in einem einzigen Moment.
 

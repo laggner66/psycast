@@ -51,7 +51,7 @@ Gerade zu Beginn kann es verunsichern, wenn es nicht "die perfekte Methode" zu g
 
 #### 10. Die therapeutische Beziehung als zentrales Element
 
-Die Qualität der therapeutischen Beziehung ist laut Studien der wichtigste Erfolgsfaktor. Eine authentische, vertrauensvolle Beziehung ist das Fundament jeder erfolgreichen Beratung oder Therapie. Empathie und Echtheit sind die Schlüssel zur Heilung.
+Die Qualität der therapeutischen Beziehung gehört laut Studien zu den am besten belegten Erfolgsfaktoren: In einer großen Metaanalyse mit fast 300 Studien hing sie über alle Therapieformen hinweg deutlich mit dem Behandlungserfolg zusammen (Flückiger u. a. 2018). Eine authentische, vertrauensvolle Beziehung ist das Fundament jeder erfolgreichen Beratung oder Therapie. Empathie und Echtheit sind die Schlüssel zur Heilung.
 
 #### Zusammenfassung
 

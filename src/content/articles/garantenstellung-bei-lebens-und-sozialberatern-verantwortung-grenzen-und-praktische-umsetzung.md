@@ -14,12 +14,12 @@ In der Lebens- und Sozialberatung trägst du eine besondere Verantwortung für d
 
 #### Was ist die Garantenstellung?
 
-Die Garantenstellung ist ein rechtliches Konzept, das im österreichischen Strafrecht verankert ist und eine Handlungspflicht beschreibt. Das bedeutet, dass eine Person in einer bestimmten Position verpflichtet ist, Maßnahmen zu ergreifen, um Schaden von anderen abzuwenden. Lebens- und Sozialberater können in bestimmten Situationen in eine Garantenstellung geraten, wenn sie Kenntnis von einer Gefährdung haben, die Leben oder Gesundheit ihrer Klienten oder Dritter betrifft.
+Die Garantenstellung ist ein rechtliches Konzept, das im österreichischen Strafrecht verankert ist und eine Handlungspflicht beschreibt. Das bedeutet, dass eine Person in einer bestimmten Position verpflichtet ist, Maßnahmen zu ergreifen, um Schaden von anderen abzuwenden. Lebens- und Sozialberater können in bestimmten Situationen eine Garantenstellung nach § 2 StGB haben, etwa wenn sie gegenüber Klient:innen Schutzpflichten ausdrücklich oder tatsächlich übernommen haben; die bloße Kenntnis einer Gefährdung genügt dafür nicht, kann aber bei einem Unglücksfall die allgemeine Hilfeleistungspflicht nach § 95 StGB auslösen.
 
 Quellen:
 
 - § 2 Strafgesetzbuch (StGB): Begehung durch Unterlassung, in dem die Voraussetzungen für eine Garantenstellung festgelegt sind. Mehr dazu findest du im Rechtsinformationssystem des Bundes (RIS): [§ 2 StGB](https://www.ris.bka.gv.at/).
-- Standes- und Ausübungsregeln für Lebens- und Sozialberater: Diese regeln unter anderem die Verantwortung und Pflichten der Berater, insbesondere in Situationen erhöhter Gefährdung. Weitere Informationen findest du auf der Website der Wirtschaftskammer Österreich (WKO): WKO Standes- und Ausübungsregeln.
+- Standes- und Ausübungsregeln für Lebens- und Sozialberatung (BGBl. II Nr. 260/1998): Sie verpflichten unter anderem, sich am Wohl der Klient:innen zu orientieren und bei Anzeichen einer Krankheit nachweislich die Abklärung durch einen Gesundheitsberuf zu empfehlen (§ 4 Abs. 2); RIS: Standes- und Ausübungsregeln für Lebens- und Sozialberatung. Weitere Informationen findest du auf der Website der Wirtschaftskammer Österreich (WKO): WKO Standes- und Ausübungsregeln.
 
 #### Situationen, die zur Garantenstellung führen können
 
@@ -27,17 +27,17 @@ Lebens- und Sozialberater haben meist eine sehr enge Beziehung zu ihren Klienten
 
 1. **Suizidale Absichten eines Klienten**: Wenn ein Klient ausdrückt, dass er über Suizid nachdenkt oder konkrete Pläne hat, musst du einschreiten. Die Handlungspflicht bedeutet in diesem Fall, dass du geeignete Maßnahmen einleiten musst, um Schaden zu verhindern – zum Beispiel das Verständigen von Notfalldiensten oder das Hinzuziehen anderer Fachkräfte.
 1. **Gefährdung anderer Personen**: Wenn ein Klient droht, anderen Menschen Schaden zuzufügen, bist du ebenfalls in der Pflicht, das Risiko zu minimieren. Hier kann es notwendig sein, die Polizei oder andere Stellen zu informieren, um die Gefahr abzuwenden.
-1. **Missbrauch oder Vernachlässigung**: Wenn du Hinweise darauf erhältst, dass ein schutzbedürftiger Mensch – wie ein Kind oder eine ältere Person – vernachlässigt oder misshandelt wird, hast du die Pflicht, diese Informationen weiterzugeben, um den betroffenen Personen Schutz zu gewähren.
+1. **Missbrauch oder Vernachlässigung**: Ergibt sich in deiner beruflichen Tätigkeit der begründete Verdacht, dass ein Kind oder Jugendlicher misshandelt, vernachlässigt oder sexuell missbraucht wird, und kann die Gefährdung anders nicht verhindert werden, kann dich – etwa bei Tätigkeit in einer Einrichtung zur psychosozialen Beratung oder bei freiberuflicher Betreuung von Kindern – die Mitteilungspflicht an den Kinder- und Jugendhilfeträger nach § 37 B-KJHG 2013 treffen; bei gefährdeten Erwachsenen gibt es keine vergleichbare gesetzliche Mitteilungspflicht, Schutzschritte sind aber mit der Klientin bzw. dem Klienten zu besprechen.
 
 #### Grenzen der Handlungspflicht
 
-Die Garantenstellung kollidiert in der Beratung oft mit der Verschwiegenheitspflicht. Als Lebens- und Sozialberater hast du eine besondere Verpflichtung, die Intimität und Privatsphäre deiner Klienten zu schützen. Dennoch gibt es gesetzliche Ausnahmen, die diese Pflicht brechen können – nämlich dann, wenn eine unmittelbare Gefahr besteht. Wichtig ist es, hier eine sorgfältige Abwägung zu treffen: Ist das Risiko für den Klienten oder andere so groß, dass die Verschwiegenheitspflicht zurückstehen muss?
+Die Garantenstellung kollidiert in der Beratung oft mit der Verschwiegenheitspflicht. Als Lebens- und Sozialberater hast du eine besondere Verpflichtung, die Intimität und Privatsphäre deiner Klienten zu schützen. Die Gewerbeordnung selbst sieht als Ausnahme nur die ausdrückliche Entbindung durch die Klientin bzw. den Klienten vor (§ 119 Abs. 4 GewO); bei Kindeswohlgefährdung kann eine Mitteilungspflicht nach § 37 B-KJHG bestehen, und bei akuter Gefahr für Leben oder Gesundheit kann eine Offenbarung nach allgemeinen Rechtfertigungsgründen zulässig sein. Wichtig ist es, hier eine sorgfältige Abwägung zu treffen: Ist das Risiko für den Klienten oder andere so groß, dass die Verschwiegenheitspflicht zurückstehen muss?
 
 Die Entscheidung, wann die Grenze erreicht ist, kann schwierig sein. Es ist ratsam, sich in solchen Situationen mit Kollegen oder rechtlichen Fachstellen abzusprechen, um die beste Entscheidung im Interesse aller Beteiligten zu treffen.
 
 Quellen:
 
-- Verschwiegenheitspflicht laut Lebens- und Sozialberatungs-Verordnung: Die Regelungen zur Verschwiegenheit und deren Ausnahmen findest du ebenfalls im RIS: [Lebens- und Sozialberatungs-Verordnung](https://www.ris.bka.gv.at/).
+- Verschwiegenheitspflicht laut Gewerbeordnung: Lebens- und Sozialberater:innen und ihre Mitarbeiter:innen sind nach § 119 Abs. 4 GewO 1994 zur Verschwiegenheit über die ihnen anvertrauten Angelegenheiten verpflichtet; die Pflicht entfällt, wenn und soweit die Klientin bzw. der Klient ausdrücklich davon entbindet: [Gewerbeordnung 1994 im RIS](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007517).
 
 #### Praktische Umsetzung: Was tun im Ernstfall?
 

@@ -1,5 +1,5 @@
 ---
-title: "Inhalte vom 22.09.2024"
+title: "Menschenbilder in Beratung und Therapie (Lehrgangstag 22.09.2024)"
 category: "Sonstiges"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/inhalte-vom-22-09-2024"
@@ -138,7 +138,7 @@ Hier die wichtigsten Aspekte des systemischen Menschenbildes:
 
 Das systemische Menschenbild sieht den Menschen als Teil eines komplexen Netzwerks von Beziehungen und sozialen Systemen. Individuelles Verhalten wird im Kontext dieser Systeme verstanden, und Probleme werden als Ausdruck von Beziehungs- und Kommunikationsmustern innerhalb dieser Systeme betrachtet. Veränderung erfolgt durch die bewusste Gestaltung von Interaktionen und Kommunikation sowie durch das Erkennen und Nutzen vorhandener Ressourcen. Anstatt sich auf Defizite oder individuelle Störungen zu fokussieren, liegt der Fokus darauf, das System in Bewegung zu bringen, neue Perspektiven zu eröffnen und funktionale Lösungen zu finden.
 
-**Das verhaltenstherapeutische Menschenbild **
+**Das verhaltenstherapeutische Menschenbild** 
 
 ist stark geprägt durch die Lerntheorien der Psychologie, insbesondere den Behaviorismus, sowie spätere Entwicklungen, die kognitive Ansätze integriert haben. Im Zentrum dieses Menschenbildes steht die Annahme, dass menschliches Verhalten größtenteils erlernt ist und daher auch verändert werden kann. Im Gegensatz zur Psychoanalyse, die unbewusste Prozesse und innere Konflikte betont, konzentriert sich die Verhaltenstherapie auf das sichtbare, messbare Verhalten und seine unmittelbaren Auslöser und Konsequenzen.
 
@@ -196,7 +196,7 @@ Spätere Entwicklungen, insbesondere durch die kognitive Verhaltenstherapie (KVT
 
 Das verhaltenstherapeutische Menschenbild beschreibt den Menschen als ein lernendes, rationales und veränderbares Wesen. Verhalten wird als erlernt betrachtet und kann durch gezielte therapeutische Interventionen verändert werden. Das Verhalten wird stark von äußeren Reizen und der Umwelt beeinflusst, aber auch von inneren kognitiven Prozessen, die ebenfalls veränderbar sind. Ziel der Verhaltenstherapie ist es, durch systematisches Lernen und Üben neues, funktionales Verhalten zu entwickeln und problematische Verhaltensmuster zu verändern.
 
-**Das humanistische Menschenbild **
+**Das humanistische Menschenbild** 
 
 stellt den Menschen mit seinen Potenzialen, Fähigkeiten und seiner Selbstverwirklichung in den Mittelpunkt. Es basiert auf der Annahme, dass der Mensch von Natur aus gut ist und über die Fähigkeit verfügt, ein erfülltes und sinnvolles Leben zu führen, wenn ihm die entsprechenden Bedingungen zur Verfügung stehen. Dieses Menschenbild hebt die Einzigartigkeit des Individuums, die Freiheit zur Entscheidung und die Verantwortung für das eigene Leben hervor. Es steht im Gegensatz zu deterministischen und reduktionistischen Ansätzen, wie sie in der Psychoanalyse oder im Behaviorismus zu finden sind.
 
@@ -305,7 +305,7 @@ Der „heiße Stuhl“ wird oft in Gruppensitzungen eingesetzt, kann aber auch i
 
 Insgesamt ist der „heiße Stuhl“ in der Gestalttherapie ein kraftvolles Werkzeug, das tiefere Einsichten und emotionale Befreiung ermöglicht, jedoch auch mit Vorsicht und Erfahrung angewendet werden sollte.
 
-**13:01 PETER PAUL KING **[**VIDEO**](https://youtu.be/bWBaTzRDiMw)
+**13:01 PETER PAUL KING** [**VIDEO**](https://youtu.be/bWBaTzRDiMw)
 
 [https://vimeo.com/959169861/2bd60da7d8](https://vimeo.com/959169861/2bd60da7d8)
 
@@ -371,6 +371,6 @@ Diese Ansätze betonen die Wichtigkeit der Offenheit und des Respekts für die i
 
 **17:50 ENDE**
 
-**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen. **
+**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen.** 
 
 **Herzlichen Dank!**

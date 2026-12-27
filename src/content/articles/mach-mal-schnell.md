@@ -28,11 +28,11 @@ In der transaktionalen Analyse gibt es ein besonders spannendes Konzept, das uns
 
 Hier sind sie – die fünf Klassiker:
 
-1. **Sei gefällig / Sei nett**„Magst du das kurz für mich machen?“Wer diesen Trigger in sich trägt, springt oft sofort an. Dahinter steckt häufig der Wunsch, gemocht zu werden oder Konflikte zu vermeiden. Die Botschaft lautet: *„Ich darf nur dazugehören, wenn ich es anderen recht mache.“*
-1. **Sei perfekt**„Ich weiß, wenn du das machst, wird’s perfekt!“Perfektionismus ist kein Talent, sondern ein innerer Antreiber, der oft aus Angst vor Fehlern und Ablehnung entsteht. Die darunterliegende Botschaft: *„Nur wenn ich alles richtig mache, bin ich wertvoll.“*
-1. **Streng dich an**„Ich brauch deinen vollen Einsatz!“Dieser Trigger aktiviert unser Pflichtbewusstsein – koste es, was es wolle. Menschen mit diesem Muster gehen oft über ihre Grenzen. Die innere Stimme: *„Du musst dich immer anstrengen – sonst reicht es nicht.“*
-1. **Beeil dich**„Kannst du da mal schnell drüber schauen?“Hektik als Dauerzustand. Wer diesen Trigger verinnerlicht hat, lebt im Gefühl, ständig zu spät zu sein. Die Glaubensregel: *„Nur wenn ich schnell bin, bin ich gut genug.“*
-1. **Sei stark**„Ich brauch dich – du bist der/die Einzige, der/die das kann.“Der starke Mensch hilft immer. Keine Schwäche zeigen, keine Pause gönnen. Dahinter: *„Ich darf keine Bedürfnisse haben – sonst bin ich schwach.“*
+1. **Sei gefällig / Sei nett**„Magst du das kurz für mich machen?“ Wer diesen Trigger in sich trägt, springt oft sofort an. Dahinter steckt häufig der Wunsch, gemocht zu werden oder Konflikte zu vermeiden. Die Botschaft lautet: *„Ich darf nur dazugehören, wenn ich es anderen recht mache.“*
+1. **Sei perfekt**„Ich weiß, wenn du das machst, wird’s perfekt!“ Perfektionismus ist kein Talent, sondern ein innerer Antreiber, der oft aus Angst vor Fehlern und Ablehnung entsteht. Die darunterliegende Botschaft: *„Nur wenn ich alles richtig mache, bin ich wertvoll.“*
+1. **Streng dich an**„Ich brauch deinen vollen Einsatz!“ Dieser Trigger aktiviert unser Pflichtbewusstsein – koste es, was es wolle. Menschen mit diesem Muster gehen oft über ihre Grenzen. Die innere Stimme: *„Du musst dich immer anstrengen – sonst reicht es nicht.“*
+1. **Beeil dich**„Kannst du da mal schnell drüber schauen?“ Hektik als Dauerzustand. Wer diesen Trigger verinnerlicht hat, lebt im Gefühl, ständig zu spät zu sein. Die Glaubensregel: *„Nur wenn ich schnell bin, bin ich gut genug.“*
+1. **Sei stark**„Ich brauch dich – du bist der/die Einzige, der/die das kann.“ Der starke Mensch hilft immer. Keine Schwäche zeigen, keine Pause gönnen. Dahinter: *„Ich darf keine Bedürfnisse haben – sonst bin ich schwach.“*
 
 **Der Ausweg: Bewusstheit statt Automatismus**
 

@@ -10,7 +10,7 @@ metaDescription: "Selbsterfahrung und Selbstreflexion sind wichtige Bestandteile
 publishDate: "2023-11-28T00:06:47.197Z"
 ---
 
-Selbsterfahrung und Selbstreflexion sind wichtige Bestandteile einer Lebensberaterausbildung. Sie helfen den Teilnehmer*innen, sich selbst besser kennenzulernen und ihre eigenen Stärken und Schwächen zu erkennen. Dies ist wichtig, um Klienten in ihrer Entwicklung und Veränderung zu unterstützen.
+Selbsterfahrung und Selbstreflexion sind wichtige Bestandteile einer Lebensberaterausbildung. Sie helfen den Teilnehmer:innen, sich selbst besser kennenzulernen und ihre eigenen Stärken und Schwächen zu erkennen. Dies ist wichtig, um Klienten in ihrer Entwicklung und Veränderung zu unterstützen.
 
 **Selbsterfahrung**
 
@@ -44,6 +44,6 @@ Selbstreflexion kann dabei helfen, folgende Ziele zu erreichen:
 
 **Selbsterfahrung und Selbstreflexion in der Arbeit mit Klienten**
 
-Selbsterfahrung und Selbstreflexion sind auch wichtige Fähigkeiten für die Arbeit mit Klienten. Lebensberater*innen, die sich selbst gut kennen, sind in der Lage, Klienten empathischer und wertschätzender zu begegnen. Sie können die Bedürfnisse ihrer Klienten besser verstehen und ihnen hilfreiche Unterstützung anbieten.
+Selbsterfahrung und Selbstreflexion sind auch wichtige Fähigkeiten für die Arbeit mit Klienten. Lebensberater:innen, die sich selbst gut kennen, sind in der Lage, Klienten empathischer und wertschätzender zu begegnen. Sie können die Bedürfnisse ihrer Klienten besser verstehen und ihnen hilfreiche Unterstützung anbieten.
 
-In der Lebensberaterausbildung werden den Teilnehmer*innen verschiedene Methoden zur Selbsterfahrung und Selbstreflexion vermittelt. Dadurch können sie sich selbst besser kennenlernen und ihre eigenen Fähigkeiten für die Arbeit mit Klienten weiterentwickeln.
+In der Lebensberaterausbildung werden den Teilnehmer:innen verschiedene Methoden zur Selbsterfahrung und Selbstreflexion vermittelt. Dadurch können sie sich selbst besser kennenlernen und ihre eigenen Fähigkeiten für die Arbeit mit Klienten weiterentwickeln.

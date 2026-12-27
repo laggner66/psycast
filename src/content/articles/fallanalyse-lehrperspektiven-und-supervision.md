@@ -88,7 +88,7 @@ Der Klient zeigt Unsicherheiten in Bezug auf:
 
 ##### **1. Dynamik zwischen Klient und Partnerin**
 
-**Dialog**:„Du bist dermaßen hasserfüllt, du bist nur mehr boshaft. […] Aber sie ist ja auch 50 Jahre alt, das ist ja wie in der Kindersparheit.“
+**Dialog**: „Du bist dermaßen hasserfüllt, du bist nur mehr boshaft. […] Aber sie ist ja auch 50 Jahre alt, das ist ja wie in der Kindersparheit.“
 
 **Analyse**:
 
@@ -100,7 +100,7 @@ Der Klient zeigt Unsicherheiten in Bezug auf:
 
 ##### **2. Kindheitserinnerungen**
 
-**Dialog**:„Ich war der Ausgelieferte der Frau […] So wie die böse Stiefmutter, die jetzt mit den Kindern allein ist.“
+**Dialog**: „Ich war der Ausgelieferte der Frau […] So wie die böse Stiefmutter, die jetzt mit den Kindern allein ist.“
 
 **Analyse**:
 
@@ -112,7 +112,7 @@ Der Klient zeigt Unsicherheiten in Bezug auf:
 
 ##### **3. Selbstwahrnehmung und Partnerschaft**
 
-**Dialog**:„Ich bin mir unsicher, weil ich nicht weiß, ich bin nicht der Mensch, der sagen kann, jetzt ist Schluss.“
+**Dialog**: „Ich bin mir unsicher, weil ich nicht weiß, ich bin nicht der Mensch, der sagen kann, jetzt ist Schluss.“
 
 **Analyse**:
 
@@ -124,7 +124,7 @@ Der Klient zeigt Unsicherheiten in Bezug auf:
 
 ##### **4. Gefühl der Unsichtbarkeit**
 
-**Dialog**:„Es ist egal, was ich sage. Sie werden nicht gesehen.“
+**Dialog**: „Es ist egal, was ich sage. Sie werden nicht gesehen.“
 
 **Analyse**:
 

@@ -20,9 +20,9 @@ Auf den ersten Blick scheint der Unterschied gering zu sein: Beide Reaktionen en
 
 ### Warum Mitleid manchmal isoliert
 
-Wenn wir Mitleid empfinden, passiert oft unbewusst Folgendes:Wir grenzen uns ab. Wir definieren uns als *anders* oder *besser* als den anderen. Das erzeugt ungewollt Einsamkeit – sowohl für den, der leidet, als auch für uns selbst.
+Wenn wir Mitleid empfinden, passiert oft unbewusst Folgendes: Wir grenzen uns ab. Wir definieren uns als *anders* oder *besser* als den anderen. Das erzeugt ungewollt Einsamkeit – sowohl für den, der leidet, als auch für uns selbst.
 
-Statt auf Augenhöhe in Kontakt zu treten, entsteht eine emotionale Kluft:„Oh, wie schlimm es dir geht! Aber ich bin hier, sicher in meinem Glück.“
+Statt auf Augenhöhe in Kontakt zu treten, entsteht eine emotionale Kluft: „Oh, wie schlimm es dir geht! Aber ich bin hier, sicher in meinem Glück.“
 
 **Mitleid** kann das Leid des anderen verstärken und uns selbst erschöpfen. Es zehrt an unseren Kräften, weil wir dem Schmerz ausgeliefert sind, ohne ihm begegnen zu können.
 

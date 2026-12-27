@@ -30,7 +30,7 @@ Der Fokus liegt auf dem, was schon da ist, statt nur Defizite auszugleichen. Aus
 
 ## Übertragung in die Beratungspraxis
 
-Wer dieses Prinzip in die eigene beratende Arbeit überträgt, macht die Beziehung selbst zum zentralen Wirkfaktor: Kongruenz, Empathie und bedingungsfreie Beachtung ersetzen das bloße Abspulen von Techniken. Klient*innen werden nicht bevormundet, sondern durch offene Fragen und Paraphrasieren darin unterstützt, eigene Lösungen zu finden – mit dem Ziel, als selbstverantwortliche Gestalter*innen aus der Beratung zu gehen.
+Wer dieses Prinzip in die eigene beratende Arbeit überträgt, macht die Beziehung selbst zum zentralen Wirkfaktor: Kongruenz, Empathie und bedingungsfreie Beachtung ersetzen das bloße Abspulen von Techniken. Klient:innen werden nicht bevormundet, sondern durch offene Fragen und Paraphrasieren darin unterstützt, eigene Lösungen zu finden – mit dem Ziel, als selbstverantwortliche Gestalter:innen aus der Beratung zu gehen.
 
 ## Fazit
 

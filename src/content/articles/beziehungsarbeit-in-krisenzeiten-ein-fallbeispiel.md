@@ -22,10 +22,10 @@ Anna (34, Grundschullehrerin) und Lukas (28, Krankenpfleger) befinden sich in ei
 
 ##### **1. Die Problemfelder**
 
-1. **Vertrauensverlust**Der Kuss hat Annas bestehende Unsicherheiten verstärkt und tieferliegende Probleme ans Licht gebracht. Lukas’ Verhalten wird von Anna als Geheimnistuerei interpretiert, was ihr Misstrauen nährt.
-1. **Kommunikationsmuster**Anna neigt zu Vorwürfen und sucht nach emotionaler Bestätigung, während Lukas defensiv reagiert und Konflikten ausweicht. Dies führt zu einer Spirale aus Anschuldigungen und Rückzug.
-1. **Psychische Belastungen**Anna kämpft mit Suizidgedanken und fühlt sich von Lukas nicht unterstützt. Ihre Medikation und die Verantwortung für Haushalt und Hunde verstärken ihre Überforderung.
-1. **Emotionale Distanz**Lukas zieht sich zurück und gibt Anna das Gefühl, abgelehnt zu werden. Gleichzeitig empfindet Lukas Annas Kontrollverhalten als einengend.
+1. **Vertrauensverlust** Der Kuss hat Annas bestehende Unsicherheiten verstärkt und tieferliegende Probleme ans Licht gebracht. Lukas’ Verhalten wird von Anna als Geheimnistuerei interpretiert, was ihr Misstrauen nährt.
+1. **Kommunikationsmuster** Anna neigt zu Vorwürfen und sucht nach emotionaler Bestätigung, während Lukas defensiv reagiert und Konflikten ausweicht. Dies führt zu einer Spirale aus Anschuldigungen und Rückzug.
+1. **Psychische Belastungen** Anna kämpft mit Suizidgedanken und fühlt sich von Lukas nicht unterstützt. Ihre Medikation und die Verantwortung für Haushalt und Hunde verstärken ihre Überforderung.
+1. **Emotionale Distanz** Lukas zieht sich zurück und gibt Anna das Gefühl, abgelehnt zu werden. Gleichzeitig empfindet Lukas Annas Kontrollverhalten als einengend.
 
 ##### **2. Ansätze für die Beziehungsarbeit**
 
@@ -50,9 +50,9 @@ Anna (34, Grundschullehrerin) und Lukas (28, Krankenpfleger) befinden sich in ei
 
 #### **Diskussionsfragen für Fachleute**
 
-1. **Non-Direktivität vs. Intervention:**Wie viel Raum sollten Klienten für ihre Emotionen bekommen, bevor eine klare Struktur eingeführt wird?
-1. **Ethik und Grenzen:**Wie kann man Suizidgedanken in der Beratung professionell begegnen, ohne den Rahmen der Lebensberatung zu verlassen?
-1. **Verantwortung und Machtbalance:**Wie können Fachleute beiden Partnern helfen, Verantwortung für ihren Anteil an der Beziehungskrise zu übernehmen?
+1. **Non-Direktivität vs. Intervention:** Wie viel Raum sollten Klienten für ihre Emotionen bekommen, bevor eine klare Struktur eingeführt wird?
+1. **Ethik und Grenzen:** Wie kann man Suizidgedanken in der Beratung professionell begegnen, ohne den Rahmen der Lebensberatung zu verlassen?
+1. **Verantwortung und Machtbalance:** Wie können Fachleute beiden Partnern helfen, Verantwortung für ihren Anteil an der Beziehungskrise zu übernehmen?
 
 #### **3.Diagnosen**
 

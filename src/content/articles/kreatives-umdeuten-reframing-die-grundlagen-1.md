@@ -1,12 +1,12 @@
 ---
-title: "1. Kreatives Umdeuten (Reframing) - Die Grundlagen"
+title: "Kreatives Umdeuten (Reframing), Teil 1: Teilemodell, Vorannahmen, Kontext- und Bedeutungsreframing"
 category: "Mentaltraining & NLP"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/kreatives-umdeuten-reframing-die-grundlagen-1"
 readingTime: "5 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_4a47bd5aeeb74ee183c626922f32ab21~mv2.webp"
-excerpt: "1. Das \"Teilemodell\" im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) erklärt die Komplexität der menschlichen Psyche..."
-metaDescription: "1. Das \"Teilemodell\" im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) erklärt die Komplexität der menschlichen Psyche..."
+excerpt: "1. Das „Teilemodell“ im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) erklärt die Komplexität der menschlichen Psyche..."
+metaDescription: "1. Das „Teilemodell“ im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) erklärt die Komplexität der menschlichen Psyche..."
 publishDate: "2024-10-20T15:45:16.707Z"
 ---
 
@@ -30,7 +30,7 @@ Beispiele für diese Persönlichkeitsanteile sind:
 - Ein Teil, der dafür verantwortlich ist, dass ich auf Kritik wütend reagiere,
 - Ein Teil, der dafür verantwortlich ist, dass ich kreativ sein kann, usw.
 
-Innerhalb des NLP wird angenommen, dass **jeder dieser Teile in seinem Handeln einer positiven Absicht folgt **– auch wenn das resultierende Verhalten nicht immer als adaptiv oder sozial erwünscht angesehen wird. Der Ansatz, diese Anteile zu würdigen, beginnt mit der **Identifikation und Anerkennung ihrer positiven Intention**.
+Innerhalb des NLP wird angenommen, dass **jeder dieser Teile in seinem Handeln einer positiven Absicht folgt** – auch wenn das resultierende Verhalten nicht immer als adaptiv oder sozial erwünscht angesehen wird. Der Ansatz, diese Anteile zu würdigen, beginnt mit der **Identifikation und Anerkennung ihrer positiven Intention**.
 
 Zum Beispiel könnte man einen Anteil, der durch Wut auf Kritik reagiert, fragen: 'Was willst du für mich erreichen?' Die Antwort könnte lauten, dass dieser Teil versucht, die eigene Würde zu schützen. Durch diese Anerkennung wird deutlich, dass auch hinter einer scheinbar negativen Reaktion eine wohlwollende Absicht steckt. Dies geschieht durch die direkte Kommunikation mit dem jeweiligen Persönlichkeitsanteil, etwa durch Fragen wie: "Was versuchst du für mich zu erreichen?" oder "Wie willst du mir helfen?".
 
@@ -98,7 +98,7 @@ Ein Beispiel hierfür ist die Umdeutung der Aussage "Ich bin immer derjenige, de
 
 In der **kognitiven Verhaltenstherapie wird Reframing genutzt**, um dysfunktionale Gedankenmuster zu hinterfragen und durch realistischere, adaptivere Kognitionen zu ersetzen. Der Gedanke "Ich werde niemals erfolgreich sein" kann etwa durch "Ich habe bereits viele kleine Erfolge erzielt, und jeder Schritt bringt mich weiter" ersetzt werden.
 
-*Der Reframing-Ansatz basiert auf der Prämisse, dass Ereignisse oder Verhaltensweisen an sich weder objektiv gut noch schlecht sind. Es sind die individuellen Interpretationen, die solchen Ereignissen ihre Bedeutung verleihen. *
+*Der Reframing-Ansatz basiert auf der Prämisse, dass Ereignisse oder Verhaltensweisen an sich weder objektiv gut noch schlecht sind. Es sind die individuellen Interpretationen, die solchen Ereignissen ihre Bedeutung verleihen.* 
 
 Ziel des Reframings ist es, die Interpretation zu verändern, sodass eine neue, konstruktivere Perspektive auf die Situation eingenommen werden kann.
 

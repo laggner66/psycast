@@ -16,7 +16,7 @@ Die emotionale Bindung der Beschäftigten in Deutschland hat sich in alle Richtu
 
 Die wichtigsten Erkenntnisse und detaillierte Analysen zu diesen und weiteren Zahlen sowie Strategien zur Stärkung der emotionalen Bindung zeigt der neue Gallup Engagement Index Deutschland 2024 auf.
 
-Die aktuelle Ausgabe des Gallup Engagement Index Deutschland 2024 bringt erschütternde Zahlen ans Licht: Nur noch **9 %** der Arbeitnehmenden in Deutschland fühlen sich emotional stark mit ihrem Arbeitsplatz verbunden. Ganze **78 %**machen nur noch Dienst nach Vorschrift. Diese emotionale Entfremdung hat massive Auswirkungen auf Motivation, Gesundheit und Lebenszufriedenheit. Genau hier beginnt unsere Aufgabe als Lebensberater:innen.
+Die aktuelle Ausgabe des Gallup Engagement Index Deutschland 2024 bringt erschütternde Zahlen ans Licht: Nur noch **9 %** der Arbeitnehmenden in Deutschland fühlen sich emotional stark mit ihrem Arbeitsplatz verbunden. Ganze **78 %** machen nur noch Dienst nach Vorschrift. Diese emotionale Entfremdung hat massive Auswirkungen auf Motivation, Gesundheit und Lebenszufriedenheit. Genau hier beginnt unsere Aufgabe als Lebensberater:innen.
 
 #### Was hat das mit Lebensberatung zu tun?
 

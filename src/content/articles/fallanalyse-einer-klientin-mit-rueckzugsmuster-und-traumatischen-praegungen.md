@@ -35,14 +35,14 @@ Sabine drückte ihre Sorgen und inneren Kämpfe in den Sitzungen wie folgt aus:
 
 #### **Beziehungsgeschichte und Kernprobleme**
 
-- **Familiäre Prägung:**Sabine erkannte, dass ihre Isolation und Abhängigkeit von Leopold Parallelen zu ihrer Kindheit aufweisen. Ihre Mutter lebte ebenfalls in emotionaler Abhängigkeit zu ihrem Vater, und Sabine spürte, dass sie dieses Muster übernommen hatte.
-- **Leopold und Sabine:**Während Leopold Distanz und Rückzug bevorzugt, versucht Sabine verzweifelt, Nähe zu schaffen, was jedoch häufig zu Konflikten führt.
-- **Zentrales Thema:**Ablehnung. Sabine hat als Kind stark darunter gelitten, von ihrem Vater nicht angenommen zu werden. Diese tief verwurzelte Angst zieht sich durch ihre Partnerschaft und ihre Freundschaften.
+- **Familiäre Prägung:** Sabine erkannte, dass ihre Isolation und Abhängigkeit von Leopold Parallelen zu ihrer Kindheit aufweisen. Ihre Mutter lebte ebenfalls in emotionaler Abhängigkeit zu ihrem Vater, und Sabine spürte, dass sie dieses Muster übernommen hatte.
+- **Leopold und Sabine:** Während Leopold Distanz und Rückzug bevorzugt, versucht Sabine verzweifelt, Nähe zu schaffen, was jedoch häufig zu Konflikten führt.
+- **Zentrales Thema:** Ablehnung. Sabine hat als Kind stark darunter gelitten, von ihrem Vater nicht angenommen zu werden. Diese tief verwurzelte Angst zieht sich durch ihre Partnerschaft und ihre Freundschaften.
 
 #### **Individuelle Perspektiven**
 
-- **Sabines Sichtweise:**Sabine fühlt sich von Leopold abgelehnt und emotional allein gelassen. Sie beschreibt, wie sie versucht, ihm alles recht zu machen, sich dabei aber selbst verliert.
-- **Leopolds Sichtweise (laut Sabine):**Leopold äußerte, dass er Frauen zwar mag, sie innerlich aber ablehne. Sabine sieht darin eine Parallele zu seiner Beziehung zu seiner Mutter.
+- **Sabines Sichtweise:** Sabine fühlt sich von Leopold abgelehnt und emotional allein gelassen. Sie beschreibt, wie sie versucht, ihm alles recht zu machen, sich dabei aber selbst verliert.
+- **Leopolds Sichtweise (laut Sabine):** Leopold äußerte, dass er Frauen zwar mag, sie innerlich aber ablehne. Sabine sieht darin eine Parallele zu seiner Beziehung zu seiner Mutter.
 
 #### **Therapieziele**
 

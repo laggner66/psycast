@@ -24,7 +24,7 @@ publishDate: "2025-04-18T20:33:15.482Z"
 
 #### 🗣️ Beispielskript (frei adaptierbar):
 
-> *„Spüre deinen Atem… deinen Körper… deinen Raum…“„Stell dir nun vor, es erscheint ein Wesen oder eine Figur – menschlich, tierisch, symbolisch –, die dich mit tiefer Freundlichkeit anschaut…“„Dieses Wesen ist ganz für dich da. Es urteilt nicht. Es kennt dich. Es möchte dir helfen – liebevoll, ruhig, mitfühlend…“„Wie sieht es aus? Welche Stimme hat es? Wie fühlt sich die Begegnung an?“„Was sagt oder tut diese Figur – und was möchte sie dir vielleicht mitgeben?“*
+> *„Spüre deinen Atem… deinen Körper… deinen Raum…“ „Stell dir nun vor, es erscheint ein Wesen oder eine Figur – menschlich, tierisch, symbolisch –, die dich mit tiefer Freundlichkeit anschaut…“ „Dieses Wesen ist ganz für dich da. Es urteilt nicht. Es kennt dich. Es möchte dir helfen – liebevoll, ruhig, mitfühlend…“ „Wie sieht es aus? Welche Stimme hat es? Wie fühlt sich die Begegnung an?“ „Was sagt oder tut diese Figur – und was möchte sie dir vielleicht mitgeben?“*
 
 > *„Bleibe noch einen Moment bei dieser Qualität… und dann bringe diese Kraft langsam wieder mit zurück ins Hier & Jetzt.“*
 

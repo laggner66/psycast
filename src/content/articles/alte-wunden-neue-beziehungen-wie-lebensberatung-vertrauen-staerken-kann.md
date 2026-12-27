@@ -20,7 +20,7 @@ Trotz guter Kommunikation, Nähe und gemeinsamen Plänen leidet er unter starken
 
 #### **Was steckt hinter solchen Mustern?**
 
-Lebensberater*innen wissen: Beziehungsmuster sind nicht zufällig. Sie wurzeln oft tief. Bei Herrn I. zeigt sich ein klarer biografischer Hintergrund:
+Lebensberater:innen wissen: Beziehungsmuster sind nicht zufällig. Sie wurzeln oft tief. Bei Herrn I. zeigt sich ein klarer biografischer Hintergrund:
 
 - **Frühere Beziehungserfahrungen**: Zwei Ex-Partnerinnen haben ihn betrogen – die erste sogar mehrfach, trotz Vergebung.
 - **Kindheitserfahrung der Entwertung**: Als Jugendlicher wurde Herr I. fälschlich eines sexuellen Übergriffs beschuldigt. Besonders belastend: Seine eigene Mutter glaubte ihm zunächst nicht. Die soziale Isolation und familiäre Enttäuschung hinterließen tiefe Narben.
@@ -57,4 +57,4 @@ Herr I. zeigt eindrucksvoll, dass auch Männer – und gerade Männer – unter 
 
 #### **Fazit: Vertrauen ist lernbar – mit professioneller Begleitung**
 
-Was Herr I. zeigt, gilt für viele Klient*innen in der Lebensberatung: Die Vergangenheit prägt, aber sie muss nicht das letzte Wort haben. Vertrauen, das einst zerstört wurde, kann durch bewusste Arbeit, neue Erfahrungen und unterstützende Beziehungen wieder wachsen. Die Lebens- und Sozialberatung ist dabei kein Ersatz für Therapie – aber ein tragfähiger, heilsamer Raum für Entwicklung.
+Was Herr I. zeigt, gilt für viele Klient:innen in der Lebensberatung: Die Vergangenheit prägt, aber sie muss nicht das letzte Wort haben. Vertrauen, das einst zerstört wurde, kann durch bewusste Arbeit, neue Erfahrungen und unterstützende Beziehungen wieder wachsen. Die Lebens- und Sozialberatung ist dabei kein Ersatz für Therapie – aber ein tragfähiger, heilsamer Raum für Entwicklung.

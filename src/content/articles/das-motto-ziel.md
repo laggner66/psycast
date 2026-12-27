@@ -24,15 +24,15 @@ Für uns Lebensberater:innen und Coaches eröffnet das Motto-Ziel eine besonders
 
 #### Die fünf Schritte zur Entwicklung eines Motto-Ziels nach ZRM:
 
-1. **Themenklärung**Was möchte der Klient oder die Klientin verändern? Welche Situation ist herausfordernd? Hier wird noch kein Ziel formuliert – nur das Thema herausgeschält.
-1. **Bildwahl aus dem Unbewussten**Der oder die Klient:in wählt aus einer Bildersammlung intuitiv ein Bild aus, das emotional anspricht. Das Bild wirkt als Zugang zur unbewussten Motivlage.
-1. **Affektbilanz und Ressourcenanalyse**Welche Gefühle entstehen beim Betrachten des Bildes? Welche Stärken, Sehnsüchte oder inneren Kräfte werden aktiviert? Hier wird die emotionale Tiefenstruktur des Themas beleuchtet.
-1. **Formulierung des Motto-Ziels**Jetzt entsteht ein Satz, der stimmig, positiv und körperlich „richtig“ wirkt. Beispiele:
+1. **Themenklärung** Was möchte der Klient oder die Klientin verändern? Welche Situation ist herausfordernd? Hier wird noch kein Ziel formuliert – nur das Thema herausgeschält.
+1. **Bildwahl aus dem Unbewussten** Der oder die Klient:in wählt aus einer Bildersammlung intuitiv ein Bild aus, das emotional anspricht. Das Bild wirkt als Zugang zur unbewussten Motivlage.
+1. **Affektbilanz und Ressourcenanalyse** Welche Gefühle entstehen beim Betrachten des Bildes? Welche Stärken, Sehnsüchte oder inneren Kräfte werden aktiviert? Hier wird die emotionale Tiefenstruktur des Themas beleuchtet.
+1. **Formulierung des Motto-Ziels** Jetzt entsteht ein Satz, der stimmig, positiv und körperlich „richtig“ wirkt. Beispiele:
 
 - „Ich gehe leichtfüßig meinen Weg.“
 - „Ich bin ruhig wie ein Fels in der Brandung.“
-- „Ich leuchte aus mir heraus.“Das Motto-Ziel ist immer in der **Ich-Form**, **präsent** formuliert und **metaphorisch oder bildhaft**.
-1. **Integration ins Leben**Über kleine Alltagshandlungen, sogenannte „Mini-Interventionen“, wird das Motto-Ziel verankert. Dazu können Körperübungen, Rituale, Bilder oder Musik gehören. Wichtig ist: **Es soll Spaß machen und guttun.**
+- „Ich leuchte aus mir heraus.“ Das Motto-Ziel ist immer in der **Ich-Form**, **präsent** formuliert und **metaphorisch oder bildhaft**.
+1. **Integration ins Leben** Über kleine Alltagshandlungen, sogenannte „Mini-Interventionen“, wird das Motto-Ziel verankert. Dazu können Körperübungen, Rituale, Bilder oder Musik gehören. Wichtig ist: **Es soll Spaß machen und guttun.**
 
 ### Warum wirkt das Motto-Ziel so tief?
 
@@ -54,10 +54,10 @@ Während das **Motto-Ziel im ZRM** tief aus der emotionalen Innenwelt kommt, fü
 
 ### SMART steht für:
 
-- **S** = SpezifischDas Ziel ist klar und konkret formuliert.➤ *Beispiel: „Ich möchte dreimal pro Woche 30 Minuten joggen.“*
-- **M** = MessbarFortschritt und Erfolg lassen sich überprüfen.➤ *„30 Minuten“ oder „dreimal pro Woche“ ist eindeutig zählbar.*
-- **A** = Attraktiv / AkzeptiertDas Ziel ist für den Klienten/die Klientin persönlich bedeutsam und erreichbar.➤ *„Joggen gibt mir Energie und macht mir Spaß.“*
-- **R** = RealistischDas Ziel ist machbar unter den gegebenen Umständen.➤ *„Dreimal pro Woche passt in meinen Wochenplan.“*
+- **S** = Spezifisch Das Ziel ist klar und konkret formuliert.➤ *Beispiel: „Ich möchte dreimal pro Woche 30 Minuten joggen.“*
+- **M** = Messbar Fortschritt und Erfolg lassen sich überprüfen.➤ *„30 Minuten“ oder „dreimal pro Woche“ ist eindeutig zählbar.*
+- **A** = Attraktiv / Akzeptiert Das Ziel ist für den Klienten/die Klientin persönlich bedeutsam und erreichbar.➤ *„Joggen gibt mir Energie und macht mir Spaß.“*
+- **R** = Realistisch Das Ziel ist machbar unter den gegebenen Umständen.➤ *„Dreimal pro Woche passt in meinen Wochenplan.“*
 - **T** = TerminiertEs gibt einen zeitlichen Rahmen.➤ *„Ich beginne ab Montag und ziehe es vier Wochen durch.“*
 
 ### Warum funktioniert das SMART-Modell?
@@ -128,6 +128,6 @@ Gefahr: Druck, innere Widerstände
 
 🔧 **SMART-Ziel:** Wenn Klarheit gebraucht wird, Handlungsschritte greifbar sein sollen oder Erfolge sichtbar gemacht werden müssen.
 
-💡 **Tipp aus der Praxis:***Beginne mit einem Motto-Ziel – und leite daraus später ein SMART-Ziel ab.*Beispiel:
+💡 **Tipp aus der Praxis:** *Beginne mit einem Motto-Ziel – und leite daraus später ein SMART-Ziel ab.* Beispiel:
 
-> Motto-Ziel: *„Ich gehe leichtfüßig meinen Weg.“*Daraus folgt das SMART-Ziel: *„Ich melde mich bis Freitag zu einem Achtsamkeitsspaziergang an.“*
+> Motto-Ziel: *„Ich gehe leichtfüßig meinen Weg.“* Daraus folgt das SMART-Ziel: *„Ich melde mich bis Freitag zu einem Achtsamkeitsspaziergang an.“*

@@ -9,7 +9,7 @@ metaDescription: "Marketingplan für die Praxisgründung: Zielgruppenanalyse, Ma
 publishDate: "2025-04-06"
 ---
 
-Ein modulares, 20-stündiges Beratungskonzept zur Entwicklung einer klaren, authentischen Internet-Marketing-Strategie für psychologische Berater*innen, Lebens- und Sozialberater*innen sowie verwandte Berufsgruppen in der Gründungsphase.
+Ein modulares, 20-stündiges Beratungskonzept zur Entwicklung einer klaren, authentischen Internet-Marketing-Strategie für psychologische Berater:innen, Lebens- und Sozialberater:innen sowie verwandte Berufsgruppen in der Gründungsphase.
 
 ## Fünf Phasen
 

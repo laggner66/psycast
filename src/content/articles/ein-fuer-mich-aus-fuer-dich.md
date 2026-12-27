@@ -33,9 +33,9 @@ Sie wird häufig von Therapeut:innen, Coaches und Berater:innen angewendet, wenn
 
 #### 2. **Den Atem bewusst führen**
 
-> Beim Einatmen:**„Ein – für mich…“**🟢 *Ich nähre mich. Ich bin da. Ich atme mich ein.*
+> Beim Einatmen:**„Ein – für mich…“** 🟢 *Ich nähre mich. Ich bin da. Ich atme mich ein.*
 
-> Beim Ausatmen:**„Aus – für dich…“**🔵 *Ich lasse los. Ich begleite. Ich bin offen für dich.*
+> Beim Ausatmen:**„Aus – für dich…“** 🔵 *Ich lasse los. Ich begleite. Ich bin offen für dich.*
 
 💡 Du kannst innerlich mitsprechen oder nur mit der Aufmerksamkeit begleiten.
 

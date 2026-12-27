@@ -53,12 +53,12 @@ publishDate: "2024-11-06T10:40:58.849Z"
 - **F32.1 Mittelgradige depressive Episode**: Die emotionalen Schwankungen und das Gefühl der Hoffnungslosigkeit sind typisch für eine depressive Episode.
 - **Z63.0 Probleme in Beziehung zum Lebenspartner**: Lisas familiäre Belastungen, insbesondere die Sorge um den Partner, weisen auf soziale Belastungsfaktoren hin.
 
-**Vergleich mit ICD-11:
+**Vergleich mit ICD-11:**
 
-- Die Einführung der ICD-11 begann offiziell im Januar 2022. Die Umsetzung erfolgt schrittweise in den jeweiligen Ländern und es wird erwartet, dass die ICD-11 die ICD-10 nach und nach ablöst. Dieser Übergangsprozess kann mehrere Jahre dauern, da die Gesundheitssysteme Zeit zur Anpassung benötigen.**
-- In der **ICD-11** wird die **generalisierte Angststörung** unter der Kategorie **6B00 Generalisierte Angststörung**aufgeführt. Der Fokus liegt weiterhin auf übermäßiger Angst und Sorge, jedoch wird betont, dass die Symptome einen erheblichen Leidensdruck verursachen müssen.
+- Die Einführung der ICD-11 begann offiziell im Januar 2022. Die Umsetzung erfolgt schrittweise in den jeweiligen Ländern und es wird erwartet, dass die ICD-11 die ICD-10 nach und nach ablöst. Dieser Übergangsprozess kann mehrere Jahre dauern, da die Gesundheitssysteme Zeit zur Anpassung benötigen.
+- In der **ICD-11** wird die **generalisierte Angststörung** unter der Kategorie **6B00 Generalisierte Angststörung** aufgeführt. Der Fokus liegt weiterhin auf übermäßiger Angst und Sorge, jedoch wird betont, dass die Symptome einen erheblichen Leidensdruck verursachen müssen.
 - Die **depressive Episode** in der ICD-11 (6A70) unterscheidet sich nicht grundlegend von der F32 in der ICD-10, jedoch sind hier spezifischere Schweregrade und deren funktionale Auswirkungen definiert.
-- Soziale Belastungen wie die **Probleme in der Beziehung** fallen unter die Kategorie **QE10 Probleme in zwischenmenschlichen Beziehungen**, wobei in der ICD-11 die Bezüge umfassender erklärt werden, um die Auswirkungen auf die psychische Gesundheit deutlicher zu machen.
+- Soziale Belastungen wie die **Probleme in der Beziehung** fallen unter die Kategorie **QE51 Probleme in der Interaktion mit (Ehe-)Partnerin oder Partner** (z. B. QE51.0 Beziehungsbelastung), wobei in der ICD-11 die Bezüge umfassender erklärt werden, um die Auswirkungen auf die psychische Gesundheit deutlicher zu machen.
 
 In Phasen starker innerer Unruhe fällt es oft schwer, dem Gedankenkreisen zu entkommen. Besonders Menschen, die familiäre und berufliche Belastungen erleben, fühlen sich häufig überfordert. Lisa, eine Frau Mitte 50, kennt diese Situation gut: ständige Sorgen, eine innere Unruhe, die schwer zu kontrollieren ist, und das Gefühl, festzustecken.
 

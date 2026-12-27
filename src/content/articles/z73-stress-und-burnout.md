@@ -12,7 +12,7 @@ publishDate: "2024-10-09T12:27:25.961Z"
 
 **Wie Lebensberater bei Stress und Burnout unterstützen können: Ein Weg zu mehr Balance**
 
-Das moderne Leben stellt hohe Anforderungen an die Menschen – sei es durch berufliche Verpflichtungen, familiäre Aufgaben oder soziale Erwartungen. Dies führt häufig zu Problemen in der **Lebensbewältigung** (Z-Diagnose Z73), die sich durch **Erschöpfungssyndrom (Burnout)**, **Unfähigkeit, sich zu entspannen**, und **Arbeits- und Lebensüberlastung**äußern. In diesem Artikel erfährst du, wie du als Lebensberater Menschen bei der Bewältigung von Stress unterstützen kannst, Burnout präventiv vermeidest und dabei hilfst, die **Work-Life-Balance** zu verbessern.
+Das moderne Leben stellt hohe Anforderungen an die Menschen – sei es durch berufliche Verpflichtungen, familiäre Aufgaben oder soziale Erwartungen. Dies führt häufig zu Problemen in der **Lebensbewältigung** (Z-Diagnose Z73), die sich durch **Erschöpfungssyndrom (Burnout)**, **Unfähigkeit, sich zu entspannen**, und **Arbeits- und Lebensüberlastung** äußern. In diesem Artikel erfährst du, wie du als Lebensberater Menschen bei der Bewältigung von Stress unterstützen kannst, Burnout präventiv vermeidest und dabei hilfst, die **Work-Life-Balance** zu verbessern.
 
 #### **Z73.0 - Erschöpfungssyndrom (Burnout)**
 

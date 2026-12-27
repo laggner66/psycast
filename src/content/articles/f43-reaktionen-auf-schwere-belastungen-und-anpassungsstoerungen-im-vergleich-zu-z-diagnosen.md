@@ -165,8 +165,8 @@ Korrelierende Z-Diagnosen:
 
 Korrelierende Z-Diagnosen:
 
-- **Z65.0**: Inhaftierung oder andere rechtliche Probleme.
-- **Z65.1**: Konflikte mit der Gesetzgebung, ohne Inhaftierung.
+- **Z65.0**: Verurteilung in Zivil- oder Strafprozessen ohne Haft.
+- Z65.1: Haft und andere Inhaftierung.
 - **Z65.8**: Sonstige spezifizierte psychosoziale Umstände.
 
 **F43.9 – Reaktion auf schwere Belastungen, nicht näher bezeichnet**

@@ -9,7 +9,7 @@ metaDescription: "Z72-Diagnosen in der Lebensberatung: Ansätze zur Reduktion vo
 publishDate: "2024-10-09"
 ---
 
-Der Lebensstil hat großen Einfluss auf körperliches und geistiges Wohlbefinden. Die Z-Diagnose Z72 bezieht sich auf Probleme im Zusammenhang mit ungesunden Lebensgewohnheiten wie Tabakkonsum (Z72.0) und Alkoholkonsum (Z72.1). Lebensberater*innen können Klient*innen dabei unterstützen, solche Gewohnheiten zu überdenken und gesundheitsfördernde Veränderungen anzustreben.
+Der Lebensstil hat großen Einfluss auf körperliches und geistiges Wohlbefinden. Die Z-Diagnose Z72 bezieht sich auf Probleme im Zusammenhang mit ungesunden Lebensgewohnheiten wie Tabakkonsum (Z72.0) und Alkoholkonsum (Z72.1). Lebensberater:innen können Klient:innen dabei unterstützen, solche Gewohnheiten zu überdenken und gesundheitsfördernde Veränderungen anzustreben.
 
 ## Z72.0 – Tabakkonsum
 
@@ -21,7 +21,7 @@ Bei der Reduktion von Alkoholkonsum sind Einzelberatung zur Reflexion der Trinkg
 
 ## Relevanz für die Beratungspraxis
 
-Tabak- und Alkoholkonsum sind eng mit dem persönlichen Lebensstil verknüpft und stellen für viele Menschen große Herausforderungen dar. Lebensberater*innen können präventiv tätig werden, Klient*innen motivieren und begleiten – mit dem Ziel, Selbstwirksamkeit zu stärken und langfristige Verhaltensänderungen zu ermöglichen.
+Tabak- und Alkoholkonsum sind eng mit dem persönlichen Lebensstil verknüpft und stellen für viele Menschen große Herausforderungen dar. Lebensberater:innen können präventiv tätig werden, Klient:innen motivieren und begleiten – mit dem Ziel, Selbstwirksamkeit zu stärken und langfristige Verhaltensänderungen zu ermöglichen.
 
 ## Fazit
 

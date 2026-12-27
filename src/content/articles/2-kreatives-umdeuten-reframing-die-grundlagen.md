@@ -1,12 +1,12 @@
 ---
-title: "2. Kreatives Umdeuten (Reframing) - Die Grundlagen"
+title: "Kreatives Umdeuten (Reframing), Teil 2: Anwendung und Beispiele im Alltag"
 category: "Mentaltraining & NLP"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/2-kreatives-umdeuten-reframing-die-grundlagen"
 readingTime: "4 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_30727481521e4b3b979816d8c986aaa7~mv2.webp"
-excerpt: "1. Das \"Teilemodell\" im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) geht von der Grundannahme aus, dass die..."
-metaDescription: "1. Das \"Teilemodell\" im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) geht von der Grundannahme aus, dass die..."
+excerpt: "1. Das „Teilemodell“ im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) geht von der Grundannahme aus, dass die..."
+metaDescription: "1. Das „Teilemodell“ im NLP Das Teilemodell im NLP (Neurolinguistisches Programmieren) geht von der Grundannahme aus, dass die..."
 publishDate: "2024-10-20T15:49:21.551Z"
 ---
 

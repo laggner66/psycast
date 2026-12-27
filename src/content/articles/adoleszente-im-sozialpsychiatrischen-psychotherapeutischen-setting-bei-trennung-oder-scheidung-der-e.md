@@ -24,7 +24,7 @@ Die Masterarbeit **„Adoleszente im sozialpsychiatrischen/psychotherapeutischen
 
 **2. Grundlagen und Statistiken**
 
-• **Rechtliche Aspekte:** Obsorge, Kontaktrecht und der Kindesbeistand werden rechtlich geregelt, um das Wohl des Kindes zu schützen.
+• **Rechtliche Aspekte:** Obsorge, Kontaktrecht und der Kinderbeistand (§ 104a AußStrG) werden rechtlich geregelt, um das Wohl des Kindes zu schützen.
 
 • **Statistiken:** Hohe Scheidungsraten (z. B. Österreich: etwa 13.493 Scheidungen im Jahr 2022) und eine Vielzahl betroffener minderjähriger Kinder verdeutlichen die Dringlichkeit des Themas.
 

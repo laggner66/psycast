@@ -14,7 +14,8 @@
     "ai-files": "node scripts/generate-ai-files.mjs",
     "build": "node scripts/generate-qrcodes.mjs && node scripts/generate-access-manifest.mjs && node scripts/generate-search-index.mjs && node scripts/generate-ai-files.mjs && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "book:kdp": "node scripts/generate-book-kdp.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

@@ -11,7 +11,7 @@ publishDate: "2024-10-24T22:56:34.253Z"
 
 Das Ankern ist eine der zentralen Techniken im Neurolinguistischen Programmieren (NLP). Seine Wurzeln liegen in der klassischen Konditionierung, die von Iwan Pawlow entwickelt wurde. Pawlow zeigte, dass ein neutraler Reiz mit einem bedeutungsvollen Reiz verknüpft werden kann, sodass der neutrale Reiz schließlich eine Reaktion auslöst. Diese Idee wurde von den NLP-Begründern Richard Bandler und John Grinder aufgegriffen und weiterentwickelt, um gezielt emotionale Zustände zu beeinflussen und nutzbar zu machen.
 
-Die Hirnforschung unterstützt die Idee des Ankerns durch Erkenntnisse über neuronale Plastizität – die Fähigkeit des Gehirns, Verbindungen zwischen Neuronen zu verändern und neue neuronale Bahnen zu schaffen. Durch das bewusste Setzen von Ankern wird die neuronale Verknüpfung zwischen bestimmten Reizen und emotionalen Reaktionen gestärkt, was das automatische Abrufen erwünschter Zustände erleichtert. Studien zeigen, dass wiederholte positive Erfahrungen, die bewusst verankert werden, helfen können, die emotionalen Reaktionen auf zukünftige ähnliche Situationen zu verbessern (siehe z.B. Kandel, Eric: *In Search of Memory*, 2006; Doidge, Norman: *The Brain That Changes Itself*, 2007).
+Die Hirnforschung unterstützt die Idee des Ankerns durch Erkenntnisse über neuronale Plastizität – die Fähigkeit des Gehirns, Verbindungen zwischen Neuronen zu verändern und neue neuronale Bahnen zu schaffen. Durch das bewusste Setzen von Ankern wird die neuronale Verknüpfung zwischen bestimmten Reizen und emotionalen Reaktionen gestärkt, was das automatische Abrufen erwünschter Zustände erleichtert. Die Idee des Ankerns knüpft an bekannte Lernprinzipien an: Reize, die wiederholt mit einem Gefühl verbunden werden, können dieses Gefühl später leichter wachrufen. Für die NLP-Technik selbst gibt es bisher allerdings kaum belastbare Studien (Sturt u. a. 2012).
 
 Anker können visuell, auditiv oder kinästhetisch gesetzt werden und dienen dazu, das emotionale Erleben in herausfordernden Situationen zu steuern. In diesem Manuskript werden verschiedene Techniken des Ankerns vorgestellt. Diese helfen dabei, positive Ressourcen zu aktivieren und unangenehme Gefühle in den Griff zu bekommen.
 
@@ -72,12 +72,9 @@ Die Techniken des Ankerns im NLP bieten vielseitige Möglichkeiten, Zustände ge
 
 #### Literaturhinweise
 
-- Sandler, Richard / Grinder, John: **Neue Wege der Kurzzeittherapie**, Paderborn 1979 (Junfermann Verlag).
+- Bandler, Richard / Grinder, John: **Neue Wege der Kurzzeit-Therapie**, Paderborn 1981 (Junfermann Verlag; Original: Frogs into Princes, 1979).
 - Stahl, Thies: **Neurolinguistisches Programmieren (NLP)**, Mannheim 1992 (Pal-Verlag).
 - O'Connor, Joseph / Seymour, John: **Neurolinguistisches Programmieren**, Freiburg 1992 (VAK-Verlag).
 - Kandel, Eric: **In Search of Memory**, New York 2006 (W.W. Norton & Company).
 - Doidge, Norman: **The Brain That Changes Itself**, New York 2007 (Penguin Books).
 
-#### Weiterführendes Material
-
-Um eine visuelle Einführung in die Techniken des Ankerns zu erhalten, empfehle ich folgendes Video auf YouTube:[Ankern im NLP erklärt - Praxisnahe Demonstration](https://www.youtube.com/watch?v=XXXXXXX).

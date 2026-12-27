@@ -18,7 +18,9 @@ Das Drei-Kreise-Modell wurde von Paul Gilbert im Rahmen der *Compassion Focused 
 
 **Zweck:** Sichert unser Überleben durch Motivation, Zielstrebigkeit und Erfolgserleben.
 
-**Typische Gefühle:** Begeisterung, Stolz, Vorfreude, Euphorie**Neurobiologie:** Dopamin-basiert**Beispiele:** "Ich will dieses Projekt abschließen!", "Ich freue mich auf den Urlaub."
+**Typische Gefühle:** Begeisterung, Stolz, Vorfreude, Euphorie  
+**Neurobiologie:** Dopamin-basiert  
+**Beispiele:** "Ich will dieses Projekt abschließen!", "Ich freue mich auf den Urlaub."
 
 ✅ *Nützlich für Zielverfolgung und Leistungsfreude – kann jedoch in Ruhelosigkeit oder Selbstwertabhängigkeit kippen.*
 
@@ -26,7 +28,9 @@ Das Drei-Kreise-Modell wurde von Paul Gilbert im Rahmen der *Compassion Focused 
 
 **Zweck:** Reagiert auf Gefahren und schützt uns durch Kampf-, Flucht- oder Erstarrungsreaktionen.
 
-**Typische Gefühle:** Angst, Wut, Scham, Frustration**Neurobiologie:** Kortisol, Adrenalin**Beispiele:** "Ich mache alles falsch.", "Was, wenn ich versage?"
+**Typische Gefühle:** Angst, Wut, Scham, Frustration  
+**Neurobiologie:** Kortisol, Adrenalin  
+**Beispiele:** "Ich mache alles falsch.", "Was, wenn ich versage?"
 
 ⚠️ *Wird häufig chronisch aktiviert durch Selbstkritik, Leistungsdruck oder belastende Beziehungserfahrungen.*
 
@@ -34,7 +38,9 @@ Das Drei-Kreise-Modell wurde von Paul Gilbert im Rahmen der *Compassion Focused 
 
 **Zweck:** Fördert Sicherheit, innere Ruhe, Verbundenheit – reguliert die anderen Systeme.
 
-**Typische Gefühle:** Geborgenheit, Mitgefühl, Dankbarkeit, Zufriedenheit**Neurobiologie:** Oxytocin, Endorphine**Beispiele:** "Ich darf mich ausruhen.", "Ich bin gut genug, wie ich bin."
+**Typische Gefühle:** Geborgenheit, Mitgefühl, Dankbarkeit, Zufriedenheit  
+**Neurobiologie:** Oxytocin, Endorphine  
+**Beispiele:** "Ich darf mich ausruhen.", "Ich bin gut genug, wie ich bin."
 
 💡 *Wird durch Selbstmitgefühl, achtsame Beziehungen und regulierende Körperpraktiken aktiviert.*
 

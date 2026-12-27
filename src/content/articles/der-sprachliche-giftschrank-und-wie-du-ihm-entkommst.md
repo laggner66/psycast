@@ -31,7 +31,7 @@ Gute Kommunikation lebt von:
 - **Präsenz** – Bin ich wirklich im Kontakt oder nur in meiner Meinung?
 - **Augenhöhe** – Traue ich meinem Gegenüber Reife und Würde zu?
 
-Ein Gespräch wird immer dann fruchtbar, wenn es **von echtem Interesse getragen ist**. Und das zeigt sich vor allem durch **gute Fragen**. Wer fragt, öffnet Türen. Wer urteilt, verschließt sie.Denn jede Frage sagt: *„Ich will dich verstehen.“*
+Ein Gespräch wird immer dann fruchtbar, wenn es **von echtem Interesse getragen ist**. Und das zeigt sich vor allem durch **gute Fragen**. Wer fragt, öffnet Türen. Wer urteilt, verschließt sie. Denn jede Frage sagt: *„Ich will dich verstehen.“*
 
 #### 🤝 Wenn Augenhöhe nicht möglich ist…
 

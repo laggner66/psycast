@@ -34,14 +34,14 @@ Emotionen sind komplexe psychophysiologische Reaktionen, die durch innere oder �
 
 **Mirror-Neuronen: Die Kopplung von Gehirnen**
 
-Mirror-Neuronen sind eine besondere Klasse von Neuronen, die es uns ermöglichen, die Handlungen, Emotionen und Kognitionen anderer Menschen nachzuempfinden und zu verstehen. Sie koppeln unsere Gehirne auf verschiedene Weisen miteinander:
+Mirror-Neuronen (Spiegelneuronen) sind Nervenzellen, die sowohl beim eigenen Handeln als auch beim Beobachten fremder Handlungen aktiv werden; ob und wie stark sie beim Menschen zum Nachempfinden von Gefühlen und Gedanken beitragen, ist in der Forschung umstritten. Sie koppeln unsere Gehirne auf verschiedene Weisen miteinander:
 
 1. Sie ermöglichen es uns, eine motorische Kopie der Handlung des Akteurs zu erhalten und zu erleben.
 1. Diese motorische Kopie wird automatisch mit erinnerten Emotionen verbunden.
 1. Die erinnerten Emotionen werden auf den Akteur projiziert.
 1. Auf Basis eigener Erfahrung aus Motorik und Emotionen schließt unser Gehirn auf die Kognitionen des Akteurs.
 
-Dieser Mechanismus unterstützt unsere Fähigkeit zur **Theory of Mind** (die Fähigkeit, die mentalen Zustände anderer zu verstehen) sowie unsere Empathie. Empathie ist die Fähigkeit, sich in die Gefühle anderer hineinzuversetzen und diese nachzuempfinden. Mirror-Neuronen spielen dabei eine zentrale Rolle, indem sie eine Brücke zwischen Wahrnehmung und innerem Erleben schlagen.
+Dieser Mechanismus unterstützt unsere Fähigkeit zur **Theory of Mind** (die Fähigkeit, die mentalen Zustände anderer zu verstehen) sowie unsere Empathie. Empathie ist die Fähigkeit, sich in die Gefühle anderer hineinzuversetzen und diese nachzuempfinden. Spiegelneuronen werden als ein möglicher Baustein dieser Fähigkeit diskutiert; die Belege dafür, dass sie Empathie beim Menschen tragen, sind bisher allerdings schwach.
 
 **Emotions-Ebenen der Universalmetrik Emotion**
 
@@ -247,11 +247,11 @@ Nach Daniel Kahneman wird das menschliche Denken in zwei Systeme unterteilt:
 
 - **System 1: Intuition & Instinkt**
 
-- 95 % der Denkleistungen
+- der weitaus größte Teil der Denkprozesse (die oft genannten „95 %“ sind eine populäre Schätzung, keine gemessene Zahl)
 - Unbewusst, schnell, assoziativ, ressourcenschonend
 - **System 2: Rationales Denken**
 
-- 5 % der Denkleistungen
+- ein kleiner, bewusst gesteuerter Teil
 - Anstrengend, langsam, logisch, entscheidungsfaul
 
 System 1 ist für die meisten unserer alltäglichen Entscheidungen verantwortlich und arbeitet schnell und automatisch, während System 2 aktiv wird, wenn bewusstes, logisches und analytisches Denken erforderlich ist. Die meisten Entscheidungen im Alltag werden von System 1 getroffen, da es effizienter und weniger ressourcenintensiv ist.

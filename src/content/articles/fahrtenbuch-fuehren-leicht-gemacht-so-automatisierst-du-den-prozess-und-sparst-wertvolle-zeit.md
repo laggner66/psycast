@@ -22,7 +22,7 @@ Stell dir vor, du könntest dein Fahrtenbuch vollautomatisch führen. Du müsste
 
 - **Fahrtenbuch-Apps wie MileIQ oder Driversnote**: Diese Apps erfassen deine Fahrten automatisch im Hintergrund. Sie tracken den Start- und Endpunkt jeder Fahrt, berechnen die Distanz und ermöglichen es dir, mit einem einzigen Klick zwischen „beruflich“ und „privat“ zu unterscheiden. So sparst du nicht nur Zeit, sondern auch Nerven.
 - **Tankrechnungen digital erfassen**: Tools wie **Adobe Scan** oder **Scanbot** ermöglichen es dir, deine Tankbelege digital zu scannen. Durch die Verwendung von OCR-Technologie (Optical Character Recognition) werden die relevanten Informationen wie Betrag, Datum und Ort automatisch ausgelesen. ChatGPT kann dir helfen, diese Daten zu analysieren und in dein Fahrtenbuch zu übertragen.
-- **Zapier und IFTTT für Workflows**: Automatisierungsdienste wie **Zapier** oder **IFTTT (If This Then That)**können genutzt werden, um Datenflüsse zwischen deinen Apps zu steuern. Zum Beispiel könntest du einen Workflow einrichten, bei dem jede neue Tankquittung automatisch in eine Google Tabelle übertragen wird, die später von ChatGPT analysiert wird.
+- **Zapier und IFTTT für Workflows**: Automatisierungsdienste wie **Zapier** oder **IFTTT (If This Then That)** können genutzt werden, um Datenflüsse zwischen deinen Apps zu steuern. Zum Beispiel könntest du einen Workflow einrichten, bei dem jede neue Tankquittung automatisch in eine Google Tabelle übertragen wird, die später von ChatGPT analysiert wird.
 
 #### Wie du mit Sprachassistenten Fahrten erfassen kannst
 

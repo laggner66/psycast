@@ -29,7 +29,7 @@ Um Interessenten von deinem Coaching zu überzeugen, bietet es sich an, ihnen ei
 
 #### 4. Erzähle jedem von deinem Coaching
 
-Nutze jede Gelegenheit, um von deinem Coaching zu sprechen. Ob im Freundeskreis, bei Veranstaltungen oder sogar im Flugzeug – du weißt nie, wer Interesse haben könnte oder dir jemanden empfehlen kann. Eine klare und überzeugende otschaft hilft dir, dein Angebot gezielt zu kommunizieren.
+Nutze jede Gelegenheit, um von deinem Coaching zu sprechen. Ob im Freundeskreis, bei Veranstaltungen oder sogar im Flugzeug – du weißt nie, wer Interesse haben könnte oder dir jemanden empfehlen kann. Eine klare und überzeugende Botschaft hilft dir, dein Angebot gezielt zu kommunizieren.
 
 #### 5. Halte Vorträge
 

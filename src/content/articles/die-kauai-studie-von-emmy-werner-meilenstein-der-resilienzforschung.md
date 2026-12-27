@@ -60,10 +60,10 @@ Ein weiterer wichtiger Befund war, dass Resilienz nicht statisch ist. Kinder, di
 
 Die Kauai-Studie war wegweisend, da sie erstmals systematisch untersuchte, warum manche Kinder trotz widriger Lebensumstände erfolgreich sind. Ihre wichtigsten Beiträge sind:
 
-1. **Resilienz als Prozess:**Resilienz ist kein angeborenes Merkmal, sondern ein dynamischer Prozess, der von persönlichen und umweltbedingten Faktoren beeinflusst wird.
-1. **Bedeutung von Schutzfaktoren:**Die Studie unterstrich, wie wichtig soziale Unterstützung und stabile Beziehungen sind, um Kindern in schwierigen Situationen zu helfen.
-1. **Präventive Ansätze:**Die Ergebnisse inspirierten Programme, die darauf abzielen, Risikokinder durch Förderung von Schutzfaktoren zu unterstützen, z. B. durch Mentoring-Programme, Schulinterventionen oder Elternbildung.
-1. **Langzeitperspektive:**Die Langzeitbeobachtung zeigte, dass es nie zu spät ist, positive Veränderungen zu bewirken. Auch im Erwachsenenalter können neue Ressourcen Resilienz fördern.
+1. **Resilienz als Prozess:** Resilienz ist kein angeborenes Merkmal, sondern ein dynamischer Prozess, der von persönlichen und umweltbedingten Faktoren beeinflusst wird.
+1. **Bedeutung von Schutzfaktoren:** Die Studie unterstrich, wie wichtig soziale Unterstützung und stabile Beziehungen sind, um Kindern in schwierigen Situationen zu helfen.
+1. **Präventive Ansätze:** Die Ergebnisse inspirierten Programme, die darauf abzielen, Risikokinder durch Förderung von Schutzfaktoren zu unterstützen, z. B. durch Mentoring-Programme, Schulinterventionen oder Elternbildung.
+1. **Langzeitperspektive:** Die Langzeitbeobachtung zeigte, dass es nie zu spät ist, positive Veränderungen zu bewirken. Auch im Erwachsenenalter können neue Ressourcen Resilienz fördern.
 
 #### **Zusammenfassung**
 

@@ -60,6 +60,6 @@ Die Politisierung des Individuums beginnt mit der bewussten Auseinandersetzung m
 
 Quellen:
 
-- Frenzel, P., Przyborski, A.: *Der Prozess der Politisierung*​.
+- Frenzel, P., Przyborski, A.: *Der Prozess der Politisierung*.
 - Rogers, C.: *On Personal Power* (1977).
 - Rogers, C.: *A Way of Being* (1980).

@@ -97,7 +97,7 @@ Ein scheinbares Paradox: Manche Kinder suchen unbewusst wieder jene Situationen 
 - Ein- und Durchschlafprobleme
 - Permanente Unruhe und ständiger „innerer Alarmzustand“
 
-#### **E. Erschütterung auf der Bedürfnissebene**
+#### **E. Erschütterung auf der Bedürfnisebene**
 
 - **Hilflosigkeit** statt bloßer Angst
 - **Zerbrochenes Vertrauen** in sich selbst und andere
@@ -134,7 +134,7 @@ Dissoziation schützt – aber hindert auch daran, heilende Erfahrungen zu mache
 
 ### Biologische Grundlagen: Warum Erregung nicht einfach verschwindet
 
-Die erhöhte Ausschüttung des Stresshormons **Cortisol** führt zur Übererregung – einem Dauerzustand, in dem Kinder ständig „auf Habacht“ sind. Diese Kinder können kaum entspannen, zeigen aggressive Ausbrüche oder Konzentrationsprobleme – was im Schul- oder Gruppenalltag schnell zu Konflikten führt.
+Anhaltende Belastung in der Kindheit bringt das Stresssystem des Körpers aus dem Gleichgewicht – Studien zeigen eher eine veränderte, oft sogar abgeschwächte Cortisol-Antwort (Bunea u. a. 2017). Viele dieser Kinder bleiben dennoch in einem Dauerzustand der Übererregung und sind ständig „auf Habacht“. Diese Kinder können kaum entspannen, zeigen aggressive Ausbrüche oder Konzentrationsprobleme – was im Schul- oder Gruppenalltag schnell zu Konflikten führt.
 
 ### Komplexe PTBS: Wenn das Trauma zum Lebensmuster wird
 

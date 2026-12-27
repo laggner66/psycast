@@ -4,8 +4,8 @@ category: "Sonstiges"
 tags: ["Leuchtturm"]
 originalUrl: "https://www.counselorakademie.com/post/sprache-ohne-worte"
 readingTime: "2 Min."
-excerpt: "In seinem Werk Sprache ohne Worte beschreibt Peter A. Levine die \"Leuchtturm-Übung\" als eine Methode, um Menschen bei der Verarbeitung..."
-metaDescription: "In seinem Werk Sprache ohne Worte beschreibt Peter A. Levine die \"Leuchtturm-Übung\" als eine Methode, um Menschen bei der Verarbeitung..."
+excerpt: "In seinem Werk Sprache ohne Worte beschreibt Peter A. Levine die „Leuchtturm-Übung“ als eine Methode, um Menschen bei der Verarbeitung..."
+metaDescription: "In seinem Werk Sprache ohne Worte beschreibt Peter A. Levine die „Leuchtturm-Übung“ als eine Methode, um Menschen bei der Verarbeitung..."
 publishDate: "2024-10-27T15:27:32.096Z"
 ---
 

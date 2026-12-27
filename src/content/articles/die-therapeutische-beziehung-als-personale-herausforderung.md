@@ -4,8 +4,8 @@ category: "Sonstiges"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/die-therapeutische-beziehung-als-personale-herausforderung"
 readingTime: "2 Min."
-excerpt: "Das Dokument \"Die therapeutische Beziehung als personale Herausforderung\" von Peter F. Schmid beschreibt die Entwicklung und Bedeutung..."
-metaDescription: "Das Dokument \"Die therapeutische Beziehung als personale Herausforderung\" von Peter F. Schmid beschreibt die Entwicklung und Bedeutung..."
+excerpt: "Das Dokument „Die therapeutische Beziehung als personale Herausforderung“ von Peter F. Schmid beschreibt die Entwicklung und Bedeutung..."
+metaDescription: "Das Dokument „Die therapeutische Beziehung als personale Herausforderung“ von Peter F. Schmid beschreibt die Entwicklung und Bedeutung..."
 publishDate: "2024-10-23T05:33:33.346Z"
 ---
 

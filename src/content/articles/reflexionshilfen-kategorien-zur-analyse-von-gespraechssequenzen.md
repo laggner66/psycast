@@ -24,35 +24,35 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 1.3 Kommunikation einer "stellvertretenden Introspektion" (kontrollierte Identifikation).
 
-1.4 Angebot von "Verstehenshypothesen", ,,probing reflection" (Konstruktion von neuen Zusammenhängen, ... ).
+1.4 Angebot von "Verstehenshypothesen", „probing reflection" (Konstruktion von neuen Zusammenhängen, ... ).
 
-1.5 ,,Erste-Person-Reaktionen" (partielle und passagere Identifikation) (Spiegeln einer Klientenäußerung mittels direkter Rede - ,,Ich-Form").
+1.5 „Erste-Person-Reaktionen" (partielle und passagere Identifikation) (Spiegeln einer Klientenäußerung mittels direkter Rede - „Ich-Form").
 
 1.6 Konkretisierende Verstehensversuche.
 
 1.7 Organismusbezogenes Verstehen (z.B. Zusammenhang Gefühl-Bedürfnis).
 
-1.8 Selbstkonzeptbezogene Interpretationsangebote (,,Sie haben sich deswegen geschämt?").
+1.8 Selbstkonzeptbezogene Interpretationsangebote („Sie haben sich deswegen geschämt?").
 
 1.9 Bezugnahme auf (vermutete) Motive oder Intentionen des Klienten/ der Klientin, Aufgreifen der in Problembeschreibungen implizierten Bedürfnisse/Wünsche/Sehnsüchte.
 
-##### **Schwerpunkt 2 - Therapieprinzip "Bedingungsfreie Anerkennung" (,,anschauender und bestätigender Mitvollzug" [Finke])**:
+##### **Schwerpunkt 2 - Therapieprinzip "Bedingungsfreie Anerkennung" („anschauender und bestätigender Mitvollzug" [Finke])**:
 
-2.1 Bestätigende empathische Reaktionen (,,empathic following responses").
+2.1 Bestätigende empathische Reaktionen („empathic following responses").
 
 2.2 Anerkennende Reformulierungen (dazu auch: positives Reframing, wie bspw. Interpretation von Symptomen als "Selbstheilungsversuche").
 
 2.3 Bezugnahme auf die Bedeutungszuschreibung des Klienten/ der Klientin (Perspektivenübernahme, Rückspiegelung der erkennbaren Interpretationen, Bewertungen und Beschreibungen des Klienten bzw. der Klientin).
 
-2.4 (minimale) Hörersignale mit verschiedenen Bedeutungen (je nach situativem Kontext) - ,,minimal responses".
+2.4 (minimale) Hörersignale mit verschiedenen Bedeutungen (je nach situativem Kontext) - „minimal responses".
 
 2.5 Rückbezug auf früher getätigte Aussagen (z.B.: Aufgreifen bzw. Weiterentwicklung von Bildern oder Metaphern).
 
 ##### **Schwerpunkt 3 - Therapieprinzip "Kongruenz - Authentizität":**
 
-3.1 ,,Interpersonal challenge" (Stichworte: ,,hilfreiche Verstörungen", dialogische Be- und Entgegnungen, Konfrontationen, Förderung von Neukonstruktionen).
+3.1 „Interpersonal challenge" (Stichworte: „hilfreiche Verstörungen", dialogische Be- und Entgegnungen, Konfrontationen, Förderung von Neukonstruktionen).
 
-3.2 ,,Empathic challenges" (einzufühlsame Angebote alternativer Perspektiven auf Basis eigener (intuitiver) Eindrücke: z.B. ,,Mir scheint, Sie wollen eigentlich schon arbeiten gehen, aber Sie wollen mit Ihrem Chef nichts zu tun haben!").
+3.2 „Empathic challenges" (einzufühlsame Angebote alternativer Perspektiven auf Basis eigener (intuitiver) Eindrücke: z.B. „Mir scheint, Sie wollen eigentlich schon arbeiten gehen, aber Sie wollen mit Ihrem Chef nichts zu tun haben!").
 
 3.3 Selbsteinbringung (eigene Resonanzen "zur Verfügung stellen" - beachte die Unterscheidung zwischen symmetrischer (konkordanter) und komplementärer sowie personaler Resonanz).
 
@@ -62,19 +62,19 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 3.6 Aufgreifen (impliziter) Bezugnahmen des Klienten/ der Klientin auf die Person des Therapeuten bzw. der Therapeutin (Stichworte: unterschwellige Feedbacks und Qualifizierungen der Beziehung, Beziehungsbotschaften und -wünsche, Appelle).
 
-##### **Schwerpunkt 4 - ,,Unterstützung der Selbstexploration" - ,,Förderung des ,theragnostischen' Prozesses":**
+##### **Schwerpunkt 4 - „Unterstützung der Selbstexploration" - „Förderung des ,theragnostischen' Prozesses":**
 
-4.1 Anbieten von Begriffen/ Kategorien als Unterstützung für neue Selbstbeschreibungen (,,Clarification").
+4.1 Anbieten von Begriffen/ Kategorien als Unterstützung für neue Selbstbeschreibungen („Clarification").
 
-4.2 Fokussierung auf unmittelbares Gefühlserleben (auch: ,,affirmative empathische Reaktion" - Bestärkung der vorerst nur vage geäußerten Gefühle).
+4.2 Fokussierung auf unmittelbares Gefühlserleben (auch: „affirmative empathische Reaktion" - Bestärkung der vorerst nur vage geäußerten Gefühle).
 
-4.3 Konfrontierende Prozessbeobachtungen (,,Seit Sie begonnen haben, dieses Thema anzusprechen, wird Ihre Stimme immer leiser.").
+4.3 Konfrontierende Prozessbeobachtungen („Seit Sie begonnen haben, dieses Thema anzusprechen, wird Ihre Stimme immer leiser.").
 
 4.4 Metakommunikation (z.B. Rückmeldung in Hinsicht auf Wortverwendung, Ansprechen von Mustern innerhalb der therapeutischen Beziehung).
 
 4.5 Feedback (z.B. Reaktion auf bzw. Aufgreifen von nonverbalen Ausdrucksformen oder Aufgreifen von Präsuppositionen [=implizierte Voraussetzungen]).
 
-4.6 Konfrontieren mit wahrgenommenen Aspekten der Selbstbeschreibung des Klienten (Aufgreifen von selbstbezuglichen Aussagen der Klientin).
+4.6 Konfrontieren mit wahrgenommenen Aspekten der Selbstbeschreibung des Klienten (Aufgreifen von selbstbezüglichen Aussagen der Klientin).
 
 4.7 Fragen als Ausdruck "explorativer Empathie" (beachte die Vielfalt möglicher Arten von Fragen: öffnende - weiterführende - Verständnisfragen - eingrenzende Fragen - Szenariofragen - zirkuläre Fragen - auch "Fit questions").
 
@@ -88,21 +88,21 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 5.2 Offenkundig unterdrückter Ausdruck eigener Resonanzen.
 
-5.3 ,,Strategische" Interventionen mit (zumindest impliziter) Zielsetzung (Veränderungsstreben - unterschwelliger Beseitigungsimperativ).
+5.3 „Strategische" Interventionen mit (zumindest impliziter) Zielsetzung (Veränderungsstreben - unterschwelliger Beseitigungsimperativ).
 
 5.4 (Mehr oder weniger) offenkundiges "Beharren" auf eigene Interpretationen, z.B in Form von diagnostizierenden Beschreibungen oder theoriegeleiteten Interpretationen mit Expertenanspruch (Schwächung der "Interpretationshoheit" des Klienten).
 
-5.5 Qualifizierungen/ Bewertungen von Klientenäußerungen (positiv wie negativ) (Mangel an Konstrukt-, Partei- (Beziehungs-), Lösungs - und Veränderungsneutralität).
+5.5 Qualifizierungen/ Bewertungen von Klientenäußerungen (positiv wie negativ) (Mangel an Konstrukt-, Partei- (Beziehungs-), Lösungs- und Veränderungsneutralität).
 
 5.6 Direktive "Empfehlungen", (mehr oder weniger) subtiles "Drängen" in bestimmte "Richtungen".
 
 5.7 Dogmatisierende Bemerkungen oder moralisierende Anmerkungen (Anwendung/explizite Ausführung eigener Wertvorstellungen und -urteile).
 
-5.8 lnvestigative Fragestellungen, um sich selbst ein Bild machen zu können (mangelnde Diskursdifferenzierung zwischen Anamnese und Therapie).
+5.8 investigative Fragestellungen, um sich selbst ein Bild machen zu können (mangelnde Diskursdifferenzierung zwischen Anamnese und Therapie).
 
 5.9 Selbstdarstellung des Therapeuten/ der Therapeutin (z.B. identifizierende Generalisierung).
 
-5.10 Anwendung (,,Moderation") von psychosozialen Techniken, um bestimmte Effekte zu erzielen.
+5.10 Anwendung („Moderation") von psychosozialen Techniken, um bestimmte Effekte zu erzielen.
 
 5.11 Überwiegend instrumentale Interaktionen des Therapeuten.
 
@@ -112,17 +112,17 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 5.14 Übergehen/ Übersehen erlebensbezogener Äußerungen der Klientin/ des Klienten (z.B. in Folge eigenen Bedroht-Seins oder mangelnder Achtsamkeit).
 
-5.15 Übergehen von direkten Bezugnahmen auf die Person des Therapeuten/ der Therapeutin (,,abstinente" Verweigerung von Begegnung).
+5.15 Übergehen von direkten Bezugnahmen auf die Person des Therapeuten/ der Therapeutin („abstinente" Verweigerung von Begegnung).
 
 #### Beobachtungsebenen und Interpretationsmöglichkeiten in Hinsicht auf das Kommunikationsverhalten der Klientin/ des Klienten
 
 ##### **Schwerpunkt 1 - Mögliche Hinweise auf inkongruente Prozessmomente, Blockaden:**
 
-6.1 Erkennbare Abneigung sich selbst mitzuteilen, (explizite und implizite) ,,Sperren" gegenüber innerer Kommunikation.
+6.1 Erkennbare Abneigung sich selbst mitzuteilen, (explizite und implizite) „Sperren" gegenüber innerer Kommunikation.
 
-6.2 Generalisierungen (z.B. der eigenen inneren "Weltmodelle", des eigenen inneren Bezugsrahmens, Rigidität von Aussagen, konstruktgeleitete Bedeutungsgebung u. dgl.) typische Worte dafür sind: ,,nie", ,,immer", ,,jeder".
+6.2 Generalisierungen (z.B. der eigenen inneren "Weltmodelle", des eigenen inneren Bezugsrahmens, Rigidität von Aussagen, konstruktgeleitete Bedeutungsgebung u. dgl.) typische Worte dafür sind: „nie", „immer", „jeder".
 
-6.3 Darstellung eigener Konstrukte als "Fakten" oder unüberprüfte Interpretationen von Gefühlen, Motiven, Verhalten anderer Personen (Stichwort: ,,Gedankenlesen").
+6.3 Darstellung eigener Konstrukte als "Fakten" oder unüberprüfte Interpretationen von Gefühlen, Motiven, Verhalten anderer Personen (Stichwort: „Gedankenlesen").
 
 6.4 Organismische Bewertungen (Affekte) setzen sich gegenüber der Selbststruktur durch (Verwirrung, Unverständnis gegenüber sich selbst).
 
@@ -136,7 +136,7 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 6.9 Sprachlicher Ausdruck (auffällig "geschliffene", grammatikalisch perfekte Sprache, wenig authentisch).
 
-6.10 Verantwortungsabwehr von Gefühlen (,,internale v. externale Kontrollüberzeugungen", Nominalisierungen - Reifikation") - Gefühle werden als fremde und/oder "vergangene" Objekte beschrieben.
+6.10 Verantwortungsabwehr von Gefühlen („internale v. externale Kontrollüberzeugungen", Nominalisierungen - Reifikation") - Gefühle werden als fremde und/oder "vergangene" Objekte beschrieben.
 
 6.11 Inkongruente "Para-Botschaften" (Stimmlage, Sprechtempo, Lautstärke, Tonhöhe, Haltung, Gestik, Mimik).
 
@@ -144,7 +144,7 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 6.13 Erkennbare Diskrepanzen zwischen Selbstbeschreibung und beobachtbarem Verhalten (z.B. affektiver Ausdruck), verbalen und non-verbalen Äußerungen, Selbstbild und Selbstideal, formulierten Ansprüchen an sich selbst und praktiziertem Verhalten, verschiedenen Gefühlen, Aussagen oder zwischen Einsicht und Verhalten.
 
-6.14 ,,Beredtes" Schweigen (in aller Vielgestaltigkeit wie bspw. ,,kalte" Aggression, Schutzbedürftigkeit, Sprachlosigkeit, Verwirrung).
+6.14 „Beredtes" Schweigen (in aller Vielgestaltigkeit wie bspw. „kalte" Aggression, Schutzbedürftigkeit, Sprachlosigkeit, Verwirrung).
 
 6.15 Unreflektierte Übernahme externaler Wertsetzungen (geringes Ausmaß an Selbstbezug bei Bewertungen von Impulsen oder Verhalten).
 
@@ -168,7 +168,7 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 7.8 Sichtbares Bemühen um größtmögliche Genauigkeit in der Symbolisierung von inneren Prozessen (Differenzierung von Gefühlen, entschiedene Zurückweisung inadäquater Verstehensangebote des Therapeuten).
 
-7.9 ,,Beredtes" Schweigen (in aller Vielgestaltigkeit wie bspw. Verletztheit, Nachdenken als Vorstufe zum Verstehen, bewusstes Spüren eigener Emotionen).
+7.9 „Beredtes" Schweigen (in aller Vielgestaltigkeit wie bspw. Verletztheit, Nachdenken als Vorstufe zum Verstehen, bewusstes Spüren eigener Emotionen).
 
 7.10 Ansprechen eigener körperliche Reaktionen (Haltung, Bewegungen, schwitzen, erröten, Bauchgeräusche, frösteln, "Gänsehaut").
 
@@ -198,7 +198,7 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 8.2 Retrospektive Bezugnahmen auf Äußerungen oder Verhalten der Therapeutin.
 
-8.3 ,,Beredtes" Schweigen (in aller Vielgestaltigkeit wie bspw. Verletztheit, "kalte" Aggression, Schutzbedürftigkeit, Nachdenken - als Vorstufe zum Verstehen, Sprachlosigkeit).
+8.3 „Beredtes" Schweigen (in aller Vielgestaltigkeit wie bspw. Verletztheit, "kalte" Aggression, Schutzbedürftigkeit, Nachdenken - als Vorstufe zum Verstehen, Sprachlosigkeit).
 
 8.4 Formulierung von Präsuppositionen (=implizierte Voraussetzungen).
 
@@ -216,7 +216,7 @@ Einige Beobachtungs- und Interpretationsebenen in Hinsicht auf das professionell
 
 9.1 Auswirkungen einleitender "Rahmungen" (Beginnphase des Gesprächs oder Beginn einer neuen Phase im Rahmen des Gesprächs).
 
-9.2 Unterscheidbare "Phasen" im Gesprächsverlauf (,,qualitative Sprünge", Pausen, Themenwechsel, Ebenenwechsel).
+9.2 Unterscheidbare "Phasen" im Gesprächsverlauf („qualitative Sprünge", Pausen, Themenwechsel, Ebenenwechsel).
 
 9.3 (Wechselnder) Anteil an Redebeiträgen.
 

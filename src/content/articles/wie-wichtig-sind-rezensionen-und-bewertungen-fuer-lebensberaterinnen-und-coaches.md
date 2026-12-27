@@ -20,7 +20,7 @@ Kundenbewertungen und Testimonials tragen maßgeblich dazu bei, dass ein Coach a
 
 Kunden verlassen sich zunehmend auf Bewertungen, um ihre Kaufentscheidungen zu treffen[3]. Sie dienen als sozialer Beweis und signalisieren, dass andere bereits gute Erfahrungen mit dem Coach gemacht haben. Dies reduziert das wahrgenommene Risiko für potenzielle Klienten und erhöht die Wahrscheinlichkeit einer Buchung.
 
-**Emotionale Verbindung **
+**Emotionale Verbindung** 
 
 Positive Bewertungen können eine emotionale Verbindung zu potenziellen Klienten herstellen[3]. Wenn diese lesen, dass andere ähnliche positive Erfahrungen gemacht haben, können sie sich besser vorstellen, selbst von dem Coaching zu profitieren. Dies fördert Vertrauen und Sympathie gegenüber dem Coach.
 
@@ -56,7 +56,7 @@ Bewertungen spielen eine wichtige Rolle bei der Suchmaschinenoptimierung (SEO) f
 
 ### Einfluss auf das lokale Ranking
 
-Bewertungen sind ein bedeutender Faktor für das lokale SEO-Ranking von Coaches. Laut einer Studie von Whitespark machen Kundenbewertungen etwa 17 Prozent des Rankings im Local Pack aus. Dies bedeutet, dass Coaches mit mehr und besseren Bewertungen eine höhere Chance haben, in den lokalen Suchergebnissen prominent platziert zu werden.
+Bewertungen sind ein bedeutender Faktor für das lokale SEO-Ranking von Coaches. In der jährlichen Expertenbefragung von Whitespark zu lokalen Rankingfaktoren gehören Kundenbewertungen seit Jahren zu den wichtigsten Signalen für das Local Pack (2023 rund 16 Prozent der Gewichtung); in der Ausgabe 2026 haben sie noch an Bedeutung gewonnen. Dies bedeutet, dass Coaches mit mehr und besseren Bewertungen eine höhere Chance haben, in den lokalen Suchergebnissen prominent platziert zu werden.
 
 ### Relevante Bewertungsfaktoren
 

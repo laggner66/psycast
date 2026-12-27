@@ -5,8 +5,8 @@ tags: ["Ernest Rossi", "Hypnotherapie", "Mind-Body-Therapie", "Selbstheilung", "
 originalUrl: "https://www.counselorakademie.com/post/mirroring-hands-ernest-rossi"
 readingTime: "6 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_b21c928e205a44c98c334dcf62123435~mv2.webp"
-excerpt: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die \"Mirroring Hands\"-Technik, eine nicht-direktive Methode zur Aktivi"
-metaDescription: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die \"Mirroring Hands\"-Technik, eine nicht-direktive Methode zur Aktivi"
+excerpt: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die „Mirroring Hands“-Technik, eine nicht-direktive Methode zur Aktivi"
+metaDescription: "Ernest Rossi, renommierter Psychologe und Hypnotherapeut, entwickelte die „Mirroring Hands“-Technik, eine nicht-direktive Methode zur Aktivi"
 publishDate: "2024-10-20T14:59:58.595Z"
 ---
 
@@ -33,7 +33,7 @@ Die Anwendung von „Mirroring Hands“ ist sowohl einfach als auch tiefgreifend
 
 Die „Mirroring Hands“-Technik spiegelt eine Grundannahme wider, die sich durch Ernest Rossis gesamte Arbeit zieht: **Heilung ist ein natürlicher Prozess**, und der Körper besitzt eine natürliche Fähigkeit zur Selbstregulation und Selbstheilung. Der Therapeut muss diesen Prozess nicht erzwingen oder vorgeben, sondern lediglich die Bedingungen schaffen, in denen sich Heilung entfalten kann.
 
-Rossi geht davon aus, dass es durch die **interaktive Hypnose** und die achtsame Beobachtung der Hände möglich ist, direkte Veränderungen in der Mind-Body-Verbindung zu erzielen. Der Klient wird auf eine Reise der **Selbstforschung**mitgenommen, bei der er die Signale seines Körpers und seines Unbewussten wahrnehmen und daraus lernen kann.
+Rossi geht davon aus, dass es durch die **interaktive Hypnose** und die achtsame Beobachtung der Hände möglich ist, direkte Veränderungen in der Mind-Body-Verbindung zu erzielen. Der Klient wird auf eine Reise der **Selbstforschung** mitgenommen, bei der er die Signale seines Körpers und seines Unbewussten wahrnehmen und daraus lernen kann.
 
 Diese Methode fördert die **Selbstwirksamkeit** des Klienten, da sie ihn in den Mittelpunkt des Prozesses stellt und ihm erlaubt, selbst die Antworten auf seine Probleme zu finden. Es ist ein zutiefst **personzentrierter Ansatz**, bei dem der Therapeut dem Klienten erlaubt, seine eigenen Ressourcen und inneren Lösungen zu entdecken.
 

@@ -55,7 +55,7 @@ Die Spieltheorie ist ein Zweig der Mathematik, der das strategische Entscheidung
 
 #### Zusammenfassung
 
-Die **Spieltheorie** hilft dabei, das Verhalten von Akteuren in strategischen Entscheidungssituationen zu analysieren. Das **Nash-Gleichgewicht** zeigt, wie Spieler ihre Entscheidungen stabilisieren können, während das **Gefangenendilemma**illustriert, wie individuelle und kollektive Interessen auseinanderfallen können. Die Spieltheorie findet Anwendung in vielen Bereichen, von der Wirtschaft über Politik bis hin zur Biologie.
+Die **Spieltheorie** hilft dabei, das Verhalten von Akteuren in strategischen Entscheidungssituationen zu analysieren. Das **Nash-Gleichgewicht** zeigt, wie Spieler ihre Entscheidungen stabilisieren können, während das **Gefangenendilemma** illustriert, wie individuelle und kollektive Interessen auseinanderfallen können. Die Spieltheorie findet Anwendung in vielen Bereichen, von der Wirtschaft über Politik bis hin zur Biologie.
 
 Um die **Spieltheorie** zu erlernen, gibt es einige Schritte, die dich schrittweise in die Materie einführen, und es gibt viele Ressourcen, die dir dabei helfen können, ein solides Verständnis zu entwickeln. Hier sind einige Ansätze, wie du das Thema strukturiert erlernen kannst:
 
@@ -82,19 +82,19 @@ Um die **Spieltheorie** zu erlernen, gibt es einige Schritte, die dich schrittwe
 
 - **Wahrscheinlichkeit und Statistik**: Verstehe, wie Wahrscheinlichkeiten funktionieren, da viele Spiele auf zufälligen Ereignissen basieren.
 - **Lineare Algebra und Funktionen**: Sie sind nützlich, um komplexere strategische Situationen darzustellen.
-- Falls du die Grundlagen der Mathematik auffrischen möchtest, sind Plattformen wie **Khan Academy** oder **Brilliant**hervorragend geeignet, um diese mathematischen Konzepte zu wiederholen.
+- Falls du die Grundlagen der Mathematik auffrischen möchtest, sind Plattformen wie **Khan Academy** oder **Brilliant** hervorragend geeignet, um diese mathematischen Konzepte zu wiederholen.
 
 #### 4. **Online-Ressourcen und Blogs**
 
 - Es gibt verschiedene Websites und **Blogs**, die sich mit Spieltheorie und strategischem Denken beschäftigen:
 
-- [**GameTheory.net**](http://GameTheory.net) bietet Ressourcen, Aufgaben und Erklärungen, die dir bei den Grundlagen helfen.
+- **GameTheory.net** bietet Ressourcen, Aufgaben und Erklärungen, die dir bei den Grundlagen helfen.
 - Der **Blog von Tim Roughgarden**, einem Professor für Computer Science, bietet eine Übersicht über Vorträge und Papers, die für den Einstieg interessant sein können.
 - **Wikipedia** ist auch eine wertvolle Ressource, um Definitionen und Beispiele der verschiedenen Spielarten zu verstehen.
 
 #### 5. **Übungsaufgaben und Spiele simulieren**
 
-- Die Spieltheorie lernt man am besten durch das **Lösen von Übungsaufgaben** und die Simulation verschiedener Spielarten. Viele Bücher bieten solche Aufgaben, aber du kannst auch Websites wie [**Brilliant.org**](http://Brilliant.org) oder **Khan Academy** nutzen, um interaktive Aufgaben zu lösen.
+- Die Spieltheorie lernt man am besten durch das **Lösen von Übungsaufgaben** und die Simulation verschiedener Spielarten. Viele Bücher bieten solche Aufgaben, aber du kannst auch Websites wie **Brilliant.org** oder **Khan Academy** nutzen, um interaktive Aufgaben zu lösen.
 - **Spiele durchspielen**: Eine weitere Möglichkeit, Spieltheorie zu verstehen, ist das Spielen von **strategischen Brett- oder Kartenspielen**, wie z.B. Schach, Poker oder Diplomacy. Sie helfen dabei, strategisches Denken zu entwickeln und die Auswirkungen von Entscheidungen anderer Spieler zu verstehen.
 
 #### 6. **Arbeiten mit Beispielen aus der Praxis**

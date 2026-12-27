@@ -19,7 +19,7 @@ Martin erlebt sich als jemand, der stets korrekt und fair handelt, fühlt sich v
 
 ## Fünf fachliche Perspektiven
 
-Die Ausbildungsfalldarstellung analysiert dieselbe Interaktion bewusst aus mehreren Blickwinkeln, um angehenden Berater*innen die Bandbreite möglicher fachlicher Zugänge zu zeigen:
+Die Ausbildungsfalldarstellung analysiert dieselbe Interaktion bewusst aus mehreren Blickwinkeln, um angehenden Berater:innen die Bandbreite möglicher fachlicher Zugänge zu zeigen:
 
 **Personzentriert:** Der Beziehung fehlt es an Empathie und bedingungsloser Wertschätzung; ein förderliches Umfeld könnte beiden Raum für Selbstaktualisierung und authentischere Kommunikation geben.
 
@@ -33,4 +33,4 @@ Die Ausbildungsfalldarstellung analysiert dieselbe Interaktion bewusst aus mehre
 
 ## Fazit
 
-Der Fall zeigt, wie unterschiedlich sich ein und dieselbe Beziehungsdynamik je nach fachlichem Zugang deuten lässt – und wie wichtig es für angehende Berater*innen ist, mehrere Perspektiven zu kennen, ohne sie unreflektiert zu vermischen. Eine Kombination aus individueller Begleitung, klarer Mediation der praktischen Fragen und der Arbeit an Kommunikationsmustern erscheint am aussichtsreichsten.
+Der Fall zeigt, wie unterschiedlich sich ein und dieselbe Beziehungsdynamik je nach fachlichem Zugang deuten lässt – und wie wichtig es für angehende Berater:innen ist, mehrere Perspektiven zu kennen, ohne sie unreflektiert zu vermischen. Eine Kombination aus individueller Begleitung, klarer Mediation der praktischen Fragen und der Arbeit an Kommunikationsmustern erscheint am aussichtsreichsten.

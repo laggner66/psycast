@@ -9,7 +9,7 @@ metaDescription: "Praxisimpuls für Ausbildungsgruppen: Körpersignale, Essverha
 publishDate: "2025-05-22"
 ---
 
-*Für Klient*innen, die „eigentlich eh alles wissen", aber nicht ins Tun kommen – und für Berater*innen, die ihren eigenen Alltag bewusster gestalten möchten.*
+*Für Klient:innen, die „eigentlich eh alles wissen", aber nicht ins Tun kommen – und für Berater:innen, die ihren eigenen Alltag bewusster gestalten möchten.*
 
 ## Körperliche Signale ernst nehmen
 
@@ -37,4 +37,4 @@ Ob in Beratung oder Ausbildung: Werte wirken, ob bewusst oder unbewusst. Eine Ü
 
 ## Schlussimpuls
 
-Welche dieser Übungen oder Gedanken spricht mich heute besonders an – und was nehme ich davon mit, für mich und für die Arbeit mit künftigen Klient*innen?
+Welche dieser Übungen oder Gedanken spricht mich heute besonders an – und was nehme ich davon mit, für mich und für die Arbeit mit künftigen Klient:innen?

@@ -12,29 +12,29 @@ publishDate: "2025-04-04T12:47:57.438Z"
 
 #### 🧩 Beispiel-Dialog: Eskalation bei verdecktem Loyalitätskonflikt und polyamorer Grenzverletzung
 
-**Therapeut (T):**Wie geht es euch beiden heute mit dem, was beim letzten Mal zur Sprache kam?
+**Therapeut (T):** Wie geht es euch beiden heute mit dem, was beim letzten Mal zur Sprache kam?
 
-**Klientin (K1):**Ehrlich gesagt – ich bin überfordert. Ich erfahre ständig neue Dinge aus der Vergangenheit, von denen ich nichts wusste. Fünf Jahre Affäre. Samenspenden. Treffen mit anderen Frauen. Und dann erwartet er Nähe.
+**Klientin (K1):** Ehrlich gesagt – ich bin überfordert. Ich erfahre ständig neue Dinge aus der Vergangenheit, von denen ich nichts wusste. Fünf Jahre Affäre. Samenspenden. Treffen mit anderen Frauen. Und dann erwartet er Nähe.
 
-**Klient (K2):**Weil ich Nähe brauche. Weil ich mich seit Jahren verbiege. Fünf Tage die Woche in der Stadt, obwohl ich weiß, dass mich das krank macht. Ich hab mich selbst verloren – nur für die Familie.
+**Klient (K2):** Weil ich Nähe brauche. Weil ich mich seit Jahren verbiege. Fünf Tage die Woche in der Stadt, obwohl ich weiß, dass mich das krank macht. Ich hab mich selbst verloren – nur für die Familie.
 
-**T:**Was ich höre: Zwei erschöpfte Menschen, die gleichzeitig Nähe suchen und sich voneinander bedroht fühlen.Was ist das Verletzendste in diesem Moment?
+**T:** Was ich höre: Zwei erschöpfte Menschen, die gleichzeitig Nähe suchen und sich voneinander bedroht fühlen. Was ist das Verletzendste in diesem Moment?
 
-**K1:**Dass ich das Gefühl habe, *ich bin schuld*, dass alles so ist. Dass ich nicht gereicht habe. Dass ich Grenzen gesetzt habe – und dass die übergangen wurden.
+**K1:** Dass ich das Gefühl habe, *ich bin schuld*, dass alles so ist. Dass ich nicht gereicht habe. Dass ich Grenzen gesetzt habe – und dass die übergangen wurden.
 
-**K2:**Dass meine Bedürfnisse nie Platz hatten. Ich hab alles vorgeschlagen: Land, Haus, Umzug – nichts war jemals gut genug.
+**K2:** Dass meine Bedürfnisse nie Platz hatten. Ich hab alles vorgeschlagen: Land, Haus, Umzug – nichts war jemals gut genug.
 
-**T:**Wenn ihr euch gegenseitig als "Verhinderer" erlebt – was bedeutet das für eure Beziehung heute?
+**T:** Wenn ihr euch gegenseitig als "Verhinderer" erlebt – was bedeutet das für eure Beziehung heute?
 
-**K1:**Dass ich mich emotional zurückgezogen habe. Ich kann keine Partnerin mehr sein. Nur noch Mutter. Und selbst das kostet mich Kraft.
+**K1:** Dass ich mich emotional zurückgezogen habe. Ich kann keine Partnerin mehr sein. Nur noch Mutter. Und selbst das kostet mich Kraft.
 
-**K2:**Ich will nicht nur Vater sein. Ich will ein Leben, das auch für mich Sinn ergibt. Und wenn das mit ihr nicht geht, dann will ich es wenigstens offen sagen dürfen.
+**K2:** Ich will nicht nur Vater sein. Ich will ein Leben, das auch für mich Sinn ergibt. Und wenn das mit ihr nicht geht, dann will ich es wenigstens offen sagen dürfen.
 
-**T:**Was würdet ihr euch vom jeweils anderen wünschen – nicht als Forderung, sondern als Wunsch?
+**T:** Was würdet ihr euch vom jeweils anderen wünschen – nicht als Forderung, sondern als Wunsch?
 
-**K1:**Dass er Verantwortung übernimmt. Für sich. Für das, was war. Und dass er erkennt, was das alles mit mir gemacht hat.
+**K1:** Dass er Verantwortung übernimmt. Für sich. Für das, was war. Und dass er erkennt, was das alles mit mir gemacht hat.
 
-**K2:**Dass sie sieht, wie viel ich geopfert habe. Und dass sie mir nicht ständig Schuld zuschiebt für ein System, das wir beide gebaut haben.
+**K2:** Dass sie sieht, wie viel ich geopfert habe. Und dass sie mir nicht ständig Schuld zuschiebt für ein System, das wir beide gebaut haben.
 
 #### 💬 Reflexion für Ausbildung und Supervision
 
@@ -139,7 +139,7 @@ Die psychodynamische Analyse hilft uns, die sichtbaren Konflikte hinter den Wort
 
 Der Begriff **Psychodynamik** beschreibt die inneren Kräfte, Konflikte und Bewegungen in der Psyche eines Menschen – **besonders in Bezug auf unbewusste Motive, emotionale Grundkonflikte und die Art, wie sich diese in Beziehungen zeigen**.
 
-Der Begriff stammt ursprünglich aus der **Tiefenpsychologie**, wurde von **Sigmund Freud** geprägt und später von vielen wie **C.G. Jung, Alfred Adler, Melanie Klein** oder in der heutigen Zeit von **Kernberg, Horowitz, Mentzos**weiterentwickelt.
+Der Begriff stammt ursprünglich aus der **Tiefenpsychologie**, wurde von **Sigmund Freud** geprägt und später von vielen wie **C.G. Jung, Alfred Adler, Melanie Klein** oder in der heutigen Zeit von **Kernberg, Horowitz, Mentzos** weiterentwickelt.
 
 #### 🎭 Zentral geht es um:
 
@@ -238,7 +238,7 @@ Ein mögliches Ziel in der Beratung wäre nicht sofort die Lösung – sondern:
 
 ### 🌿 Impuls für Ausbildungsteilnehmer:innen:
 
-> *„In welcher inneren Rolle höre ich gerade zu – als Retter, als Richter oder als Resonanzraum?“„Und wo in meinem eigenen Leben kenne ich ähnliche Dynamiken?“*
+> *„In welcher inneren Rolle höre ich gerade zu – als Retter, als Richter oder als Resonanzraum?“ „Und wo in meinem eigenen Leben kenne ich ähnliche Dynamiken?“*
 
 ### 🧩 Reflexionsfragen für die Ausbildung
 
@@ -386,7 +386,7 @@ Dieser Plan ist flexibel anpassbar für gruppentherapeutische Settings oder hybr
 
 ---
 
-**THERAPIEPLAN FÜR LEBENS- UND SOZIALBERATER: **
+**THERAPIEPLAN FÜR LEBENS- UND SOZIALBERATER:** 
 
 **Session-by-Session-Ausarbeitung (10 Sitzungen)**
 

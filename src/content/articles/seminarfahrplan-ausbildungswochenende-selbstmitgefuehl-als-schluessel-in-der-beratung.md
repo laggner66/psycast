@@ -43,7 +43,7 @@ Teilnehmende lernen, Selbstmitgefühl als innere Haltung, Beziehungsgestaltung u
 
 #### 12:30 – 13:30 | **Mittagspause**
 
-#### 13:30 – 14:30 | **Theorieinput II: Mitgefühl in der **
+#### 13:30 – 14:30 | **Theorieinput II: Mitgefühl in der** 
 
 #### **Beratungsbeziehung**
 

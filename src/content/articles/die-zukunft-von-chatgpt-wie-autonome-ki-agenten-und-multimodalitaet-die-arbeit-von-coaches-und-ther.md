@@ -32,22 +32,22 @@ In diesem Workshop lernen Coaches und Therapeuten, wie sie die neuen KI-Funktion
 
 Die aktuellsten ChatGPT-Erweiterungen im Jahr 2024 bieten aktuell schon beeindruckende neue Funktionen, die die Nutzung erheblich erweitern und verbessern:
 
-1. **ChatGPT mit Sprachfunktion**: Seit Ende 2023 können Benutzer mit ChatGPT über Sprachbefehle kommunizieren, was die Interaktionen natürlicher und benutzerfreundlicher macht. Diese Funktion ermöglicht eine freihändige Nutzung und erhöht die Effizienz in vielen Kontexten​(
+1. **ChatGPT mit Sprachfunktion**: Seit Ende 2023 können Benutzer mit ChatGPT über Sprachbefehle kommunizieren, was die Interaktionen natürlicher und benutzerfreundlicher macht. Diese Funktion ermöglicht eine freihändige Nutzung und erhöht die Effizienz in vielen Kontexten(
 
 [Rapid AI DAta Yields](https://raiday.ai/blog/generative-ai/chatgpt-2024-updates-features/)).
-1. **Custom GPTs**: Ab November 2023 hat OpenAI die Möglichkeit eingeführt, benutzerdefinierte Versionen von ChatGPT zu erstellen, die spezifische Kenntnisse und Fähigkeiten beinhalten. Diese sogenannten „GPTs“ können personalisiert und im GPT Store veröffentlicht oder sogar monetarisiert werden​(
+1. **Custom GPTs**: Ab November 2023 hat OpenAI die Möglichkeit eingeführt, benutzerdefinierte Versionen von ChatGPT zu erstellen, die spezifische Kenntnisse und Fähigkeiten beinhalten. Diese sogenannten „GPTs“ können personalisiert und im GPT Store veröffentlicht oder sogar monetarisiert werden(
 
 [Rapid AI DAta Yields](https://raiday.ai/blog/generative-ai/chatgpt-2024-updates-features/)).
-1. **DALL·E 3-Integration**: Seit Oktober 2023 ist die Bildgenerierungsfunktion DALL·E 3 in ChatGPT integriert. Nutzer können jetzt direkt aus Textanfragen visuelle Darstellungen erhalten, was die Anwendung besonders in kreativen Bereichen wie Design und Marketing wertvoll macht​(
+1. **DALL·E 3-Integration**: Seit Oktober 2023 ist die Bildgenerierungsfunktion DALL·E 3 in ChatGPT integriert. Nutzer können jetzt direkt aus Textanfragen visuelle Darstellungen erhalten, was die Anwendung besonders in kreativen Bereichen wie Design und Marketing wertvoll macht(
 
 [Rapid AI DAta Yields](https://raiday.ai/blog/generative-ai/chatgpt-2024-updates-features/)).
-1. **Erweiterte Multilingualität**: Seit September 2023 unterstützt ChatGPT mehrere Sprachen, darunter Deutsch, Französisch, Spanisch, Chinesisch und andere, was die globale Nutzbarkeit erheblich verbessert​(
+1. **Erweiterte Multilingualität**: Seit September 2023 unterstützt ChatGPT mehrere Sprachen, darunter Deutsch, Französisch, Spanisch, Chinesisch und andere, was die globale Nutzbarkeit erheblich verbessert(
 
-[Rapid AI DAta Yields](https://raiday.ai/blog/generative-ai/chatgpt-2024-updates-features/))​([BeginDot](https://begindot.com/de/Beste-ChatGPT-Plugins/)).
-1. **Erweiterte Plugins und API-Zugriff**: Neue Plugins erweitern die Funktionalität in Bereichen wie Datenanalyse, Projektmanagement und Webentwicklung. Plugins wie „PromptPerfect“ optimieren beispielsweise die Qualität von Eingabeaufforderungen für präzisere Ergebnisse​(
+[Rapid AI DAta Yields](https://raiday.ai/blog/generative-ai/chatgpt-2024-updates-features/))([BeginDot](https://begindot.com/de/Beste-ChatGPT-Plugins/)).
+1. **Erweiterte Plugins und API-Zugriff**: Neue Plugins erweitern die Funktionalität in Bereichen wie Datenanalyse, Projektmanagement und Webentwicklung. Plugins wie „PromptPerfect“ optimieren beispielsweise die Qualität von Eingabeaufforderungen für präzisere Ergebnisse(
 
 [BeginDot](https://begindot.com/de/Beste-ChatGPT-Plugins/)).
-1. **Automatische Wissensaktualisierungen**: Ab Februar 2024 wird ChatGPT in der Lage sein, sein Wissen ohne Benutzereingriffe auf dem neuesten Stand zu halten, was seine Relevanz und Genauigkeit für aktuelle Ereignisse weiter steigert​(
+1. **Automatische Wissensaktualisierungen**: Ab Februar 2024 wird ChatGPT in der Lage sein, sein Wissen ohne Benutzereingriffe auf dem neuesten Stand zu halten, was seine Relevanz und Genauigkeit für aktuelle Ereignisse weiter steigert(
 
 [Rapid AI DAta Yields](https://raiday.ai/blog/generative-ai/chatgpt-2024-updates-features/)).
 

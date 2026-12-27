@@ -17,7 +17,7 @@ Mediation ist ein strukturiertes Verfahren zur freiwilligen, außergerichtlichen
 
 ## Voraussetzungen und Qualifikationen
 
-Wer diese Anerkennung anstrebt, sollte einen Abschluss einer zertifizierten Mediationsausbildung vorweisen (in Österreich mindestens 200 Stunden, mit rechtlichen und psychologischen Grundlagen), praktische Erfahrung unter Supervision sammeln und über fachliche wie persönliche Eignung verfügen – Einfühlungsvermögen, Neutralität und die Fähigkeit, Konflikte objektiv zu analysieren.
+Wer die Eintragung anstrebt, muss nach § 9 ZivMediatG das 28. Lebensjahr vollendet haben, fachlich qualifiziert und vertrauenswürdig sein und eine Haftpflichtversicherung abschließen; die Ausbildung umfasst nach der Zivilrechts-Mediations-Ausbildungsverordnung mindestens 365 Einheiten (200 theoretisch, 165 anwendungsorientiert, einschließlich Praxissupervision), für Lebens- und Sozialberater:innen mit dreijähriger Berufspraxis mindestens 220 Einheiten.
 
 ## Die Rolle des Lebensberaters als Mediator
 
@@ -25,7 +25,7 @@ Lebensberater, die sich für die Zivilrechtsmediation qualifizieren, erweitern i
 
 ## Vorteile der Eintragung in die Mediatorenliste
 
-Die Eintragung in die offizielle, auf justiz.gv.at geführte Liste ist ein Qualitätsmerkmal, das Klient*innen Sicherheit gibt, die Sichtbarkeit erhöht und bestätigt, dass regelmäßige Fortbildung im relevanten Zivilrecht erfolgt.
+Die Eintragung in die vom Bundesministerium für Justiz geführte Liste der Mediatoren ist ein Qualitätsmerkmal, das Klient:innen Sicherheit gibt, die Sichtbarkeit erhöht und bestätigt, dass sich die Mediatorin bzw. der Mediator regelmäßig fortbildet (mindestens 50 Stunden in fünf Jahren, § 20 ZivMediatG).
 
 ## Fazit
 

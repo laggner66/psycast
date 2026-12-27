@@ -1,5 +1,5 @@
 ---
-title: "LSB Stundentafel & Ausbildungs-Verordnung 2009"
+title: "LSB Stundentafel & Ausbildungs-Verordnung 2009 (historischer Entwurf)"
 category: "LSB Praxis"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/lsb-stundentafel-ausbildungs-verordnung-2009"
@@ -10,7 +10,9 @@ metaDescription: "oder vereinfacht dargestellt https://www.lebensberater.at/rech
 publishDate: "2024-10-27T19:26:05.527Z"
 ---
 
-oder vereinfacht dargestellt
+> **Hinweis zur Rechtslage (Stand Dezember 2026):** Der folgende Text ist ein Verordnungsentwurf aus dem Jahr 2009, der nie in Kraft getreten ist. Er ist hier als historisches Dokument wiedergegeben und beschreibt **nicht** die geltende Rechtslage. Seit 21. September 2022 gilt die Lebens- und Sozialberatungs-Verordnung, BGBl. II Nr. 116/2022 (zuletzt geändert durch BGBl. II Nr. 418/2023): Sie verlangt eine Ausbildung im Umfang von 4.500 Zeitstunden (180 ECTS). Ein eingeschränktes Gewerbe „Lebensstiltraining“ wurde nie eingeführt. Das darin genannte Psychotherapiegesetz 1990 wurde mit 1. Jänner 2025 durch das Psychotherapiegesetz 2024 abgelöst. Die geltende Fassung steht im RIS: [Lebens- und Sozialberatungs-Verordnung](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011853).
+
+Vereinfacht dargestellt:
 
 [https://www.lebensberater.at/rechtliches/psychosoziale-beratung](https://www.lebensberater.at/rechtliches/psychosoziale-beratung)
 
@@ -212,7 +214,7 @@ Diplom
 
 § 7. Die in § 1 angeführten Nachweise der fachlichen Qualifikation bilden das Diplom im Sinne des § 119 Abs 2 GewO 1994. Personen, die im Rahmen der Gewerbeanmeldung den Nachweis der fachlichen Qualifikation gemäß § 1 erbringen, sind daher zur Führung der Berufsbezeichnung „Diplom-Lebensberater/Diplom-Lebensberaterin“ berechtigt.
 
-Lebens- und Sozialberatung, eingeschränkt auf Lebensstiltraining (Ernährung,Bewegung)
+Lebens- und Sozialberatung, eingeschränkt auf Lebensstiltraining (Ernährung, Bewegung)
 
 § 8. Die fachliche Qualifikation zum Gewerbe „Lebens- und Sozialberatung, eingeschränkt auf Lebensstiltraining (Ernährung, Bewegung)“ ist durch den erfolgreichen Abschluss des im Anhang III festgesetzten Lehrganges für Lebensstiltraining und die Absolvierung eines Berufspraktikums in der Mindestdauer von 200 AE in einschlägigen Praxen und Institutionen oder bei beruflich einschlägig tätigen Gewerbetreibenden wie insbesondere bei sportwissenschaftlichen Beratern und Ernährungsberatern zu erbringen.
 
@@ -252,7 +254,7 @@ Durchführung die Erbringung des in der Lebens- und Sozialberatungs-Verordnung (
 
 (2) Die Voraussetzung des § 1 Z 1 lit. a gilt auch dann als erfüllt, wenn die betreffende Person vor dem 15. Februar 2003 den Lehrgang für Lebens- und Sozialberatung erfolgreich abgeschlossen hat oder vor dem 15. Februar 2003 in den Lehrgang eingetreten ist und diesen danach erfolgreich abgeschlossen hat oder die Zugangsvoraussetzungen laut 221. Verordnung vom Juli 1998 erfüllt hat.
 
-(2) Die Voraussetzung des § 1 Z 1 lit. a gilt auch dann als erfüllt, wenn die betreffende Person vor dem Inkrafttreten dieser Verordnung den Lehrgang für Lebens- und Sozialberatung gemäß der Verordung BGBl II Nr. 140/2003 in der Fassung BGBl. II Nr. 112/2006 erfolgreich abgeschlossen hat oder vor dem Inkrafttreten dieser Verordnung in den Lehrgang eingetreten ist und diesen danach erfolgreich abgeschlossen hat.
+(2) Die Voraussetzung des § 1 Z 1 lit. a gilt auch dann als erfüllt, wenn die betreffende Person vor dem Inkrafttreten dieser Verordnung den Lehrgang für Lebens- und Sozialberatung gemäß der Verordnung BGBl II Nr. 140/2003 in der Fassung BGBl. II Nr. 112/2006 erfolgreich abgeschlossen hat oder vor dem Inkrafttreten dieser Verordnung in den Lehrgang eingetreten ist und diesen danach erfolgreich abgeschlossen hat.
 
 (3) Personen, die als klinische Psychologen oder klinische Psychologinnen oder Psychotherapeuten oder Psychotherapeutinnen gemäß § 5 Abs. 1 der Lebens- und SozialberaterInnen-
 

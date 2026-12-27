@@ -9,11 +9,11 @@ metaDescription: "Selbsterfahrung im psychotherapeutischen Propädeutikum: Metho
 publishDate: "2024-10-03"
 ---
 
-Wer sich im psychotherapeutischen Propädeutikum in Österreich befindet, steht vor der Aufgabe, Selbsterfahrungsstunden zu absolvieren. Selbsterfahrung ist ein wesentlicher Bestandteil der Ausbildung und gibt die Möglichkeit, sich selbst besser zu verstehen, das eigene Verhalten zu reflektieren und sich auf die zukünftige Arbeit mit Klient*innen vorzubereiten.
+Wer sich im psychotherapeutischen Propädeutikum in Österreich befindet, steht vor der Aufgabe, Selbsterfahrungsstunden zu absolvieren. Selbsterfahrung ist ein wesentlicher Bestandteil der Ausbildung und gibt die Möglichkeit, sich selbst besser zu verstehen, das eigene Verhalten zu reflektieren und sich auf die zukünftige Arbeit mit Klient:innen vorzubereiten.
 
 ## Was ist Selbsterfahrung und warum ist sie so wichtig?
 
-Selbsterfahrung bedeutet, sich intensiv mit der eigenen Persönlichkeit, den eigenen Emotionen, Reaktionen und Verhaltensmustern auseinanderzusetzen. Besonders im psychotherapeutischen Kontext ist es entscheidend, sich selbst gut zu kennen, um Klient*innen später auf einer tiefen Ebene begleiten zu können.
+Selbsterfahrung bedeutet, sich intensiv mit der eigenen Persönlichkeit, den eigenen Emotionen, Reaktionen und Verhaltensmustern auseinanderzusetzen. Besonders im psychotherapeutischen Kontext ist es entscheidend, sich selbst gut zu kennen, um Klient:innen später auf einer tiefen Ebene begleiten zu können.
 
 ## Selbsterfahrung im Rahmen des Propädeutikums
 

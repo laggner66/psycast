@@ -66,7 +66,7 @@ Im Fallbeispiel sind die Konflikte stark verwoben. Die Mediatoren müssen lernen
 **Technik:**
 
 - Die Teilnehmer lernen, materielle Themen wie die Wohnsituation und emotionale Themen wie vergangene Verletzungen zu unterscheiden und zu reflektieren.
-- Eine Übung dazu könnte sein, Konfliktpunkte auf einem Flipchart nach „emotional“ und „materiell“ zu gliedern, um den Medianden zu zeigen, worauf sie sich konzentrieren sollen.
+- Eine Übung dazu könnte sein, Konfliktpunkte auf einem Flipchart nach „emotional“ und „materiell“ zu gliedern, um den Median den zu zeigen, worauf sie sich konzentrieren sollen.
 
 ##### 3.2. Klärung der Bedürfnisse beider Parteien
 

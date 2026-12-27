@@ -5,8 +5,8 @@ tags: ["Psychotherapie", "Authentizität", "Selbstfürsorge", "innere Ruhe"]
 originalUrl: "https://www.counselorakademie.com/post/desiderata-lebensweisheiten-für-innere-ruhe-und-gelassenheit"
 readingTime: "3 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_1c56f19e443f4e8abb46a61cf521cd33~mv2.webp"
-excerpt: "Entdecke die zeitlosen Lebensweisheiten von \"Desiderata\" und lerne, wie du innere Ruhe und Gelassenheit inmitten des hektischen Alltags bewa"
-metaDescription: "Entdecke die zeitlosen Lebensweisheiten von \"Desiderata\" und lerne, wie du innere Ruhe und Gelassenheit inmitten des hektischen Alltags bewa"
+excerpt: "Entdecke die zeitlosen Lebensweisheiten von „Desiderata“ und lerne, wie du innere Ruhe und Gelassenheit inmitten des hektischen Alltags bewa"
+metaDescription: "Entdecke die zeitlosen Lebensweisheiten von „Desiderata“ und lerne, wie du innere Ruhe und Gelassenheit inmitten des hektischen Alltags bewa"
 publishDate: "2024-10-11T17:17:52.914Z"
 ---
 

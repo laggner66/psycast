@@ -1,5 +1,5 @@
 ---
-title: "Inhalte vom 21.09.2021"
+title: "Lehrgangstag 21.09.2021: Selbsterfahrung, Aufstellungsarbeit, Kernkompetenzen, Ghosting"
 category: "Sonstiges"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/inhalte-vom-21-09-2021"
@@ -42,21 +42,21 @@ Die professionelle Selbsterfahrung geschieht im Einzel- und im Gruppensetting. B
 
 **13:02 AUFSTELLUNGSARBEIT IN PSYCHOTHERAPIE & BERATUNG**
 
-**15:04 KERNKOMPETENZEN VON BERATER*INNEN**
+**15:04 KERNKOMPETENZEN VON BERATER:INNEN**
 
-Die Kernkompetenz von Berater*innen liegt darin, Klient*innen ihr „Gewordensein“ verständlich und zugänglich zu machen, um in der Gegenwart ihre Handlungs- und Erfahrungsmuster zu erkennen und gegebenenfalls zu erweitern.
+Die Kernkompetenz von Berater:innen liegt darin, Klient:innen ihr „Gewordensein“ verständlich und zugänglich zu machen, um in der Gegenwart ihre Handlungs- und Erfahrungsmuster zu erkennen und gegebenenfalls zu erweitern.
 
-Dieser Verstehensprozess geschieht durch die Reflexion der eigenen Entwicklung und der Auseinandersetzung mit bisherigen Erfahrungen. Berater*innen schaffen dabei einen Raum, in dem Klient*innen ihre Denk- und Verhaltensmuster explorieren können, um neue Perspektiven und Möglichkeiten zu entdecken.
+Dieser Verstehensprozess geschieht durch die Reflexion der eigenen Entwicklung und der Auseinandersetzung mit bisherigen Erfahrungen. Berater:innen schaffen dabei einen Raum, in dem Klient:innen ihre Denk- und Verhaltensmuster explorieren können, um neue Perspektiven und Möglichkeiten zu entdecken.
 
-Die Beratung hilft Klient*innen, sich mit ihrer Geschichte und ihren aktuellen Herausforderungen auseinanderzusetzen, um Klarheit über ihre Lebenssituation zu gewinnen und geeignete Schritte zur persönlichen Weiterentwicklung zu ergreifen. Dies geschieht auf der Basis einer unterstützenden und wertschätzenden Beziehung, die den Rahmen für Selbstreflexion und Veränderung bietet.
+Die Beratung hilft Klient:innen, sich mit ihrer Geschichte und ihren aktuellen Herausforderungen auseinanderzusetzen, um Klarheit über ihre Lebenssituation zu gewinnen und geeignete Schritte zur persönlichen Weiterentwicklung zu ergreifen. Dies geschieht auf der Basis einer unterstützenden und wertschätzenden Beziehung, die den Rahmen für Selbstreflexion und Veränderung bietet.
 
-**KERNKOMPETENZEN VON PSYCHOTHERAPEUT*INNEN**
+**KERNKOMPETENZEN VON PSYCHOTHERAPEUT:INNEN**
 
-Die Kernkompetenz von Psychotherapeut*innen besteht darin, Patient*innen zu unterstützen, ihr „Gewordensein“ – also die Entstehung ihrer aktuellen psychischen und emotionalen Verfassung – zu verstehen und bewusst zu machen. Durch diesen Verstehensprozess werden Patient*innen in die Lage versetzt, ihre bisherigen Handlungs- und Erfahrungsmuster zu erkennen und zu hinterfragen.
+Die Kernkompetenz von Psychotherapeut:innen besteht darin, Patient:innen zu unterstützen, ihr „Gewordensein“ – also die Entstehung ihrer aktuellen psychischen und emotionalen Verfassung – zu verstehen und bewusst zu machen. Durch diesen Verstehensprozess werden Patient:innen in die Lage versetzt, ihre bisherigen Handlungs- und Erfahrungsmuster zu erkennen und zu hinterfragen.
 
-Dieser Prozess erfolgt durch die Auseinandersetzung mit den eigenen Erfahrungen und inneren Konflikten, die im therapeutischen Rahmen reflektiert werden. Psychotherapeut*innen schaffen einen geschützten Raum, in dem die Patient*innen ihre Gefühle, Gedanken und Verhaltensweisen erforschen und auf dieser Grundlage neue Wege zur emotionalen und psychischen Stabilität entwickeln können.
+Dieser Prozess erfolgt durch die Auseinandersetzung mit den eigenen Erfahrungen und inneren Konflikten, die im therapeutischen Rahmen reflektiert werden. Psychotherapeut:innen schaffen einen geschützten Raum, in dem die Patient:innen ihre Gefühle, Gedanken und Verhaltensweisen erforschen und auf dieser Grundlage neue Wege zur emotionalen und psychischen Stabilität entwickeln können.
 
-Der therapeutische Prozess ist dabei auf Selbstverstehen und Selbstakzeptanz ausgerichtet, was den Patient*innen hilft, sich mit ihrer Geschichte auseinanderzusetzen und Möglichkeiten für Veränderungen zu finden, um gesünder und bewusster mit ihrer aktuellen Lebenssituation umzugehen.
+Der therapeutische Prozess ist dabei auf Selbstverstehen und Selbstakzeptanz ausgerichtet, was den Patient:innen hilft, sich mit ihrer Geschichte auseinanderzusetzen und Möglichkeiten für Veränderungen zu finden, um gesünder und bewusster mit ihrer aktuellen Lebenssituation umzugehen.
 
 **15:12 SELBSTERFAHRUNG - Was kann ich in den 30 erforderlichen Einzel-Selbsterfahrungsstunden für mich behandeln?**
 
@@ -86,7 +86,7 @@ Als Selbsterfahrungsleiter können Sie die Selbsterfahrung über 50 Stunden aufb
 
 * Achtsamkeitsübungen: Achtsamkeitsübungen können dabei unterstützen, im gegenwärtigen Moment präsent zu sein und die eigenen Gedanken und Gefühle ohne Bewertung wahrzunehmen.
 
-Es ist wichtig, eine vertrauensvolle und sichere Atmosphäre zu schaffen, in der sich der Teilnehmer öffnen und sich mit seinen persönlichen Themen auseinandersetzen kann. Als Selbsterfahrungsleiter sollten Sie empathisch zuhören,wertschätzend feedback geben und den Teilnehmer in seinem Prozess unterstützen.
+Es ist wichtig, eine vertrauensvolle und sichere Atmosphäre zu schaffen, in der sich der Teilnehmer öffnen und sich mit seinen persönlichen Themen auseinandersetzen kann. Als Selbsterfahrungsleiter sollten Sie empathisch zuhören, wertschätzend feedback geben und den Teilnehmer in seinem Prozess unterstützen.
 
 15:20 DAS VERHALTENSBAROMETER
 
@@ -177,8 +177,8 @@ Das bio-psycho-soziale Modell ist ein holistischer Ansatz, der hilft, die Komple
 
 Cancelculture, ist ein politisches Schlagwort, das systematische Bestrebungen zum partiellen sozialen Ausschluss von Personen oder Organisationen bezeichnet, denen beleidigende, diskriminierende, rassistische, antisemitische, verschwörungsideologische, bellizistische, misogyne, homophobe oder transphobe Aussagen beziehungsweise Handlungen vorgeworfen werden.
 
-**17:50 ENDE **
+**17:50 ENDE** 
 
-**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen. **
+**Bitte bewerte mich und das LSB-Wochenende auf ProvenExpert! Einfach auf den Link klicken und eine Bewertung hinterlassen.** 
 
 **Herzlichen Dank!**

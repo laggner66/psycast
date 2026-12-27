@@ -52,7 +52,7 @@ Im Rahmen des Erstgesprächs mit Martin könnten folgende ICD-10-Diagnosen relev
 - **Z73.0**: Burnout-Zustand – Martins berufliche Überforderung könnte auf einen drohenden Burnout hindeuten.
 - **Z59.6**: Niedriger sozioökonomischer Status – Falls relevant, könnte dies zur Belastung beitragen.
 
-
+
 
 us der Sicht eines Supervisors oder eines Professors für Psychotherapie wird hier die Bedeutung des Erstgesprächs hervorgehoben, um sowohl die persönliche Geschichte des Klienten als auch aktuelle Reaktionsmuster zu beleuchten. Der Therapeut greift auf Methoden zurück, die darauf abzielen, das Verständnis für die eigene Biografie zu vertiefen und den Klienten dabei zu unterstützen, unbewusste Konflikte bewusst zu machen. So wird der Zusammenhang zwischen den Erfahrungen mit dem Vater und den heutigen Gefühlen der Schuld und Wut sichtbar gemacht.
 
@@ -76,7 +76,7 @@ Therapeut: *"Sehr gut. Es ist ein großer Schritt, dass Sie sich darauf einlasse
 
 Die Erarbeitung von Selbstberuhigungsstrategien ist ein wesentlicher Prozess, der durch spezifische Interventionstechniken unterstützt wird. **Kognitive Verhaltenstherapie (KVT)-Techniken** wie das Erkennen und Umstrukturieren negativer Gedanken könnten Martin helfen, seine selbstkritischen Muster zu durchbrechen. Eine **Reframing-Technik** aus dem NLP (Neuro-Linguistisches Programmieren) könnte dazu beitragen, belastende Situationen aus einer neuen Perspektive zu betrachten und so die emotionalen Reaktionen zu verändern. Aus dem
 
-**Mentaltraining**könnte eine Visualisierungsübung sinnvoll sein, bei der Martin sich eine erfolgreiche Bewältigung einer schwierigen Situation vorstellt, um Vertrauen in seine eigenen Fähigkeiten zu stärken. Atemübungen sind hier eine der Techniken, die unmittelbar helfen können, das Nervensystem zu beruhigen und Stress zu reduzieren.
+**Mentaltraining** könnte eine Visualisierungsübung sinnvoll sein, bei der Martin sich eine erfolgreiche Bewältigung einer schwierigen Situation vorstellt, um Vertrauen in seine eigenen Fähigkeiten zu stärken. Atemübungen sind hier eine der Techniken, die unmittelbar helfen können, das Nervensystem zu beruhigen und Stress zu reduzieren.
 
 **Fazit**
 

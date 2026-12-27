@@ -22,7 +22,7 @@ Nun sucht Luis in der Therapie Unterstützung, um seinen Grübelzwang und die da
 
 ---
 
-[In](http://kann.In) diesem Blogartikel möchte ich Euch einen Einblick in die Therapie von „Luis“ geben – einem Mann in seinen Dreißigern, der sich seit einiger Zeit in einem belastenden Zustand befindet. Grübelzwänge und körperliche Symptome wie ein erhöhter Puls und Verspannungen bestimmen seinen Alltag. Trotz vieler medizinischer Untersuchungen und unzähliger Arztbesuche bleibt die Ursache unklar. Der Leidensdruck und die damit verbundenen psychosomatischen Beschwerden haben ihn in die Therapie geführt, wo er sich erstmals Unterstützung erhofft, um aus dem Grübelkarussell auszusteigen.
+In diesem Blogartikel möchte ich Euch einen Einblick in die Therapie von „Luis“ geben – einem Mann in seinen Dreißigern, der sich seit einiger Zeit in einem belastenden Zustand befindet. Grübelzwänge und körperliche Symptome wie ein erhöhter Puls und Verspannungen bestimmen seinen Alltag. Trotz vieler medizinischer Untersuchungen und unzähliger Arztbesuche bleibt die Ursache unklar. Der Leidensdruck und die damit verbundenen psychosomatischen Beschwerden haben ihn in die Therapie geführt, wo er sich erstmals Unterstützung erhofft, um aus dem Grübelkarussell auszusteigen.
 
 #### Die Geschichte von Luis: Ein Alltag geprägt von Gedankenfluten und körperlicher Anspannung
 

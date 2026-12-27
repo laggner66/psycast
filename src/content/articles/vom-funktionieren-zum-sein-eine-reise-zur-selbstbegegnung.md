@@ -24,7 +24,7 @@ Die Arbeit mit **Körpersignalen**, das bewusste Spüren alltäglicher Wunder �
 
 In der Ausbildung zur Psychotherapeutin oder zum Psychotherapeuten bietet dieses Gespräch exemplarisch:
 
-- Eine therapeutische Haltung, die **achtsame Präsenz, philosophische Tiefe und körperliche Verankerung**kombiniert.
+- Eine therapeutische Haltung, die **achtsame Präsenz, philosophische Tiefe und körperliche Verankerung** kombiniert.
 - Den Einblick in **existentielle Prozesse** jenseits pathologischer Etiketten.
 - Die Bedeutung von Sprache und Metapher im **Erzeugen therapeutischer Resonanzräume**.
 

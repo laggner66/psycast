@@ -10,7 +10,7 @@ metaDescription: "🔶 Überschrift (groß & zentriert):Backdraft – Wenn die T
 publishDate: "2025-04-18T19:21:57.993Z"
 ---
 
-🔶 **Überschrift (groß & zentriert):Backdraft***– Wenn die Tür zum Selbstmitgefühl alten Schmerz entfacht –*
+🔶 **Überschrift (groß & zentriert): Backdraft***– Wenn die Tür zum Selbstmitgefühl alten Schmerz entfacht –*
 
 #### 🔥 Links: Bildhafte Metapher (zeichnen oder kleben)
 

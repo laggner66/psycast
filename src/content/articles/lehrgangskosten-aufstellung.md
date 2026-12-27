@@ -12,6 +12,8 @@ publishDate: "2024-10-04T11:48:41.636Z"
 
 Lehrgangskosten-Aufstellung für die Teilnehmer der Counselorakademie
 
+> **Hinweis:** Diese Aufstellung gibt den Stand vom Oktober 2024 wieder. Aktuelle Preise und Bedingungen bitte direkt bei der Counselorakademie erfragen.
+
 Liebes Mitglied der Counselorakademie,
 
 wir freuen uns sehr, dich auf deinem Ausbildungsweg begleiten zu dürfen und möchten dir hiermit eine transparente Übersicht der anfallenden Kosten geben. Uns ist es wichtig, dass du von Anfang an Klarheit über alle Ausgaben hast, damit du dich ganz auf deine persönliche und berufliche Entwicklung konzentrieren kannst.
@@ -33,7 +35,7 @@ Während der Ausbildung sind auch Einzelsupervisionen und Selbsterfahrungen vorg
 
 ##### 3. **Praktikum beim Verein Sonnenkind:**
 
-Wenn du dein **Praktikum beim Verein Sonnenkind** absolvierst, musst du zusätzliche **10 Stunden Einzelsupervision**und **10 Stunden Einzelselbsterfahrung** machen, die jeweils **€ 1.200,00 (inkl. MwSt.)** kosten. Diese Stunden kannst du direkt bei mir, **Thomas Laggner**, oder bei **Claudia Laggner** absolvieren. Wir freuen uns darauf, dich dabei zu begleiten.
+Wenn du dein **Praktikum beim Verein Sonnenkind** absolvierst, musst du zusätzliche **10 Stunden Einzelsupervision** und **10 Stunden Einzelselbsterfahrung** machen, die jeweils **€ 1.200,00 (inkl. MwSt.)** kosten. Diese Stunden kannst du direkt bei mir, **Thomas Laggner**, oder bei **Claudia Laggner** absolvieren. Wir freuen uns darauf, dich dabei zu begleiten.
 
 ##### 4. **Gesamtkostenaufstellung:**
 
@@ -186,21 +188,27 @@ Wenn man die Ausbildung auf mehrere Jahre verteilt und ein jährliches Budget be
 
 #### 3. **Wie viel erspart man sich an Lohnsteuer?**
 
+*Hinweis: Die folgenden Beispiele sind vereinfacht (Stand: Tarif 2026) und ersetzen keine steuerliche Beratung.*
+
 Die Steuerersparnis hängt von deinem individuellen **Einkommenssteuersatz** ab, der in Österreich progressiv ist. Die Einkommenssteuerstufen betragen:
 
-- **0 %** für Einkommen bis € 11.693
-- **20 %** für Einkommen von € 11.694 bis € 19.134
-- **30 %** für Einkommen von € 19.135 bis € 32.075
-- **40 %** für Einkommen von € 32.076 bis € 62.080
-- **48 %** für Einkommen von € 62.081 bis € 93.120
-- **50 %** für Einkommen von € 93.121 bis € 1.000.000
-- **55 %** für Einkommen über € 1.000.000
+*Tarifstufen 2026 (§ 33 EStG; die Grenzen werden jährlich um zwei Drittel der Inflation angehoben, die 55-%-Stufe gilt befristet):*
+
+- **0 %** für Einkommen bis € 13.539
+- **20 %** für Einkommensteile über € 13.539 bis € 21.992
+- **30 %** für Einkommensteile über € 21.992 bis € 36.458
+- **40 %** für Einkommensteile über € 36.458 bis € 70.365
+- **48 %** für Einkommensteile über € 70.365 bis € 104.859
+- **50 %** für Einkommensteile über € 104.859 bis € 1.000.000
+- **55 %** für Einkommensteile über € 1.000.000
+
+Der Prozentsatz gilt jeweils nur für den Teil des Einkommens innerhalb der Stufe (Grenzsteuersatz).
 
 ##### Beispielhafte Berechnung:
 
-Nehmen wir an, du befindest dich im Einkommensbereich von **€ 32.000** (also einem **Steuersatz von 40 %**). Dann würde die Steuerersparnis für die absetzbaren **€ 6.480,00** folgendermaßen aussehen:
+Nehmen wir an, dein steuerpflichtiges Jahreseinkommen beträgt **€ 45.000**. Auch nach Abzug der Ausbildungskosten liegt es noch über € 36.458, also vollständig im Bereich mit **40 % Grenzsteuersatz**. Dann würde die Steuerersparnis für die absetzbaren **€ 6.480,00** folgendermaßen aussehen:
 
-- **Steuerersparnis**: € 6.480,00 * 40 % = **€ 2.592,00** pro Jahr.
+- **Steuerersparnis**: € 6.480,00 × 40 % = **€ 2.592,00** pro Jahr.
 
 #### Fazit:
 
@@ -235,7 +243,7 @@ Nehmen wir an, du absolvierst die Ausbildung in mehreren Jahren und die Kosten v
 
 #### 3. **Mehrwertsteuer (Vorsteuerabzug):**
 
-Da du als Unternehmer in der Regel **umsatzsteuerpflichtig** bist, kannst du die in den Ausbildungskosten enthaltene **Mehrwertsteuer (20 %) als Vorsteuer** geltend machen. Das bedeutet, dass du den **Netto-Betrag** der Ausbildungskosten absetzen kannst und die MwSt. vom Finanzamt zurückerstattet bekommst.
+Wenn du als Unternehmer **umsatzsteuerpflichtig** bist (also nicht unter die Kleinunternehmerregelung fällst, die seit 2025 bis € 55.000 Bruttojahresumsatz gilt), kannst du die in den Ausbildungskosten enthaltene **Mehrwertsteuer (20 %) als Vorsteuer** geltend machen. Das bedeutet, dass du den **Netto-Betrag** der Ausbildungskosten absetzen kannst und die MwSt. vom Finanzamt zurückerstattet bekommst. Achtung: Psychotherapeut:innen und Klinische Psycholog:innen sind von der Umsatzsteuer unecht befreit (§ 6 Abs. 1 Z 19 UStG) und haben deshalb keinen Vorsteuerabzug.
 
 ##### Berechnung der Netto-Kosten:
 
@@ -251,21 +259,25 @@ Da du als Unternehmer in der Regel **umsatzsteuerpflichtig** bist, kannst du die
 
 Die Steuerersparnis hängt von deinem **Gewinnsteuersatz** ab, der bei einem Einzelunternehmer mit Einkünften aus selbstständiger Arbeit in Österreich ebenfalls nach dem progressiven Einkommensteuertarif berechnet wird. Hier sind die Steuersätze:
 
-- **0 %** für Einkommen bis € 11.693
-- **20 %** für Einkommen von € 11.694 bis € 19.134
-- **30 %** für Einkommen von € 19.135 bis € 32.075
-- **40 %** für Einkommen von € 32.076 bis € 62.080
-- **48 %** für Einkommen von € 62.081 bis € 93.120
-- **50 %** für Einkommen von € 93.121 bis € 1.000.000
-- **55 %** für Einkommen über € 1.000.000
+*Tarifstufen 2026 (§ 33 EStG; die Grenzen werden jährlich um zwei Drittel der Inflation angehoben, die 55-%-Stufe gilt befristet):*
+
+- **0 %** für Einkommen bis € 13.539
+- **20 %** für Einkommensteile über € 13.539 bis € 21.992
+- **30 %** für Einkommensteile über € 21.992 bis € 36.458
+- **40 %** für Einkommensteile über € 36.458 bis € 70.365
+- **48 %** für Einkommensteile über € 70.365 bis € 104.859
+- **50 %** für Einkommensteile über € 104.859 bis € 1.000.000
+- **55 %** für Einkommensteile über € 1.000.000
+
+Der Prozentsatz gilt jeweils nur für den Teil des Einkommens innerhalb der Stufe (Grenzsteuersatz).
 
 ##### Beispielhafte Berechnung der Steuerersparnis:
 
-Wenn du als Unternehmer ein Jahreseinkommen von **€ 40.000** hast, liegst du im Steuersatzbereich von **40 %**.
+Wenn du als Unternehmer einen Gewinn von **€ 45.000** hast, liegst du auch nach Abzug der Ausbildungskosten noch vollständig im Bereich mit **40 % Grenzsteuersatz**.
 
 - **Steuerersparnis für € 5.400,00 (netto) an Betriebsausgaben:**
 
-- **€ 5.400,00 * 40 % = € 2.160,00 Steuerersparnis**.
+- **€ 5.400,00 × 40 % = € 2.160,00 Steuerersparnis**.
 
 #### 5. **Vorsteuererstattung:**
 

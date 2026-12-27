@@ -16,7 +16,7 @@ Parentifizierung ist ein tiefgreifendes psychologisches Phänomen, das häufig u
 
 ##### **1. Unterschiede in der Intensität**
 
-Nicht jede Parentifizierung hat schwerwiegende negative Folgen. Es ist wichtig, zwischen **funktionaler Parentifizierung**und **dysfunktionaler Parentifizierung** zu unterscheiden:
+Nicht jede Parentifizierung hat schwerwiegende negative Folgen. Es ist wichtig, zwischen **funktionaler Parentifizierung** und **dysfunktionaler Parentifizierung** zu unterscheiden:
 
 - **Funktionale Parentifizierung:** Wenn ein Kind vorübergehend Verantwortung übernimmt (z. B. bei einer familiären Krise) und dies von den Eltern anerkannt wird, kann dies die Entwicklung von Resilienz und Kompetenz fördern.
 - **Dysfunktionale Parentifizierung:** Hier wird die Verantwortung über längere Zeiträume oder ohne Unterstützung auf das Kind übertragen, oft ohne Anerkennung oder Entlastung.

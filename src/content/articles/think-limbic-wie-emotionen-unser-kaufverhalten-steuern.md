@@ -1,12 +1,12 @@
 ---
-title: "\"Think Limbic\": Wie Emotionen unser Kaufverhalten steuern"
+title: "„Think Limbic“: Wie Emotionen unser Kaufverhalten steuern"
 category: "Unternehmensberatung"
 tags: ["Coaching", "Beratung", "Emotionen", "Therapie", "Kaufentscheidungen", "Marketingpsychologie", "limbisches System", "Hans-Georg Häusel", "Neuromarketing", "Konsumentenverhalten", "Limbic Types"]
 originalUrl: "https://www.counselorakademie.com/post/think-limbic-wie-emotionen-unser-kaufverhalten-steuern"
 readingTime: "5 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_7e4739e355744a7ea57b9e09bf52816d~mv2.jpeg"
-excerpt: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept \"Think Limbic\" von Hans-Georg Häusel unser Kaufverhalten erklärt"
-metaDescription: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept \"Think Limbic\" von Hans-Georg Häusel unser Kaufverhalten erklärt"
+excerpt: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept „Think Limbic“ von Hans-Georg Häusel unser Kaufverhalten erklärt"
+metaDescription: "Wie beeinflussen Emotionen unser Kaufverhalten? Erfahre, wie das Konzept „Think Limbic“ von Hans-Georg Häusel unser Kaufverhalten erklärt"
 publishDate: "2024-10-06T11:18:27.234Z"
 ---
 
@@ -51,7 +51,7 @@ Zusätzlich zu den Hauptmotiven beschreibt Häusel spezifische Konsumententypen,
 
 Die Erkenntnisse aus "Think Limbic" lassen sich hervorragend im Marketing anwenden. Anstatt sich nur auf rationale Produktmerkmale zu konzentrieren, sollten Marken die emotionalen Bedürfnisse ihrer Zielgruppen ansprechen. Ein Produkt kann noch so viele Funktionen haben – wenn es nicht die Emotionen der potenziellen Käufer anspricht, bleibt der Erfolg oft aus.
 
-Beispielsweise sollten Werbekampagnen für **Stimulanz-orientierte** Menschen aufregend und innovativ wirken. **Balance-orientierte** Menschen sollten durch Geborgenheit und Beständigkeit überzeugt werden, während **Dominanz-orientierte**Zielgruppen durch Erfolgsgeschichten und exklusive Produkte angesprochen werden.
+Beispielsweise sollten Werbekampagnen für **Stimulanz-orientierte** Menschen aufregend und innovativ wirken. **Balance-orientierte** Menschen sollten durch Geborgenheit und Beständigkeit überzeugt werden, während **Dominanz-orientierte** Zielgruppen durch Erfolgsgeschichten und exklusive Produkte angesprochen werden.
 
 #### Think Limbic als Werkzeug für Berater, Coaches und Therapeuten
 

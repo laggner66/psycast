@@ -120,8 +120,7 @@ Achtsamkeitstechniken:
 
 - Welche Techniken haben ihm in der Vergangenheit geholfen, im stressigen Arbeitsumfeld fokussiert und ausgeglichen zu bleiben?
 
-**6. Führung und emotionale Intelligenz****
-
+**6. Führung und emotionale Intelligenz**
 Führungsstil:
 
 - Wie beschreibt der Klient seinen Führungsstil? Nutzt er empathische und wertschätzende Methoden?
@@ -132,8 +131,7 @@ Emotionale Intelligenz:
 
 - Nutzt der Klient seine emotionale Intelligenz zur Konfliktlösung im Team?
 
-**7. Stressbewältigung und Resilienz für Selbstständige****
-
+**7. Stressbewältigung und Resilienz für Selbstständige**
 Stressmanagement:
 
 - Welche Stressquellen sind besonders herausfordernd im beruflichen Umfeld des Klienten?
@@ -174,8 +172,7 @@ Selbstfürsorge und Erholung:
 
 - Wie könnte der Klient seine Selbstfürsorge-Routinen verbessern, um langfristige Erholung zu fördern?
 
-**10. Spirituelle Aspekte der Persönlichkeitsentwicklung****
-
+**10. Spirituelle Aspekte der Persönlichkeitsentwicklung**
 Spirituelles Bewusstsein:
 
 - Wie stark spielt Spiritualität eine Rolle im Leben des Klienten?

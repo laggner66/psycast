@@ -24,10 +24,10 @@ Begleitet von beruhigender Stimme und achtsamen Impulsen wirst du eingeladen, lo
 - poetische Bilder, die dich erinnern lassen, wie kostbar dein Leben ist
 - ein Gefühl von Getragensein, Selbstmitgefühl und innerer Stärke
 
-🌊 Stell dir vor, du liegst schwerelos auf einem ruhigen Meer, getragen vom Wasser des Lebens. Die Vergangenheit darf zur Weisheit werden, die Zukunft sich [entfalten.Jetzt](http://entfalten.Jetzt) zählt nur dieser Moment.
+🌊 Stell dir vor, du liegst schwerelos auf einem ruhigen Meer, getragen vom Wasser des Lebens. Die Vergangenheit darf zur Weisheit werden, die Zukunft sich entfalten. Jetzt zählt nur dieser Moment.
 
 Diese Meditation ist wie ein inneres Bad für deine Seele – ideal für Zeiten der Überforderung, zur Selbstfürsorge, zum Einschlafen oder zur Rückverbindung mit deinem inneren Kompass.
 
-🧘‍♀️ Für wen?Für alle Menschen, die sich nach einem sicheren inneren Ort sehnen.Für Menschen in Veränderungsprozessen, für feinfühlige Seelen, für Eltern, Therapeut:innen, Coaches, Suchende und Findende.
+🧘‍♀️ Für wen? Für alle Menschen, die sich nach einem sicheren inneren Ort sehnen. Für Menschen in Veränderungsprozessen, für feinfühlige Seelen, für Eltern, Therapeut:innen, Coaches, Suchende und Findende.
 
-🤍 Du brauchst nichts zu tun. Nur zu sein.Schließe deine Augen. Atme. Lass dich tragen.**Willkommen in deinem EntfaltungsRaum.**
+🤍 Du brauchst nichts zu tun. Nur zu sein. Schließe deine Augen. Atme. Lass dich tragen.**Willkommen in deinem EntfaltungsRaum.**

@@ -44,7 +44,7 @@ publishDate: "2025-04-18T20:21:27.923Z"
 
 💬 Beispiel:
 
-> „Das ist gerade herausfordernd.“„Ich bin nicht allein mit diesem Gefühl.“„Ich darf jetzt gut mit mir sein.“
+> „Das ist gerade herausfordernd.“ „Ich bin nicht allein mit diesem Gefühl.“ „Ich darf jetzt gut mit mir sein.“
 
 🧘‍♀️ Optional: Kurze Atemübung *„Ein für mich – aus für dich“*
 

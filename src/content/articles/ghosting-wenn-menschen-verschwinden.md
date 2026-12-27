@@ -21,7 +21,7 @@ Häufige Gründe sind emotionale Überforderung, Angst vor Konflikten oder Zurü
 
 ## Umgang mit Ghosting: Selbstfürsorge
 
-Wer geghostet wurde, kann das Verhalten des anderen als Ausdruck dessen eigener Unfähigkeit oder Angst einordnen – nicht als Spiegel des eigenen Werts. Hilfreich sind der Austausch mit Freund*innen oder ein professionelles Gespräch, um Gefühle zu verarbeiten, sowie die Reflexion der Beziehungsdynamik für künftige Entscheidungen.
+Wer geghostet wurde, kann das Verhalten des anderen als Ausdruck dessen eigener Unfähigkeit oder Angst einordnen – nicht als Spiegel des eigenen Werts. Hilfreich sind der Austausch mit Freund:innen oder ein professionelles Gespräch, um Gefühle zu verarbeiten, sowie die Reflexion der Beziehungsdynamik für künftige Entscheidungen.
 
 ## Warum Ghosting keine Lösung ist
 

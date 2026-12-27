@@ -167,13 +167,13 @@ Nicht alle toxischen Verhaltensweisen sind Ausdruck tiefer psychischer Störunge
 
 ### 🎯 Wichtig für Beratung und Therapie
 
-**Achtsamkeit statt Verharmlosung:**Das Erkennen des „Leidens hinter dem Verhalten“ darf **nicht** zur Entschuldigung oder Bagatellisierung von Gewalt, Manipulation oder emotionalem Missbrauch führen.
+**Achtsamkeit statt Verharmlosung:** Das Erkennen des „Leidens hinter dem Verhalten“ darf **nicht** zur Entschuldigung oder Bagatellisierung von Gewalt, Manipulation oder emotionalem Missbrauch führen.
 
 **Aber:** Es ermöglicht in therapeutischen Kontexten das **tiefergehende Verstehen**, etwa wenn ein Klient/eine Klientin in sich selbst toxische Anteile erkennt – oder wenn eine Paartherapie stattfindet.
 
 ### 🧩 Fazit
 
-Täter:innen in toxischen Beziehungen leiden oft selbst – aber **anders** als die Opfer.Ihr Leid ist häufig **unsichtbar**, **verdrängt**, **umgelenkt** – oder wird durch **Kontrolle, Rückzug oder Abwertung**kompensiert.
+Täter:innen in toxischen Beziehungen leiden oft selbst – aber **anders** als die Opfer. Ihr Leid ist häufig **unsichtbar**, **verdrängt**, **umgelenkt** – oder wird durch **Kontrolle, Rückzug oder Abwertung** kompensiert.
 
 #### Eine zentrale therapeutische Aufgabe lautet:
 

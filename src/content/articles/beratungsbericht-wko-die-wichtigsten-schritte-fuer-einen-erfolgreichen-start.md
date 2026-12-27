@@ -80,7 +80,7 @@ Der Bericht beschreibt die Ausgangssituation der Gründung sowie den Ausbau eine
 
 #### 10. Handlungsempfehlungen und Maßnahmen zur Umsetzung
 
-- **Automatisierte Online-Marketing-Strategie:** Integration von Softwarelösungen wie inCMS und Quentn zur Marketingautomatisierung.
+- **Automatisierte Online-Marketing-Strategie:** Integration von Softwarelösungen wie in CMS und Quentn zur Marketingautomatisierung.
 
 #### 11. Grafik & Design
 

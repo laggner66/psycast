@@ -50,7 +50,7 @@ Dann wechsel die Perspektive:
 - Atme 3–5 bewusste Atemzüge: „Ein – für mich … Aus – für dich“
 - Wiederhole innerlich:
 
-*„Ich darf gut zu mir sein.“„Ich bin auf meiner Seite.“*
+*„Ich darf gut zu mir sein.“ „Ich bin auf meiner Seite.“*
 
 → *Die körperliche Geste unterstützt die emotionale Integration der Worte.*
 

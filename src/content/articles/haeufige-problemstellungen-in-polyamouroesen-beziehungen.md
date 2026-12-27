@@ -143,7 +143,7 @@ Wöchentlicher Check-in zu: Vertrauen, Nähe, Frust, Sehnsucht
 - Zukunftsfragen: „Wo stehen wir in 6 Monaten?“ / „Was braucht es, um zu wachsen?“
 - **Ritual:** Commitment-Ritual (z. B. Symbolaustausch, Brief, Foto)
 
-**ZUSATZOPTION: Selbstreflexions-Workbook für Klient:innen (in Vorbereitung)**Geplant: PDF-Arbeitsheft mit:
+**ZUSATZOPTION: Selbstreflexions-Workbook für Klient:innen (in Vorbereitung)** Geplant: PDF-Arbeitsheft mit:
 
 - Gefühlsjournal (Eifersucht, Freude, Unsicherheit)
 - Beziehungsnetz zum Ausfüllen
@@ -157,7 +157,9 @@ Wöchentlicher Check-in zu: Vertrauen, Nähe, Frust, Sehnsucht
 
 ### 📘 **SELBSTREFLEXIONS-WORKBOOK**
 
-*Für Menschen in polyamoren oder offenen Beziehungssystemen***Ziel:** Klarheit, Selbstverantwortung & Beziehungskompetenz stärken
+*Für Menschen in polyamoren oder offenen Beziehungssystemen*
+
+**Ziel:** Klarheit, Selbstverantwortung & Beziehungskompetenz stärken
 
 #### 🔹 **Kapitel 1: Mein Beziehungssystem verstehen**
 
@@ -191,7 +193,7 @@ Wöchentlicher Check-in zu: Vertrauen, Nähe, Frust, Sehnsucht
 
 - **Beziehungsvision 6 Monate voraus:** Wo möchte ich stehen? Mit wem? Wie?
 - **Selbstklärung: Was ist meine Form von Liebe?***(Freitextfragen, z. B. „Was bedeutet Nähe für mich?“ „Was brauche ich, um vertrauen zu können?“)*
-- **Vertragsentwurf (optional):** Mein Commitment an mich selbst und an andere*(Vorlage: Vereinbarungen zu Offenheit, Kommunikation, Rückzugsrecht etc.)*
+- **Vertragsentwurf (optional):** Mein Commitment an mich selbst und an andere *(Vorlage: Vereinbarungen zu Offenheit, Kommunikation, Rückzugsrecht etc.)*
 
 #### ✅ **Zusätzliches Material:**
 

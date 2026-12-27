@@ -50,7 +50,7 @@ Insgesamt zeigt das Vorgehen der Therapeutin in dieser Sitzung eine hohe Sensibi
 
 **Gibt es hier ICD-10 F-Diagnosen oder Z-Diagnosen?**
 
-Bedingt, im aktuellen Text gibt es eine Z-Diagnosen. Z-Diagnosen sind ICD-10-Codes, die für Faktoren verwendet werden, die den Gesundheitszustand beeinflussen, aber nicht selbst eine Krankheit darstellen (wie psychosoziale Faktoren oder Probleme mit der Erziehung).
+Bedingt, im aktuellen Text gibt es eine Z-Diagnose. Z-Diagnosen sind ICD-10-Codes, die für Faktoren verwendet werden, die den Gesundheitszustand beeinflussen, aber nicht selbst eine Krankheit darstellen (wie psychosoziale Faktoren oder Probleme mit der Erziehung).
 
 Basierend auf der Fallbeschreibung könnten folgende ICD-10-Diagnosen zutreffen:
 

@@ -44,7 +44,7 @@ Lena schwankt zwischen Verachtung und Mitleid für ihren Ex. Sie versucht, fried
 
 > „Ich will eigentlich gleichgültig sein – aber manchmal hasse ich ihn so sehr.“
 
-Diese Ambivalenz ist typisch für **Bindungstrauma**: Der Schmerz bleibt, weil die Quelle des Schmerzes gleichzeitig Bezugspunkt bleibt. Therapeutisch wurde das Konzept **„Vergebung heißt: die Quelle lässt sich nicht ändern“**eingeführt – ein Schritt zur inneren Freiheit.
+Diese Ambivalenz ist typisch für **Bindungstrauma**: Der Schmerz bleibt, weil die Quelle des Schmerzes gleichzeitig Bezugspunkt bleibt. Therapeutisch wurde das Konzept **„Vergebung heißt: die Quelle lässt sich nicht ändern“** eingeführt – ein Schritt zur inneren Freiheit.
 
 ### Neue Beziehung, alte Muster
 

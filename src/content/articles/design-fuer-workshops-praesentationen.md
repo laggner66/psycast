@@ -69,10 +69,10 @@ Ob in Schule, Hochschule, Unternehmen oder Therapie: Das 4-MAT-System macht Inha
 
 - Mehr Motivation und Aufmerksamkeit durch Sinnvermittlung.
 - Nachhaltigeres Lernen durch die Kombination von Kopf, Herz und Hand.
-- Höhere Zufriedenheit, weil jede*r sich auf individuelle Weise angesprochen fühlt.
+- Höhere Zufriedenheit, weil jede:r sich auf individuelle Weise angesprochen fühlt.
 - Einfache Übertragbarkeit auf unterschiedlichste Themen und Formate.
 
-✨ **Fazit:**Das 4-MAT-System ist mehr als eine Lernmethode – es ist ein didaktischer
+✨ **Fazit:** Das 4-MAT-System ist mehr als eine Lernmethode – es ist ein didaktischer
 
 Kompass. Wer seine Seminare und Trainings danach aufbaut, verbindet Sinn, Wissen, Erfahrung und Anwendung zu einem stimmigen Ganzen.
 

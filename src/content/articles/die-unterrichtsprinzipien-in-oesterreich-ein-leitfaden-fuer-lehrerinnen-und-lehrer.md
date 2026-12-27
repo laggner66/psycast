@@ -5,7 +5,7 @@ tags: []
 originalUrl: "https://www.counselorakademie.com/post/die-unterrichtsprinzipien-in-österreich-ein-leitfaden-für-lehrerinnen-und-lehrer"
 readingTime: "2 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_35614264814b4406823030a6be9deb79~mv2.jpeg"
-excerpt: "Die Unterrichtsprinzipien in Österreich bilden das Fundament einer umfassenden, modernen und inklusiven Bildung. Sie sind integrale..."
+excerpt: "Die Unterrichtsprinzipien, in den seit dem Schuljahr 2023/24 geltenden Lehrplänen für Volksschule, Mittelschule und AHS-Unterstufe als „übergreifende Themen“ bezeichnet (BGBl. II Nr. 1/2023), bilden das Fundament einer umfassenden, modernen und inklusiven Bildung. Sie sind integrale..."
 metaDescription: "Die Unterrichtsprinzipien in Österreich bilden das Fundament einer umfassenden, modernen und inklusiven Bildung. Sie sind integrale..."
 publishDate: "2024-12-14T19:03:30.688Z"
 ---
@@ -31,14 +31,14 @@ Dieses Prinzip fördert das Verständnis und die Akzeptanz kultureller Vielfalt 
 Die Leserziehung zielt darauf ab, Lesekompetenz und Freude am Lesen zu fördern.
 
 - **Praktische Umsetzung**: Lesewettbewerbe, Lesestunden, der Einsatz moderner Lesemedien.
-- **Rechtliche Grundlage**: Gemäß § 17 SchUG sind Schulen verpflichtet, Lesekompetenz gezielt zu fördern.
+- Rechtliche Grundlage: § 17 SchUG verpflichtet Lehrpersonen, den Unterricht nach dem Lehrplan zu gestalten; die Leseförderung selbst ist in den Lehrplanverordnungen verankert.
 
 ##### 4. **Medienbildung**
 
 Medienbildung fördert einen kritischen und verantwortungsbewussten Umgang mit digitalen Medien.
 
 - **Praktische Umsetzung**: Schulungen zu Fake News, Verwendung digitaler Lernplattformen.
-- **Rechtliche Grundlage**: Medienbildung ist Teil des Bildungsauftrags laut § 2 SchOG.
+- Rechtliche Grundlage: Medienbildung ist in den Lehrplanverordnungen als übergreifendes Thema verankert (BGBl. II Nr. 1/2023); § 2 SchOG bildet mit dem allgemeinen Bildungsziel den Rahmen.
 
 ##### 5. **Politische Bildung**
 
@@ -52,7 +52,7 @@ Politische Bildung zielt darauf ab, Schülerinnen und Schüler zu mündigen Bür
 Dieses Prinzip fördert die Gleichstellung der Geschlechter und den Abbau von Stereotypen.
 
 - **Praktische Umsetzung**: Geschlechtergerechte Sprache, Thematisierung von Rollenbildern im Unterricht.
-- **Rechtliche Grundlage**: Gemäß § 2 SchOG ist die Gleichstellung ein zentraler Bildungsauftrag.
+- Rechtliche Grundlage: Die Gleichstellung ist in den Lehrplanverordnungen (übergreifende Themen, BGBl. II Nr. 1/2023) und im Grundsatzerlass „Reflexive Geschlechterpädagogik und Gleichstellung“ des Bildungsministeriums verankert; § 2 SchOG bildet mit dem allgemeinen Bildungsziel den Rahmen.
 
 ##### 7. **Sexualpädagogik**
 
@@ -66,14 +66,14 @@ Sexualpädagogik soll Schülerinnen und Schüler zu einem verantwortungsvollen U
 Dieses Prinzip fördert ein Bewusstsein für Umwelt- und Klimaschutz.
 
 - **Praktische Umsetzung**: Umweltprojekte, Unterricht zu erneuerbaren Energien.
-- **Rechtliche Grundlage**: Gemäß § 2 SchOG gehört Umweltbildung zum Bildungsauftrag.
+- Rechtliche Grundlage: Umweltbildung für nachhaltige Entwicklung ist in den Lehrplanverordnungen verankert (übergreifendes Thema seit BGBl. II Nr. 1/2023); § 2 SchOG bildet mit dem allgemeinen Bildungsziel den Rahmen.
 
 ##### 9. **Verkehrs- und Mobilitätserziehung**
 
 Das Ziel ist die Förderung von Verkehrssicherheit und nachhaltiger Mobilität.
 
 - **Praktische Umsetzung**: Verkehrssicherheitsprogramme, Unterricht zu ökologischer Mobilität.
-- **Rechtliche Grundlage**: Verkehrserziehung ist Teil des Lehrplans gemäß § 14 SchUG.
+- Rechtliche Grundlage: Verkehrs- und Mobilitätsbildung ist in den Lehrplanverordnungen verankert, für Volksschule, Mittelschule und AHS-Unterstufe seit BGBl. II Nr. 1/2023 als übergreifendes Thema.
 
 #### Fazit
 
@@ -83,6 +83,6 @@ Die Unterrichtsprinzipien sind weit mehr als nur Leitlinien – sie spiegeln die
 
 1. Schulorganisationsgesetz (§ 2 SchOG)
 1. Schulunterrichtsgesetz (§ 14, § 17 SchUG)
-1. Lehrplanverordnungen des Bundesministeriums für Bildung, Wissenschaft und Forschung
+1. Lehrplanverordnungen des Bundesministeriums für Bildung (bis 2025: Bundesministerium für Bildung, Wissenschaft und Forschung)
 
 Durch die Beachtung dieser rechtlichen Vorgaben wird sichergestellt, dass Bildung in Österreich nicht nur Wissensvermittlung, sondern auch Werteerziehung ist.

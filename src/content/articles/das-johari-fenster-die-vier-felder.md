@@ -21,4 +21,4 @@ Der Begriff „**Blinder Fleck**“ wurde durch das Johari-Fenster populär gema
 
 #### Relevanz für deine Arbeit:
 
-In der personzentrierten Therapie – wie du sie lebst – ist das Bewusstmachen dieses blinden Flecks eine **essenzielle Wachstumschance** für Klient:innen.Durch behutsames Feedback, Resonanz und ein vertrauensvolles Setting kann dieser Bereich nach und nach zur „Arena“ werden – also **integriert** und **bewusst gelebt** werden.
+In der personzentrierten Therapie – wie du sie lebst – ist das Bewusstmachen dieses blinden Flecks eine **essenzielle Wachstumschance** für Klient:innen. Durch behutsames Feedback, Resonanz und ein vertrauensvolles Setting kann dieser Bereich nach und nach zur „Arena“ werden – also **integriert** und **bewusst gelebt** werden.

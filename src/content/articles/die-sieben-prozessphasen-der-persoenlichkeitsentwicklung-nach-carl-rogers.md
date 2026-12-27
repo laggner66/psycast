@@ -46,9 +46,9 @@ Neue Erfahrungen werden offen und wertfrei wahrgenommen, ohne durch vergangene E
 
 Diese Phasen verdeutlichen, dass die Persönlichkeitsentwicklung durch eine Bewegung von innerer Abwehr hin zu Akzeptanz und Selbstverantwortung gekennzeichnet ist. Voraussetzung hierfür ist ein unterstützendes Umfeld, das bedingungslose Wertschätzung und Empathie bietet. Rogers’ Theorie zeigt auf, dass sich der Mensch durch Selbsterkenntnis und Akzeptanz weiterentwickeln kann – hin zu einem authentischen, erfüllten Selbst.
 
-Damit potentiell ein konstruktiver Prozess der Persönlichkeitsänderung stattﬁnden kann, müssen auf beiden Seiten (&erapeut, Klient) verschiedene Bedingungen erfüllt werden. Einerseits muss der &erapeut die speziﬁschen Kernbedingungen einnehmen und verinnerlichen. In gleichem Maße müssen dieselben vom Klienten wahrgenommen werden. Erst wenn die entgegengebrachte Empathie oder Bedingungsfreie Positive Beachtung des &erapeuten vom Klienten als authentisch und kongruent erfahren wird, ist eine konstruktive Persönlichkeitsänderung möglich. Erst dann hat der therapeutische Prozess begonnen (Rogers, !"$+; Rogers & Wood, !"+.).
+Damit potentiell ein konstruktiver Prozess der Persönlichkeitsänderung stattfinden kann, müssen auf beiden Seiten (&erapeut, Klient) verschiedene Bedingungen erfüllt werden. Einerseits muss der &erapeut die speziﬁschen Kernbedingungen einnehmen und verinnerlichen. In gleichem Maße müssen dieselben vom Klienten wahrgenommen werden. Erst wenn die entgegengebrachte Empathie oder Bedingungsfreie Positive Beachtung des &erapeuten vom Klienten als authentisch und kongruent erfahren wird, ist eine konstruktive Persönlichkeitsänderung möglich. Erst dann hat der therapeutische Prozess begonnen (Rogers, !"$+; Rogers & Wood, !"+.).
 
-Das ganzee Video:
+Das ganze Video:
 
 Der dritte Teil zeigt eine Verhaltenstherapeutische Arbeit:
 

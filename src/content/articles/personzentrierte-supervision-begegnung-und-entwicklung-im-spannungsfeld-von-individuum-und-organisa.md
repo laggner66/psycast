@@ -19,7 +19,7 @@ Das Menschenbild im personzentrierten Kontext ist weitreichend. Es geht um die i
 
 #### Der Supervisor als Facilitator
 
-Eine der wesentlichen Rollen des Supervisors im personzentrierten Ansatz ist die eines **"Facilitators"**. Der Supervisor schafft einen Raum, in dem die Supervisand*innen angeregt werden, eigene Lösungen zu finden und verschiedene Perspektiven einzunehmen. Der Supervisor bringt kein fertiges Konzept oder eine allgemeine "Lösung" mit, sondern ermutigt dazu, die Ressourcen der Supervisand*innen zu aktivieren und individuelle Wege zu gehen.
+Eine der wesentlichen Rollen des Supervisors im personzentrierten Ansatz ist die eines **"Facilitators"**. Der Supervisor schafft einen Raum, in dem die Supervisand:innen angeregt werden, eigene Lösungen zu finden und verschiedene Perspektiven einzunehmen. Der Supervisor bringt kein fertiges Konzept oder eine allgemeine "Lösung" mit, sondern ermutigt dazu, die Ressourcen der Supervisand:innen zu aktivieren und individuelle Wege zu gehen.
 
 Das bedeutet auch, dass die Beziehung zwischen Supervisor und Supervisand auf Augenhöhe stattfindet. Hier wird nicht nur Wissen vermittelt oder ein Ziel durchgesetzt. Vielmehr geht es darum, gemeinsam ein entwicklungsförderndes Klima zu schaffen, das es ermöglicht, berufliche Herausforderungen reflektiert zu bearbeiten und neue Handlungsstrategien zu entwickeln.
 
@@ -29,7 +29,7 @@ Veränderung in der Supervision geschieht nicht durch vordefinierte Zielvorgaben
 
 #### Das Spannungsfeld zwischen Individuum und Organisation
 
-Personzentrierte Supervision betrachtet nicht nur das Individuum, sondern auch die Organisation, in der es tätig ist. Die Arbeit im Spannungsfeld zwischen Individuum und Organisation erfordert die Balance zwischen persönlichen Bedürfnissen und organisationalen Anforderungen. Der Supervisor hilft dabei, diese Balance zu finden, ohne die Individualität der Supervisand*innen oder die Strukturen der Organisation zu vernachlässigen.
+Personzentrierte Supervision betrachtet nicht nur das Individuum, sondern auch die Organisation, in der es tätig ist. Die Arbeit im Spannungsfeld zwischen Individuum und Organisation erfordert die Balance zwischen persönlichen Bedürfnissen und organisationalen Anforderungen. Der Supervisor hilft dabei, diese Balance zu finden, ohne die Individualität der Supervisand:innen oder die Strukturen der Organisation zu vernachlässigen.
 
 Die Herausforderung besteht darin, eine Reflexion zu fördern, die sowohl persönliche als auch organisatorische Aspekte berücksichtigt. Dadurch kann Supervision sowohl die berufliche Praxis als auch die Organisationskultur positiv beeinflussen – immer im Sinne einer Entwicklung, die den Menschen in den Mittelpunkt stellt.
 

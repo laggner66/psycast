@@ -4,8 +4,8 @@ category: "Sonstiges"
 tags: ["Traumatherapie", "MaggieSchauer", "Psychotraumatologie", "NarrativeExpositionstherapie", "HumanitäreArbeit", "KlinischePsychologie", "TraumaBehandlung"]
 originalUrl: "https://www.counselorakademie.com/post/psychotraumatologin-trauma-geht-uns-alle-an"
 readingTime: "5 Min."
-excerpt: "Dr. Margarete \"Maggie\" Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
-metaDescription: "Dr. Margarete \"Maggie\" Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
+excerpt: "Dr. Margarete „Maggie“ Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
+metaDescription: "Dr. Margarete „Maggie“ Schauer ist eine herausragende Persönlichkeit in der klinischen Psychologie und Psychotraumatologie. Ihr Wirken..."
 publishDate: "2024-11-24T23:02:34.255Z"
 ---
 
@@ -13,7 +13,7 @@ Dr. Margarete "Maggie" Schauer ist eine herausragende Persönlichkeit in der kli
 
 Maggie Schauer ist klinische Psychologin und spezialisiert im Bereich von Traumafolgestörungen. Sie ist als Privatdozentin und Forscherin an der Universität Konstanz tätig. Zusammen mit Thomas Elbert und Frank Neuner hat sie die Narrative Expositionstherapie (NET) zur Behandlung von Traumafolgestörungen entwickelt. In verschiedenen Forschungsprojekten zu multipler und komplexer Traumatisierung sowie zu transgenerationalen Folgen von Gewalt und Vernachlässigung ist sie mitbeteiligt.
 
-Maggie Schauer arbeitet in Therapie- und Hilfsprojekten in Kriegs- und Krisengebieten. So ist sie tätig in Flüchtlingslagern nach humanitären- und Naturkatastrophen, in Demobilisierungsprojekten für Kindersoldaten und in Herkunftsländern mit Überlebenden von Folter und Menschenrechtsverletzungen (u.a. Überlebende des Kosovokrieges, Sudanvertriebene in Uganda, Kindersoldaten in Kongo und Kolumbien, Drogenabhängige Exkombattanten in Somalia, politische Gefangene in Rumänien und Türkei, Waisenkinder in Tanzania, Tsunami- und Kriegsüberlebende in Sri Lanka) sowie in Deutschland mit Asylbewerbern. Sie ist Gründungsmitglied von *vivo international* ([www.vivo.org](http://www.vivo.org)), einer NGO zur Prävention und Behandlung von traumatischem Stress, und Mitglied im Vorstand des *Babyforums*, einem Netzwerk von Fachkräften zur Betreuung von Schwangeren, Vorsorge bei Kindswohlgefährdung und für «Frühe Hilfen».
+Maggie Schauer arbeitet in Therapie- und Hilfsprojekten in Kriegs- und Krisengebieten. So ist sie tätig in Flüchtlingslagern nach humanitären- und Naturkatastrophen, in Demobilisierungsprojekten für Kindersoldaten und in Herkunftsländern mit Überlebenden von Folter und Menschenrechtsverletzungen (u.a. Überlebende des Kosovokrieges, Sudanvertriebene in Uganda, Kindersoldaten in Kongo und Kolumbien, Drogenabhängige Exkombattanten in Somalia, politische Gefangene in Rumänien und Türkei, Waisenkinder in Tanzania, Tsunami- und Kriegsüberlebende in Sri Lanka) sowie in Deutschland mit Asylbewerbern. Sie ist Gründungsmitglied von *vivo international* ([www.vivo.org](http://www.vivo.org)), einer NGO zur Prävention und Behandlung von traumatischem Stress, und Mitglied im Vorstand des *Babyforums*, einem Netzwerk von Fachkräften zur Betreuung von Schwangeren, Vorsorge bei Kindeswohlgefährdung und für «Frühe Hilfen».
 
 Entwicklung der Narrativen Expositionstherapie (NET)
 
@@ -33,7 +33,7 @@ Dr. Schauer ist nicht nur in der praktischen Psychotraumatologie tätig, sondern
 
 #### Schlüsselbeiträge von Dr. Schauer
 
-1. **Therapeutische Innovation**: Die NET hat sich als eine der wirksamsten Methoden zur Behandlung von Traumata etabliert.
+1. Therapeutische Innovation: Die NET gilt als gut untersuchte traumafokussierte Methode; eine Meta-Analyse fand deutliche Verbesserungen bei posttraumatischen Beschwerden im Vergleich zu keiner Behandlung, während der Vergleich mit anderen bewährten Traumatherapien noch offen ist (Lely u. a. 2019).
 1. **Globales Engagement**: Ihr Einsatz in Krisengebieten unterstreicht ihre praktische und humanitäre Arbeit.
 1. **Bildung und Training**: Ihre Rolle als Dozentin und Ausbilderin zeigt ihr Engagement für die nachhaltige Entwicklung des Fachgebiets.
 
@@ -65,7 +65,7 @@ NET wird vor allem bei Menschen mit komplexen Traumafolgestörungen eingesetzt, 
 
 #### Besonderheiten der NET
 
-- **Evidenzbasiert**: Die Wirksamkeit der NET wurde in zahlreichen Studien belegt, insbesondere bei der Behandlung von Menschen in Krisen- und Kriegsgebieten.
+- Evidenzbasiert: Die Wirksamkeit der NET wurde in mehreren randomisierten Studien untersucht, vor allem bei Menschen aus Krisen- und Kriegsgebieten; eine Meta-Analyse über 16 Studien fand anhaltende Verbesserungen gegenüber keiner Behandlung (Lely u. a. 2019).
 - **Erinnerungsstrukturierung**: Anders als andere Therapieformen konzentriert sich die NET nicht nur auf die Traumata selbst, sondern legt besonderen Wert darauf, diese in den gesamten Lebenskontext einzubetten.
 - **Humanitärer Ansatz**: Die NET wird häufig in Zusammenarbeit mit internationalen Hilfsorganisationen eingesetzt, um Überlebenden von Katastrophen und Konflikten eine therapeutische Versorgung zu ermöglichen.
 
