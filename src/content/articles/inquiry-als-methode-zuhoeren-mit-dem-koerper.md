@@ -14,9 +14,9 @@ publishDate: "2025-04-18T20:24:59.985Z"
 
 Teilnehmer:innen lernen Inquiry als eine **achtsame, mitfühlende Form der Selbsterkundung** kennen, bei der die eigene Erfahrung im gegenwärtigen Moment erforscht wird – **ohne Ziel, ohne Analyse, ohne Lösungsidee.**
 
-### 🧩 **1. Praxisbeispiel Noor – Analyse & Diskussion**
+### 🧩 **1. Praxisbeispiel Samira – Analyse & Diskussion**
 
-> Noor beschreibt, dass sie bei der Berührung ihres Herzens in der Meditation plötzlich begann zu weinen, ohne genau zu wissen, warum. Die Inquiry-Leiterin fragt nur:„Was spürst du jetzt – ganz genau?“„Welche Empfindung ist am deutlichsten?“„Wenn du diesem Empfinden einen Klang geben würdest – wie klingt es?“
+> Samira beschreibt, dass sie bei der Berührung ihres Herzens in der Meditation plötzlich begann zu weinen, ohne genau zu wissen, warum. Die Inquiry-Leiterin fragt nur:„Was spürst du jetzt – ganz genau?“„Welche Empfindung ist am deutlichsten?“„Wenn du diesem Empfinden einen Klang geben würdest – wie klingt es?“
 
 **Beobachtung:**
 
