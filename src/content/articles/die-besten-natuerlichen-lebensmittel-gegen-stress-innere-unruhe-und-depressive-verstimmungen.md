@@ -1,172 +1,130 @@
 ---
-title: "Die besten natürlichen Lebensmittel gegen Stress, innere Unruhe und depressive Verstimmungen"
+title: "Essen und Stimmung – was Lebensmittel können und was nicht"
 category: "Wissenswert"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/die-besten-natürlichen-lebensmittel-gegen-stress-innere-unruhe-und-depressive-verstimmungen"
-readingTime: "10 Min."
+readingTime: "8 Min."
 heroImage: "https://static.wixstatic.com/media/0dd589_7465db281e294d49b0a9701c4eb88d64~mv2.webp"
-excerpt: "Erfahre, wie natürliche Lebensmittel dabei helfen können, Stress zu reduzieren, innere Unruhe zu lindern und die Stimmung zu verbessern."
-metaDescription: "Erfahre, wie natürliche Lebensmittel dabei helfen können, Stress zu reduzieren, innere Unruhe zu lindern und die Stimmung zu verbessern."
+excerpt: "Was ist dran an Bananen, Schokolade, Kräutertee und Lithium? Ein Faktencheck mit Quellen und Film: was Essen für die Stimmung kann und was nicht."
+metaDescription: "Was ist dran an Bananen, Schokolade, Kräutertee und Lithium? Ein Faktencheck mit Quellen und Film: was Essen für die Stimmung kann und was nicht."
 publishDate: "2024-10-03T08:02:11.860Z"
 ---
 
-In einer hektischen und stressgeladenen Welt suchen viele Menschen nach natürlichen Wegen, um ihre innere Balance wiederzufinden. Was wir oft übersehen, ist die kraftvolle Wirkung von Lebensmitteln auf unsere Stimmung und unser Wohlbefinden. Bestimmte Nährstoffe können nicht nur den Körper stärken, sondern auch den Geist beruhigen und die Stimmung aufhellen. In diesem Artikel zeige ich dir, welche natürlichen Lebensmittel dir dabei helfen können, Stress zu reduzieren, innere Unruhe zu lindern und depressive Verstimmungen zu bekämpfen. Lass uns einen Blick auf diese natürlichen Helfer werfen, die ganz einfach in deinen Alltag integriert werden können.
+Bananen für gute Laune, Schokolade gegen Stress: Solche Tipps kennst du bestimmt. Einiges daran stimmt, vieles ist übertrieben. Am besten untersucht ist nicht das einzelne Lebensmittel, sondern deine Ernährung als Ganzes.
 
-#### 1. Bananen
+**Film (3 Minuten):** [Essen und Stimmung](https://youtu.be/SAryA3uYZFg)
 
-Bananen liefern Kohlenhydrate, Kalium und Vitamin B6, das der Körper unter anderem zur Bildung von Serotonin braucht; dass eine Banane die Stimmung über mehr Serotonin im Gehirn hebt, ist allerdings nicht belegt. Sie enthalten auch viel Vitamin B6, das zur Serotoninproduktion beiträgt.
+**Das Wichtigste in Kürze**
 
-#### 2. **Dunkle Schokolade**
+- Eine ausgewogene Ernährung mit viel Gemüse, Hülsenfrüchten, Vollkorn, Nüssen und Fisch kann die Stimmung etwas verbessern. Im Durchschnitt ist die Wirkung klein.
+- Kein Lebensmittel und kein Kraut ersetzt die Behandlung einer Depression oder einer Angststörung.
+- Nahrungsergänzung hilft vor allem dann, wenn wirklich ein Mangel besteht. Das zeigt eine Blutuntersuchung.
+- Johanniskraut, Lithium und Methylenblau sind keine harmlosen Hausmittel.
 
-Dunkle Schokolade (mit hohem Kakaoanteil) enthält **Flavonoide**, die den Blutfluss im Gehirn verbessern und die Freisetzung von Endorphinen und Serotonin stimulieren können, was eine entspannende und stimmungsaufhellende Wirkung hat.
+#### Auf das Muster kommt es an
 
-#### 3. **Nüsse und Samen**
+In einer australischen Studie bekamen 67 Menschen mit Depression zwölf Wochen lang entweder Ernährungsberatung oder Gesellschaft und Gespräche. Die meisten waren zusätzlich in Behandlung. Mit der Ernährungsberatung klangen die Beschwerden bei 32 Prozent weitgehend ab, in der anderen Gruppe bei 8 Prozent ([Jacka 2017](https://doi.org/10.1186/s12916-017-0791-y)).
 
-Vor allem Walnüsse und Leinsamen liefern pflanzliche Omega-3-Fettsäuren (Alpha-Linolensäure), die für Herz und Gehirn wichtig sind; Mandeln enthalten dagegen kaum Omega-3, dafür aber Magnesium. Sie enthalten auch Magnesium, das stressmindernd wirkt.
+Das macht Hoffnung, ist aber noch kein sicherer Beweis, denn die Studie war klein. Fasst man 16 Studien zusammen, bleibt eine kleine Wirkung auf depressive Beschwerden. Bei Angst ließ sich keine Wirkung nachweisen ([Firth 2019](https://doi.org/10.1097/PSY.0000000000000673)). Auch für die Mittelmeerküche sind die Ergebnisse ermutigend, die Beweislage ist aber noch schwach ([Bizzozero-Peroni 2025](https://doi.org/10.1093/nutrit/nuad176)).
 
-#### 4. **Fettreicher Fisch (z.B. Lachs, Makrele, Hering)**
+Umgekehrt berichten Menschen, die viel stark verarbeitete Lebensmittel essen, häufiger über depressive Beschwerden. Ob das Essen die Ursache ist, lässt sich daraus nicht ablesen ([Lane 2022](https://doi.org/10.3390/nu14132568)).
 
-Diese Fische sind reich an den Omega-3-Fettsäuren EPA und DHA; in Beobachtungsstudien hatten Menschen, die viel Fisch essen, ein etwas geringeres Depressionsrisiko (Li u. a. 2016, 26 Studien), was allerdings noch keinen ursächlichen Schutz beweist. Regelmäßiger Verzehr kann das Risiko für Depressionen senken.
+#### Einzelne Lebensmittel im Faktencheck
 
-#### 5. **Haferflocken**
+| Lebensmittel | Was daran stimmt | Was offen oder übertrieben ist |
+| --- | --- | --- |
+| Bananen | Sie liefern Vitamin B6 und etwas Tryptophan, einen Baustein für Serotonin. | Tryptophan konkurriert am Eingang zum Gehirn mit anderen Eiweißbausteinen ([Fernstrom 2013](https://doi.org/10.1007/s00726-012-1330-y)). Eine Banane ist kein Glücksknopf. |
+| Dunkle Schokolade | Kakao kann die Stimmung kurzfristig heben. | Es gibt nur wenige, kurze Studien. Für die Dauer sagt das nichts aus ([Fusar-Poli 2022](https://doi.org/10.1080/10408398.2021.1920570)). |
+| Walnüsse und Leinsamen | Sie sind gute pflanzliche Quellen für Omega-3-Fettsäuren. | Mandeln gehören nicht dazu. Sie liefern dafür Magnesium. |
+| Lachs, Makrele, Hering | Wer viel Fisch isst, erkrankt seltener an Depression ([Li 2016](https://doi.org/10.1136/jech-2015-206278)). | Das ist ein Zusammenhang und kein Beweis, dass der Fisch schützt. |
+| Haferflocken | Vollkorn sättigt lange und liefert Ballaststoffe. | Dass Hafer Stimmungsschwankungen verhindert, ist nicht belegt. |
+| Spinat und Blattgemüse | Sie liefern Folat. Menschen mit Depression haben im Schnitt etwas niedrigere Werte ([Bender 2017](https://doi.org/10.1016/j.jpsychires.2017.07.019)). | Ob der niedrige Wert Ursache oder Folge ist, bleibt offen. |
+| Avocado | Sie enthält ungesättigte Fette, B-Vitamine und Magnesium. | Eine eigene Wirkung auf die Stimmung ist nicht belegt. |
+| Kurkuma | Studien mit Curcumin-Präparaten deuten auf eine Wirkung hin. | Das Ergebnis ist unsicher und gilt für Präparate, nicht für das Gewürz ([Musazadeh 2026](https://doi.org/10.1186/s12991-026-00676-z)). |
+| Beeren | Sie sind reich an Pflanzenstoffen und passen gut in eine ausgewogene Ernährung. | Dass sie vor Depression oder Angst schützen, ist nicht belegt. |
+| Joghurt, Kefir, Sauerkraut | Sie enthalten lebende Bakterien, wenn sie nicht erhitzt wurden. | Die Studien zur Stimmung wurden meist mit Präparaten gemacht, nicht mit Joghurt. |
+| Grüner Tee | L-Theanin kann kurzfristig die Aufmerksamkeit verbessern. | Untersucht wurden 200 Milligramm als Präparat. Die Wirkung auf Stress ist gering und unsicher ([Gerolymos 2026](https://doi.org/10.1038/s41380-026-03727-9)). |
 
-Haferflocken haben einen niedrigen glykämischen Index, was bedeutet, dass sie den Blutzucker stabil halten und so Stimmungsschwankungen verhindern können. Außerdem liefern sie Ballaststoffe, B-Vitamine und Magnesium und sättigen lange.
+#### Darm und Psyche
 
-#### 6. **Spinat und grünes Blattgemüse**
+Darm und Gehirn tauschen sich ständig aus: über Nerven wie den Vagusnerv, über Hormone und über das Immunsystem. Rund 90 Prozent des Serotonins im Körper entstehen im Darm ([Wang 2018](https://doi.org/10.1042/BSR20180027)). Ins Gehirn gelangt es von dort aber kaum, denn die Blut-Hirn-Schranke hält es zurück ([Jones 2020](https://doi.org/10.1016/j.biocel.2020.105776)). Das Gehirn stellt sein Serotonin selbst her.
 
-Spinat ist reich an **Folsäure**, einem Vitamin, das bei der Serotoninproduktion hilft. Ein Mangel an Folsäure kann zu Stimmungsschwankungen und Depressionen führen.
+Bei Depressionen und Angststörungen wurden Unterschiede in der Darmflora gefunden. Was Ursache und was Folge ist, weiß man noch nicht. Bestimmte Probiotika senkten in Studien depressive Beschwerden und Angst. Die Ergebnisse schwanken allerdings stark ([Asad 2025](https://doi.org/10.1093/nutrit/nuae177)). Probiotika sind deshalb höchstens eine Ergänzung zur Behandlung.
 
-#### 7. **Avocado**
+Für den Alltag genügt: viele Ballaststoffe aus Gemüse, Hülsenfrüchten und Vollkorn, dazu öfter etwas Fermentiertes, wenn du es gut verträgst.
 
-Avocados enthalten viele gesunde Fette und sind reich an **B-Vitaminen** und **Magnesium**, die beide für das Nervensystem und die Stressbewältigung wichtig sind.
+#### Vitamine und Mineralstoffe
 
-#### 8. **Kurkuma**
+Ein nachgewiesener Mangel gehört behandelt. Ohne Mangel ist der Nutzen von Präparaten meist klein oder unsicher.
 
-Kurkuma enthält den Wirkstoff **Curcumin**, der entzündungshemmend und antioxidativ wirkt. Es gibt Studien, die darauf hinweisen, dass Kurkuma auch stimmungsaufhellend wirken kann, indem es den Serotonin- und Dopaminspiegel erhöht.
+| Nährstoff | Stand der Forschung |
+| --- | --- |
+| Vitamin D | Menschen mit niedrigen Werten sind häufiger depressiv ([Anglin 2013](https://doi.org/10.1192/bjp.bp.111.106666)). Vorbeugend half ein Präparat aber nicht: In einer Studie mit 18.353 Menschen ab 50 Jahren traten Depressionen gleich häufig auf wie mit Scheinpräparat ([Okereke 2020](https://doi.org/10.1001/jama.2020.10224)). |
+| Omega-3-Kapseln | Bei bestehender Depression ist der Nutzen klein und unsicher ([Appleton 2021](https://doi.org/10.1002/14651858.CD004692.pub5)). |
+| Magnesium | Sieben kleine Studien mit zusammen 325 Personen deuten auf eine Besserung depressiver Beschwerden hin. Größere Studien fehlen ([Moabedi 2023](https://doi.org/10.3389/fpsyt.2023.1333261)). |
+| Zink | Es gibt Hinweise auf eine Wirkung. Ob Zink Antidepressiva verstärkt, ist umstritten: In einer Auswertung half es nur allein, nicht in Kombination ([Yosaee 2022](https://doi.org/10.1016/j.genhosppsych.2020.08.001)). |
+| Eisen | Eisenmangel kann müde machen, auch ohne Blutarmut. Eisen besserte dann die Müdigkeit ([Pratt 2016](https://doi.org/10.1111/ejh.12645)). Nimm es nur nach einer Blutuntersuchung ein. |
+| Kalzium | Es ist wichtig für Nerven und Muskeln. Dass Kalzium aus der Nahrung oder als Präparat die Stimmung hebt, ist nicht belegt. |
 
-#### 9. **Kamillentee**
+#### Kräuter und Tees
 
-Kamillentee hat eine beruhigende Wirkung und wird oft zur Linderung von Angstzuständen und zur Förderung eines besseren Schlafes eingesetzt. Er enthält Antioxidantien, die entzündungshemmend wirken und den Geist beruhigen können.
+Eine Tasse Tee ist eine Pause, und schon die kann guttun. Bei der Wirkung der Pflanzen selbst lohnt ein genauer Blick. Viele Studien wurden mit Extrakten gemacht, nicht mit Tee.
 
-#### 10. **Beeren (z.B. Blaubeeren, Himbeeren)**
+- **Melisse und Hopfen:** Die Europäische Arzneimittel-Agentur erkennt beide bei leichten Stressbeschwerden und zur Unterstützung des Schlafs an, gestützt auf die lange Anwendung und nicht auf sichere Studien ([Melisse](https://www.ema.europa.eu/en/medicines/herbal/melissae-folium), [Hopfen](https://www.ema.europa.eu/de/medicines/herbal/lupuli-flos)).
+- **Baldrian:** Er kann den Schlaf verbessern. Die Studien kommen zu uneinheitlichen Ergebnissen, vermutlich weil die Extrakte verschieden gut sind ([Shinjyo 2020](https://doi.org/10.1177/2515690X20967323)).
+- **Lavendel:** Lavendelöl zum Einnehmen linderte in Studien Angst. Die Qualität vieler Studien ist niedrig ([Donelli 2019](https://doi.org/10.1016/j.phymed.2019.153099)). Für Lavendeltee gilt das Ergebnis nicht.
+- **Kamille:** Sie verbesserte in Studien die Schlafqualität und linderte Beschwerden bei generalisierter Angststörung etwas. Bei akuter Angst und Schlaflosigkeit fand sich keine sichere Wirkung ([Hieu 2019](https://doi.org/10.1002/ptr.6349)).
+- **Passionsblume:** Die meisten kleinen Studien berichten weniger Angst. Sie dauerten höchstens 30 Tage, über eine längere Einnahme sagen sie nichts ([Janda 2020](https://doi.org/10.3390/nu12123894)).
+- **Schafgarbe und Gänsefingerkraut:** Schafgarbe ist traditionell für Verdauung und leichte Krämpfe anerkannt, nicht für die Nerven ([EMA](https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba)). Gänsefingerkraut wird bei leichten Regelbeschwerden und leichtem Durchfall verwendet ([Altmeyers Enzyklopädie](https://www.altmeyers.org/en/naturopathy/potentillae-anserinae-herba-143563)).
 
-Beeren sind reich an **Antioxidantien**, die helfen, oxidativen Stress im Gehirn zu reduzieren. Oxidativer Stress kann zu Depressionen und Angstzuständen beitragen. Zudem wirken Beeren entzündungshemmend.
+Halten Beschwerden länger als zwei Wochen an, lass sie ärztlich abklären.
 
-#### 11. **Joghurt und andere fermentierte Lebensmittel**
+#### Johanniskraut ist ein Arzneimittel
 
-**Probiotische Lebensmittel** wie Joghurt, Sauerkraut und Kefir fördern eine gesunde Darmflora. Der Darm und das Gehirn sind eng miteinander verbunden (Darm-Hirn-Achse), und ein gesunder Darm kann die Stimmung positiv beeinflussen.
+Geprüfte Extrakte aus Johanniskraut wirkten in Studien besser als ein Scheinmedikament und ähnlich gut wie gängige Antidepressiva ([Linde 2008](https://doi.org/10.1002/14651858.CD000448.pub3)). Für Tee gilt das nicht.
 
-#### 12. **Grüner Tee**
+Johanniskraut beschleunigt den Abbau vieler Medikamente. Auch die Pille kann dadurch unsicher werden ([Berry-Bibee 2016](https://doi.org/10.1016/j.contraception.2016.07.010)). Mit Antidepressiva darfst du es nicht auf eigene Faust kombinieren. Frag vorher in der Ordination oder in der Apotheke.
 
-Grüner Tee enthält **L-Theanin**, eine Aminosäure, die beruhigend wirkt und gleichzeitig die Konzentration fördert. Er ist auch eine Quelle für Antioxidantien, die das Gehirn schützen können.
+#### Lithium: meine Sicht und der Stand der Forschung
 
----
+Der Arzt und Molekulargenetiker Michael Nehls hält Lithium für ein lebensnotwendiges Spurenelement, von dem wir meist zu wenig aufnehmen ([Nehls](https://michael-nehls.de/infos/lithium-fuer-kinder/)). Ich teile diese Auffassung. Fachlich anerkannt ist sie bisher nicht: Offiziell gilt Lithium als nicht lebensnotwendig ([Verbraucherzentrale 2026](https://www.verbraucherzentrale.de/faq/projekt-klartext-nem/lithiumorothat-40582)).
 
-### **Vitamine, Spurenelemente und Mineralstoffe: Was die Studienlage hergibt**
+**Was dafür spricht**
 
-*Stand der Prüfung: Dezember 2026.* Rund um Nährstoffe und Psyche kursieren viele starke Versprechen. Hier steht, was sich in großen Studien und Übersichtsarbeiten tatsächlich zeigt.
+- In Regionen mit mehr Lithium im Trinkwasser sterben weniger Menschen durch Suizid ([Memon 2020](https://doi.org/10.1192/bjp.2020.128)).
+- Im Gehirn von Menschen mit beginnenden Gedächtnisstörungen fand sich weniger Lithium. Bei Mäusen beschleunigte ein Mangel den geistigen Abbau ([Aron 2025](https://doi.org/10.1038/s41586-025-09335-x)).
+- In zwei Studien blieben Menschen mit Alzheimer oder einer Vorstufe unter niedrig dosiertem Lithium geistig stabiler als die Vergleichsgruppe ([Nunes 2013](https://doi.org/10.2174/1567205011310010014), [Forlenza 2019](https://doi.org/10.1192/bjp.2019.76)).
 
-1. **Omega-3-Fettsäuren (EPA, DHA)**: Für Menschen mit einer depressiven Erkrankung fand die Cochrane-Übersicht (Appleton u. a. 2021, 35 Studien) nur einen kleinen Vorteil gegenüber Placebo (rund 2,5 Punkte auf der Hamilton-Skala), der wahrscheinlich nicht klinisch bedeutsam ist; die Vertrauenswürdigkeit der Belege ist niedrig bis sehr niedrig. Fettreicher Fisch bleibt ein sinnvoller Teil einer ausgewogenen Ernährung, ein Ersatz für Behandlung ist Omega-3 nicht.
-1. **Vitamin D**: Ein niedriger Vitamin-D-Spiegel geht in Beobachtungsstudien mit mehr Depressionen einher. In der bisher größten randomisierten Studie (VITAL-DEP, über 18.000 Erwachsene ab 50, gut fünf Jahre) hat die Einnahme von Vitamin D3 Depressionen aber nicht verhindert (Okereke u. a. 2020, JAMA). Ein nachgewiesener Mangel gehört ärztlich behandelt; eine vorbeugende Einnahme gegen Depression ist nicht belegt.
-1. **Zink**: Menschen mit Depression haben im Mittel niedrigere Zinkwerte im Blut (Swardfager u. a. 2013). Zink als Zusatz zu Antidepressiva wurde bisher nur in wenigen kleinen Studien geprüft; eine Metaanalyse in der Zeitschrift *Nutritional Neuroscience* (2022) fand dafür nur drei Studien mit zusammen 124 Personen. Ob Zink die Wirkung von Antidepressiva verstärkt, ist damit offen.
-1. **Magnesium und Eisen**: Ein Mangel kann Müdigkeit, Unruhe und Konzentrationsprobleme verursachen und sollte ärztlich abgeklärt werden. Dass Magnesium bei ausreichender Versorgung zusätzlich gegen Depression oder Angst hilft, ist nicht gesichert.
-1. **Lithium**: Lithium ist in therapeutischer Dosis ein gut untersuchtes, verschreibungspflichtiges Medikament (vor allem bei bipolaren Störungen) mit enger Grenze zwischen wirksamer und giftiger Menge; es wird nur ärztlich verordnet und mit Blutspiegelkontrollen begleitet. Ökologische Studien verbinden höhere natürliche Lithiumgehalte im Trinkwasser mit niedrigeren Suizidraten; solche Vergleiche zeigen Zusammenhänge, keine Ursache. Eine viel beachtete Arbeit fand 2025 erniedrigte Lithiumwerte im Gehirn von Menschen mit beginnender Alzheimer-Erkrankung und Schutzeffekte eines Lithiumsalzes bei Mäusen (Aron u. a. 2025, Nature). Für Menschen ist das noch nicht geprüft; von einer Selbstbehandlung mit Lithium-Präparaten, auch mit dem online als Nahrungsergänzung angebotenen Lithiumorotat, ist abzuraten.
+**Was noch offen ist**
 
-**Was daraus folgt:** Eine ausgewogene, ballaststoffreiche Ernährung mit Gemüse, Hülsenfrüchten, Vollkorn, Nüssen und Fisch ist für Körper und Psyche gut. Nahrungsergänzungsmittel ersetzen bei einer Depression oder Angsterkrankung keine Behandlung. Vor der Einnahme, besonders zusammen mit Medikamenten, lohnt die Rücksprache mit Ärztin, Arzt oder Apotheke.
+- Die Trinkwasserdaten zeigen einen Zusammenhang zwischen Regionen, keine Ursache.
+- Eine neuere Studie mit 80 Personen verfehlte ihre festgelegten Ziele. Beim Wortgedächtnis zeigte sich höchstens ein Hinweis auf einen Nutzen ([Gildengers 2026](https://doi.org/10.1001/jamaneurol.2026.0072)).
+- Dass kleine Mengen Lithium vor Depression, Angst oder Demenz schützen, ist beim Menschen nicht nachgewiesen.
 
----
+**Bitte nicht auf eigene Faust einnehmen.** In Nahrungsergänzungsmitteln ist Lithium in der EU nicht zugelassen, auch nicht als Lithiumorotat. Als Medikament ist es verschreibungspflichtig, und zwischen wirksamer und giftiger Menge liegt wenig Spielraum. Überdosierungen schaden vor allem Gehirn und Nieren. Auch Nehls rät, vorher ärztlichen Rat einzuholen.
 
-### Wildkräuter und Tees
+#### Methylenblau: nicht zur Selbstbehandlung
 
-Es gibt eine Vielzahl von **Wildkräutern** und **Tees**, die seit Jahrhunderten in der traditionellen Medizin verwendet werden und dafür bekannt sind, bei **Stress**, **Angstzuständen** und **innerer Unruhe** zu helfen. Hier sind einige der wirksamsten Wildkräuter und Tees, die unterstützen können:
+Methylenblau wird in der Medizin gegen bestimmte Vergiftungen eingesetzt. Gegen Depression ist es bisher nur in kleinen Studien untersucht. In einer davon besserten sich bei 37 Menschen mit bipolarer Störung die restlichen depressiven Beschwerden, zusätzlich zu ihrem Medikament ([Alda 2017](https://doi.org/10.1192/bjp.bp.115.173930)). Für eine Empfehlung reicht das nicht.
 
-#### 1. **Johanniskraut (Hypericum perforatum)**
+Methylenblau hemmt ein Enzym, das Serotonin abbaut ([Ramsay 2007](https://doi.org/10.1038/sj.bjp.0707430)). Zusammen mit bestimmten Antidepressiva kann ein Serotonin-Syndrom entstehen, das lebensgefährlich sein kann. Bekannt sind vor allem Fälle nach Infusionen. Wie hoch das Risiko beim Schlucken kleiner Mengen ist, weiß man nicht ([FDA 2011](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-updated-information-about-drug-interaction-between-methylene-blue)). Setze ein Antidepressivum nie eigenmächtig ab, um Methylenblau zu probieren.
 
-Johanniskraut ist das am besten untersuchte Heilkraut bei Depressionen. Die Cochrane-Übersicht (Linde u. a. 2008, 29 Studien) fand Extrakte bei leichter bis mittelschwerer Depression wirksamer als Placebo und ähnlich wirksam wie Standard-Antidepressiva, mit dem Vorbehalt, dass Studien aus dem deutschsprachigen Raum günstigere Ergebnisse berichteten als andere. Gemeint sind dabei standardisierte Extrakte in Arzneimittelqualität, nicht Tee. **Wichtig:** Johanniskraut kann die Wirkung vieler Medikamente deutlich abschwächen, darunter hormonelle Verhütungsmittel („Pille“), Gerinnungshemmer und Medikamente nach Organtransplantation, und darf nicht mit Antidepressiva kombiniert werden. Es macht die Haut lichtempfindlicher. Deshalb nur nach Rücksprache mit Ärztin, Arzt oder Apotheke einnehmen.
+#### Was du heute tun kannst
 
-#### 2. **Lavendel (Lavandula angustifolia)**
+Verbiete dir nichts, leg lieber etwas dazu:
 
-Lavendel wirkt beruhigend und entspannend. Der Tee aus Lavendelblüten kann bei **Schlaflosigkeit**, **Angstzuständen** und innerer Unruhe helfen. Zudem fördert er eine entspannte Atmung und kann stressbedingte Kopfschmerzen lindern.
+- eine Handvoll Walnüsse
+- Linsen oder Bohnen im Eintopf
+- ein Stück Gemüse mehr
+- wenn du magst, öfter Fisch
+- Essen in Ruhe, vielleicht in Gesellschaft
 
-#### 3. **Melisse (Melissa officinalis)**
+#### Wann du dir Hilfe holen solltest
 
-Zitronenmelisse ist ein weiteres Wildkraut, das für seine **beruhigende Wirkung** bekannt ist. Melissentee kann bei **Angstzuständen**, Nervosität und Schlafproblemen helfen. Er wirkt entspannend und fördert den Abbau von Stresshormonen.
+Bleibt deine Stimmung länger als zwei Wochen gedrückt, verlierst du die Freude an fast allem oder schaffst du deinen Alltag nicht mehr, dann hol dir bitte ärztliche oder psychotherapeutische Hilfe. Depressionen und Angststörungen sind gut behandelbar.
 
-#### 4. **Baldrian (Valeriana officinalis)**
+Wenn du an Suizid denkst oder in einer akuten Krise bist: Die Telefonseelsorge erreichst du in Österreich rund um die Uhr kostenlos unter 142. Bei Lebensgefahr ruf die Rettung unter 144.
 
-Baldrianwurzel ist eine bekannte Heilpflanze, die oft zur **Förderung des Schlafes** und zur Linderung von **Angstzuständen** eingesetzt wird. Baldriantee wirkt beruhigend und kann bei Nervosität und Reizbarkeit helfen. In Kombination mit Melisse oder Hopfen ist er besonders effektiv.
+Gutes Essen ist Fürsorge für dich selbst. Es muss nicht alles tragen.
 
-#### 5. **Passionsblume (Passiflora incarnata)**
-
-Die Passionsblume wird traditionell bei **Unruhe**, **Angstzuständen** und Schlaflosigkeit verwendet. Sie wirkt leicht beruhigend und kann die Schlafqualität verbessern, ohne müde zu machen. Passionsblumentee ist besonders sanft und wird oft für eine langfristige Anwendung empfohlen.
-
-#### 6. **Kamille (Matricaria chamomilla)**
-
-Kamillentee ist für seine **entzündungshemmenden** und beruhigenden Eigenschaften bekannt. Er wird oft zur Linderung von Magenbeschwerden eingesetzt, die durch Stress verursacht werden, und wirkt gleichzeitig beruhigend auf das Nervensystem.
-
-#### 7. **Schafgarbe (Achillea millefolium)**
-
-Schafgarbe wird traditionell verwendet, um die **Nerven zu stärken** und die Verdauung zu beruhigen. Der Tee hat eine milde entspannende Wirkung und kann bei **leichten Angstzuständen** und nervöser Anspannung hilfreich sein.
-
-#### 8. **Hopfen (Humulus lupulus)**
-
-Hopfen ist ein weiteres beruhigendes Kraut, das oft in Kombination mit Baldrian verwendet wird. Er fördert den **Schlaf** und hilft bei **innerer Unruhe** und Anspannung. Hopfentee hat einen leicht bitteren Geschmack, der jedoch sehr entspannend wirkt.
-
-#### 9. **Gänsefingerkraut (Potentilla anserina)**
-
-Gänsefingerkraut wird traditionell zur Linderung von **nervösen Magenbeschwerden** verwendet und hat eine beruhigende Wirkung auf das Verdauungssystem. Der Tee kann helfen, **Stress** abzubauen und die allgemeine Entspannung zu fördern.
-
-#### Fazit:
-
-Wildkräuter und Tees bieten eine sanfte und natürliche Möglichkeit, **Stress abzubauen**, die **Nerven zu beruhigen** und die **Schlafqualität** zu verbessern. Die meisten dieser Kräuter sind leicht erhältlich und lassen sich gut in den Alltag integrieren, um das allgemeine Wohlbefinden zu fördern.
-
----
-
-### Darmgesundheit und Psyche
-
-Der **Darm** und die **Darmflora** (auch **Mikrobiom** genannt) spielen eine zentrale Rolle für die **geistige Gesundheit** und sind eng mit psychischen Störungen wie Depressionen, Angstzuständen und Stress verbunden. Dieser Zusammenhang wird oft als **Darm-Hirn-Achse** bezeichnet, ein bidirektionales Kommunikationssystem zwischen dem zentralen Nervensystem und dem Darm.
-
-#### 1. **Darm-Hirn-Achse**
-
-Der Darm und das Gehirn kommunizieren über das **nervöse System** (vor allem über den Vagusnerv), das **Hormonsystem** und das **Immunsystem** miteinander. Eine gesunde Darmflora kann die Freisetzung von **Neurotransmittern** wie Serotonin und GABA beeinflussen, die beide entscheidend für die Regulierung der Stimmung sind. Tatsächlich werden etwa **90 % des Serotonins** im Darm produziert.
-
-#### 2. **Einfluss der Darmbakterien auf die Psyche**
-
-Verschiedene Studien haben gezeigt, dass ein Ungleichgewicht der Darmflora, bekannt als **Dysbiose**, mit **Depressionen**, **Angstzuständen** und sogar **autistischen Spektrumsstörungen** verbunden ist. Bestimmte Bakterienarten können die Produktion von Entzündungsstoffen fördern, die ins Gehirn gelangen und dort psychische Symptome verursachen können. Im Gegensatz dazu fördern gesunde Bakterien die Produktion von **kurzkettigen Fettsäuren** (wie Butyrat), die entzündungshemmend wirken und die **Blut-Hirn-Schranke** schützen.
-
-#### 3. **Entzündungshemmende Wirkung**
-
-Eine gesunde Darmflora trägt dazu bei, **chronische Entzündungen** zu reduzieren, die eine Rolle bei der Entstehung von Depressionen spielen. Entzündungen im Körper können zu einer Überaktivität des **Hypothalamus-Hypophysen-Nebennieren-Achse** (HPA-Achse) führen, die die Freisetzung von Stresshormonen wie Cortisol erhöht und somit das Risiko für Depressionen steigert.
-
-#### 4. **Probiotika und Psychobiotika**
-
-**Probiotische Nahrungsergänzungsmittel**, auch **Psychobiotika** genannt, können dabei helfen, die Zusammensetzung der Darmflora zu verbessern. Metaanalysen randomisierter Studien (zuletzt BMC Psychiatry 2025) berichten, dass bestimmte Probiotika depressive und ängstliche Beschwerden zusätzlich zur üblichen Behandlung lindern können; die Studien sind allerdings klein und sehr unterschiedlich, welche Stämme in welcher Dosis helfen, ist noch offen. Beispielsweise haben Bakterien der Gattung **Lactobacillus** und **Bifidobacterium** positive Effekte auf die Stimmung gezeigt.
-
-#### 5. **Ernährung und Darmflora**
-
-Die Zusammensetzung der Darmflora wird stark durch die **Ernährung** beeinflusst. Eine ballaststoffreiche Ernährung mit viel Obst, Gemüse und Vollkorn fördert das Wachstum nützlicher Darmbakterien, während eine zucker- und fettreiche Ernährung das Risiko für Dysbiose erhöht. **Fermentierte Lebensmittel** wie Joghurt, Kefir und Sauerkraut unterstützen ebenfalls eine gesunde Darmflora.
-
-#### Fazit:
-
-Der Darm spielt eine zentrale Rolle in der Regulierung der geistigen Gesundheit. Eine gesunde Darmflora kann nicht nur körperliche, sondern auch psychische Gesundheit fördern. **Probiotika**, **präbiotische Ballaststoffe** und eine ausgewogene Ernährung sind daher wichtige Faktoren, um die Darm-Hirn-Achse zu unterstützen und psychische Symptome wie Depressionen zu lindern.
-
----
-
-### **Methylenblau: kein Mittel zur Selbstbehandlung**
-
-Methylenblau ist ein Arzneistoff, der in der Medizin etwa bei bestimmten Vergiftungen eingesetzt wird. In sozialen Medien wird er zunehmend als „natürliches“ Mittel gegen Depression beworben. Dazu gehört eine klare Einordnung:
-
-- **Studienlage:** Es gibt nur wenige kleine Studien, vor allem bei Menschen mit bipolarer Störung, die bereits Medikamente nahmen. In der bekanntesten Studie (Alda u. a. 2017, British Journal of Psychiatry, 37 Teilnehmende) diente die niedrige Dosis von 15 mg täglich als Vergleich („Placebo“); eine Besserung von Depression und Angst zeigte sich unter der höheren Dosis von 195 mg täglich. Für Depressionen allgemein ist Methylenblau nicht zugelassen und nicht ausreichend geprüft.
-- **Sicherheit:** Methylenblau hemmt das Enzym Monoaminoxidase A. Zusammen mit vielen Antidepressiva (SSRI, SNRI und andere) kann es ein lebensgefährliches Serotonin-Syndrom auslösen; die US-Arzneimittelbehörde FDA hat 2011 ausdrücklich davor gewarnt. Bei einem angeborenen Enzymmangel (G6PD-Mangel) kann es rote Blutkörperchen zerstören, in der Schwangerschaft ist es nicht geeignet.
-
-Methylenblau gehört deshalb ausschließlich in ärztliche Hände. Wer unter einer Depression leidet, die auf bisherige Behandlungen nicht anspricht, findet in psychiatrischen Fachambulanzen und bei Fachärztinnen und Fachärzten für Psychiatrie geprüfte Behandlungsmöglichkeiten.
-
-**Quellen zur Einordnung:** Appleton u. a. (2021), Cochrane Review CD004692 · Okereke u. a. (2020), JAMA 324(5) · Linde u. a. (2008), Cochrane Review CD000448 · Swardfager u. a. (2013), Biological Psychiatry 74(12) · Aron u. a. (2025), Nature 645 · Alda u. a. (2017), British Journal of Psychiatry 210(1) · FDA Drug Safety Communication (2011) zu Methylenblau und serotonergen Medikamenten.
-
----
-
-**Disclaimer:** Die in diesem Artikel enthaltenen Informationen dienen ausschließlich zu Bildungszwecken und stellen **keine medizinischen Ratschläge** oder **Heilaussagen** dar. Sie sollen keine ärztliche Diagnose, Beratung oder Behandlung ersetzen. Die genannten Lebensmittel, Nährstoffe und Kräuter können das allgemeine Wohlbefinden unterstützen, ersetzen jedoch **keine professionelle medizinische Behandlung**. Bei gesundheitlichen Beschwerden oder Erkrankungen, insbesondere psychischen Störungen wie Depressionen oder Angstzuständen, wird dringend empfohlen, sich an einen Arzt oder Ernährungsberater zu wenden.
-
-Die Wirkung von Lebensmitteln und Nährstoffen kann individuell unterschiedlich sein. Konsultieren Sie vor der Einnahme von Nahrungsergänzungsmitteln oder der Anwendung alternativer Heilmittel immer einen Arzt, um mögliche **Nebenwirkungen oder Wechselwirkungen** mit anderen Medikamenten zu vermeiden.
-
-> Wenn du selbst gerade an Suizid denkst oder in einer akuten Krise bist: Die Telefonseelsorge ist unter 142 kostenlos, anonym und rund um die Uhr erreichbar.
+*Dieser Artikel dient der Information. Er ersetzt keine ärztliche Diagnose, Beratung oder Behandlung. Sprich mit deiner Ärztin, deinem Arzt oder der Apotheke, bevor du Nahrungsergänzungsmittel oder pflanzliche Arzneimittel einnimmst, besonders wenn du Medikamente nimmst, schwanger bist oder stillst.*

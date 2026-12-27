@@ -3,34 +3,68 @@ title: "Z61 - Umgang mit familiären Konflikten"
 category: "LSB Praxis"
 tags: ["Coaching", "Lebensberatung", "Z-Diagnosen", "Familienberatung", "Konfliktbewältigung", "Selbstwertgefühl", "familiäre Konflikte", "Z61", "negative Kindheitserfahrungen", "Versöhnung", "Aufarbeitung der Vergangenheit"]
 originalUrl: "https://www.counselorakademie.com/post/z61-umgang-mit-familiären-konflikten"
-readingTime: "2 Min."
+readingTime: "3 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_877f2148f9f148eb90e33bca97a00cb6~mv2.webp"
-excerpt: "Negative Kindheitserfahrungen wie andauernde familiäre Streitigkeiten prägen oft das ganze Leben. Erfahre, wie Lebensberater Menschen helfen"
-metaDescription: "Negative Kindheitserfahrungen wie andauernde familiäre Streitigkeiten prägen oft das ganze Leben. Erfahre, wie Lebensberater Menschen helfen"
+excerpt: "Was andauernder Streit in der Kindheit bewirken kann, was die Forschung wirklich zeigt und wie Lebensberatung Erwachsene gut begleitet."
+metaDescription: "Was andauernder Streit in der Kindheit bewirken kann, was die Forschung wirklich zeigt und wie Lebensberatung Erwachsene gut begleitet."
 publishDate: "2024-10-09T12:12:53.570Z"
 ---
 
-**Wie Lebensberater bei negativen Kindheitserfahrungen helfen können: Umgang mit familiären Konflikten**
+**Streit zu Hause kennt fast jede Familie. Wenn er über Jahre nicht aufhört, kann das lange nachwirken.** Dieser Beitrag zeigt, was die Forschung dazu weiß, wie du als Lebens- und Sozialberaterin oder Lebens- und Sozialberater Erwachsene begleiten kannst und wo deine Grenze liegt.
 
-Negative Kindheitserfahrungen können das gesamte spätere Leben stark beeinflussen. Andauernde familiäre Streitigkeiten (Z61.4) sind ein häufiges Problem, das tiefe Spuren im emotionalen und sozialen Leben hinterlassen kann. In diesem Artikel erfährst du, wie du als Lebensberater Menschen unterstützen kannst, die in ihrer Kindheit unter solchen Konflikten gelitten haben und heute noch mit den Auswirkungen zu kämpfen haben.
+#### Zuerst eine Richtigstellung zu Z61
 
-#### **Z61.4 - Andauernde familiäre Streitigkeiten**
+Eine frühere Fassung dieses Beitrags hat andauernden Familienstreit als Z61.4 bezeichnet. Das war falsch. Z61.4 steht im Verzeichnis ICD-10 für den vermuteten sexuellen Missbrauch eines Kindes im engeren Familienkreis. Wer den Code übernommen hat, sollte ihn unbedingt ändern. Je nach Thema passt:
 
-Konflikte in der Familie, insbesondere wenn sie über lange Zeit andauern, können das Selbstwertgefühl, die Beziehungsmuster und die Fähigkeit zur Konfliktbewältigung nachhaltig prägen. Lebensberater können hier wertvolle Hilfe leisten, um diese alten Wunden zu bearbeiten und die Auswirkungen auf das heutige Leben zu mindern:
+- **Z61.8**, sonstige negative Kindheitserlebnisse: wenn es um Streit in der eigenen Kindheit geht
+- **Z63.8**, sonstige Probleme im engeren Familienkreis: wenn die Familie heute streitet
 
-- **Einzelberatung zur Aufarbeitung familiärer Konflikte**: Unterstütze deine Klienten dabei, vergangene familiäre Konflikte zu reflektieren, um zu verstehen, wie diese das heutige Verhalten und Denken beeinflussen. Das Ziel ist, Frieden mit der Vergangenheit zu schließen und neue Perspektiven zu entwickeln.
-- **Workshops zur Verbesserung der Konfliktfähigkeit**: Biete Gruppensitzungen an, in denen Menschen lernen, gesunde Konfliktbewältigungsstrategien zu entwickeln und alte Verhaltensmuster zu durchbrechen.
-- **Coaching zur Stärkung des Selbstwertgefühls**: Andauernde Streitigkeiten in der Kindheit können oft zu einem verminderten Selbstwertgefühl führen. Hilf deinen Klienten, ihr Selbstvertrauen zu stärken und zu lernen, dass sie es verdienen, in harmonischen Beziehungen zu leben.
-- **Familienberatung zur Versöhnung**: Wenn die betroffenen Familienmitglieder bereit sind, kann eine gemeinsame Familienberatung dabei helfen, alte Konflikte aufzuarbeiten und einen neuen Weg des Miteinanders zu finden.
+Z-Codes beschreiben Umstände, keine Krankheiten. Für eine gute Beratung brauchst du keinen Code, und Diagnosen gehören nicht zur Lebens- und Sozialberatung.
 
-#### **Relevanz und Chancen für Lebensberater**
+#### Entscheidend ist, wie gestritten wird
 
-**Familiäre Streitigkeiten** in der Kindheit sind nicht nur eine Belastung für das Kind, sondern haben oft auch weitreichende Folgen im Erwachsenenalter. Menschen, die in einem Umfeld ständiger Konflikte aufgewachsen sind, haben häufig Schwierigkeiten, gesunde Beziehungen zu führen, klare Grenzen zu setzen und konstruktiv mit Konflikten umzugehen. Als Lebensberater kannst du helfen, diese alten Konfliktmuster zu erkennen und zu überwinden.
+Belastend ist vor allem Streit, der immer wiederkehrt, verletzt und ungelöst bleibt. Das gilt auch, wenn die Eltern getrennt leben (Harold und Sellers 2018). Gehen Eltern im Streit fair miteinander um, kann das die Sicherheit eines Kindes sogar stärken (McCoy u. a. 2009).
 
-Es ist wichtig, den Betroffenen zu vermitteln, dass sie nicht die Schuld für die vergangenen Streitigkeiten tragen und dass sie die Möglichkeit haben, ein erfülltes und friedliches Leben zu führen. Durch eine gezielte Arbeit an der Vergangenheit, das Verstehen alter Muster und die Entwicklung neuer Bewältigungsstrategien können Klienten lernen, sich von den negativen Einflüssen ihrer Kindheit zu befreien.
+Viele Kinder suchen den Grund bei sich. In einer Studie mit 298 Kindern fühlten sich jene, die mehr Streit zwischen den Eltern erlebten, später eher bedroht und gaben sich eher selbst die Schuld (Grych u. a. 2003). Darum ist ein Satz in der Beratung so wichtig: Für den Streit der Eltern ist kein Kind verantwortlich.
 
-#### **Fazit**
+#### Was im Erwachsenenalter bleiben kann
 
-Die **Z-Diagnose Z61.4** bietet Lebensberatern viele Ansatzpunkte, um Menschen bei der **Aufarbeitung von familiären Konflikten** zu unterstützen. Indem du deinen Klienten hilfst, die Auswirkungen vergangener Streitigkeiten zu erkennen und zu verarbeiten, ermöglichst du ihnen, alte Lasten loszulassen und eine neue Lebensqualität zu finden. Ein breites Beratungsangebot, das sowohl Einzel- als auch Gruppensettings umfasst, kann dazu beitragen, alte Verletzungen zu heilen und neue Perspektiven zu entwickeln.
+- **Selbstwert:** Das Familienklima der ersten Lebensjahre hängt noch bei jungen Erwachsenen mit dem Selbstwert zusammen. Der Zusammenhang wird mit den Jahren schwächer (Orth 2018).
+- **Partnerschaft:** Junge Erwachsene, deren Eltern viel stritten, gerieten im Durchschnitt selbst eher in Streit. Sie trauten sich auch weniger zu, Konflikte gut zu lösen (Cui u. a. 2008).
 
----
+Das sind Durchschnittswerte, kein Schicksal. Sie beweisen auch keine Ursache: In einer Zwillings- und Geschwisterstudie ließ sich der Zusammenhang zwischen Streit mit den Eltern in der Jugend und Streit in der späteren Partnerschaft durch Erbanlagen erklären (Picci u. a. 2019). Sag deinen Klientinnen und Klienten also nicht voraus, was aus ihrer Kindheit folgt. Frag sie, was sie heute bemerken.
+
+#### Wie du begleiten kannst
+
+- **Das eigene Muster erkennen.** Zum Beispiel: „Was machen Sie, wenn es laut wird? Werden Sie laut, ziehen Sie sich zurück oder wollen Sie sofort schlichten?“
+- **Damals und heute trennen.** Zum Beispiel: „Was ist jetzt gerade wirklich los? Und was kennen Sie von früher?“
+- **Eine Grenze üben.** Zum Beispiel: „Ich möchte das mit dir klären. Aber nicht in diesem Ton. Reden wir in einer halben Stunde weiter.“
+
+Diese Fragen kommen aus der Beratungspraxis. Dass genau sie wirken, ist nicht eigens untersucht. In einer Gruppe lässt sich faires Streiten zusätzlich mit anderen üben.
+
+#### Versöhnung ist keine Pflicht
+
+Ein gemeinsames Gespräch mit der Familie kann guttun, wenn alle es freiwillig wollen und sich dabei sicher fühlen. Gibt es Gewalt oder Angst, ist es nicht der richtige Weg. Auch Abstand kann eine gute Entscheidung sein.
+
+#### Wo deine Grenze liegt
+
+Lebens- und Sozialberatung umfasst in Österreich ausdrücklich auch Familienprobleme. Psychotherapie gehört nicht dazu (§ 119 GewO). Berichtet jemand von Gewalt oder Missbrauch, von wiederkehrenden Erinnerungen, die ihn überwältigen, oder von einer starken seelischen Belastung, dann vertiefe das Erlebte nicht. Verweise an eine Ärztin, einen Arzt oder eine psychotherapeutische Fachperson.
+
+Hilfe in Österreich, rund um die Uhr: Telefonseelsorge 142, Frauenhelpline 0800 222 555, Männernotruf 0800 246 247. Bei akuter Gefahr gilt der Polizeinotruf 133.
+
+#### Eine gute Frage zum Mitnehmen
+
+„Welchen Satz hätten Sie als Kind damals gebraucht?“ Lass Zeit für die Antwort. Vielleicht kann die Person ihn sich heute selbst sagen.
+
+#### Quellen
+
+- ICD-10-WHO, deutsche Fassung, Kapitel XXI, Z55 bis Z65: [klassifikationen.bfarm.de](https://klassifikationen.bfarm.de/icd-10-who/kode-suche/htmlamtl2019/block-z55-z65.htm)
+- Harold und Sellers (2018), Journal of Child Psychology and Psychiatry 59(4), 374–402: [doi.org/10.1111/jcpp.12893](https://doi.org/10.1111/jcpp.12893)
+- McCoy, Cummings und Davies (2009), Journal of Child Psychology and Psychiatry 50(3), 270–279: [doi.org/10.1111/j.1469-7610.2008.01945.x](https://doi.org/10.1111/j.1469-7610.2008.01945.x)
+- Grych, Harold und Miles (2003), Child Development: [doi.org/10.1111/1467-8624.00600](https://doi.org/10.1111/1467-8624.00600)
+- Orth (2018), Journal of Personality and Social Psychology 114(4), 637–655: [doi.org/10.1037/pspp0000143](https://doi.org/10.1037/pspp0000143)
+- Cui, Fincham und Pasley (2008), Personality and Social Psychology Bulletin: [doi.org/10.1177/0146167208319693](https://doi.org/10.1177/0146167208319693)
+- Picci u. a. (2019), Journal of Family Psychology: [doi.org/10.1037/fam0000476](https://doi.org/10.1037/fam0000476)
+- § 119 GewO 1994: [ris.bka.gv.at](https://www.ris.bka.gv.at)
+
+*Fachlich berichtigt am 27. Dezember 2026.*

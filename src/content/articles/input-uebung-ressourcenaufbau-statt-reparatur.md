@@ -12,7 +12,7 @@ publishDate: "2025-04-18T21:01:33.994Z"
 
 #### 🎯 Ziel:
 
-Teilnehmer:innen erkennen, wie Beratung sich von Therapie und von MSC (Mindful Self-Compassion) unterscheidet. Sie üben, Interventionen **nicht als Lösung**, sondern als **Einladung zur inneren Selbstbegegnung** einzusetzen – besonders bei Scham, Wut oder Rückzug. Die Fallarbeit „Ruth“ dient als Reflexionsgrundlage.
+Teilnehmer:innen erkennen, wie Beratung sich von Therapie und von MSC (Mindful Self-Compassion) unterscheidet. Sie üben, Interventionen **nicht als Lösung**, sondern als **Einladung zur inneren Selbstbegegnung** einzusetzen – besonders bei Scham, Wut oder Rückzug. Die Fallarbeit „Renate“ dient als Reflexionsgrundlage.
 
 ### 🧠 **1. Theorieinput (10–15 Min)**
 
@@ -66,15 +66,15 @@ Gruppentraining mit Lehrer:innenhaltung
 
 > *„Du musst nichts verändern – du darfst dich dir zuwenden.“*
 
-### 🎭 **2. Fallarbeit: Ruth – Von der Wut zur Einsamkeit** (10–15 Min)
+### 🎭 **2. Fallarbeit: Renate – Von der Wut zur Einsamkeit** (10–15 Min)
 
-> Ruth (36) berichtet in einem Beratungsgespräch wiederholt von ihrer Wut auf den Partner, der sie „nicht ernst nimmt“. Sie wirkt angespannt, fahrig, sprachlich kontrolliert. Auf die Frage: *„Was passiert, wenn du der Wut Raum gibst?“*…bricht sie in Tränen aus und sagt:*„Ich bin einfach allein. Ich bin immer allein.“*
+> Renate (36) berichtet in einem Beratungsgespräch wiederholt von ihrer Wut auf den Partner, der sie „nicht ernst nimmt“. Sie wirkt angespannt, fahrig, sprachlich kontrolliert. Auf die Frage: *„Was passiert, wenn du der Wut Raum gibst?“*…bricht sie in Tränen aus und sagt:*„Ich bin einfach allein. Ich bin immer allein.“*
 
 #### 📌 Beobachtung:
 
 - Wut war ein **Schutzmantel** für verletzliche Bindungswunden
 - Intervention war kein „Zugriff“, sondern **achtsame Einladung**: „Was passiert, wenn…?“
-- Ruth konnte in Verbindung bleiben – ohne retraumatisiert zu werden
+- Renate konnte in Verbindung bleiben – ohne retraumatisiert zu werden
 
 ### 💡 **3. Übung: Unerfüllte Bedürfnisse erkennen & annehmen**
 

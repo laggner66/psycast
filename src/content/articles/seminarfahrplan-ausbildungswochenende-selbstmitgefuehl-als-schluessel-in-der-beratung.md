@@ -54,7 +54,7 @@ Teilnehmende lernen, Selbstmitgefühl als innere Haltung, Beziehungsgestaltung u
 
 #### 14:30 – 15:30 | **Inquiry als Methode: Zuhören mit dem Körper**
 
-- Praxisbeispiel Noor – Analyse & Diskussion
+- Praxisbeispiel Samira – Analyse & Diskussion
 - Was ist Inquiry? Wann ist es Beratung – wann nicht?
 - **Mini-Übung**: Mitfühlendes Zuhören in Dreiergruppen
 
@@ -79,7 +79,7 @@ Teilnehmende lernen, Selbstmitgefühl als innere Haltung, Beziehungsgestaltung u
 
 - Scham als Beziehungserfahrung (Definition, Ursprung, Symptome)
 - Warum Selbstmitgefühl ein Antidot gegen Scham ist
-- **Gruppenarbeit**: Fallbeispiel Luke – Was macht die Intervention so wirksam?
+- **Gruppenarbeit**: Fallbeispiel Tobias – Was macht die Intervention so wirksam?
 
 #### 11:00 – 11:30 | **Pause**
 
@@ -95,7 +95,7 @@ Teilnehmende lernen, Selbstmitgefühl als innere Haltung, Beziehungsgestaltung u
 
 - Unterschied Therapie – Beratung – MSC
 - Interventionen sanft einführen, ohne Überforderung
-- Fallarbeit Ruth: Von der Wut zur Einsamkeit
+- Fallarbeit Renate: Von der Wut zur Einsamkeit
 - Übung: Unerfüllte Bedürfnisse erkennen & annehmen
 
 #### 15:30 – 16:00 | **Pause**
