@@ -10,7 +10,7 @@ metaDescription: "🧭 Ziel der Einheit: Teilnehmer:innen verstehen die Dynamik 
 publishDate: "2025-04-18T20:50:24.796Z"
 ---
 
-🧭 **Ziel der Einheit:**Teilnehmer:innen verstehen die Dynamik von Scham als Beziehungsreaktion und erkennen, wie Selbstmitgefühl als Gegengewicht (Antidot) wirkt. Sie reflektieren die Wirksamkeit achtsamer Begleitung anhand des Fallbeispiels LUKE.
+🧭 **Ziel der Einheit:**Teilnehmer:innen verstehen die Dynamik von Scham als Beziehungsreaktion und erkennen, wie Selbstmitgefühl als Gegengewicht (Antidot) wirkt. Sie reflektieren die Wirksamkeit achtsamer Begleitung anhand des Fallbeispiels TOBIAS.
 
 ### 🟣 **1. Scham als Beziehungserfahrung**
 
@@ -66,9 +66,9 @@ Ich verurteile mich.
 
 Ich bin freundlich zu mir.
 
-### 🧩 **3. Gruppenarbeit: Fallbeispiel LUKE – Was macht die Intervention so wirksam?**
+### 🧩 **3. Gruppenarbeit: Fallbeispiel TOBIAS – Was macht die Intervention so wirksam?**
 
-> Luke: *„Ich kann diesen Satz nicht sagen. Das fühlt sich falsch an.“*
+> Tobias: *„Ich kann diesen Satz nicht sagen. Das fühlt sich falsch an.“*
 
 #### 📚 Aufgabe für Kleingruppen (3–4 Personen):
 

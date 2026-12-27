@@ -320,15 +320,15 @@ Inquiry ist eine Methode des mitfühlenden, absichtslosen Erforschens von innere
 
 Inquiry ist besonders wirksam, wenn Mitgefühl nicht „machbar“ ist – sondern sich behutsam entwickeln darf.
 
-#### 📚 19. Fallarbeit & Supervision (inkl. Luke, Ruth u. a.)
+#### 📚 19. Fallarbeit & Supervision (inkl. Tobias, Renate u. a.)
 
-**Fall Luke – Widerstand gegen Selbstmitgefühl**
+**Fall Tobias – Widerstand gegen Selbstmitgefühl**
 
 > „Ich kann den Satz ‚Ich bin für mich da‘ nicht sagen – das fühlt sich falsch an.“
 
 Hier zeigte sich ein klassischer Backdraft-Prozess: Freundlichkeit öffnete alte Schamwunden. Die Begleitung war wirksam, weil sie nicht drängte, sondern Raum hielt: *„Dann spür nur, was es mit dir macht – du musst nichts sagen.“*
 
-**Fall Ruth – Wut als Schutz der Einsamkeit**
+**Fall Renate – Wut als Schutz der Einsamkeit**
 
 > Ihre Wut über den Partner verbarg eine tiefe Einsamkeit. Erst durch mitfühlendes Fragen: *„Was passiert, wenn du die Wut nicht zurückdrückst?“* kam sie in Kontakt mit ihrem Bedürfnis nach Zugehörigkeit.
 

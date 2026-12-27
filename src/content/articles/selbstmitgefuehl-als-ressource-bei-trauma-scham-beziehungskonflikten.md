@@ -57,11 +57,11 @@ Selbstmitgefühls-Modus
 
 > *„Backdraft ist kein Rückschritt – es ist ein Tor zur Heilung.“*
 
-### 🎭 **2. Fallbeispiel LUKE – kommentierte Analyse**
+### 🎭 **2. Fallbeispiel TOBIAS – kommentierte Analyse**
 
 #### 🧍 **Ausgangssituation:**
 
-Luke (27), Student, schildert in der Übung zur Selbstmitgefühlspause plötzlich einen starken inneren Widerstand:
+Tobias (27), Student, schildert in der Übung zur Selbstmitgefühlspause plötzlich einen starken inneren Widerstand:
 
 > „Ich kann diesen Satz nicht sagen: ‚Möge ich freundlich mit mir sein.‘ – Das fühlt sich falsch an.“
 
@@ -75,7 +75,7 @@ Luke (27), Student, schildert in der Übung zur Selbstmitgefühlspause plötzlic
 - Einladung zum Körperkontakt: „Spürst du die Hand auf deinem Herzen?“
 - Validierung: „Es ist okay, wenn du das noch nicht sagen kannst. Es ist okay, dass es gerade schwer ist.“
 
-> Wirkung: Luke konnte im Reflexionskreis sagen:*„Ich habe heute gespürt, dass dieser Widerstand Teil von mir ist – aber nicht mein Feind.“*
+> Wirkung: Tobias konnte im Reflexionskreis sagen:*„Ich habe heute gespürt, dass dieser Widerstand Teil von mir ist – aber nicht mein Feind.“*
 
 ### 🧾 **3. Flipchart-Vorschlag: Backdraft & Scham**
 
