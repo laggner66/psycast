@@ -51,7 +51,7 @@ Menschen, die unter F62.0 leiden, beschreiben oft:
 
 ### 🧩 Fallbeispiel: Melanie M. (33)
 
-Stefanie war vier Jahre in einer Beziehung, die von Manipulation, emotionalem Missbrauch und sozialer Isolation geprägt war. Nach der Trennung funktionierte sie nach außen: Job, Freundeskreis, Hobbies. Doch innerlich blieb ein Gefühl von Fremdheit.
+Melanie war vier Jahre in einer Beziehung, die von Manipulation, emotionalem Missbrauch und sozialer Isolation geprägt war. Nach der Trennung funktionierte sie nach außen: Job, Freundeskreis, Hobbies. Doch innerlich blieb ein Gefühl von Fremdheit.
 
 Sie beschreibt:
 

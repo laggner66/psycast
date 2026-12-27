@@ -41,7 +41,3 @@ Ihr Fall zeigt eindrücklich, wie eng Körper und Psyche zusammenwirken – und 
 **5. Umgang mit Medikamenten und Nebenwirkungen**
 
 > *„Eigentlich will ich es nicht nehmen. Ich versuche es hinauszuzögern.“—> Ausdruck ambivalenter Haltung zur medikamentösen Behandlung – Thema für motivationales Interviewing.*
-
-#### **Fokus-Keyword**
-
-Depression nach Hormonbehandlung
