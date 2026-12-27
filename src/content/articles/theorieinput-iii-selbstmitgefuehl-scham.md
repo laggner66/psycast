@@ -14,7 +14,7 @@ publishDate: "2025-04-18T20:50:24.796Z"
 
 ### 🟣 **1. Scham als Beziehungserfahrung**
 
-> *„Scham ist die Angst, nicht zugehörig zu sein.“*— Brené Brown
+> *Scham ist die Angst vor dem Verlust von Verbindung.* (sinngemäß nach [Brené Brown](https://www.npr.org/transcripts/174033560))
 
 #### 📘 **Definition:**
 
@@ -44,9 +44,9 @@ Scham ist ein **sozial-emotionaler Affekt**, der entsteht, wenn wir glauben, **n
 
 #### 🎯 **Wie wirkt Selbstmitgefühl?**
 
-- Es **unterbricht den Teufelskreis der Selbstverurteilung**.
-- Es **schafft eine innere, mitfühlende Resonanz**, die häufig in früher Kindheit fehlte.
-- Es **stellt Verbindung her**, wo Scham Trennung erzeugt.
+- Es kann den Kreislauf der Selbstverurteilung unterbrechen.
+- Es kann eine freundliche innere Stimme stärken, die manche als Kind vermisst haben.
+- Es kann Verbindung herstellen, wo Scham trennt.
 
 #### 🔁 **Neff's Modell als Gegenspieler zur Scham:**
 
@@ -100,4 +100,8 @@ Mögliche Erkenntnisse:
 
 #### 💬 Abschlusszitat zur Integration:
 
-> *„Scham stirbt im Licht liebevoller Aufmerksamkeit.“*— frei nach Carl Rogers
+> *„Scham stirbt im Licht liebevoller Aufmerksamkeit.“*
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

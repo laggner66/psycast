@@ -4,15 +4,14 @@ category: "Selbstmitgefühl"
 tags: []
 originalUrl: "https://www.counselorakademie.com/post/selbstmitgefühl-als-ressource-bei-trauma-scham-beziehungskonflikten"
 readingTime: "2 Min."
-heroImage: "https://static.wixstatic.com/media/b5ee16_d6738ca9636545ad838043e76d9045bd~mv2.png"
-excerpt: "Scham – die versteckte Wunde „Scham ist die schmerzhafteste Form von Trennung.“ — Brené Brown Scham entsteht im Beziehungskontext – meist..."
-metaDescription: "Scham – die versteckte Wunde „Scham ist die schmerzhafteste Form von Trennung.“ — Brené Brown Scham entsteht im Beziehungskontext – meist..."
+excerpt: "Scham – die versteckte Wunde Scham entsteht im Beziehungskontext – meist..."
+metaDescription: "Scham – die versteckte Wunde Scham entsteht im Beziehungskontext – meist..."
 publishDate: "2025-04-18T20:39:38.747Z"
 ---
 
 #### **Scham – die versteckte Wunde**
 
-> *„Scham ist die schmerzhafteste Form von Trennung.“*— Brené Brown
+Brené Brown beschreibt Scham als schmerzhaftes Gefühl, fehlerhaft und deshalb der Liebe und Zugehörigkeit nicht wert zu sein ([Quelle](https://greatergood.berkeley.edu/article/item/how_to_listen_to_pain)).
 
 - Scham entsteht im Beziehungskontext – meist in Momenten, in denen wir das Gefühl hatten, **nicht richtig, nicht genügend oder zu viel zu sein.**
 - Scham führt oft zu **innerem Rückzug, Erstarrung, Selbstkritik oder Dissoziation**.
@@ -36,8 +35,6 @@ Selbstmitgefühls-Modus
 
 „Ich kann mich mir selbst zuwenden.“
 
-> *„Der Schlüssel zu echter Transformation liegt darin, mit dem inneren Schmerz befreundet zu sein.“*— Christopher Germer
-
 #### 🌊 **Backdraft verstehen & begleiten**
 
 - **Definition:** Wenn wir beginnen, freundlich zu uns zu sein, können sich alte Verletzungen wieder melden – vergleichbar mit einem Luftzug, der beim Öffnen einer Tür ein verborgenes Feuer entfacht.
@@ -51,11 +48,11 @@ Selbstmitgefühls-Modus
 **Begleitung im Seminar / in der Beratung:**
 
 - Erklären, dass dies **normal** ist
-- Übung abbrechen oder in kleinen Dosen weiterführen
-- Körperliche Erdung (Hand auf Herz, Atem)
+- Übung beenden. Später nur weitermachen, wenn die Person das selbst möchte
+- Orientierung im Raum: Augen öffnen, Füße am Boden spüren, drei Dinge benennen
 - Nachbesprechung mit Reflexion
 
-> *„Backdraft ist kein Rückschritt – es ist ein Tor zur Heilung.“*
+> *Backdraft ist kein Versagen. Er ist ein Zeichen, langsamer zu werden.*
 
 ### 🎭 **2. Fallbeispiel TOBIAS – kommentierte Analyse**
 
@@ -65,15 +62,17 @@ Tobias (27), Student, schildert in der Übung zur Selbstmitgefühlspause plötzl
 
 > „Ich kann diesen Satz nicht sagen: ‚Möge ich freundlich mit mir sein.‘ – Das fühlt sich falsch an.“
 
-#### 🩺 **Analyse (therapeutisch und ausbildungsbezogen):**
+#### 🩺 **Analyse für die Ausbildung:**
 
 - **Backdraft-Anzeichen:** emotionale Abwehr, Spannung im Körper, kognitive Blockade
-- **Ursprung:** frühere emotionale Vernachlässigung → „Ich darf keine Bedürfnisse haben.“
+- **Mögliche Deutung:** Bedürfnisse zu zeigen war früher nicht sicher. Ob das stimmt, weiß nur Tobias.
 - **Begleitung durch Trainer:in:**
 
 - Spiegeln ohne zu interpretieren
 - Einladung zum Körperkontakt: „Spürst du die Hand auf deinem Herzen?“
 - Validierung: „Es ist okay, wenn du das noch nicht sagen kannst. Es ist okay, dass es gerade schwer ist.“
+
+**Anmerkung (Dezember 2026):** Bei starken Reaktionen ist Berührung nicht die erste Wahl, sie kann belasten. Besser ist es, die Übung zu beenden, die Augen offen zu lassen und die Füße am Boden zu spüren.
 
 > Wirkung: Tobias konnte im Reflexionskreis sagen:*„Ich habe heute gespürt, dass dieser Widerstand Teil von mir ist – aber nicht mein Feind.“*
 
@@ -93,10 +92,14 @@ Tobias (27), Student, schildert in der Übung zur Selbstmitgefühlspause plötzl
 🔷 Rechte Seite: **Was hilft?**
 
 - Atem „Ein für mich – aus für dich“
-- Erdung: Hand auf Herz
+- Erdung: Füße am Boden, Blick in den Raum
 - Sätze wie: „Auch das gehört dazu.“
 - Nicht alleine damit bleiben
 
 🟢 Zitat unten:
 
 > *„Wo Scham war, darf heute Mitgefühl entstehen.“*
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

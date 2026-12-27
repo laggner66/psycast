@@ -28,7 +28,7 @@ Wirkung
 
 Ich nehme meine Verletzlichkeit wahr und begegne mir mit Milde.
 
-Reguliert Emotionen, stärkt Bindung und Resilienz.
+Kann helfen, mit Gefühlen umzugehen. Geht mit mehr Wohlbefinden einher.
 
 **Selbstmitleid**
 
@@ -63,5 +63,7 @@ Verhindert Verletzlichkeit & Beziehungstiefe.
 ### 🎯 Anwendung in der Lebensberatung
 
 - **Ressourcenaufbau:** Selbstmitgefühl wirkt regulierend und stabilisierend in emotional belastenden Situationen.
-- **Beziehungskompetenz:** Wer mit sich selbst mitfühlend umgeht, kann auch anderen präsenter und weniger urteilend begegnen.
-- **Grenzarbeit:** Selbstmitgefühl schützt vor Helfersyndrom, Überforderung und Empathiemüdigkeit.
+- **Beziehungskompetenz:** Wer freundlich mit sich umgeht, dem kann es auch mit anderen leichter fallen. Automatisch geschieht das nicht.
+- **Grenzarbeit:** Selbstmitgefühl kann helfen, eigene Grenzen früher zu bemerken. Pausen, Supervision und vertretbare Arbeitsmengen ersetzt es nicht.
+
+*Fachlich überarbeitet am 27. Dezember 2026.*

@@ -26,11 +26,11 @@ Diese Haltung basiert auf einer tiefen Einsicht:
 
 Es ist ein radikaler Perspektivwechsel – besonders in einer Kultur, die Selbstoptimierung, Leistung und „Funktionieren“ über alles stellt. Viele Menschen glauben unbewusst: *„Nur wenn ich hart genug mit mir bin, werde ich stark genug sein.“*
 
-Tatsächlich zeigen Forschung und Praxis das Gegenteil: **Mitfühlende Selbstbeziehung fördert Resilienz, Selbstregulation und psychische Gesundheit.**
+Die Forschung stützt das nicht: Menschen, die freundlich mit sich umgehen, berichten im Durchschnitt mehr Wohlbefinden ([Zessin u. a. 2015](https://doi.org/10.1111/aphw.12051)). Übungsprogramme wirken klein bis mittel ([Han und Kim 2023](https://doi.org/10.1007/s12671-023-02148-x)).
 
 Selbstmitgefühl ist nicht gleichzusetzen mit Selbstmitleid oder Nachsicht. Es ist keine sentimentale Haltung, sondern ein bewusster, aktiver Umgang mit dem eigenen Schmerz, den eigenen Grenzen und dem Menschsein an sich.
 
-> *„Selbstmitgefühl ist die Kunst, mit sich selbst so in Beziehung zu treten, wie ein guter Freund es tun würde.“*— Kristin Neff
+Selbstmitgefühl heißt, sich selbst so zu begegnen, wie ein guter Freund es tun würde.
 
 #### ⚡️ 2. Missverständnisse & Mythen
 
@@ -39,7 +39,7 @@ Trotz der wachsenden Popularität des Begriffs gibt es viele Missverständnisse 
 - **Selbstmitgefühl ist schwach.** Tatsächlich erfordert es Mut, sich ehrlich dem zuzuwenden, was weh tut. Der automatische Reflex ist Vermeidung oder Abwehr.
 - **Selbstmitgefühl ist egoistisch.** Studien deuten darauf hin, dass Selbstmitgefühl bei vielen Erwachsenen mit etwas mehr Mitgefühl für andere einhergeht – bei Studierenden zeigte sich dieser Zusammenhang allerdings nicht (Neff & Pommier 2013).
 - **Selbstmitgefühl ist gleich Selbstmitleid.** Im Gegenteil: Selbstmitleid ist oft isolierend und passiv. Selbstmitgefühl schafft Verbindung und Handlungsfähigkeit.
-- **Es macht bequem oder faul.** Tatsächlich steigert Selbstmitgefühl die Motivation, weil der Antrieb nicht aus Angst, sondern aus Fürsorge entsteht.
+- **Es macht bequem oder faul.** In vier Experimenten wollten sich Menschen nach einem Fehler eher verbessern, wenn sie freundlich mit sich umgingen ([Breines und Chen 2012](https://doi.org/10.1177/0146167212445599)).
 
 Diese Mythen zu entkräften, ist ein wichtiger erster Schritt, um Selbstmitgefühl im eigenen Leben überhaupt zuzulassen.
 
@@ -73,7 +73,7 @@ Ein achtsamer Mensch kann seine innere Not erkennen, ohne etwas dagegen zu tun. 
 
 > Achtsamkeit sagt: *„Da ist Schmerz.“* Selbstmitgefühl sagt: *„Ich bin für mich da, während Schmerz da ist.“*
 
-Diese Kombination – bewusst & zugewandt – ist der therapeutisch wirksamste Ansatz zur emotionalen Selbstregulation.
+Beides ergänzt sich: Achtsamkeit bemerkt den Schmerz, Selbstmitgefühl wendet sich dem Menschen zu, der ihn hat.
 
 #### ☯️ 5. Yin & Yang: Die zwei Kräfte des Selbstmitgefühls
 
@@ -101,7 +101,7 @@ Diese Balance zu finden, ist ein Prozess. In der Praxis zeigt sich oft: Manche M
 
 #### 🧠 6. Selbstmitgefühl & Bindung – Wie frühe Erfahrungen wirken
 
-Unsere Fähigkeit, mit uns selbst mitfühlend umzugehen, wurzelt in unseren frühkindlichen Bindungserfahrungen. Wurden wir als Kinder gesehen, gehalten, getröstet? Oder mussten wir stark sein, funktionieren, uns anpassen?
+Wie wir mit uns umgehen, hängt auch mit frühen Beziehungen zusammen. Festgelegt ist damit niemand. Wurden wir als Kinder gesehen, gehalten, getröstet? Oder mussten wir stark sein, funktionieren, uns anpassen?
 
 Kinder lernen über die Spiegelung ihrer Bezugspersonen, wie mit Emotionen umgegangen wird. Ein Kind, das mit seinem Kummer liebevoll gehalten wird, verinnerlicht: *„Ich bin mit meinen Gefühlen in Ordnung.“* Ein Kind, das abgewertet, ignoriert oder beschämt wird, lernt: *„Ich bin falsch, wenn ich traurig bin.“*
 
@@ -115,7 +115,7 @@ Diese inneren Muster prägen unseren späteren Umgang mit Schmerz, Fehlern, Krit
 
 #### 🧨 7. Scham, Selbstkritik und Backdraft
 
-> *„Scham ist das Gefühl, menschlich falsch zu sein.“* — Brené Brown
+Brené Brown beschreibt Scham als schmerzhaftes Gefühl, fehlerhaft und deshalb der Liebe und Zugehörigkeit nicht wert zu sein ([Quelle](https://greatergood.berkeley.edu/article/item/how_to_listen_to_pain)).
 
 Scham ist eines der intensivsten und zerstörerischsten Gefühle. Sie entsteht meist im sozialen Kontext: wenn wir glauben, den Erwartungen nicht zu genügen, „zu viel“ oder „nicht genug“ zu sein.
 
@@ -129,11 +129,11 @@ Selbstmitgefühl wirkt wie ein Gegengift zur Scham – **aber**: Wenn sich die T
 
 **Was hilft?**
 
-- Wissen vermitteln: *„Das ist normal.“*
+- Wissen vermitteln: „Das kommt vor. Wir können jederzeit aufhören.“
 - Körperliche Selbstfürsorge aktivieren (Atmung, Erdung, Haltung)
 - Sanfte Sprache: *„Nur so weit, wie es für dich heute stimmig ist.“*
 
-Backdraft zeigt nicht, dass jemand „versagt“, sondern dass **eine verletzte innere Struktur gesehen wird.** Es ist der Punkt, an dem Heilung beginnt.
+Backdraft zeigt nicht, dass jemand „versagt“, sondern dass **eine verletzte innere Struktur gesehen wird.** Es ist der Punkt, an dem es langsamer weitergehen sollte.
 
 #### 🔁 8. Selbstmitgefühl vs. Selbstwert – Ein neuer Umgang mit Scheitern
 
@@ -159,19 +159,11 @@ Schwankend (Erfolg/Misserfolg)
 
 Stabil (auf Menschlichkeit gegründet)
 
-Diese Haltung reduziert die Angst vor Fehlern – und damit auch Prüfungsangst, Versagensdruck und chronische Überforderung.
+Diese Haltung kann den Druck nach Fehlern mildern.
 
 #### 🧬 9. Neurobiologische Grundlagen
 
 Nach dem Modell von Paul Gilbert spricht Selbstkritik eher unser Bedrohungs- und Alarmsystem an; in einer Bildgebungsstudie war Selbstkritik mit Hirnregionen verbunden, die bei Fehlerverarbeitung und Verhaltenshemmung aktiv sind (Longe u. a. 2010). Selbstmitgefühl soll nach Gilberts Modell das Beruhigungs- und Fürsorgesystem ansprechen; in einer Bildgebungsstudie war freundliche Selbstberuhigung mit Regionen verbunden, die auch beim Mitgefühl mit anderen beteiligt sind (Longe u. a. 2010) – die genauen biologischen Abläufe sind aber noch nicht geklärt.
-
-**Zentrale Neurotransmitter:**
-
-- **Cortisol** – bei Selbstkritik, Angst, Abwertung
-- **Oxytocin** – bei Berührung, Verbundenheit, Selbstmitgefühl
-- **Dopamin** – bei motivierender, freudvoller Zuwendung
-
-> *„Selbstmitgefühl ist Nervensystemtraining – kein esoterischer Luxus.“*
 
 #### 🩹 10. Selbstmitgefühl und Trauma – Risiken, Chancen, Grenzen
 
@@ -184,7 +176,7 @@ Menschen mit Traumahintergrund erleben oft intensive Backdraft-Reaktionen. Für 
 - Selbstmitgefühl als Haltung, nicht als Technik
 - Ressourcenorientierung: „Was fühlt sich gerade stabilisierend an?“
 
-Traumainformierte Mitgefühlsarbeit wirkt dann besonders heilsam, wenn sie **nicht fordert**, sondern **einlädt**, **nicht analysiert**, sondern **begleitet**.
+Traumasensible Begleitung fordert nicht, sondern lädt ein. Die Behandlung von Traumafolgen gehört in Psychotherapie oder ärztliche Hände.
 
 ### Teil III: Selbstmitgefühl in der Praxis
 
@@ -203,7 +195,7 @@ Selbstmitgefühl braucht keine langen Retreats oder komplexe Rituale. Oft beginn
 - Innerlich lächeln – nicht als Zwang, sondern als Geste
 - Ein inneres Danke an dich selbst, z. B. nach einem schwierigen Gespräch
 
-Diese kleinen Interventionen wirken oft stärker als erwartet, weil sie sich tief ins emotionale Gedächtnis einprägen.
+Entscheidend ist das Dranbleiben. Eine tägliche 20-Sekunden-Übung half in einer Studie im Durchschnitt nicht. Wer sie fast täglich machte, berichtete mehr Selbstmitgefühl ([Susman u. a. 2024](https://doi.org/10.1016/j.brat.2024.104498)).
 
 #### ✍️ 12. Journaling & Innere Dialoge
 
@@ -233,11 +225,11 @@ Fast jeder Mensch kennt ihn: den Teil, der abwertet, vergleicht, klein macht.
 - Spüre: Wie fühlt sich das im Körper an?
 - Übersetze ihn in einen Satz des mitfühlenden Selbst (z. B. „Du hast versagt.“ → „Das war schwer – du bist trotzdem liebenswert.“)
 
-Diese Form von Arbeit braucht oft Wiederholung – sie wirkt wie ein „neuronales Umerziehen“. Und sie funktioniert.
+Diese Arbeit braucht Wiederholung. Programme gegen Selbstkritik zeigen im Durchschnitt eine mittlere Wirkung ([Wakelin u. a. 2022](https://doi.org/10.1002/cpp.2586)).
 
 #### 🧘‍♀️ 14. Körper und Mitgefühl (somatische Zugänge)
 
-Der Körper ist Träger von Emotion, Erinnerung – und oft auch von Scham, Schuld und alten Mustern. Selbstmitgefühl wirkt besonders nachhaltig, wenn es körperlich verankert wird.
+Der Körper ist Träger von Emotion, Erinnerung – und oft auch von Scham, Schuld und alten Mustern. Manchen hilft ein Zugang über den Körper, anderen nicht.
 
 **Beispiele für somatische Mitgefühlspraxis:**
 
@@ -396,12 +388,16 @@ Und er beginnt mit einem ersten Schritt:
 
 **Inspirierende Zitate:**
 
-> *„Wenn ich mich so akzeptiere, wie ich bin, kann ich mich verändern.“* – Carl R. Rogers *„Das Mitgefühl beginnt dort, wo das Urteilen endet.“* – Tara Brach *„Wut schützt oft das weichste Bedürfnis.“* – Thomas Laggner
+> *„Wenn ich mich so akzeptiere, wie ich bin, kann ich mich verändern.“* – Carl R. Rogers *„Wut schützt oft das weichste Bedürfnis.“* – Thomas Laggner
 
 **Literatur & Quellen:**
 
 - Neff, K. (2011): *Selbstmitgefühl*
-- Germer, C. (2009): *Der achtsame Weg zum Selbstmitgefühl*
+- Germer, C. (2010): *Der achtsame Weg zum Selbstmitgefühl*. Arbor (Original 2009)
 - Gilbert, P. (2013): Compassion Focused Therapy. Paderborn: Junfermann (Original 2010: Compassion Focused Therapy. Distinctive Features).
 - MSC-Programm: [www.centerformsc.org](http://www.centerformsc.org)
 - Arbor Verlag & Arbor Online-Center
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

@@ -74,7 +74,7 @@ Gruppentraining mit Lehrer:innenhaltung
 
 - Wut war ein **Schutzmantel** für verletzliche Bindungswunden
 - Intervention war kein „Zugriff“, sondern **achtsame Einladung**: „Was passiert, wenn…?“
-- Renate konnte in Verbindung bleiben – ohne retraumatisiert zu werden
+- Renate konnte im Gespräch in Kontakt bleiben
 
 ### 💡 **3. Übung: Unerfüllte Bedürfnisse erkennen & annehmen**
 
@@ -101,3 +101,7 @@ Gruppentraining mit Lehrer:innenhaltung
 ### 🧭 Fazit & Gruppenintegration
 
 > *„Ressourcenaufbau bedeutet, dem inneren Schmerz zu begegnen, ohne ihn weghaben zu wollen.“ „Beratung heißt nicht: dem Klienten die Lösung zeigen – sondern: ihn einladen, in sich etwas zu entdecken.“*
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

@@ -28,7 +28,7 @@ Diese drei Dimensionen gehören zu den **zentralen Beziehungskompetenzen** in de
 - Inneres Mitschwingen mit dem emotionalen Zustand des Klienten
 - Nonverbales Verständnis (Stimme, Mimik, Haltung)
 
-**Unterscheidung:** Empathie ≠ Mitleid👉 Empathie hält Raum – Mitleid kippt in Überwältigung.
+**Unterscheidung:** Empathie ≠ Mitleid👉 Auch Empathie kann überfordern, wenn fremdes Leid zum eigenen wird. Mitgefühl bleibt zugewandt, ohne darin zu versinken.
 
 #### 🔸 *Resonanz*
 
@@ -64,7 +64,7 @@ Diese drei Dimensionen gehören zu den **zentralen Beziehungskompetenzen** in de
 
 > Therapeutische Präsenz ist die **offene, bewusste und mitfühlende Gegenwärtigkeit** der Berater:in – sich selbst, dem Klienten und dem Moment gegenüber.
 
-#### 💠 Drei Qualitäten (Geller & Greenberg):
+#### 💠 Drei Seiten von Präsenz (eigene Einteilung):
 
 1. **Körperlich**: geerdet, ruhig, wach
 1. **Emotional**: mitfühlend, neugierig, nicht wertend
@@ -89,3 +89,5 @@ Diese drei Dimensionen gehören zu den **zentralen Beziehungskompetenzen** in de
 - Eigene Trigger achtsam wahrnehmen
 - Bewusst innerlich sagen: „Ich bin da – das genügt.“
 - Auch in Schweigen Präsenz halten (keine Angst vor Leere)
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
