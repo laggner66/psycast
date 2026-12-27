@@ -33,8 +33,6 @@ Die systemische Trauerbegleitung zielt darauf ab, Menschen in ihrem individuelle
 
 **3. Methodische Interventionen**
 
-*Meta-Beschreibung: Dieser Abschnitt stellt verschiedene methodische Interventionen zur systemischen Trauerbegleitung vor, einschließlich der Erstellung von Netzwerkkarten, Erinnerungsboxen, Genogrammen und systemischen Fragen.*
-
 **3.1 Netzwerkkarte erstellen**
 
 - Lassen Sie den Klienten eine Netzwerkkarte erstellen. Zeichnen Sie dazu den Klienten in die Mitte eines großen Blattes und fügen Sie die wichtigsten Menschen hinzu, die ihn in der aktuellen Trauerphase unterstützen oder belasten.
@@ -76,15 +74,11 @@ Die systemische Trauerbegleitung zielt darauf ab, Menschen in ihrem individuelle
 
 **5. Dokumentation**
 
-*Meta-Beschreibung: Die Dokumentation dient der Nachverfolgung der therapeutischen Sitzungen und der Sicherstellung, dass wesentliche Inhalte festgehalten werden. Dies unterstützt den weiteren Verlauf der Therapie und gewährleistet eine kontinuierliche Qualitätssicherung.*
-
 - Dokumentieren Sie kurz die wesentlichen Inhalte und Interventionen der Sitzung sowie die emotionale Verfassung des Klienten.
 - Notieren Sie Beobachtungen, die für die weitere Begleitung relevant sein könnten (z.B. besondere Ressourcen oder Konfliktfelder).
 - Halten Sie dabei auch fest, wie der personzentrierte Ansatz zur Stärkung der therapeutischen Beziehung beigetragen hat.
 
 **6. Selbstreflexion des Therapeuten**
-
-*Meta-Beschreibung: Die Selbstreflexion des Therapeuten ist entscheidend für das professionelle Wachstum und die kontinuierliche Verbesserung der Begleitung. Sie hilft dabei, die eigenen Interventionen kritisch zu hinterfragen und die therapeutische Haltung zu optimieren.*
 
 - Reflektieren Sie Ihre eigene Haltung und die Wirkung Ihrer Interventionen.
 - Fragen Sie sich: "Wo könnte ich in der nächsten Sitzung anders ansetzen, um den Klienten noch besser zu unterstützen?"

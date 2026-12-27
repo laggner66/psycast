@@ -159,7 +159,3 @@ Diese Haltung ist kein „Nichtstun“ –es ist **aktives Halten des Feldes**,w
 Dieser Tag mit Marcel war kein „idealer“ Gruppenprozess –aber ein wahrhaftiger. Er zeigte, wie leicht Helfen zum Widerstand wird, wie Beziehung heilt, wenn sie ausgesprochen wird, und wie Resilienz entsteht, wenn Menschen sich im Chaos nicht verlieren.
 
 Für die Ausbildung bleibt er ein Lehrbeispiel: für Mut zur Leere, für Vertrauen in Beziehung, und für die Kunst, Struktur nicht zu machen – sondern zu sein.
-
-#### 🔗 SEO-Metabeschreibung (für Webseite / Blog)
-
-> Ein Lehrbeispiel aus der personzentrierten Berater-Ausbildung: Der Gruppenprozess mit Marcel zeigt, wie Echtheit, Beziehung und Resilienz miteinander verwoben sind – und wie Leitung ohne Kontrolle tiefe Lernprozesse ermöglicht.
