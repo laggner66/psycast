@@ -14,10 +14,6 @@
 
 # Zusammengeführte Dubletten (Dez. 2026): alte Adressen leiten auf die behaltene Fassung
 [[redirects]]
-  from = "/artikel/einsprech-skript-liebevolles-atmen"
-  to = "/artikel/einsprech-skript-liebevolles-atmen-1"
-  status = 301
-[[redirects]]
   from = "/artikel/suggestibilitaetstests-ein-umfassender-leitfaden-zur-trancefaehigkeit-1"
   to = "/artikel/suggestibilitaetstests-ein-umfassender-leitfaden-zur-trancefaehigkeit"
   status = 301
