@@ -74,6 +74,8 @@ Die Trainerin reagiert nicht mit „Du darfst dir das erlauben“, sondern mit:
 
 → Tobias nickt, legt die Hand auf die Brust. Tränen fließen still.
 
+**Anmerkung (Dezember 2026):** Bei starken Reaktionen ist Berührung nicht die erste Wahl, sie kann belasten. Besser ist es, die Übung zu beenden, die Augen offen zu lassen und die Füße am Boden zu spüren.
+
 Danach folgt ein Satzangebot:
 
 > *„Auch das darf da sein.“ „Es ist mutig, gerade genau das zu fühlen.“*
@@ -88,7 +90,7 @@ Tobias berichtet:
 
 - **Selbstmitgefühl ist nicht immer sofort möglich – manchmal beginnt es mit Dasein-Lassen.**
 - **Der Körper zeigt den Zugang, nicht der kognitive Wille.**
-- **Backdraft ist ein Zeichen innerer Öffnung, kein Rückfall.**
+- **Backdraft ist kein Versagen. Er zeigt, dass es gerade zu viel oder zu schnell ist.**
 - Der Satz „Ich kann das (noch) nicht fühlen“ ist ein Einstieg, kein Ausstieg.
 
 ### 📌 **Reflexionsfragen für die Ausbildung:**
@@ -97,3 +99,7 @@ Tobias berichtet:
 1. Welche Haltung war hier besonders hilfreich – und welche hätte womöglich retraumatisierend gewirkt?
 1. Wie erkennst du bei dir oder in der Beratung erste Anzeichen von Backdraft?
 1. Welche Form von Mitgefühl ist in solchen Momenten angebracht – und wie kann man sie nonverbal ausdrücken?
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

@@ -78,3 +78,5 @@ Mitgefühl im Kontakt
 - nach einem intensiven Beratungsmoment (zur Rückverankerung)
 - im Gespräch selbst, wenn innere Unruhe spürbar wird
 - zur täglichen Selbstfürsorge in der Praxis
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

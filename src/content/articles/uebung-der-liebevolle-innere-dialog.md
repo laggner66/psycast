@@ -12,13 +12,13 @@ publishDate: "2025-04-18T20:56:09.084Z"
 
 #### 🎯 Ziel:
 
-Teilnehmer:innen erfahren, wie sie den inneren Kritiker durch die Haltung eines wohlwollenden, inneren Gegenübers ersetzen können. Sie lernen, sich selbst zugewandt, freundlich und regulierend zu begegnen – besonders in belastenden Situationen.
+Teilnehmer:innen erfahren, wie sie dem inneren Kritiker eine wohlwollende innere Stimme zur Seite stellen können. Sie lernen, sich selbst zugewandt, freundlich und regulierend zu begegnen – besonders in belastenden Situationen.
 
 ### 🧱 Aufbau der Übungseinheit (ca. 40–60 Minuten)
 
 #### 🔶 **1. Einführung (5–10 Minuten)**
 
-> *„Wie wir mit uns sprechen, bestimmt, wie wir fühlen. Viele Menschen haben einen inneren Kritiker – aber nur wenige kultivieren eine innere freundliche Stimme.“*
+> *„Wie wir mit uns sprechen, beeinflusst, wie wir fühlen. Viele Menschen haben einen inneren Kritiker – aber nur wenige kultivieren eine innere freundliche Stimme.“*
 
 Kurze theoretische Klärung:
 
@@ -77,3 +77,7 @@ Beispielhafte Sätze von Teilnehmer:innen:
 - Betone: Es geht nicht darum, „positiv zu denken“, sondern **ehrlich mitfühlend zu sein.**
 - Lade ein, den inneren Kritiker nicht zu bekämpfen, sondern **als überforderten Anteil liebevoll wahrzunehmen**.
 - Der Körper hilft, die Worte zu verankern.
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

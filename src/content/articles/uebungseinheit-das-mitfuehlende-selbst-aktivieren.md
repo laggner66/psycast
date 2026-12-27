@@ -56,3 +56,5 @@ publishDate: "2025-04-18T20:33:15.482Z"
 - Kreatives Malen oder Zeichnen der Figur
 - Brief an sich selbst vom „inneren Mentor“
 - Wiederholung der Übung mit wechselndem Fokus (Kindheitsfigur, Schutzfigur, Weisheitsfigur)
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.

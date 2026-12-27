@@ -105,7 +105,7 @@ publishDate: "2025-04-18T21:04:09.713Z"
 
 #### 3. 🚨 **Regulationsfunktion**
 
-- Nicht wahrgenommene oder chronisch frustrierte Bedürfnisse führen zu **Stress, innerer Unruhe, psychosomatischen Symptomen** oder psychischer Erkrankung
+- Nicht wahrgenommene oder chronisch frustrierte Bedürfnisse können zu Stress, innerer Unruhe oder körperlichen Beschwerden beitragen
 
 ### 📚 Modelle & Theorien zu psychologischen Bedürfnissen
 
@@ -129,7 +129,7 @@ Diese drei sind **nicht hierarchisch**, sondern **gleichwertig** – ihre Erfül
 - Bedürfnisse sind universell, lebensdienlich und **wertfrei**
 - Hinter jedem Gefühl (z. B. Wut, Trauer, Freude) steht ein erfülltes oder unerfülltes Bedürfnis
 
-> *„Wut ist der Ausdruck eines unerfüllten Bedürfnisses, das gesehen werden will.“*
+> *Nach Rosenberg weist Wut auf ein unerfülltes Bedürfnis hin.*
 
 ### 🧘‍♀️ **Therapeutischer & beraterischer Umgang mit Bedürfnissen**
 
@@ -141,3 +141,5 @@ Diese drei sind **nicht hierarchisch**, sondern **gleichwertig** – ihre Erfül
 ### 💬 Merksatz:
 
 > **„Bedürfnisse sind wie Kompassnadeln in der Innenwelt – sie zeigen uns, wo wir innerlich zu Hause sind.“**
+
+*Fachlich überarbeitet am 27. Dezember 2026.*

@@ -27,7 +27,7 @@ publishDate: "2025-04-18T20:34:46.835Z"
 
 > Spüre, wie du getragen wirst… vom Boden… vom Atem… von diesem Moment.
 
-> Vielleicht möchtest du jetzt deine Hand auf dein Herz legen… als liebevolle Geste der Verbindung mit dir selbst. Du bist hier. Du bist sicher.
+> Vielleicht möchtest du jetzt deine Hand auf dein Herz legen… als liebevolle Geste der Verbindung mit dir selbst. Du bist hier. Du kannst jederzeit aufhören.
 
 #### 💫 **Einladung zur Imagination**
 
@@ -60,3 +60,7 @@ publishDate: "2025-04-18T20:34:46.835Z"
 > Vielleicht möchtest du einen Satz oder ein Bild aus der Begegnung mitnehmen… Vielleicht hast du einen Namen für diese innere Kraft… Oder du spürst einfach ein wenig mehr Weichheit in dir.
 
 > Danke, dass du dir diese Zeit geschenkt hast. 🙏
+
+*Fachlich überarbeitet am 27. Dezember 2026.*
+
+> **Wenn es zu viel wird:** Beenden Sie die Übung und öffnen Sie die Augen. Kommen solche Reaktionen wieder oder sind sie stark, sprechen Sie mit Ihrer Hausärztin oder Ihrem Hausarzt. Eingetragene Psychotherapeutinnen und Psychotherapeuten finden Sie in der [offiziellen Liste](https://psychotherapie.ehealth.gv.at/). In einer Krise erreichen Sie in Österreich die Telefonseelsorge unter [142](tel:142) und die Rettung unter [144](tel:144), beide rund um die Uhr.
