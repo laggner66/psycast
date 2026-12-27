@@ -152,29 +152,13 @@ Wertvoll ist:
 
 ## 🔥 Kurze Checkliste für Eltern:
 
-Schritt
-
-Inhalt
-
-Gespräch führen
-
-Ruhig, sachlich, Fürsorgepflicht einfordern
-
-Schriftlich dokumentieren
-
-Gesprächsnotiz per E-Mail an die Schule senden
-
-Höhere Stellen einschalten
-
-Bildungsdirektion, Schulpsychologie ansprechen
-
-Rechtliche Schritte prüfen
-
-Bei schwerem Versagen der Schule Rechtsanwalt einschalten
-
-Kind stärken
-
-Unterstützung, Vertrauen und emotionale Sicherheit vermitteln
+| Schritt | Inhalt |
+| --- | --- |
+| Gespräch führen | Ruhig, sachlich, Fürsorgepflicht einfordern |
+| Schriftlich dokumentieren | Gesprächsnotiz per E-Mail an die Schule senden |
+| Höhere Stellen einschalten | Bildungsdirektion, Schulpsychologie ansprechen |
+| Rechtliche Schritte prüfen | Bei schwerem Versagen der Schule Rechtsanwalt einschalten |
+| Kind stärken | Unterstützung, Vertrauen und emotionale Sicherheit vermitteln |
 
 ## 💬 Formulierungsvorschläge für Elterngespräche:
 
@@ -204,41 +188,16 @@ Das bedeutet: **Die Schulleitung trägt die Gesamtverantwortung**, dass innerhal
 
 Hier ganz übersichtlich für Dich zusammengefasst:
 
-Pflichtbereich
-
-Konkrete Aufgaben der Direktion
-
-**Gefahrenabwehr**
-
-Sofortige Schutzmaßnahmen für betroffene Kinder einleiten.
-
-**Aufklärung und Intervention**
-
-Vorfälle sorgfältig und neutral untersuchen, Gespräche mit allen Beteiligten führen.
-
-**Schutzmaßnahmen setzen**
-
-Täter:innen trennen, Aufsicht verstärken, klare Regeln und Konsequenzen setzen.
-
-**Kommunikation mit Eltern**
-
-Die Eltern beider Seiten zeitnah informieren und einbeziehen.
-
-**Dokumentation**
-
-Alle Vorfälle und gesetzten Maßnahmen schriftlich festhalten.
-
-**Pädagogische Maßnahmen**
-
-Fördermaßnahmen, klärende Gespräche, Sozialtrainings organisieren.
-
-**Disziplinarmaßnahmen**
-
-Bei schweren Fällen disziplinäre Schritte setzen (Verweise, Suspendierung etc.).
-
-**Externe Unterstützung holen**
-
-Schulpsycholog:innen, Beratungsstellen oder externe Mediator:innen einbinden.
+| Pflichtbereich | Konkrete Aufgaben der Direktion |
+| --- | --- |
+| **Gefahrenabwehr** | Sofortige Schutzmaßnahmen für betroffene Kinder einleiten. |
+| **Aufklärung und Intervention** | Vorfälle sorgfältig und neutral untersuchen, Gespräche mit allen Beteiligten führen. |
+| **Schutzmaßnahmen setzen** | Täter:innen trennen, Aufsicht verstärken, klare Regeln und Konsequenzen setzen. |
+| **Kommunikation mit Eltern** | Die Eltern beider Seiten zeitnah informieren und einbeziehen. |
+| **Dokumentation** | Alle Vorfälle und gesetzten Maßnahmen schriftlich festhalten. |
+| **Pädagogische Maßnahmen** | Fördermaßnahmen, klärende Gespräche, Sozialtrainings organisieren. |
+| **Disziplinarmaßnahmen** | Bei schweren Fällen disziplinäre Schritte setzen (Verweise, Suspendierung etc.). |
+| **Externe Unterstützung holen** | Schulpsycholog:innen, Beratungsstellen oder externe Mediator:innen einbinden. |
 
 ### 3. ⚠️ Was die Direktion *nicht* darf:
 

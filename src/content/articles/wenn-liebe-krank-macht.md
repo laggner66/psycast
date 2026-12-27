@@ -43,21 +43,11 @@ Menschen, die unter F62.0 leiden, beschreiben oft:
 
 ### 🔍 Abgrenzung zu anderen Störungen
 
-Diagnose
-
-Unterschied zu F62.0
-
-**PTBS**
-
-Akuter, wiederkehrender Stress durch Flashbacks oder Trigger – F62.0 betrifft die langfristige Veränderung der Persönlichkeit
-
-**Depression**
-
-Stimmungsbild im Vordergrund – F62.0 verändert die Selbstwahrnehmung und Beziehungsmuster dauerhaft
-
-**Persönlichkeitsstörung**
-
-Entsteht meist in Kindheit/Jugend – F62.0 nach klar definierbarem Trauma im Erwachsenenalter
+| Diagnose | Unterschied zu F62.0 |
+| --- | --- |
+| **PTBS** | Akuter, wiederkehrender Stress durch Flashbacks oder Trigger – F62.0 betrifft die langfristige Veränderung der Persönlichkeit |
+| **Depression** | Stimmungsbild im Vordergrund – F62.0 verändert die Selbstwahrnehmung und Beziehungsmuster dauerhaft |
+| **Persönlichkeitsstörung** | Entsteht meist in Kindheit/Jugend – F62.0 nach klar definierbarem Trauma im Erwachsenenalter |
 
 ### 🧩 Fallbeispiel: Melanie M. (33)
 
@@ -277,25 +267,12 @@ Täter:innen in toxischen Beziehungen leiden oft selbst – aber **anders** als 
 
 ### 📌 Anwendung in Beratung und Therapie
 
-Ziel
-
-Fragestellung
-
-**Erkennen**
-
-Welches Muster zeigt sich?
-
-**Verstehen**
-
-Was schützt dieses Verhalten innerlich?
-
-**Abgrenzen**
-
-Wie kann das Gegenüber reagieren, ohne zu eskalieren oder sich zu opfern?
-
-**Transformieren** (therapeutisch)
-
-Welche Ressourcen ermöglichen neues Verhalten?
+| Ziel | Fragestellung |
+| --- | --- |
+| **Erkennen** | Welches Muster zeigt sich? |
+| **Verstehen** | Was schützt dieses Verhalten innerlich? |
+| **Abgrenzen** | Wie kann das Gegenüber reagieren, ohne zu eskalieren oder sich zu opfern? |
+| **Transformieren** (therapeutisch) | Welche Ressourcen ermöglichen neues Verhalten? |
 
 ### 📚 Einsatzmöglichkeiten
 

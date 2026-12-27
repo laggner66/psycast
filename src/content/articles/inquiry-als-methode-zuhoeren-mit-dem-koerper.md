@@ -42,21 +42,11 @@ Teilnehmer:innen lernen Inquiry als eine **achtsame, mitfühlende Form der Selbs
 
 #### 🧠 Inquiry wird hilfreich, wenn…
 
-🟢 Haltung
-
-🔴 Fehlerquelle
-
-Präsenz & Nicht-Wissen
-
-Deuten, Diagnostizieren
-
-Achtsamkeit im Jetzt
-
-Lösungen suchen
-
-Fragen aus dem Körper heraus
-
-Fragen mit Agenda
+| 🟢 Haltung | 🔴 Fehlerquelle |
+| --- | --- |
+| Präsenz & Nicht-Wissen | Deuten, Diagnostizieren |
+| Achtsamkeit im Jetzt | Lösungen suchen |
+| Fragen aus dem Körper heraus | Fragen mit Agenda |
 
 ### 👂 **3. Mini-Übung: Mitfühlendes Zuhören in Dreiergruppen**
 
@@ -65,21 +55,11 @@ Fragen mit Agenda
 - Dreiergruppen (A, B, C)
 - 5 Minuten pro Rolle, dann Wechsel (ca. 20 Minuten total)
 
-Rolle
-
-Aufgabe
-
-A = Sprecher:in
-
-Teilt spontan ein aktuelles Thema oder Gefühl (nichts Dramatisches nötig).
-
-B = Zuhörer:in / Begleiter:in
-
-Hört mit offenem Herzen, stellt **nur inquiry-typische Fragen** (s. unten).
-
-C = Beobachter:in
-
-Achtsame Präsenz – beobachtet Körperhaltung, Mimik, Tempo – gibt später Feedback.
+| Rolle | Aufgabe |
+| --- | --- |
+| A = Sprecher:in | Teilt spontan ein aktuelles Thema oder Gefühl (nichts Dramatisches nötig). |
+| B = Zuhörer:in / Begleiter:in | Hört mit offenem Herzen, stellt **nur inquiry-typische Fragen** (s. unten). |
+| C = Beobachter:in | Achtsame Präsenz – beobachtet Körperhaltung, Mimik, Tempo – gibt später Feedback. |
 
 #### 💬 Inquiry-Fragen für B (Begleiter:in):
 

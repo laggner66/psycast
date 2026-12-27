@@ -36,25 +36,12 @@ Die Trainer:in bittet ihn, in Kontakt mit dem Körper zu gehen, statt am Satz fe
 
 #### 🔍 **Beobachtbare Phänomene:**
 
-Bereich
-
-Beobachtung
-
-**Körperlich**
-
-Spannung im Nacken, zurückgezogene Schultern, feuchte Hände
-
-**Emotional**
-
-Scham, Unsicherheit, kindliche Verletzlichkeit
-
-**Kognitiv**
-
-„Ich verdiene kein Mitgefühl.“ – „Ich bin zu viel.“
-
-**Verhalten**
-
-Rückzug, Blick nach unten, leichtes Zittern
+| Bereich | Beobachtung |
+| --- | --- |
+| **Körperlich** | Spannung im Nacken, zurückgezogene Schultern, feuchte Hände |
+| **Emotional** | Scham, Unsicherheit, kindliche Verletzlichkeit |
+| **Kognitiv** | „Ich verdiene kein Mitgefühl.“ – „Ich bin zu viel.“ |
+| **Verhalten** | Rückzug, Blick nach unten, leichtes Zittern |
 
 ### 🧠 **Interpretation: Was geschieht innerlich bei Tobias?**
 
@@ -63,8 +50,6 @@ Rückzug, Blick nach unten, leichtes Zittern
 - Die Einladung zur Freundlichkeit reaktiviert unbewusste, **frühkindliche Schamerfahrungen**
 - Möglicherweise stammt Tobias aus einem Umfeld, in dem emotionaler Ausdruck mit Ablehnung oder Spott beantwortet wurde
 - Die Selbstmitgefühlsübung **konfrontiert ihn mit einem inneren Teil, der Mitgefühl als Gefahr interpretiert**
-
-> *„Wenn ich mich weich mit mir verbinde, kommt alles Hochverratene wieder zurück.“*
 
 ### 💬 **Intervention & Begleitung**
 

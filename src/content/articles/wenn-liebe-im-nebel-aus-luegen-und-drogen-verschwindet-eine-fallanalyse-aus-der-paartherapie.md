@@ -103,33 +103,14 @@ Die Paartherapie wurde auf Initiative von Julia begonnen, um die **massiven Bezi
 
 ### 🛠️ Therapieformate und Interventionen:
 
-Therapieform
-
-Intervention
-
-**Systemische Paartherapie**
-
-Musterunterbrechung, Externalisierung der Sucht, zirkuläre Fragen
-
-**Verhaltenstherapie**
-
-Rückfallprävention, Reiz-Reaktions-Ketten, Stresstoleranztraining
-
-**Ego-State-Therapie**
-
-Arbeit mit inneren verletzten Kind-Anteilen (Schuld, Scham, Ohnmacht)
-
-**Psychoedukation (Co-Abhängigkeit)**
-
-Gruppenangebote für Julia zur Selbststärkung und Klarheit
-
-**Motivierende Gesprächsführung (MI)**
-
-Förderung von Ambivalenzbearbeitung bei Sebastian
-
-**Traumabearbeitung**
-
-In späteren Phasen evtl. EMDR oder narrative Verfahren für Julia
+| Therapieform | Intervention |
+| --- | --- |
+| **Systemische Paartherapie** | Musterunterbrechung, Externalisierung der Sucht, zirkuläre Fragen |
+| **Verhaltenstherapie** | Rückfallprävention, Reiz-Reaktions-Ketten, Stresstoleranztraining |
+| **Ego-State-Therapie** | Arbeit mit inneren verletzten Kind-Anteilen (Schuld, Scham, Ohnmacht) |
+| **Psychoedukation (Co-Abhängigkeit)** | Gruppenangebote für Julia zur Selbststärkung und Klarheit |
+| **Motivierende Gesprächsführung (MI)** | Förderung von Ambivalenzbearbeitung bei Sebastian |
+| **Traumabearbeitung** | In späteren Phasen evtl. EMDR oder narrative Verfahren für Julia |
 
 ### 🔮 Prognose:
 

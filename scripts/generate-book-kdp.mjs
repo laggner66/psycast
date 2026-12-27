@@ -276,7 +276,6 @@ p { margin: 0; }
 /* Nichts darf breiter als der Satzspiegel werden – sonst verkleinert Chrome den ganzen Band. */
 .body, .body * { overflow-wrap: anywhere; max-width: 100%; }
 .body table { table-layout: fixed; }
-.body th:first-child, .body td:first-child { width: 0.75in; }
 .body img, .body svg, .body iframe { max-width: 100%; height: auto; }
 .body code { font-family: inherit; }
 
@@ -291,6 +290,21 @@ p { margin: 0; }
 // Quellenangaben aus KI-Recherchen stehen im Blog als nackte Domain-Links
 // („[gwg-ev.org](http://gwg-ev.org)“). Im Druck werden sie als kleine,
 // eingeklammerte Quellenhinweise gesetzt, damit sie nicht wie Fließtext wirken.
+// Spaltenbreiten nach Inhalt: Textmenge je Spalte, mindestens so breit wie das längste Wort (8 pt, Satzspiegel 4,7 Zoll).
+function fitTables(html) {
+  return html.replace(/<table>([\s\S]*?)<\/table>/g, (m, inner) => {
+    const rows = [...inner.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((r) =>
+      [...r[1].matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/g)].map((c) => c[1].replace(/<br\s*\/?>/g, " \n ").replace(/<[^>]+>/g, "").replace(/&\w+;/g, "x")));
+    const n = Math.max(...rows.map((r) => r.length));
+    const cols = Array.from({ length: n }, (_, i) => rows.map((r) => r[i] ?? ""));
+    const word = cols.map((c) => Math.min(1.3, 0.12 + 0.062 * Math.max(...c.flatMap((t) => t.split(/[\s\/–-]+/).map((w) => w.length)))));
+    const load = cols.map((c) => Math.sqrt(c.reduce((x, t) => x + t.length, 1)));
+    const need = word.reduce((x, y) => x + y, 0), rest = Math.max(0, 4.7 - need), sum = load.reduce((x, y) => x + y, 0);
+    const w = word.map((x, i) => x + (rest * load[i]) / sum), total = w.reduce((x, y) => x + y, 0);
+    return `<table><colgroup>${w.map((x) => `<col style="width:${((100 * x) / total).toFixed(1)}%">`).join("")}</colgroup>${inner}</table>`;
+  });
+}
+
 function printLinks(html) {
   // Auf Papier sind Links unsichtbar: Adresse bei Belegen (Jahreszahl, „Quelle“) und bei der Psychotherapie-Liste mitdrucken.
   html = html.replace(/<a href="https:\/\/(doi\.org\/[^"]+)">([^<]*\d{4}[a-z]?)<\/a>/g, (m, u, t) => /10\.\d{4}/.test(t) ? t : `${t}, ${u.replace(/[\/.]/g, "$&<wbr>")}`);
@@ -300,7 +314,7 @@ function printLinks(html) {
 }
 
 function articleHtml(a, part, id) {
-  const html = printLinks(marked.parse(stripEmoji(a.body || "")));
+  const html = fitTables(printLinks(marked.parse(stripEmoji(a.body || ""))));
   return `<section class="article">
   <div class="art-head"><span class="mk">§A${id}§</span>
     <p class="eyebrow">Teil ${part.roman} · ${esc(part.name)}${a.year ? ` · ${a.year}` : ""}</p>

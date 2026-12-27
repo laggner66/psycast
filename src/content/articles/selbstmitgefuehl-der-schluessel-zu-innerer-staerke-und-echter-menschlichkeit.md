@@ -143,21 +143,11 @@ Selbstmitgefühl bietet eine neue Perspektive:
 
 **Ich darf mich annehmen, auch wenn ich scheitere.**
 
-Selbstwert
-
-Selbstmitgefühl
-
-„Ich bin gut, weil ich etwas leiste.“
-
-„Ich bin liebenswert, auch wenn ich scheitere.“
-
-Vergleich mit anderen
-
-Verbindung mit anderen
-
-Schwankend (Erfolg/Misserfolg)
-
-Stabil (auf Menschlichkeit gegründet)
+| Selbstwert | Selbstmitgefühl |
+| --- | --- |
+| „Ich bin gut, weil ich etwas leiste.“ | „Ich bin liebenswert, auch wenn ich scheitere.“ |
+| Vergleich mit anderen | Verbindung mit anderen |
+| Schwankend (Erfolg/Misserfolg) | Stabil (auf Menschlichkeit gegründet) |
 
 Diese Haltung kann den Druck nach Fehlern mildern.
 

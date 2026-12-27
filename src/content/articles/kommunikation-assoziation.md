@@ -108,45 +108,12 @@ Im Laufe des Lebenszyklus ändern sich auch die **Neurotransmitter-Konzentration
 
 Die **Koppelung von Schlüsselreizen und Affektauslösung** durch Ausschüttung von Neurohormonen wird schon in frühester Kindheit vorsprachlich fixiert.
 
-Motiv
-
-Anschlussmotiv
-
-Leistungsmotiv
-
-Machtmotiv
-
-**Hoffnung**
-
-auf Anschluss
-
-auf Erfolg
-
-auf Kontrolle
-
-**Furcht**
-
-vor Zurückweisung
-
-vor Misserfolg
-
-vor Kontrollverlust
-
-**Ziele**
-
-Herstellung entspannter, vertrauensvoller Sozialbeziehungen / Zurückweisung vermeiden
-
-Erfolg bei Auseinandersetzung an einem Gütemaßstab, Sache besser machen als zuvor, als andere / Misserfolg vermeiden
-
-Erleben und Verhalten anderer zu beeinflussen, Beachtung finden / Kontrollverlust vermeiden
-
-**Neurohormon**
-
-Dopamin
-
-Vasopressin
-
-Norepinephrin, Testosteron
+| Motiv | Anschlussmotiv | Leistungsmotiv | Machtmotiv |
+| --- | --- | --- | --- |
+| **Hoffnung** | auf Anschluss | auf Erfolg | auf Kontrolle |
+| **Furcht** | vor Zurückweisung | vor Misserfolg | vor Kontrollverlust |
+| **Ziele** | Herstellung entspannter, vertrauensvoller Sozialbeziehungen / Zurückweisung vermeiden | Erfolg bei Auseinandersetzung an einem Gütemaßstab, Sache besser machen als zuvor, als andere / Misserfolg vermeiden | Erleben und Verhalten anderer zu beeinflussen, Beachtung finden / Kontrollverlust vermeiden |
+| **Neurohormon** | Dopamin | Vasopressin | Norepinephrin, Testosteron |
 
 Diese Motivstrukturen sind eng mit der Ausschüttung spezifischer Neurohormone verbunden, die wiederum bestimmte Verhaltensmuster fördern oder hemmen.
 
@@ -154,69 +121,23 @@ Diese Motivstrukturen sind eng mit der Ausschüttung spezifischer Neurohormone v
 
 Individuelle mentale Modul-Ausprägungen als Basis der Erhöhung persuasiver Fitness:
 
-**Profiling-Dimensionen**
-
-**Cluster-Tendenzen pro Rezipienten-Typus**
-
-**Involvement**
-
-low, middle, high
-
-**Basale Motive**
-
-Anschluss, Leistung, Macht
-
-**Represser vs. Sensitizer**
-
-Represser, Sensitizer
-
-**Extra- vs. Introversion**
-
-Introversion, Extraversion
-
-**Sensation Seeking-Level**
-
-low, high
-
-**Kontrollüberzeugung**
-
-external, internal
-
-**Regulatory Modus**
-
-prevention, promotion
-
-**Globaler vs. lokaler Denkstil**
-
-lokal, global
-
-**Attributionsstil**
-
-Misserfolgszurechner, Erfolgszurechner
-
-**Motivation**
-
-extrinsisch, intrinsisch
-
-**Lebensphase: Neurohormonstatus**
-
-Cortisol: Balance/Vorsicht, Dopamin: Stimulanz, Testosteron: Dominanz
-
-**Opinion Leader**
-
-nein, ja
-
-**Selbst-Bild-Orientierung**
-
-ought self, ideal self
-
-**Selbst-Aufmerksamkeit**
-
-öffentlich, privat
-
-**Affinität zu Modell-Personen**
-
-hoch, niedrig
+| Profiling-Dimensionen | Cluster-Tendenzen pro Rezipienten-Typus |
+| --- | --- |
+| **Involvement** | low, middle, high |
+| **Basale Motive** | Anschluss, Leistung, Macht |
+| **Represser vs. Sensitizer** | Represser, Sensitizer |
+| **Extra- vs. Introversion** | Introversion, Extraversion |
+| **Sensation Seeking-Level** | low, high |
+| **Kontrollüberzeugung** | external, internal |
+| **Regulatory Modus** | prevention, promotion |
+| **Globaler vs. lokaler Denkstil** | lokal, global |
+| **Attributionsstil** | Misserfolgszurechner, Erfolgszurechner |
+| **Motivation** | extrinsisch, intrinsisch |
+| **Lebensphase: Neurohormonstatus** | Cortisol: Balance/Vorsicht, Dopamin: Stimulanz, Testosteron: Dominanz |
+| **Opinion Leader** | nein, ja |
+| **Selbst-Bild-Orientierung** | ought self, ideal self |
+| **Selbst-Aufmerksamkeit** | öffentlich, privat |
+| **Affinität zu Modell-Personen** | hoch, niedrig |
 
 **Persuasions- und Nudging-Techniken**
 

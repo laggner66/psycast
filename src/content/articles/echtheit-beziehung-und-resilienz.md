@@ -104,29 +104,11 @@ Marcel wirkte danach offener, entspannter, lebendiger. Er lachte, beteiligte sic
 
 Aus der Sicht der **Redecision-Therapie (Goulding & Goulding)** zeigt sich hier eine klassische Skriptstruktur:
 
-Ebene
-
-Beschreibung
-
-Zitat/Indiz
-
-Grundgebot
-
-„Sei stark!“
-
-Keine Krankheit, kein Stillstand.
-
-Antreiber
-
-„Mach’s recht!“
-
-„Ich habe geschaut, dass alles passt.“
-
-Sekundäres Skript
-
-„Ich werde gebraucht, also existiere ich.“
-
-Vollständige Identifikation mit Arbeit.
+| Ebene | Beschreibung | Zitat/Indiz |
+| --- | --- | --- |
+| Grundgebot | „Sei stark!“ | Keine Krankheit, kein Stillstand. |
+| Antreiber | „Mach’s recht!“ | „Ich habe geschaut, dass alles passt.“ |
+| Sekundäres Skript | „Ich werde gebraucht, also existiere ich.“ | Vollständige Identifikation mit Arbeit. |
 
 Der Konflikt: Marcel kämpft gegen seine Erschöpfung, weil „Schwäche“ sein Selbstbild bedroht.
 
@@ -156,29 +138,11 @@ So entsteht **metastrukturelle Sicherheit**: Die Gruppe spürt, dass jemand „d
 
 #### 🔍 Mikroprozess: Leitungskompetenz in der Personzentrierung
 
-Beobachtung
-
-Intervention
-
-Wirkung
-
-Gruppe wird unruhig, Helferimpulse entstehen
-
-Leiter bleibt ruhig, atmet, nimmt wahr
-
-Gruppe reguliert sich selbst
-
-Unsicherheit über Beziehung zu Marcel
-
-Leiter benennt nichts, bleibt empathisch präsent
-
-Beziehung wird später von Marcel selbst thematisiert
-
-Emotionale Offenheit nach Klärung
-
-Leiter bestätigt still durch Präsenz
-
-Gruppe stabilisiert sich, Resilienz wächst
+| Beobachtung | Intervention | Wirkung |
+| --- | --- | --- |
+| Gruppe wird unruhig, Helferimpulse entstehen | Leiter bleibt ruhig, atmet, nimmt wahr | Gruppe reguliert sich selbst |
+| Unsicherheit über Beziehung zu Marcel | Leiter benennt nichts, bleibt empathisch präsent | Beziehung wird später von Marcel selbst thematisiert |
+| Emotionale Offenheit nach Klärung | Leiter bestätigt still durch Präsenz | Gruppe stabilisiert sich, Resilienz wächst |
 
 Diese Haltung ist kein „Nichtstun“ –es ist **aktives Halten des Feldes**,wie Rogers es nannte: *„presence as a condition of change“.*
 

@@ -46,29 +46,13 @@ Neuropsychologisch betrachtet fördern polyamore Beziehungen Fähigkeiten wie **
 
 Natürlich ist Polyamorie kein Spaziergang. Typische Schwierigkeiten, die Paare (mit und ohne Kinder) berichten, sind:
 
-Herausforderung
-
-Beschreibung
-
-**Eifersucht**
-
-Auch in offenen Beziehungen ein zentrales Thema – sie verlangt viel Selbstreflexion und Kommunikation.
-
-**Kommunikationsaufwand**
-
-Wer mehrere Beziehungen führt, muss aktiv koordinieren: Gefühle, Termine, Grenzen – nichts geht ohne Absprache.
-
-**Rollenkonflikte**
-
-Besonders bei hierarchischen Strukturen (Primär- vs. Sekundärpartner:innen) kann es zu Spannungen kommen.
-
-**Stigmatisierung**
-
-Viele schweigen aus Angst vor gesellschaftlicher Ablehnung – vor allem Eltern erleben hier besonderen Druck.
-
-**Rechtliche Unsicherheiten**
-
-Rechtssysteme sind meist auf Zweierbeziehungen ausgelegt – weitere Partner:innen haben oft keine Absicherung (z. B. im Krankheitsfall oder bei Elternrechten).
+| Herausforderung | Beschreibung |
+| --- | --- |
+| **Eifersucht** | Auch in offenen Beziehungen ein zentrales Thema – sie verlangt viel Selbstreflexion und Kommunikation. |
+| **Kommunikationsaufwand** | Wer mehrere Beziehungen führt, muss aktiv koordinieren: Gefühle, Termine, Grenzen – nichts geht ohne Absprache. |
+| **Rollenkonflikte** | Besonders bei hierarchischen Strukturen (Primär- vs. Sekundärpartner:innen) kann es zu Spannungen kommen. |
+| **Stigmatisierung** | Viele schweigen aus Angst vor gesellschaftlicher Ablehnung – vor allem Eltern erleben hier besonderen Druck. |
+| **Rechtliche Unsicherheiten** | Rechtssysteme sind meist auf Zweierbeziehungen ausgelegt – weitere Partner:innen haben oft keine Absicherung (z. B. im Krankheitsfall oder bei Elternrechten). |
 
 ### Chancen & Ressourcen: Warum viele Poly-Paare glücklich sind
 

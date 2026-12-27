@@ -18,29 +18,11 @@ publishDate: "2025-04-18T19:53:51.331Z"
 
 ### 🔍 **Abgrenzung zu Selbstmitleid und Narzissmus**
 
-Begriff
-
-Beschreibung
-
-Wirkung
-
-**Selbstmitgefühl**
-
-Ich nehme meine Verletzlichkeit wahr und begegne mir mit Milde.
-
-Kann helfen, mit Gefühlen umzugehen. Geht mit mehr Wohlbefinden einher.
-
-**Selbstmitleid**
-
-Ich verharre im Leiden, fühle mich als Opfer und isoliert.
-
-Führt zu Rückzug, Passivität, oft mehr Leid.
-
-**Narzissmus**
-
-Ich versuche, mein Selbstwertgefühl durch Überlegenheit zu schützen.
-
-Verhindert Verletzlichkeit & Beziehungstiefe.
+| Begriff | Beschreibung | Wirkung |
+| --- | --- | --- |
+| **Selbstmitgefühl** | Ich nehme meine Verletzlichkeit wahr und begegne mir mit Milde. | Kann helfen, mit Gefühlen umzugehen. Geht mit mehr Wohlbefinden einher. |
+| **Selbstmitleid** | Ich verharre im Leiden, fühle mich als Opfer und isoliert. | Führt zu Rückzug, Passivität, oft mehr Leid. |
+| **Narzissmus** | Ich versuche, mein Selbstwertgefühl durch Überlegenheit zu schützen. | Verhindert Verletzlichkeit & Beziehungstiefe. |
 
 🧠 *Wichtig:* Selbstmitgefühl ist **kein Zeichen von Schwäche**, sondern Ausdruck von emotionaler Intelligenz und innerer Stärke.
 

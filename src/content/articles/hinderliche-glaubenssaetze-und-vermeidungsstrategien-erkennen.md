@@ -17,89 +17,28 @@ Im Rahmen meiner Ausbildungstätigkeit und Selbsterfahrungseinheiten verwende ic
 
 #### Glaubenssätze & Strategien nach Themenfeldern
 
-**Aussage**
-
-**Kategorie**
-
-Ich muss perfekt sein.
-
-Leistung
-
-Ich darf keine Schwäche zeigen.
-
-Leistung
-
-Ich darf keine Fehler machen.
-
-Kontrolle
-
-Ich muss gefallen.
-
-Beziehung
-
-Ich bin nur etwas wert, wenn ich funktioniere.
-
-Selbstwert
-
-Ich darf niemanden enttäuschen.
-
-Beziehung
-
-Ich muss es allein schaffen.
-
-Leistung
-
-Ich darf keine Bedürfnisse haben.
-
-Selbstwert
-
-Ich muss alles im Griff haben.
-
-Kontrolle
-
-Nähe ist gefährlich.
-
-Beziehung
-
-Ich bin nicht genug.
-
-Selbstwert
-
-Ich darf nicht auffallen.
-
-Selbstwert
-
-Ich muss immer stark sein.
-
-Leistung
-
-Ich darf keine Gefühle zeigen.
-
-Kontrolle
-
-Ich muss Konflikte vermeiden.
-
-Beziehung
-
-Ich darf keine Hilfe brauchen.
-
-Selbstwert
-
-Ich muss immer freundlich sein.
-
-Beziehung
-
-Ich darf keine Kontrolle verlieren.
-
-Kontrolle
-
-Ich darf keine Kritik annehmen.
-
-Kontrolle
-
-Ich darf keine Pause machen.
-
-Leistung
+| Aussage | Kategorie |
+| --- | --- |
+| Ich muss perfekt sein. | Leistung |
+| Ich darf keine Schwäche zeigen. | Leistung |
+| Ich darf keine Fehler machen. | Kontrolle |
+| Ich muss gefallen. | Beziehung |
+| Ich bin nur etwas wert, wenn ich funktioniere. | Selbstwert |
+| Ich darf niemanden enttäuschen. | Beziehung |
+| Ich muss es allein schaffen. | Leistung |
+| Ich darf keine Bedürfnisse haben. | Selbstwert |
+| Ich muss alles im Griff haben. | Kontrolle |
+| Nähe ist gefährlich. | Beziehung |
+| Ich bin nicht genug. | Selbstwert |
+| Ich darf nicht auffallen. | Selbstwert |
+| Ich muss immer stark sein. | Leistung |
+| Ich darf keine Gefühle zeigen. | Kontrolle |
+| Ich muss Konflikte vermeiden. | Beziehung |
+| Ich darf keine Hilfe brauchen. | Selbstwert |
+| Ich muss immer freundlich sein. | Beziehung |
+| Ich darf keine Kontrolle verlieren. | Kontrolle |
+| Ich darf keine Kritik annehmen. | Kontrolle |
+| Ich darf keine Pause machen. | Leistung |
 
 #### Reflexionsfragen zur Anwendung
 

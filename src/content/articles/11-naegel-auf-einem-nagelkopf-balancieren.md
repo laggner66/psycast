@@ -115,35 +115,12 @@ Im übertragenen Sinn:
 
 ### 6. Fazit – Lerndimensionen
 
-Dimension
-
-Beobachtung
-
-Psychologische Bedeutung
-
-Kognition
-
-Regelverständnis, Hypothesenbildung, Systemdenken
-
-Förderung von Problemlösekompetenz
-
-Emotion
-
-Frustration → Freude
-
-Resilienztraining
-
-Sozial
-
-Rollenklärung, Vertrauen
-
-Gruppenkohärenz
-
-Existentiell
-
-Balance, Nichtwissen, Beziehung
-
-Symbol für Selbstaktualisierung
+| Dimension | Beobachtung | Psychologische Bedeutung |
+| --- | --- | --- |
+| Kognition | Regelverständnis, Hypothesenbildung, Systemdenken | Förderung von Problemlösekompetenz |
+| Emotion | Frustration → Freude | Resilienztraining |
+| Sozial | Rollenklärung, Vertrauen | Gruppenkohärenz |
+| Existentiell | Balance, Nichtwissen, Beziehung | Symbol für Selbstaktualisierung |
 
 ### 7. Übertrag in Beratung und Therapie
 

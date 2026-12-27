@@ -16,25 +16,12 @@ Das Milton-Modell der Hypnose beruht auf den therapeutischen Methoden von Milton
 
 Das Meta-Modell und das Milton-Modell sind zwei konträre Ansätze in der therapeutischen Sprachverwendung:
 
-**Meta-Modell**
-
-**Milton-Modell**
-
-**Weg**: spezifische Sprache verwenden
-
-**Weg**: unspezifische Sprache verwenden
-
-**Ziel**: Informationen sammeln
-
-**Ziel**: Informationen weglassen
-
-**Prozess**: Bewusstsein schaffen
-
-**Prozess**: Trancezustände induzieren
-
-**Zugänglichkeit**: Vergessene Erfahrungen
-
-**Zugänglichkeit**: Unbewusste Ressourcen
+| Meta-Modell | Milton-Modell |
+| --- | --- |
+| **Weg**: spezifische Sprache verwenden | **Weg**: unspezifische Sprache verwenden |
+| **Ziel**: Informationen sammeln | **Ziel**: Informationen weglassen |
+| **Prozess**: Bewusstsein schaffen | **Prozess**: Trancezustände induzieren |
+| **Zugänglichkeit**: Vergessene Erfahrungen | **Zugänglichkeit**: Unbewusste Ressourcen |
 
 Das Meta-Modell verfolgt das Ziel, durch gezielte Fragen verallgemeinerte oder unklare Informationen wieder bewusst zu machen und präzise zu klären. Das Milton-Modell hingegen verwendet Sprachmuster, die es dem Zuhörer erlauben, die Bedeutung der Aussagen individuell zu füllen. Diese Techniken fördern die Induktion von Trancezuständen, indem das bewusste Denken zurücktritt und das Unbewusste aktiviert wird.
 

@@ -82,25 +82,12 @@ Der Therapeut lädt nun zur Rückbindung ein:
 
 Diese Übung wirkt auf mehreren Ebenen:
 
-Ebene
-
-Wirkung
-
-**Affektiv**
-
-Emotionale Entladung, Würdigung unterdrückter Gefühle
-
-**Kognitiv**
-
-Neue Sichtweisen, Mustererkenntnisse
-
-**Symbolisch**
-
-Externe Repräsentation innerer Konflikte
-
-**Integrativ**
-
-Rückführung abgespaltener Anteile in das Selbst
+| Ebene | Wirkung |
+| --- | --- |
+| **Affektiv** | Emotionale Entladung, Würdigung unterdrückter Gefühle |
+| **Kognitiv** | Neue Sichtweisen, Mustererkenntnisse |
+| **Symbolisch** | Externe Repräsentation innerer Konflikte |
+| **Integrativ** | Rückführung abgespaltener Anteile in das Selbst |
 
 Viele Klient:innen erleben durch diese Übung erstmals eine **Entlastung von der emotionalen Dauerbesetzung durch andere**.
 

@@ -46,25 +46,12 @@ Sie wird häufig von Therapeut:innen, Coaches und Berater:innen angewendet, wenn
 
 #### 🌱 **Wirkung und Bedeutung:**
 
-EIN
-
-AUS
-
-*Für mich*
-
-*Für dich*
-
-Kontakt zu mir
-
-Präsenz für den anderen
-
-Nährung
-
-Abgrenzung ohne Rückzug
-
-Zentrierung
-
-Mitgefühl im Kontakt
+| EIN | AUS |
+| --- | --- |
+| *Für mich* | *Für dich* |
+| Kontakt zu mir | Präsenz für den anderen |
+| Nährung | Abgrenzung ohne Rückzug |
+| Zentrierung | Mitgefühl im Kontakt |
 
 #### ✍️ **Reflexion für den Transfer**
 

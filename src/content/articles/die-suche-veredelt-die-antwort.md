@@ -125,25 +125,12 @@ Thema: Erschöpfung und Entscheidungsdruck. Reflex: „Ich muss sofort die richt
 
 ### 8 | Häufige Fallen – und Auswege
 
-Falle
-
-Ausweg
-
-Antworten liefern für Anerkennung
-
-Beziehung statt Brillanz belohnen
-
-Diagnose als Endpunkt
-
-Diagnose als Arbeitshypothese
-
-Abstraktheit
-
-Körper, Situation, nächster Schritt
-
-Ratgeber-Reflex
-
-Rat nur auf Einladung
+| Falle | Ausweg |
+| --- | --- |
+| Antworten liefern für Anerkennung | Beziehung statt Brillanz belohnen |
+| Diagnose als Endpunkt | Diagnose als Arbeitshypothese |
+| Abstraktheit | Körper, Situation, nächster Schritt |
+| Ratgeber-Reflex | Rat nur auf Einladung |
 
 ### 9 | Evaluationsraster
 

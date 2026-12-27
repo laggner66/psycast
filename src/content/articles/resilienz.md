@@ -20,35 +20,12 @@ Moderne Studien stützen die **Wirksamkeit von Resilienztrainings**, zeigen aber
 
 Im Folgenden einige **deutschsprachig dokumentierte Studienergebnisse** zur Wirksamkeit von Resilienzförderung:
 
-**Jahr**
-
-**Studie / Institution**
-
-**Ergebnisse (kurz)**
-
-**2020**
-
-*Meta-Analyse*(Clinical Psychology Review)
-
-**Resilienz-Interventionen insgesamt wirksam**, jedoch stark kontextabhängig; z. B. wirken evidenzbasierte Programme mit sozialer Unterstützung in Erwachsenen-/Berufskontexten am ehesten positiv [de.wikipedia.org](http://de.wikipedia.org).
-
-**2016**
-
-*Meta-Analyse Arbeitsplatz*(Vanhove et al.)
-
-**Kleiner Effekt** insgesamt (d≈0,21). **Kurzfristig** Anstieg von Arbeitsleistung und Wohlbefinden, Rückgang von Stress/Beschwerden; **langfristig** noch leichter präventiver Effekt (weniger Burnout/Depression), aber *keine* nachhaltige Leistungssteigerung [haufe.de](http://haufe.de).
-
-**2014**
-
-*Mayo Clinic (USA)* – Radiologie-Abteilung
-
-**Pilot-RCT** mit 22 Radiologen: Eine *einzige 90-minütige Gruppenschulung* (SMART-Resilienztraining + 2 Telefon-Follow-ups) führte nach 12 Wochen zu **signifikant weniger Stress und Angst** sowie **höherer Lebensqualität und Achtsamkeit** gegenüber Kontrollen. (*Resilienz* nahm ebenfalls zu, jedoch im Gruppenvergleich nicht signifikant) [fitreisen.de](http://fitreisen.de).
-
-**2020**
-
-*LOOVANZ-Training (AHAB-Akademie, Klinik)*
-
-**Interventionsstudie** mit 50 stationären Depressions-Patienten (3–7 Wochen Resilienztraining **LOOVANZ**): **Depressionswerte sanken signifikant** (große Effektstärke), **Resilienzfaktoren** und **Selbstwirksamkeit** stiegen signifikant an (mittlere Effekte) [researchgate.net](http://researchgate.net). Hinweis: Teil eines multimodalen Therapiekonzepts, dennoch vielversprechende Effekte.
+| Jahr | Studie / Institution | Ergebnisse (kurz) |
+| --- | --- | --- |
+| **2020** | *Meta-Analyse*(Clinical Psychology Review) | **Resilienz-Interventionen insgesamt wirksam**, jedoch stark kontextabhängig; z. B. wirken evidenzbasierte Programme mit sozialer Unterstützung in Erwachsenen-/Berufskontexten am ehesten positiv [de.wikipedia.org](http://de.wikipedia.org). |
+| **2016** | *Meta-Analyse Arbeitsplatz*(Vanhove et al.) | **Kleiner Effekt** insgesamt (d≈0,21). **Kurzfristig** Anstieg von Arbeitsleistung und Wohlbefinden, Rückgang von Stress/Beschwerden; **langfristig** noch leichter präventiver Effekt (weniger Burnout/Depression), aber *keine* nachhaltige Leistungssteigerung [haufe.de](http://haufe.de). |
+| **2014** | *Mayo Clinic (USA)* – Radiologie-Abteilung | **Pilot-RCT** mit 22 Radiologen: Eine *einzige 90-minütige Gruppenschulung* (SMART-Resilienztraining + 2 Telefon-Follow-ups) führte nach 12 Wochen zu **signifikant weniger Stress und Angst** sowie **höherer Lebensqualität und Achtsamkeit** gegenüber Kontrollen. (*Resilienz* nahm ebenfalls zu, jedoch im Gruppenvergleich nicht signifikant) [fitreisen.de](http://fitreisen.de). |
+| **2020** | *LOOVANZ-Training (AHAB-Akademie, Klinik)* | **Interventionsstudie** mit 50 stationären Depressions-Patienten (3–7 Wochen Resilienztraining **LOOVANZ**): **Depressionswerte sanken signifikant** (große Effektstärke), **Resilienzfaktoren** und **Selbstwirksamkeit** stiegen signifikant an (mittlere Effekte) [researchgate.net](http://researchgate.net). Hinweis: Teil eines multimodalen Therapiekonzepts, dennoch vielversprechende Effekte. |
 
 Diese Ergebnisse zeigen, dass Resilienzförderung **messbare Verbesserungen** erzielen kann – etwa hinsichtlich **Stressbewältigung, psychischer Gesundheit und Leistungsfähigkeit**. Allerdings sind die Effekte meist **moderat** und variieren je nach Setting. Ein aktueller Cochrane-Review (Kunzler et al. 2020) bestätigt z.B., dass Resilienzprogramme für medizinisches Personal **kurzfristig Stress und Angst reduzieren** (kleine bis moderate Effekte), jedoch weisen die Autoren auf die begrenzte Datenlage zu längerfristigen Wirkungen hin [haufe.de](http://haufe.de). Insgesamt betonen Experten, dass Resilienztrainings *kein Allheilmittel* sind, aber **präventiv** einen Beitrag leisten können – insbesondere zur **Steigerung des Wohlbefindens** und zur **Vorbeugung stressbedingter Erkrankungen** über die Zeit [haufe.de](http://haufe.de). Wichtig ist dabei, Maßnahmen qualitativ hochwertig und zielgruppengerecht zu gestalten (siehe unten Anwendung).
 

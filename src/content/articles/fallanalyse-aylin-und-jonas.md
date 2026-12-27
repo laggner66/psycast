@@ -241,29 +241,11 @@ In der Spieltheorie kann der Konflikt als **Gefangenendilemma** betrachtet werde
 
 Die Auswirkungen der Konflikte auf die Kinder sind entscheidend für ihre Entwicklung. Auch aus spieltheoretischer Sicht lässt sich analysieren, wie die Entscheidungen der Eltern die Kinder betreffen:
 
-Entscheidung der Eltern
-
-Positive Auswirkungen für Kinder (+)
-
-Negative Auswirkungen für Kinder (-)
-
-**Beide Eltern kooperieren**
-
-+3 (Stabile Umgebung, weniger Konflikte, bessere emotionale Entwicklung)
-
--1 (Trotz Zusammenarbeit ist emotionale Unsicherheit vorhanden)
-
-**Ein Elternteil bleibt, der andere geht**
-
-+1 (Ein Elternteil sorgt für Stabilität, aber Unsicherheit bleibt)
-
--2 (Fehlende Elternbindung und potenzielle Schuldgefühle der Kinder)
-
-**Beide Eltern trennen sich**
-
-+2 (Weniger Konflikte im Alltag, klare Strukturen nach Trennung)
-
--3 (Emotionale Belastung durch Trennung, Angst vor Verlassenwerden)
+| Entscheidung der Eltern | Positive Auswirkungen für Kinder (+) | Negative Auswirkungen für Kinder (-) |
+| --- | --- | --- |
+| **Beide Eltern kooperieren** | +3 (Stabile Umgebung, weniger Konflikte, bessere emotionale Entwicklung) | -1 (Trotz Zusammenarbeit ist emotionale Unsicherheit vorhanden) |
+| **Ein Elternteil bleibt, der andere geht** | +1 (Ein Elternteil sorgt für Stabilität, aber Unsicherheit bleibt) | -2 (Fehlende Elternbindung und potenzielle Schuldgefühle der Kinder) |
+| **Beide Eltern trennen sich** | +2 (Weniger Konflikte im Alltag, klare Strukturen nach Trennung) | -3 (Emotionale Belastung durch Trennung, Angst vor Verlassenwerden) |
 
 #### 7.2 Lösungsansätze aus der Perspektive der Kinder
 

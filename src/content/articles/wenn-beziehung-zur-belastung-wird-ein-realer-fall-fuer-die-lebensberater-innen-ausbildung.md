@@ -103,35 +103,12 @@ Diese Aussagen zeigen, wie unterschiedlich beide die Realität erleben – und d
 
 ### 🧠 **Psychodynamische Aspekte:**
 
-**Ebene**
-
-**Markus**
-
-**Clara**
-
-**Bindung**
-
-Ambivalent – will Nähe, aber mit Raum für sich
-
-Unsicher – sucht Sicherheit & Exklusivität
-
-**Autonomie**
-
-Stark ausgeprägt, will entscheiden & gestalten
-
-Teilweise unterdrückt – lebt primär für die Kinder
-
-**Verletzungen**
-
-Übersehen, emotional entwertet
-
-Betrogen, emotional im Stich gelassen
-
-**Strategie**
-
-Rückzug, Argumentation, Projektion
-
-Eskalation, Rückzug, Selbstschutz
+| Ebene | Markus | Clara |
+| --- | --- | --- |
+| **Bindung** | Ambivalent – will Nähe, aber mit Raum für sich | Unsicher – sucht Sicherheit & Exklusivität |
+| **Autonomie** | Stark ausgeprägt, will entscheiden & gestalten | Teilweise unterdrückt – lebt primär für die Kinder |
+| **Verletzungen** | Übersehen, emotional entwertet | Betrogen, emotional im Stich gelassen |
+| **Strategie** | Rückzug, Argumentation, Projektion | Eskalation, Rückzug, Selbstschutz |
 
 Die psychodynamische Analyse hilft uns, die sichtbaren Konflikte hinter den Worten als Ausdruck innerer seelischer Bewegungen zu verstehen. Was vordergründig als Alltagsstreit erscheint, ist häufig Ausdruck tiefer liegender Konflikte, ungelöster Entwicklungsaufgaben und unbewusster Beziehungswiederholungen.
 

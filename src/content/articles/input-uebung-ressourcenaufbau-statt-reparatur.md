@@ -18,45 +18,12 @@ Teilnehmer:innen erkennen, wie Beratung sich von Therapie und von MSC (Mindful S
 
 #### 🧩 Unterschied: Beratung – Therapie – MSC
 
-Aspekt
-
-**Therapie**
-
-**Beratung**
-
-**MSC-Kurs**
-
-Ziel
-
-Heilung / Integration
-
-Orientierung / Ressourcen
-
-Selbstfreundlichkeit kultivieren
-
-Tiefe
-
-oft traumabezogen
-
-ressourcenorientiert
-
-erfahrungsorientiert
-
-Rahmen
-
-Klinisch / psychotherapeutisch
-
-Lebensnah / dialogisch
-
-Standardisiert / achtsamkeitsbasiert
-
-Beziehung
-
-Übertragungsraum
-
-partnerschaftliche Begleitung
-
-Gruppentraining mit Lehrer:innenhaltung
+| Aspekt | Therapie | Beratung | MSC-Kurs |
+| --- | --- | --- | --- |
+| Ziel | Heilung / Integration | Orientierung / Ressourcen | Selbstfreundlichkeit kultivieren |
+| Tiefe | oft traumabezogen | ressourcenorientiert | erfahrungsorientiert |
+| Rahmen | Klinisch / psychotherapeutisch | Lebensnah / dialogisch | Standardisiert / achtsamkeitsbasiert |
+| Beziehung | Übertragungsraum | partnerschaftliche Begleitung | Gruppentraining mit Lehrer:innenhaltung |
 
 #### 🧘 Fokus im Beratungskontext:
 

@@ -58,47 +58,14 @@ Team brainstormt **mögliche nächste Schritte**:
 
 ## PR🧩 Ablauf auf einen Blick
 
-Zeit
-
-Abschnitt
-
-Fokus
-
-5 min
-
-Fall vorstellen
-
-Wer, Thema, Extrembelastung
-
-5 min
-
-Zentrale Frage formulieren
-
-Was will ich klären?
-
-10 min
-
-Themen sammeln
-
-Muster, Ressourcen, Blockaden
-
-10 min
-
-Hypothesen bilden
-
-Was schützt das Verhalten?
-
-10 min
-
-Interventionen brainstormen
-
-Konkrete Impulse
-
-5–10 min
-
-Abschlussrunde
-
-Erkenntnisse und nächste Schritte
+| Zeit | Abschnitt | Fokus |
+| --- | --- | --- |
+| 5 min | Fall vorstellen | Wer, Thema, Extrembelastung |
+| 5 min | Zentrale Frage formulieren | Was will ich klären? |
+| 10 min | Themen sammeln | Muster, Ressourcen, Blockaden |
+| 10 min | Hypothesen bilden | Was schützt das Verhalten? |
+| 10 min | Interventionen brainstormen | Konkrete Impulse |
+| 5–10 min | Abschlussrunde | Erkenntnisse und nächste Schritte |
 
 ## 🎯 Extra: Moderationstipps
 

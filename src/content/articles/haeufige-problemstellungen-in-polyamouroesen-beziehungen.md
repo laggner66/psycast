@@ -65,25 +65,12 @@ publishDate: "2025-04-04T13:54:44.500Z"
 
 ### 🧰 **Zusätzliche Werkzeuge für Beratung & Therapie:**
 
-Tool
-
-Zweck
-
-**Metamour-Gespräch**
-
-Integration der Dritten, Aufbau von Respekt statt Konkurrenz
-
-**Polykontrakt / Beziehungsvereinbarung**
-
-Transparenz über Absprachen, Bedürfnisse, Grenzen
-
-**„Landkarte der Liebe“**
-
-Wer ist wann wo wie relevant – Beziehungsnetz visualisieren
-
-**Gefühlsmonitoring-Tool**
-
-Wöchentlicher Check-in zu: Vertrauen, Nähe, Frust, Sehnsucht
+| Tool | Zweck |  |
+| --- | --- | --- |
+| **Metamour-Gespräch** | Integration der Dritten, Aufbau von Respekt statt Konkurrenz |  |
+| **Polykontrakt / Beziehungsvereinbarung** | Transparenz über Absprachen, Bedürfnisse, Grenzen |  |
+| **„Landkarte der Liebe“** | Wer ist wann wo wie relevant – Beziehungsnetz visualisieren |  |
+| **Gefühlsmonitoring-Tool** | Wöchentlicher Check-in zu: Vertrauen, Nähe, Frust, Sehnsucht |  |
 
 ---
 
