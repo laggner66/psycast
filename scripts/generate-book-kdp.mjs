@@ -72,7 +72,7 @@ const VOLUMES = [
     subtitle: "Menschenbild, Selbstmitgefühl, Mentaltraining und Werkzeuge",
     parts: ["Grundlagen & Menschenbild", "Selbstmitgefühl & innere Arbeit", "Mentaltraining, NLP & Coaching", "Methoden, Übungen & Tools"],
     blurb:
-      "Das personzentrierte Menschenbild als Grundlage, Selbstmitgefühl und innere Arbeit mit Übungen und Sprechtexten, Mentaltraining, NLP und Hypnose sowie erprobte Werkzeuge für Einzel- und Gruppenarbeit.",
+      "Das personzentrierte Menschenbild als Grundlage, Selbstmitgefühl und innere Arbeit mit praktischen Übungen, Mentaltraining, NLP und Hypnose sowie erprobte Werkzeuge für Einzel- und Gruppenarbeit.",
   },
   {
     nr: 3,
@@ -292,6 +292,10 @@ p { margin: 0; }
 // („[gwg-ev.org](http://gwg-ev.org)“). Im Druck werden sie als kleine,
 // eingeklammerte Quellenhinweise gesetzt, damit sie nicht wie Fließtext wirken.
 function printLinks(html) {
+  // Auf Papier sind Links unsichtbar: Adresse bei Belegen (Jahreszahl, „Quelle“) und bei der Psychotherapie-Liste mitdrucken.
+  html = html.replace(/<a href="https:\/\/(doi\.org\/[^"]+)">([^<]*\d{4}[a-z]?)<\/a>/g, (m, u, t) => /10\.\d{4}/.test(t) ? t : `${t}, ${u.replace(/[\/.]/g, "$&<wbr>")}`);
+  html = html.replace(/<a href="https:\/\/([^"]+)">Quelle<\/a>/g, "$1");
+  html = html.replace(/<a href="https:\/\/(psychotherapie\.ehealth\.gv\.at)\/?">([^<]*)<\/a>/g, (m, u, t) => (t === u ? m : `${t} (${u})`));
   return html.replace(/<a href="https?:\/\/([^"\/]+)\/?">\1<\/a>/g, '<span class="src">($1)</span>');
 }
 
@@ -439,7 +443,7 @@ body { width: ${W}in; height: ${H}in; font-family: "Source Serif 4", serif; colo
 .panel { position: absolute; top: ${BLEED}in; height: ${TRIM_H}in; width: ${TRIM_W}in; padding: 0.75in 0.6in 0.6in; }
 .back { left: ${BLEED}in; }
 .front { left: ${BLEED + TRIM_W + spine}in; }
-.spine { position: absolute; top: ${BLEED}in; left: ${BLEED + TRIM_W}in; width: ${spine}in; height: ${TRIM_H}in;
+.spine { position: absolute; top: 0; left: ${BLEED + TRIM_W}in; width: ${spine}in; height: 100%;
   background: #b87a5b; display: flex; align-items: center; justify-content: center; }
 .spine-text { transform: rotate(90deg); white-space: nowrap; font-size: ${Math.min(10, spine * 72 * 0.42).toFixed(1)}pt; color: #fff; letter-spacing: 0.8pt; }
 .spine-text b { font-weight: 600; }
