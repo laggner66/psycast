@@ -30,7 +30,7 @@ Probleme mit den Eltern oder anderen Angehörigen können tiefgreifende Auswirku
 - **Einzelberatung für erwachsene Kinder**: Erwachsene Kinder haben häufig Schwierigkeiten, sich von familiären Mustern zu lösen. Hier kannst du helfen, alte Rollenbilder zu durchbrechen.
 - **Workshops zur Verbesserung von Familienbeziehungen**: Biete Gruppenveranstaltungen an, bei denen Angehörige lernen, ihre Kommunikation zu verbessern und Konflikte respektvoll zu lösen.
 
-#### **Z63.2 - Alleinstehende Eltern mit Kindern**
+#### **Z60.1 - Alleinerziehende Eltern mit Kindern**
 
 Alleinstehende Elternteile sind oft enormen Belastungen ausgesetzt. Für diese Zielgruppe kannst du folgende Angebote gestalten:
 
@@ -38,7 +38,7 @@ Alleinstehende Elternteile sind oft enormen Belastungen ausgesetzt. Für diese Z
 - **Selbsthilfegruppen**: Organisiere Treffen, bei denen alleinerziehende Eltern sich austauschen können und gegenseitige Unterstützung finden.
 - **Workshops zur Resilienzstärkung**: Hilf Alleinerziehenden, Strategien zu entwickeln, die ihre Resilienz fördern und sie stärken.
 
-#### **Z63.3 - Trauerreaktion im Zusammenhang mit dem Tod eines Familienmitglieds**
+#### **Z63.4 - Trauer im Zusammenhang mit dem Tod eines Familienmitglieds**
 
 Trauer ist ein schweres Thema, bei dem Lebensberater wertvolle Hilfe leisten können:
 
@@ -46,42 +46,42 @@ Trauer ist ein schweres Thema, bei dem Lebensberater wertvolle Hilfe leisten kö
 - **Trauergruppen**: Organisiere Gruppen, in denen Trauernde gemeinsam über ihre Gefühle sprechen können und sich gegenseitig unterstützen.
 - **Ritualgestaltung**: Hilf dabei, Rituale zu entwickeln, die beim Abschiednehmen helfen und die Erinnerung an den Verstorbenen pflegen.
 
-#### **Z63.4 - Unzureichende familiäre Unterstützung**
+#### **Z63.2 - Unzureichende familiäre Unterstützung**
 
 Nicht jeder Mensch kann sich auf ein stabiles familiäres Netz verlassen. Für solche Klienten bieten sich folgende Angebote an:
 
 - **Beratung zur Netzwerkbildung**: Hilf Menschen dabei, sich ein soziales Netzwerk außerhalb der Familie aufzubauen.
 - **Coaching zur Selbststärkung**: Unterstütze deine Klienten dabei, ein starkes Selbstbewusstsein zu entwickeln und Unabhängigkeit zu erreichen.
 
-#### **Z63.5 - Störungen in der Familienerziehung**
+#### **Z62 - Probleme in der Erziehung**
 
 Störungen in der Familienerziehung führen häufig zu großen Spannungen innerhalb der Familie. Als Lebensberater kannst du Eltern dabei helfen:
 
 - **Elterncoaching**: Unterstütze Eltern dabei, positive Erziehungsmethoden zu entwickeln und zu stärken.
 - **Workshops für Eltern**: Veranstalte Seminare, bei denen Eltern lernen, wie sie eine konstruktive Beziehung zu ihren Kindern aufbauen können.
 
-#### **Z63.6 - Probleme in der Beziehung zu Schwiegereltern**
+#### **Z63.1 - Probleme in der Beziehung zu Schwiegereltern**
 
 Schwierige Beziehungen zu Schwiegereltern sind oft eine Quelle für Konflikte in Partnerschaften. Hier kannst du als Lebensberater helfen:
 
 - **Paarberatung**: Hilf Paaren, klare Grenzen zu setzen und Kommunikationsstrategien im Umgang mit Schwiegereltern zu entwickeln.
 - **Einzelberatung**: Biete Gespräche an, um Konflikte mit Schwiegereltern aus einer anderen Perspektive zu betrachten und mögliche Lösungsansätze zu finden.
 
-#### **Z63.7 - Andere Probleme in der Familie**
+#### **Z63.8 - Andere Probleme in der Familie**
 
 Es gibt viele Probleme, die nicht immer klar definierbar sind, aber dennoch das familiäre Wohl beeinträchtigen. Hier sind vielseitige Angebote hilfreich:
 
 - **Familienmediation**: Unterstütze Familien dabei, Konflikte zu klären und gemeinsame Lösungen zu finden.
 - **Familienworkshops**: Schaffe eine Plattform, bei der Familienmitglieder ihre Beziehungen reflektieren und neu gestalten können.
 
-#### **Z63.8 - Sonstige spezifische Probleme im Zusammenhang mit dem sozialen Umfeld**
+#### **Z60.8 - Sonstige Probleme im Zusammenhang mit dem sozialen Umfeld**
 
 Auch weniger spezifische Probleme im sozialen Umfeld können zu großen Belastungen führen. Deine Angebote können hier flexibel gestaltet werden:
 
 - **Beratung zur Verbesserung des sozialen Umfelds**: Hilf Klienten dabei, toxische Beziehungen zu erkennen und gegebenenfalls zu verändern.
 - **Workshops zu sozialen Fähigkeiten**: Trainiere soziale Fähigkeiten wie Empathie und Kommunikation, um das Umfeld positiv zu gestalten.
 
-#### **Z63.9 - Probleme im sozialen Umfeld, nicht näher bezeichnet**
+#### **Z60.9 - Probleme im sozialen Umfeld, nicht näher bezeichnet**
 
 Manchmal lassen sich die Probleme nicht exakt einordnen. Hier können angepasste Angebote sinnvoll sein:
 

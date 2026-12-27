@@ -134,29 +134,29 @@ Korrelierende Z-Diagnosen:
 
 - **Z73.0**: Burnout-Syndrom (Erschöpfung aufgrund von Lebensbelastungen).
 - **Z73.3**: Stress, nicht anderweitig klassifiziert.
-- **Z63.4**: Disharmonische Beziehung zu Eltern oder Partner.
-- **Z63.6**: Belastung durch Trennung oder Scheidung.
-- **Z65.4**: Psychologische Traumatisierung in der Vorgeschichte.
+- **Z63.0 und Z63.1**: Probleme in der Beziehung zum Partner (Z63.0) oder zu den Eltern (Z63.1).
+- **Z63.5**: Belastung durch Trennung oder Scheidung.
+- **Z91.4**: Psychisches Trauma in der Eigenanamnese.
 
 **F43.1 – Posttraumatische Belastungsstörung (PTBS)**
 
 Korrelierende Z-Diagnosen:
 
-- **Z63.7**: Belastung durch Tod eines Familienmitglieds.
+- **Z63.4**: Belastung durch Tod eines Familienmitglieds.
 - **Z61.0**: Verlust von Bezugspersonen in der Kindheit.
 - **Z61.6**: Kindheitserfahrungen mit körperlichem Missbrauch.
 - **Z61.8**: Andere schädliche Kindheitserfahrungen.
-- **Z65.3**: Belastung durch Verfolgung oder Folter.
+- **Z65.4**: Opfer von Verbrechen oder Terrorismus, auch von Folter.
 - **Z65.5**: Exposition gegenüber Katastrophen.
 
 **F43.2 – Anpassungsstörungen**
 
 Korrelierende Z-Diagnosen:
 
-- **Z60.0**: Probleme mit der Anpassung an den Wechsel zwischen Kulturen (z. B. Migration).
-- **Z60.2**: Probleme bei der Anpassung an Lebensphasenübergänge (z. B. Ruhestand, Elternschaft).
-- **Z63.1**: Probleme in der Beziehung zu Ehepartner oder Partner.
-- **Z63.5**: Verlust oder Abwesenheit eines Familienmitglieds.
+- **Z60.3**: Probleme mit der Anpassung an den Wechsel zwischen Kulturen (z. B. Migration).
+- **Z60.0**: Probleme bei der Anpassung an Lebensphasenübergänge (z. B. Ruhestand, Elternschaft).
+- **Z63.0**: Probleme in der Beziehung zu Ehepartner oder Partner.
+- **Z63.3 und Z63.4**: Abwesenheit (Z63.3) oder Tod (Z63.4) eines Familienmitglieds.
 - **Z63.9**: Problematische familiäre Umstände, nicht näher bezeichnet.
 - **Z59.0**: Obdachlosigkeit.
 - **Z59.1**: Unzureichende Wohnverhältnisse.
@@ -165,8 +165,8 @@ Korrelierende Z-Diagnosen:
 
 Korrelierende Z-Diagnosen:
 
-- **Z65.0**: Verurteilung in Zivil- oder Strafprozessen ohne Haft.
-- Z65.1: Haft und andere Inhaftierung.
+- **Z65.1 und Z65.3**: Inhaftierung (Z65.1) oder andere rechtliche Probleme (Z65.3).
+- **Z65.0**: Verurteilung ohne Freiheitsstrafe.
 - **Z65.8**: Sonstige spezifizierte psychosoziale Umstände.
 
 **F43.9 – Reaktion auf schwere Belastungen, nicht näher bezeichnet**
@@ -174,8 +174,8 @@ Korrelierende Z-Diagnosen:
 Korrelierende Z-Diagnosen:
 
 - **Z73.2**: Mangel an Entspannung und Freizeit.
-- **Z73.4**: Mangelnde Bewältigungsfertigkeiten.
-- **Z60.4**: Soziale Isolation und Ablehnung.
+- **Z73.8**: Sonstige Probleme mit der Lebensbewältigung, z. B. mangelnde Bewältigungsfertigkeiten.
+- **Z60.4**: Soziale Ausgrenzung oder Ablehnung.
 - **Z60.8**: Sonstige Probleme mit sozialer Umgebung.
 
 **Zusammenfassung**

@@ -79,24 +79,26 @@ Die Zuweisung von F- und Z-Diagnosen aus dem ICD-10 für den beschriebenen Fall 
 1. **Z63.0 Probleme in der Beziehung zum Ehepartner oder Partner**
 
 - Betrifft beide, da die Beziehungskrise das zentrale Problem ist.
-1. **Z63.5 Probleme in Bezug auf die Abwesenheit eines Familienmitglieds**
+1. **Z63.2 Ungenügende familiäre Unterstützung**
 
 - Anna fühlt sich emotional allein gelassen, was zu ihren psychischen Belastungen beiträgt.
-1. **Z63.8 Sonstige Probleme im Zusammenhang mit der primären Bezugsperson**
+1. **Z63.8 Sonstige näher bezeichnete Familienprobleme**
 
 - Kann verwendet werden, um spezifisch auf die Dynamik in der Beziehung einzugehen.
-1. **Z64.0 Probleme im Zusammenhang mit schwierigen Lebensereignissen**
+1. **Nicht passend: Z64.0**
 
-- Die Belastung durch den Vertrauensbruch und die Beziehungsprobleme kann als schwieriges Lebensereignis kodiert werden.
+- Z64.0 steht für Probleme mit einer unerwünschten Schwangerschaft. Der Vertrauensbruch und die Beziehungskrise sind bereits mit Z63.0 erfasst.
 
 #### **Hinweise zur Anwendung**
 
 - F-Diagnosen sollten von einem Facharzt für Psychiatrie oder Psychotherapie gestellt werden, basierend auf einer fundierten Diagnostik.
-- Z-Diagnosen eignen sich gut für die Lebensberatung, um die psychosozialen Belastungen zu dokumentieren und in den Beratungskontext einzubetten.
+- Z-Codes beschreiben Umstände, keine Krankheiten. Die Gruppe Z55 bis Z65 wird in Österreich nicht für die Diagnosenmeldung verwendet, höchstens für die interne Dokumentation.
 - Es ist wichtig, Diagnosen nicht vorschnell zu stellen, sondern sie als Teil eines umfassenden Assessments zu betrachten.
 
 #### **Fazit: Gemeinsam wachsen**
 
 Die Geschichte von Anna und Lukas zeigt, dass jede Beziehung durch Phasen von Konflikten und Verletzungen gehen kann. Wichtig ist, die Bereitschaft zur Arbeit an sich selbst und der Partnerschaft mitzubringen. Professionelle Unterstützung kann helfen, den Weg zu mehr Verständnis und Nähe zu ebnen – oder klarzumachen, wann es besser ist, getrennte Wege zu gehen.
+
+*Z-Codes am 27. Dezember 2026 nach dem amtlichen Verzeichnis berichtigt (ICD-10 BMSGPK 2025, Kapitel XXI).*
 
 > Wenn du selbst gerade an Suizid denkst oder in einer akuten Krise bist: Die Telefonseelsorge ist unter 142 kostenlos, anonym und rund um die Uhr erreichbar.

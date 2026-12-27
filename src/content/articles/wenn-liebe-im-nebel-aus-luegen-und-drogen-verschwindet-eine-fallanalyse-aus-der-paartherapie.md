@@ -145,8 +145,7 @@ Diese Beziehung ist **toxisch geworden**, nicht aufgrund fehlender Liebe, sonder
 
 - F14.2: Kokainabhängigkeit
 - F32.1: Mittelgradige depressive Episode
-- Z63.5: Beziehungsstörung zwischen Partnern
-- Z72.2: Probleme mit Impulskontrolle
+- Z63.0: Beziehungsstörung zwischen Partnern
 - Z81.8: Familiäre Belastung durch psychische Erkrankung
 
 ### 🔍 Mikroskopische Analyse:

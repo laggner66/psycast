@@ -88,7 +88,7 @@ Das Gespräch zeigt wiederkehrende Muster:
 
 **Mögliche Z-Diagnosen (sozialer Kontext):**
 
-- **Z63.5 Probleme in Beziehung zu Partner oder Ex-Partner.**
+- **Z63.5 Familienzerrüttung durch Trennung oder Scheidung.**
 - **Z62.1 Übermäßige elterliche Fürsorge**: Fürsorgemuster aus der Kindheit könnten prägend sein.
 
 **Abschluss**: Loslassen ist keine Schwäche, sondern ein Weg, sich selbst zu stärken.

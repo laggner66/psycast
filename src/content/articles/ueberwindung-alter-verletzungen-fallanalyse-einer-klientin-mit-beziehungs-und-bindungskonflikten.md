@@ -145,7 +145,7 @@ Annas emotionales Erleben ist eng mit unbewussten Konflikten aus der Kindheit ve
 
 - **F43.22**: Anpassungsstörung mit gemischter Störung von Gefühlen und Sozialverhalten.
 - **Z63.0**: Probleme in der Beziehung zu Partnern.
-- **Z62.1**: Belastende Erfahrungen in der Kindheit.
+- **Z61.8**: Sonstige negative Kindheitserlebnisse.
 
 #### **Empfohlene Interventionen**
 

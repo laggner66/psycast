@@ -51,7 +51,7 @@ publishDate: "2024-11-06T10:40:58.849Z"
 
 - **F41.1 Generalisierte Angststörung**: Die ständige innere Unruhe, Ängste und das Gedankenkreisen deuten auf eine generalisierte Angststörung hin.
 - **F32.1 Mittelgradige depressive Episode**: Die emotionalen Schwankungen und das Gefühl der Hoffnungslosigkeit sind typisch für eine depressive Episode.
-- **Z63.0 Probleme in Beziehung zum Lebenspartner**: Lisas familiäre Belastungen, insbesondere die Sorge um den Partner, weisen auf soziale Belastungsfaktoren hin.
+- **Z63.7 Andere belastende Lebensumstände in der Familie, z. B. Krankheit eines Angehörigen**: Lisas familiäre Belastungen, insbesondere die Sorge um den Partner, weisen auf soziale Belastungsfaktoren hin.
 
 **Vergleich mit ICD-11:**
 

@@ -3,41 +3,68 @@ title: "Z62 - Erziehungsprobleme und schwierige Familienbeziehungen"
 category: "LSB Praxis"
 tags: ["Lebensberatung", "Z-Diagnosen", "Familienberatung", "Elterncoaching", "familiäre Konflikte", "Eltern-Kind-Beziehung", "Mediation", "Erziehungskompetenz", "Erziehungsprobleme", "Kommunikationsworkshops", "Z62"]
 originalUrl: "https://www.counselorakademie.com/post/z62-erziehungsprobleme-und-schwierige-familienbeziehungen"
-readingTime: "2 Min."
+readingTime: "4 Min."
 heroImage: "https://static.wixstatic.com/media/b5ee16_982b933fc9764b688a9cee4d45246836~mv2.webp"
-excerpt: "Erziehungsprobleme und schwierige Eltern-Kind-Beziehungen sind häufige Herausforderungen für Familien. Erfahre, wie Lebensberater Eltern unt"
-metaDescription: "Erziehungsprobleme und schwierige Eltern-Kind-Beziehungen sind häufige Herausforderungen für Familien. Erfahre, wie Lebensberater Eltern unt"
+excerpt: "Was Z62 in der ICD-10 wirklich bedeutet, was Eltern laut Studien hilft und wo die Grenze der Lebens- und Sozialberatung liegt."
+metaDescription: "Was Z62 in der ICD-10 wirklich bedeutet, was Eltern laut Studien hilft und wo die Grenze der Lebens- und Sozialberatung liegt."
 publishDate: "2024-10-09T12:16:20.136Z"
 ---
 
-**Wie Lebensberater bei Erziehungsproblemen und schwierigen Familienbeziehungen helfen können**
+**Eltern wollen es gut machen, und trotzdem kracht es zu Hause.** Solche Themen führen viele Menschen in die Lebensberatung. Dieser Beitrag zeigt, was Z62 wirklich bedeutet, wie du als Lebens- und Sozialberaterin oder Lebens- und Sozialberater Familien begleiten kannst und wo deine Grenze liegt.
 
-Familiäre Probleme und Herausforderungen in der Erziehung sind häufige Gründe, warum Menschen Lebensberatung in Anspruch nehmen. Die **Z-Diagnose Z62** umfasst verschiedene Schwierigkeiten im Zusammenhang mit der Betreuung durch die Familie, wie **Erziehungsprobleme** (Z62.0) und **andere familiäre Probleme** (Z62.8). In diesem Artikel erfährst du, wie du als Lebensberater Eltern und Familien in herausfordernden Situationen unterstützen kannst.
+#### Zuerst eine Richtigstellung zu Z62
 
-#### **Z62.0 - Erziehungsprobleme**
+Eine frühere Fassung dieses Beitrags hat Z62.0 mit „Erziehungsprobleme“ und Z62.8 mit „andere familiäre Probleme“ übersetzt. Das war falsch. Im Verzeichnis ICD-10 steht die ganze Gruppe Z62 für „Andere Probleme mit Bezug auf die Erziehung“. Die einzelnen Codes bedeuten:
 
-Probleme in der Erziehung können sich in vielen Bereichen zeigen: Vom Umgang mit Wutausbrüchen über Konflikte mit Jugendlichen bis hin zu Fragen der Disziplin. Lebensberater können Eltern hier gezielt unterstützen, indem sie folgende Angebote entwickeln:
+- **Z62.0:** ungenügende elterliche Überwachung und Kontrolle
+- **Z62.1:** elterliche Überbehütung (Überprotektion)
+- **Z62.3:** Feindseligkeit gegenüber dem Kind und ständige Schuldzuweisung
+- **Z62.4:** emotionale Vernachlässigung
+- **Z62.6:** unangebrachter elterlicher Druck
+- **Z62.8:** sonstige näher bezeichnete Probleme mit Bezug auf die Erziehung
 
-- **Elterncoaching zur Verbesserung der Erziehungskompetenz**: Unterstütze Eltern dabei, neue Erziehungsmethoden zu erlernen und ihre Erziehungskompetenz zu stärken. Das Ziel ist es, eine positive und unterstützende Atmosphäre zu schaffen, in der Kinder gut gedeihen können.
-- **Workshops zur Erziehung und Kommunikation**: Biete Gruppensitzungen an, in denen Eltern lernen, mit ihren Kindern effektiv zu kommunizieren, klare Regeln zu setzen und trotzdem eine liebevolle Bindung aufrechtzuerhalten.
-- **Einzelberatung bei spezifischen Erziehungsfragen**: Hilf Eltern dabei, individuelle Erziehungsprobleme zu reflektieren und geeignete Lösungsstrategien zu entwickeln, die auf die Bedürfnisse ihrer Familie abgestimmt sind.
+Belastete Beziehungen zu den eigenen Eltern oder Schwiegereltern gehören nicht hierher, sondern zu Z63.1. Z-Codes beschreiben Umstände, keine Krankheiten. Für eine gute Beratung brauchst du keinen Code, und Diagnosen gehören nicht zur Lebens- und Sozialberatung.
 
-#### **Z62.8 - Andere familiäre Probleme, z. B. schwierige Eltern-Kind-Beziehungen**
+#### Genau nachfragen
 
-Schwierige Eltern-Kind-Beziehungen sind oft durch Missverständnisse, mangelnde Kommunikation oder ungelöste Konflikte geprägt. Als Lebensberater kannst du hier wertvolle Unterstützung bieten, um diese Beziehungen zu verbessern:
+Hinter dem Wort „Erziehungsproblem“ kann sehr Verschiedenes stecken: ein Kind mit heftigen Wutausbrüchen, Streit mit einem Jugendlichen, zu viel Druck oder zu wenig Aufsicht. Frag deshalb nach, was zu Hause geschieht, wie oft es vorkommt und was schon einmal geholfen hat.
 
-- **Einzelberatung zur Stärkung der Eltern-Kind-Beziehung**: Arbeite mit Eltern und Kindern daran, alte Konflikte aufzuarbeiten und eine neue Ebene des Verständnisses füreinander zu schaffen. Das Ziel ist es, die Bindung zu stärken und Vertrauen wieder aufzubauen.
-- **Familienmediation**: Unterstütze Familien dabei, festgefahrene Konflikte zu lösen und eine gemeinsame Basis für ein harmonischeres Miteinander zu finden. Mediation kann besonders hilfreich sein, um wieder ins Gespräch zu kommen und gegenseitiges Verständnis zu fördern.
-- **Gruppensitzungen zur Reflexion familiärer Dynamiken**: Biete Familienworkshops an, in denen Eltern und Kinder ihre Beziehungsdynamiken reflektieren und neue Wege des Umgangs miteinander kennenlernen können.
+#### Was Eltern hilft
 
-#### **Relevanz und Chancen für Lebensberater**
+Zu Elternprogrammen gibt es viele Studien, vor allem für Kinder, die oft trotzen oder stören. Eine Auswertung von 154 Studien fand zwei Bausteine, die mit einer stärkeren Wirkung verbunden waren (Leijten u. a. 2019):
 
-**Erziehungsprobleme** und **familiäre Konflikte** sind komplexe Themen, die das tägliche Leben stark beeinträchtigen können. Eltern stehen oft unter enormem Druck, alles richtig machen zu wollen, und geraten dabei nicht selten an ihre Grenzen. Hinzu kommen familiäre Dynamiken, die durch ungelöste Konflikte oder Kommunikationsprobleme belastet sind. Hier können Lebensberater durch gezielte Unterstützung und Beratung einen wichtigen Beitrag leisten.
+- **Gelungenes bemerken und loben.** Zum Beispiel: „Du hast den Roller hineingestellt, danke.“
+- **Ruhig bleiben und passende Folgen setzen.** Zum Beispiel: Wer den Roller im Regen liegen lässt, trocknet ihn ab.
 
-Eine empathische Begleitung kann Eltern dabei helfen, ihre Erziehungskompetenzen zu stärken und ein tieferes Verständnis für die Bedürfnisse ihrer Kinder zu entwickeln. Gleichzeitig können Lebensberater dabei unterstützen, alte Konflikte aufzuarbeiten und neue Beziehungsstrukturen innerhalb der Familie zu entwickeln. Die Arbeit in Gruppen kann ebenfalls sehr hilfreich sein, um von den Erfahrungen anderer Eltern zu lernen und das Gefühl zu bekommen, nicht allein mit den Herausforderungen zu sein.
+Wärme und klare Regeln gehören zusammen. Härte und seelischer Druck gehen dagegen häufiger mit auffälligem Verhalten einher. Die Zusammenhänge sind meist klein, und der Einfluss läuft vermutlich in beide Richtungen: Eltern prägen Kinder, und Kinder prägen Eltern (Pinquart 2017). Schuldzuweisungen helfen also nicht weiter.
 
-#### **Fazit**
+#### Einzelgespräch oder Gruppe?
 
-Die **Z-Diagnose Z62** bietet Lebensberatern viele Ansatzpunkte, um Familien bei **Erziehungsproblemen** und **familiären Konflikten** zu unterstützen. Indem du Eltern hilfst, ihre Erziehungskompetenzen zu stärken und Konflikte mit ihren Kindern zu bearbeiten, ermöglichst du ihnen, eine positive und gesunde Familienatmosphäre zu schaffen. Ein breites Beratungsangebot, das sowohl Einzel- als auch Gruppensettings umfasst, kann dabei helfen, familiäre Beziehungen nachhaltig zu verbessern.
+Im Einzelgespräch ist Zeit für die eine Familie. In einer Gruppe merken Eltern, dass es anderen ähnlich geht. Für angeleitete Elterngruppen mit festem Programm ist bei Kindern von drei bis zwölf Jahren mit auffälligem Verhalten belegt, dass sie zumindest kurzfristig helfen (Furlong u. a. 2012). Das gilt für die untersuchten Programme, nicht automatisch für jeden Workshop. Wirtschaftlich benachteiligte Familien profitierten in einer Auswertung von 63 Studien mehr von Einzeltraining als von Gruppen (Lundahl u. a. 2006).
 
----
+#### Wenn der Streit festgefahren ist
+
+Dann kann Mediation helfen, wieder miteinander zu reden. Sie ist freiwillig, und die Lösung verantworten die Beteiligten selbst (§ 1 ZivMediatG). Gibt es Gewalt oder große Angst, hat Schutz Vorrang.
+
+#### Wo deine Grenze liegt
+
+Lebens- und Sozialberatung umfasst in Österreich ausdrücklich auch Erziehungs- und Familienprobleme. Psychotherapie gehört nicht dazu (§ 119 GewO). Vermutest du eine seelische Erkrankung, bei Eltern oder Kind, dann verweise an eine Ärztin, einen Arzt oder eine psychotherapeutische Fachperson.
+
+#### Wenn ein Kind gefährdet sein könnte
+
+Hast du den Verdacht, dass ein Kind misshandelt, vernachlässigt oder missbraucht wird, dann warte nicht ab. Hol dir fachlichen Rat und wende dich an die Kinder- und Jugendhilfe. Einrichtungen zur psychosozialen Beratung sind bei begründetem Verdacht einer erheblichen Gefährdung zur schriftlichen Mitteilung verpflichtet, wenn sich die Gefahr nicht anders abwenden lässt (§ 37 B-KJHG 2013). Kläre für deine Arbeitsform im Voraus, ob diese Pflicht auch dich trifft. Bei akuter Gefahr gilt der Polizeinotruf 133.
+
+#### Eine gute erste Frage
+
+Eltern müssen nicht alles richtig machen. Beginne zum Beispiel so: „Wann ist es diese Woche gut gegangen, und was war da anders?“
+
+#### Quellen
+
+- ICD-10-WHO, deutsche Fassung, Kapitel XXI, Z55 bis Z65: [klassifikationen.bfarm.de](https://klassifikationen.bfarm.de/icd-10-who/kode-suche/htmlamtl2019/block-z55-z65.htm)
+- Leijten u. a. (2019), Journal of the American Academy of Child and Adolescent Psychiatry 58(2), 180–190: [doi.org/10.1016/j.jaac.2018.07.900](https://doi.org/10.1016/j.jaac.2018.07.900)
+- Pinquart (2017), Developmental Psychology 53(5), 873–932: [doi.org/10.1037/dev0000295](https://doi.org/10.1037/dev0000295)
+- Furlong u. a. (2012), Cochrane Database of Systematic Reviews, CD008225: [doi.org/10.1002/14651858.CD008225.pub2](https://doi.org/10.1002/14651858.CD008225.pub2)
+- Lundahl u. a. (2006), Clinical Psychology Review 26(1), 86–104: [doi.org/10.1016/j.cpr.2005.07.004](https://doi.org/10.1016/j.cpr.2005.07.004)
+- § 119 GewO 1994, § 1 ZivMediatG, § 37 B-KJHG 2013: [ris.bka.gv.at](https://www.ris.bka.gv.at)
+
+*Fachlich berichtigt am 27. Dezember 2026.*

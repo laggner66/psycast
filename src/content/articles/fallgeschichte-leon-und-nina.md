@@ -36,7 +36,7 @@ In der beschriebenen Situation könnten folgende F- oder Z-Diagnosen eine Rolle 
 - **F41.1: Generalisierte Angststörung** Die Unsicherheiten und Ängste von Leon könnten auf eine generalisierte Angststörung hinweisen, insbesondere wenn diese das tägliche Leben und die Beziehung stark beeinflussen.
 - **F60.6: Ängstliche (vermeidende) Persönlichkeitsstörung** Leon zeigt Anzeichen von Unsicherheit und Angst vor Zurückweisung, was auf Merkmale einer ängstlichen Persönlichkeitsstruktur hindeuten könnte.
 - **Z63.0: Probleme in der Beziehung zu Ehepartner oder Partner** Die beschriebenen Konflikte und Vertrauensprobleme in der Beziehung zu Nina könnten unter diese Diagnose fallen.
-- **Z73.0: Mangel an Entspannung und Freizeit** Der fehlende Fokus auf Selbstfürsorge und der Stress durch ständige Konflikte deuten auf einen Mangel an Entspannung hin, der die emotionale Belastung verstärkt.
+- **Z73.2: Mangel an Entspannung und Freizeit** Der fehlende Fokus auf Selbstfürsorge und der Stress durch ständige Konflikte deuten auf einen Mangel an Entspannung hin, der die emotionale Belastung verstärkt.
 
 In der folgenden anonymisierten Darstellung wird eine Beziehungssituation beschrieben, die durch Vertrauensbrüche und Kommunikationsprobleme belastet ist. Markus, der Protagonist, schildert, wie er sich nach einer schwierigen Lebensphase intensiv mit seiner persönlichen Entwicklung auseinandergesetzt hat. Er wurde selbstständiger, begann zu trainieren und arbeitete an seiner beruflichen Karriere. Dabei wollte er auch seine Kommunikation und Beziehungskompetenz verbessern, insbesondere im Hinblick auf romantische Beziehungen.
 

@@ -14,7 +14,7 @@ publishDate: "2024-10-09T12:08:24.184Z"
 
 Das soziale Umfeld ist ein essenzieller Faktor für das Wohlbefinden des Menschen. Wenn sich soziale Umstände stark verändern, kann dies zu Anpassungsschwierigkeiten führen, die oft von Einsamkeit und sozialer Isolation begleitet werden. Die **Z-Diagnose Z60** beschreibt solche Probleme im Zusammenhang mit sozialen Umständen. In diesem Artikel erfährst du, wie du als Lebensberater Menschen bei der Anpassung an neue Lebensumstände oder bei der Überwindung von Einsamkeit unterstützen kannst.
 
-#### **Z60.0 - Anpassung an neue Lebensumstände, z. B. nach einer Migration**
+#### **Z60.3 - Kulturelle Eingewöhnung, z. B. nach einer Migration**
 
 Eine neue Umgebung kann oft Herausforderungen mit sich bringen, insbesondere wenn jemand in ein anderes Land zieht. Anpassungsprobleme, kulturelle Unterschiede und Sprachbarrieren können zu Verunsicherungen und Isolation führen. Lebensberater können hier unterstützen durch:
 
@@ -22,7 +22,7 @@ Eine neue Umgebung kann oft Herausforderungen mit sich bringen, insbesondere wen
 - **Workshops zur sozialen Integration**: Biete Gruppenveranstaltungen an, die darauf abzielen, soziale Fähigkeiten zu fördern und Kontakte in der neuen Umgebung zu knüpfen. Dies kann durch Sprachkurse, interkulturelle Trainings oder Freizeitangebote geschehen.
 - **Beratung für Familienangehörige**: Auch für Familienangehörige kann der Umzug eine Herausforderung darstellen. Biete spezielle Beratungen für Eltern oder Kinder an, um die Anpassung für die gesamte Familie zu erleichtern.
 
-#### **Z60.4 - Soziale Isolation und Einsamkeit**
+#### **Z60.8 - Soziale Isolation und Einsamkeit**
 
 Einsamkeit ist eine immer häufiger vorkommende Herausforderung in unserer Gesellschaft, die das psychische und physische Wohlbefinden stark beeinträchtigen kann. Lebensberater können Einsamkeit entgegenwirken, indem sie folgende Angebote gestalten:
 

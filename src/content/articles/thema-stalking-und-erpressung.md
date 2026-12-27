@@ -467,13 +467,13 @@ Basierend auf der Fallbeschreibung und der dynamischen Analyse des Gesprächs k�
 1. **Z63.0 Probleme in der Beziehung zum Ehepartner oder Partner**
 
 - Frau G. beschreibt erhebliche Konflikte und Schwierigkeiten in ihrer Ehe, die durch emotionale Distanz und das Bedürfnis nach Sicherheit geprägt sind. Diese Schwierigkeiten tragen zu ihrem emotionalen Leiden bei und beeinflussen ihr Verhalten in anderen zwischenmenschlichen Beziehungen.
-1. **Z63.5 Probleme in der Beziehung zu anderen Personen in der Umgebung**
+1. **Z63.0 Probleme in der Beziehung zum neuen Partner**
 
 - Neben der Ehe gibt es auch belastende Beziehungen zu ihrem neuen Partner, die von Kontrolle, Forderungen und emotionalem Druck geprägt sind. Dieses Umfeld erschwert die Stabilisierung ihres psychischen Zustands und verstärkt ihre Verstrickung in konfliktbelastete Beziehungen.
-1. **Z73.1 Soziale Isolation und Zurückgezogenheit**
+1. **Z60.8 Sonstige Probleme mit Bezug auf die soziale Umgebung: Isolation und Rückzug**
 
 - Frau G. scheint Schwierigkeiten mit der sozialen Integration und Eigenständigkeit zu haben, was zu einer Rückzugstendenz und emotionalen Isolation geführt hat. Ihre ständige Abhängigkeit von ihren Partnern weist auf eine mögliche soziale Unsicherheit und Isolation in der übrigen Umgebung hin.
-1. **Z62.8 Sonstige Probleme in der Beziehung zu Bezugspersonen**
+1. **Z61.8 Sonstige negative Kindheitserlebnisse**
 
 - Die Beziehungsmuster und Prägungen aus ihrer Kindheit (z. B. die Beziehung zu einem emotional distanzierten Vater und einer bedürftigen Mutter) beeinflussen ihre gegenwärtigen Beziehungsstrukturen. Dieses historische Beziehungsmuster scheint in ihren aktuellen Partnerschaften wiederholt aufzutreten und stellt eine wesentliche Grundlage für ihre Schwierigkeiten im Erwachsenenalter dar.
 

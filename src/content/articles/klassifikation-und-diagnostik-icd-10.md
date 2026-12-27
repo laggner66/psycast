@@ -389,7 +389,7 @@ Eine gründliche Differenzialdiagnostik zwischen F- und Z-Diagnosen erfordert ei
 
 - **Patient mit Schlafstörungen und Anspannung**:
 
-- **Mögliche Z-Diagnose**: Akuter Arbeitsplatzverlust (Z56.3).
+- **Mögliche Z-Diagnose**: Akuter Arbeitsplatzverlust (Z56.0).
 - **Mögliche F-Diagnose**: Generalisierte Angststörung (F41.1).
 - **Differenzierung**:
 
@@ -409,12 +409,12 @@ Diese Kategorie beschreibt spezifische Stressfaktoren im psychosozialen und wirt
 - Z. B. Schwierigkeiten in der Schule, Analphabetismus, Bildungsausfall.
 - **Z56:** Probleme im Zusammenhang mit der Beschäftigung und Arbeitslosigkeit
 
-- **Z56.0**: Arbeitsbelastung (z. B. Überarbeitung, Burnout-Risiko).
-- **Z56.3**: Stress durch Arbeitslosigkeit.
-- **Z56.6**: Konflikte am Arbeitsplatz.
-- **Z57:** Gesundheitsgefährdung durch arbeitsbedingte Belastungen
+- **Z56.6**: Arbeitsbelastung (z. B. Überarbeitung, Burnout-Risiko).
+- **Z56.0**: Stress durch Arbeitslosigkeit.
+- **Z56.4**: Konflikte am Arbeitsplatz.
+- **Z57:** Berufliche Exposition gegenüber Risikofaktoren
 
-- Stress aufgrund schädlicher Arbeitsumgebungen oder Überlastung.
+- Z. B. Lärm, Staub, Strahlung oder Schadstoffe (psychische Belastung durch die Arbeit: Z56.6).
 - **Z59:** Probleme im Zusammenhang mit der Wohnsituation und wirtschaftlichen Umständen
 
 - **Z59.0**: Obdachlosigkeit.
@@ -422,14 +422,14 @@ Diese Kategorie beschreibt spezifische Stressfaktoren im psychosozialen und wirt
 - **Z60:** Probleme im sozialen Umfeld
 
 - **Z60.0**: Anpassungsschwierigkeiten an Übergangsphasen des Lebens (z. B. Rente, Elternschaft).
-- **Z60.2**: Probleme durch Isolation oder Ablehnung.
+- **Z60.4**: Soziale Ausgrenzung oder Ablehnung.
 - **Z62:** Probleme in Verbindung mit der Erziehung
 
-- Z. B. konflikthafte Beziehungen in der Familie, belastende Kindheitserfahrungen.
+- Z. B. ungenügende Aufsicht, Überbehütung, emotionale Vernachlässigung.
 - **Z63:** Probleme in der primären Bezugsgruppe (Familie)
 
 - **Z63.0**: Stress durch belastende Partnerbeziehungen.
-- **Z63.1**: Stress durch Trennung oder Scheidung.
+- **Z63.5**: Familienzerrüttung durch Trennung oder Scheidung.
 - **Z63.4**: Verlust eines Familienmitglieds.
 
 #### **Stressbedingte Z-Diagnosen in Beratungs- und Unterstützungssettings**
@@ -465,7 +465,7 @@ Der Begriff „Burnout“ wird im **ICD-10** nicht als eigenständige Diagnose g
 
 #### **Weitere relevante Z-Codes im Kontext von Burnout**
 
-1. **Z56.0**: Konflikte im Zusammenhang mit beruflicher Belastung
+1. **Z56.6**: Körperliche oder psychische Belastung durch die Arbeit
 
 - Überarbeitung oder arbeitsbedingte Überforderung, die zum Burnout-Syndrom führen kann.
 1. **Z73.2**: Mangel an Entspannungsmöglichkeiten und Freizeit
@@ -474,7 +474,7 @@ Der Begriff „Burnout“ wird im **ICD-10** nicht als eigenständige Diagnose g
 1. **Z73.3**: Stressbedingte Konflikte und Probleme
 
 - Belastungen durch anhaltende Konflikte, die die Entwicklung eines Burnout-Syndroms fördern können.
-1. **Z72.3**: Risikoverhalten durch ungesunde Lebensführung
+1. **Z72.8**: Sonstige Probleme mit der Lebensführung
 
 - Verhaltensweisen wie Überarbeitung oder Vernachlässigung der eigenen Gesundheit, die mit Burnout einhergehen können.
 
@@ -633,7 +633,7 @@ Wird diagnostiziert, wenn Symptome unabhängig von äußeren Umständen bestehen
 1. **Z60.8 – Sonstige Probleme im Zusammenhang mit der sozialen Umgebung**
 
 - Kann verwendet werden, wenn die Trauer durch soziale Isolation, fehlende Unterstützung oder Konflikte mit dem sozialen Umfeld verstärkt wird.
-1. **Z62.8 – Sonstige Probleme in Verbindung mit der Erziehung**
+1. **Z61.0 – Verlust einer nahen Bezugsperson in der Kindheit**
 
 - Wenn Kinder oder Jugendliche durch den Verlust eines Elternteils oder einer Bezugsperson belastet sind und Unterstützung benötigen.
 

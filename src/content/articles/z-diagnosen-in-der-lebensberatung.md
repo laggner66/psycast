@@ -33,7 +33,7 @@ Lebens- und Sozialberater dürfen in Österreich unter anderem folgende Tätigke
 
 Es ist wichtig zu beachten, dass Lebens- und Sozialberater in Österreich keine psychotherapeutischen Tätigkeiten ausüben dürfen, die Diagnose und Behandlung von psychischen Erkrankungen erfordern.
 
-Z-Diagnosen für Lebens- und Sozialberatung:
+**Gut zu wissen:** Z-Codes beschreiben Umstände, keine Krankheiten. Die Gruppe Z55 bis Z65 wird in Österreich nicht für die Diagnosenmeldung verwendet, höchstens für die interne Dokumentation. Lebens- und Sozialberaterinnen und -berater stellen keine Diagnosen. Die Codes helfen hier nur, Themen einzuordnen.
 
 In der Beratung, Coaching und Lebensberatung in Österreich sind vor allem jene
 
@@ -45,76 +45,80 @@ Hier sind die wesentlichsten **Z-Diagnosen**, die für Beratung, Coaching und Le
 
 Diese Kategorie umfasst viele der Z-Diagnosen, die häufig in Beratung und Coaching thematisiert werden, da sie alltägliche Herausforderungen beschreiben, die das psychische Wohlbefinden und die Lebensqualität beeinflussen können.
 
-1. **Z55: Probleme im Zusammenhang mit Ausbildung und Alphabetisierung**
+1. **Z55: Ausbildung und Lese-Schreib-Vermögen**
 
-- **Z55.0** - Analphabetismus oder Schwierigkeiten im Lesen und Schreiben.
+- **Z55.0** - Analphabetentum oder geringes Niveau des Lese-Schreib-Vermögens.
 - **Relevanz**: Hilfestellung bei schulischen oder beruflichen Schwierigkeiten, Verbesserung der Bildungschancen, Unterstützung bei beruflicher Weiterbildung.
-1. **Z56: Probleme im Zusammenhang mit Arbeit und Arbeitslosigkeit**
+1. **Z56: Berufstätigkeit oder Arbeitslosigkeit**
 
-- **Z56.0** - Konflikte am Arbeitsplatz.
-- **Z56.3** - Gefahr des Arbeitsplatzverlusts.
+- **Z56.4** - Unstimmigkeit mit Vorgesetzten oder Arbeitskollegen.
+- **Z56.2** - Drohender Arbeitsplatzverlust.
 - **Relevanz**: Unterstützung bei beruflichen Veränderungen, Umgang mit Arbeitsstress, Karriereberatung, Coaching zur Bewältigung von Arbeitsplatzkonflikten oder -verlust.
-1. **Z57: Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren**
+1. **Z57: Berufliche Exposition gegenüber Risikofaktoren**
 
-- **Relevanz**: Beratung bei Stress am Arbeitsplatz, Umgang mit gesundheitsschädlichen Einflüssen im beruflichen Umfeld.
-1. **Z59: Probleme im Zusammenhang mit dem Wohnort**
+- **Relevanz**: Umgang mit gesundheitsschädlichen Einflüssen im beruflichen Umfeld. Stress am Arbeitsplatz gehört dagegen zu Z56.6.
+1. **Z59: Wohnbedingungen oder wirtschaftliche Verhältnisse**
 
 - **Z59.0** - Obdachlosigkeit.
-- **Z59.1** - Unangemessene Wohnverhältnisse.
+- **Z59.1** - Inadäquate Unterkunft.
 - **Relevanz**: Unterstützung bei der Wohnraumbeschaffung, Beratung bei schlechten Wohnverhältnissen oder Wohnumfeldproblemen.
-1. **Z60: Probleme im Zusammenhang mit sozialen Umständen**
+1. **Z60: Soziale Umgebung**
 
-- **Z60.0** - Anpassung an neue Lebensumstände, z. B. nach einer Migration.
-- **Z60.4** - Soziale Isolation und Einsamkeit.
+- **Z60.0** - Anpassungsprobleme bei Übergangsphasen im Lebenszyklus, z. B. in der Pension. Schwierigkeiten der kulturellen Eingewöhnung stehen unter Z60.3.
+- **Z60.4** - Soziale Ausgrenzung oder Ablehnung.
 - **Relevanz**: Anpassungsprobleme nach Umzügen oder Migration, soziale Integration, Überwindung von Einsamkeit, Unterstützung bei der sozialen Eingliederung.
-1. **Z61: Probleme im Zusammenhang mit negativen Kindheitserfahrungen**
+1. **Z61: Negative Kindheitserlebnisse**
 
 - **Z61.2** - Veränderung der Struktur der Familienbeziehungen in der Kindheit. Achtung: Z61.4 bis Z61.6 betreffen vermuteten sexuellen Missbrauch und vermutete körperliche Misshandlung. Hier geht Kinderschutz vor.
 - **Relevanz**: Bearbeitung von familiären Konflikten und Auswirkungen auf die Gegenwart.
-1. **Z62: Andere Probleme im Zusammenhang mit der Betreuung durch die Familie**
+1. **Z62: Andere Probleme mit Bezug auf die Erziehung**
 
-- **Z62.0** - Erziehungsprobleme.
-- **Z62.8** - Andere familiäre Probleme, z. B. schwierige Eltern-Kind-Beziehungen.
+- **Z62.0** - Ungenügende elterliche Überwachung und Kontrolle.
+- **Z62.8** - Sonstige näher bezeichnete Erziehungsprobleme.
 - **Relevanz**: Unterstützung in der Erziehung, familiäre Konflikte, Beratung bei Eltern-Kind-Problemen.
-1. **Z63: Probleme im Zusammenhang mit dem sozialen Umfeld**
+1. **Z63: Engerer Familienkreis**
 
-- **Z63.0** - Probleme in der Beziehung zum Partner.
-- **Z63.5** - Stress in der Familie durch Krankheit oder andere Belastungen.
+- **Z63.0** - Probleme in der Beziehung zum Ehepartner oder Partner.
+- **Z63.5** - Familienzerrüttung durch Trennung oder Scheidung.
+- **Z63.7** - Andere belastende Lebensumstände mit Auswirkung auf die Familie.
 - **Relevanz**: Partnerschaftsberatung, Umgang mit Belastungen innerhalb der Familie, Unterstützung bei Scheidung oder Trennung.
-1. **Z64: Probleme im Zusammenhang mit bestimmten psychosozialen Umständen**
+1. **Z64: Bestimmte psychosoziale Umstände**
 
-- **Z64.0** - Probleme im Zusammenhang mit der Partnerwahl.
-- **Z64.1** - Schwierigkeiten, keine Kinder zu haben.
-- **Relevanz**: Entscheidungsberatung (Kinderwunsch, Partnerschaft), Unterstützung bei familiären Entscheidungen.
-1. **Z65: Probleme im Zusammenhang mit rechtlichen Umständen**
+- **Z64.0** - Probleme mit einer unerwünschten Schwangerschaft.
+- **Z64.1** - Probleme mit Multiparität (viele Geburten).
+- **Relevanz**: Einfühlsame Begleitung und Vermittlung an Familienberatungsstellen und Ärztinnen oder Ärzte. Partnerwahl und Kinderwunsch haben in diesem Kapitel keinen eigenen Code, mehr dazu im Beitrag „Partnerwahl und Kinderwunsch in der Beratung begleiten“.
+1. **Z65: Andere psychosoziale Umstände**
 
-- **Z65.2** - Exposition gegenüber Missbrauch oder Gewalt.
-- **Relevanz**: Unterstützung bei der Bewältigung traumatischer Erlebnisse im Rahmen psychosozialer Beratung, Ressourcenaufbau und Stärkung der Selbstwirksamkeit.
+- **Z65.3** - Probleme mit anderen Rechtsumständen.
+- **Z65.4** - Opfer von Verbrechen oder Terrorismus.
+- **Relevanz**: Stabilisierung und Ressourcenaufbau. Die Behandlung von Traumafolgen gehört in psychotherapeutische oder ärztliche Hände.
 
-#### **Z73: Probleme im Zusammenhang mit der Lebensbewältigung**
+#### **Z73: Schwierigkeiten bei der Lebensbewältigung**
 
-- **Z73.0** - Erschöpfungssyndrom (Burnout).
-- **Z73.1** - Unfähigkeit, sich zu entspannen.
-- **Z73.2** - Arbeits- und Lebensüberlastung.
+- **Z73.0** - Ausgebranntsein (Burnout).
+- **Z73.1** - Akzentuierung von Persönlichkeitszügen.
+- **Z73.2** - Mangel an Entspannung oder Freizeit.
 - **Relevanz**: Lebensberatung zur Bewältigung von Stress, Burnout-Prävention, Unterstützung bei der Work-Life-Balance, Verbesserung der persönlichen Resilienz und Stressbewältigung.
 
-#### **Z72: Probleme im Zusammenhang mit dem Lebensstil**
+#### **Z72: Lebensführung**
 
-- **Z72.0** - Konsum von Tabak.
+- **Z72.0** - Tabakkonsum.
 - **Z72.1** - Alkoholkonsum.
 - **Relevanz**: Unterstützung bei gesundheitsfördernden Veränderungen, Coaching zur Verbesserung von Lebensgewohnheiten und zur Förderung eines gesunden Lebensstils.
 
-#### **Z76: Personen, die Gesundheitsdienste aus anderen Gründen in Anspruch nehmen**
+#### **Z76: Inanspruchnahme des Gesundheitswesens aus sonstigen Gründen**
 
-- **Z76.5** - Gesundheitsberatung von Angehörigen.
+- Für die Beratung von Angehörigen gibt es hier keinen eigenen Code. Z76.5 bedeutet „Simulant“ und passt nicht.
 - **Relevanz**: Beratung von pflegenden Angehörigen, Unterstützung in der Rolle als Familienbetreuer.
 
-#### **Z63.8 - Andere spezifische Probleme im Zusammenhang mit dem sozialen Umfeld**
+#### **Z63.8 - Sonstige näher bezeichnete Familienprobleme**
 
-- **Relevanz**: Diese Kategorie ist hilfreich für die Arbeit mit allgemeinen sozialen Schwierigkeiten, die sich nicht spezifisch einer anderen Z-Diagnose zuordnen lassen, z. B. familiäre Spannungen oder soziale Isolation.
+- **Relevanz**: Diese Kategorie ist hilfreich für die Arbeit mit familiären Schwierigkeiten, die sich keinem anderen Code zuordnen lassen, z. B. Spannungen in der Familie.
 
 #### **Zusammenfassung der Anwendung in Österreich**
 
-Für **Lebens- und Sozialberater** sowie **Coachings** in Österreich sind die oben genannten Z-Diagnosen besonders relevant, weil sie die Lebensrealität und psychosozialen Herausforderungen vieler Menschen widerspiegeln. Es sind keine klinischen Diagnosen, sondern Faktoren, die auf schwierige Lebensumstände, Belastungen und Anpassungsprobleme hinweisen. In der Beratung wird darauf geachtet, Menschen präventiv zu unterstützen, indem sie dabei begleitet werden, ihre Probleme zu reflektieren, ihre Resilienz zu stärken und Lösungen für ihre Lebenskrisen zu finden. Diese Diagnosen dienen oft als Grundlage, um den Beratungsbedarf zu identifizieren und das Coaching individuell zu gestalten.
+Für **Lebens- und Sozialberater** sowie **Coachings** in Österreich sind die oben genannten Z-Diagnosen besonders relevant, weil sie die Lebensrealität und psychosozialen Herausforderungen vieler Menschen widerspiegeln. Es sind keine klinischen Diagnosen, sondern Faktoren, die auf schwierige Lebensumstände, Belastungen und Anpassungsprobleme hinweisen. In der Beratung wird darauf geachtet, Menschen präventiv zu unterstützen, indem sie dabei begleitet werden, ihre Probleme zu reflektieren, ihre Resilienz zu stärken und Lösungen für ihre Lebenskrisen zu finden. Sie können helfen, Themen zu ordnen. Den Beratungsbedarf klärt das Gespräch.
 
 **Wichtig**: Sobald jedoch der Verdacht besteht, dass eine behandlungsbedürftige psychische Erkrankung vorliegt, müssen die Klienten an entsprechend qualifizierte Fachkräfte wie **Psychotherapeuten oder Ärzte** weitervermittelt werden, da Lebens- und Sozialberater keine klinische Behandlung anbieten dürfen.
+
+*Z-Codes am 27. Dezember 2026 nach dem amtlichen Verzeichnis berichtigt (ICD-10 BMSGPK 2025, Kapitel XXI).*

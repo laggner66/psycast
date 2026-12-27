@@ -190,7 +190,7 @@ Die Mutter befindet sich in einem hochgradig dysfunktionalen Beziehungsgefüge, 
 #### Z-Diagnosen
 
 - **Z63.0 – Probleme in der Beziehung zu Ehepartner und Partner**: Die Person schildert familiäre Probleme und Beziehungsstörungen, insbesondere zu ihrem Sohn und möglicherweise zu ihrem Ex-Partner. Dies könnte eine belastende Familiensituation darstellen.
-- **Z63.5 – Probleme in der Beziehung zu Angehörigen**: Die beschriebene belastende Beziehung zum Sohn, der emotional und finanziell abhängig ist, könnte unter diese Diagnose fallen.
+- **Z63.8 – Sonstige Probleme im engeren Familienkreis**: Die beschriebene belastende Beziehung zum Sohn, der emotional und finanziell abhängig ist, könnte unter diese Diagnose fallen.
 - **Z73.3 – Stress, nicht näher bezeichnet**: Die Person beschreibt eine extreme Belastung, Überforderung und das Gefühl, in einer ausweglosen Situation zu sein. Dies könnte auf chronischen Stress hindeuten.
 - **Z62.8 – Sonstige spezifizierte Probleme in Bezug auf die Erziehung eines Kindes**: Wenn das problematische Verhalten des Sohnes und die Erziehung über die Jahre als Ursache der Konflikte betrachtet wird, könnte diese Diagnose passen.
 

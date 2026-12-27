@@ -45,7 +45,7 @@ Basierend auf dem Gespräch lassen sich folgende ICD-10-Diagnosen hypothetisch i
 - Hohe Diskrepanz zwischen äußerer Funktionsfähigkeit und innerer Erschöpfung
 - Gefühl der emotionalen Leere trotz intaktem Umfeld
 
-##### **Z63.5 – Schwierige Beziehung zu Freunden**
+##### **Z60.8 – Schwierige Beziehung zu Freunden**
 
 - Wiederholte interpersonelle Konflikte ohne Möglichkeit zur Klärung
 - Subjektives Empfinden von Ablehnung und Missverstehen in der Peer-Gruppe

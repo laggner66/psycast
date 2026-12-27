@@ -134,12 +134,12 @@ Im Gespräch entfaltet sich das Zusammenspiel von früher Vernachlässigung, Dau
 
 ### 🟡 Relevante Z-Diagnosen
 
-#### 🔸 **Z63.0 – Probleme in Beziehung zu den Eltern**
+#### **🔸 Z63.1 – Probleme in Beziehung zu den Eltern**
 
 - Klare narrative Belege für dysfunktionale, destruktive Mutterbindung.
 - Trennung vom Vater im Kindesalter, keine Beziehung mehr seit dem 10. Lebensjahr.
 
-#### 🔸 **Z60.0 – Probleme mit sozialem Umfeld**
+#### **🔸 Z63.2 – Ungenügende familiäre Unterstützung**
 
 - Kontaktabbrüche zu Geschwistern.
 - Fehlende familiäre Unterstützung.

@@ -150,15 +150,17 @@ In der dargestellten Gesprächsanalyse tauchen verschiedene Themen auf, die pote
 
 #### **Z-Diagnosen**
 
+**Gut zu wissen:** Z-Codes beschreiben Umstände, keine Krankheiten. Die Gruppe Z55 bis Z65 wird in Österreich nicht für die Diagnosenmeldung verwendet, höchstens für die interne Dokumentation. Lebens- und Sozialberaterinnen und -berater stellen keine Diagnosen. Die Codes helfen hier nur, Themen einzuordnen.
+
 1. **Z63.0 - Probleme in der Beziehung zum Ehepartner oder Partner**
 
 - Dieses Gespräch dreht sich im Wesentlichen um wiederkehrende Probleme in der Beziehung. Differenzen im Umgang mit Konflikten, Missverständnisse, die hohe emotionale Belastung und die Frage des Kinderwunsches sind zentrale Themen, die für diese Diagnose sprechen.
-1. **Z63.1 - Probleme in der Familie durch ein belastendes Ereignis in der Familienanamnese**
+1. **Z63.7 - Andere belastende Lebensumstände mit Auswirkung auf die Familie**
 
-- Die Belastungen durch den unerfüllten Kinderwunsch und die wiederholte Diskussion über das Thema IVF und alternative Behandlungsmethoden stellt für beide Partner eine Herausforderung dar, die in die Diagnose „Probleme in der Familie durch ein belastendes Ereignis“ fällt.
-1. **Z64.1 - Probleme mit der Anpassung an Lebensereignisse (Kinderwunsch, Unfruchtbarkeit)**
+- Die Belastungen durch den unerfüllten Kinderwunsch und die wiederholte Diskussion über das Thema IVF und alternative Behandlungsmethoden stellt für beide Partner eine Herausforderung dar, die sich hier einordnen lässt.
+1. **Kein eigener Z-Code für den unerfüllten Kinderwunsch**
 
-- Der unerfüllte Kinderwunsch und die damit verbundenen Herausforderungen und Diskussionen über eine künstliche Befruchtung zeigen die Schwierigkeiten bei der Anpassung an ein wichtiges Lebensereignis. Dies passt zur Z64.1 Diagnose.
+- Der unerfüllte Kinderwunsch und die damit verbundenen Herausforderungen und Diskussionen über eine künstliche Befruchtung sind ein zentrales Thema des Gesprächs. Z64.1 passt dafür nicht: Dieser Code steht für Probleme mit Multiparität, also mit vielen Geburten.
 1. **Z71.9 - Beratung und Beratungsgespräch, nicht näher bezeichnet**
 
 - Da es sich um ein moderiertes Gespräch handelt, in dem beide Parteien unterstützt werden, könnte dies als "Beratungsgespräch" klassifiziert werden. Die emotionale Unterstützung und die reflektierende Moderation deuten auf eine Beratungssituation hin, die in diese Kategorie fällt.
@@ -390,3 +392,5 @@ Eine Studie der **National Institutes of Health (NIH)** in den USA hat ebenfalls
 #### Fazit
 
 Die Situation des Ehepaars ist komplex und erfordert eine sorgfältige Abwägung der Bedürfnisse und Ängste beider Partner. Aus spieltheoretischer Sicht wäre eine **kooperative Strategie**, bei der beide Partner bereit sind, von ihren festen Positionen abzuweichen, der beste Weg, um einen positiven Ausgang zu erzielen. Psychotherapeutische Unterstützung, das Schaffen neuer Optionen wie Adoption oder Insemination und das Verständnis der statistischen Risiken und Möglichkeiten der IVF könnten dabei helfen, eine gemeinsame Lösung zu finden. Es gibt keine einfache Lösung, aber durch offene Kommunikation, Kompromisse und professionelle Unterstützung könnten die Partner einen Weg finden, ihre Beziehung zu stärken und dennoch mit der Herausforderung umzugehen.
+
+*Z-Codes am 27. Dezember 2026 nach dem amtlichen Verzeichnis berichtigt (ICD-10 BMSGPK 2025, Kapitel XXI).*

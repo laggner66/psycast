@@ -12,9 +12,9 @@ publishDate: "2024-10-09T12:04:33.242Z"
 
 **Wie Lebensberater bei beruflichen Risiken unterstützen: Umgang mit Stress und gesundheitsschädlichen Einflüssen**
 
-Der Arbeitsplatz kann sowohl Quelle der Erfüllung als auch Ursache für erheblichen Stress sein. Die **Z-Diagnose Z57** beschreibt Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren. Für Lebensberater bietet diese Z-Diagnose wichtige Anhaltspunkte, um Menschen dabei zu unterstützen, mit beruflichem Stress und gesundheitsschädlichen Einflüssen im Arbeitsumfeld umzugehen. In diesem Artikel erfährst du, wie du als Lebensberater gezielte Angebote entwickeln kannst, um Menschen in diesen Situationen zu helfen.
+Der Arbeitsplatz kann sowohl Quelle der Erfüllung als auch Ursache für erheblichen Stress sein. Die **Z-Diagnose Z57** beschreibt Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren wie Lärm, Staub oder Schadstoffen. Psychische Belastung durch die Arbeit gehört zu **Z56.6**. Für Lebensberater bietet diese Z-Diagnose wichtige Anhaltspunkte, um Menschen dabei zu unterstützen, mit beruflichem Stress und gesundheitsschädlichen Einflüssen im Arbeitsumfeld umzugehen. In diesem Artikel erfährst du, wie du als Lebensberater gezielte Angebote entwickeln kannst, um Menschen in diesen Situationen zu helfen.
 
-#### **Z57 - Probleme im Zusammenhang mit beruflicher Exposition gegenüber Risikofaktoren**
+#### **Z56.6 und Z57 - Belastung durch die Arbeit und berufliche Exposition gegenüber Risikofaktoren**
 
 Gesundheitsschädliche Einflüsse am Arbeitsplatz können vielfältig sein: Von körperlicher Belastung bis hin zu einem hohen psychischen Druck. Als Lebensberater kannst du betroffene Menschen durch folgende Angebote unterstützen:
 
@@ -32,6 +32,6 @@ Als Lebensberater hast du die Möglichkeit, präventiv tätig zu werden und Mens
 
 #### **Fazit**
 
-Die **Z-Diagnosen im Bereich der beruflichen Risiken (Z57)** bieten viele Ansatzpunkte für Lebensberater, um Menschen in schwierigen beruflichen Situationen zu unterstützen. Die Förderung von **Resilienz**, die **Stressbewältigung** sowie die **Burnout-Prävention** sind zentrale Aufgaben, die dazu beitragen, dass Menschen trotz belastender Arbeitsbedingungen ein gesundes und erfülltes Leben führen können. Ein umfassendes Beratungsangebot, das sowohl auf individuelle Bedürfnisse eingeht als auch Gruppensettings nutzt, ermöglicht es, präventiv gegen beruflichen Stress und gesundheitliche Belastungen tätig zu werden.
+Die **Z-Diagnosen im Bereich der beruflichen Belastungen und Risiken (Z56.6 und Z57)** bieten viele Ansatzpunkte für Lebensberater, um Menschen in schwierigen beruflichen Situationen zu unterstützen. Die Förderung von **Resilienz**, die **Stressbewältigung** sowie die **Burnout-Prävention** sind zentrale Aufgaben, die dazu beitragen, dass Menschen trotz belastender Arbeitsbedingungen ein gesundes und erfülltes Leben führen können. Ein umfassendes Beratungsangebot, das sowohl auf individuelle Bedürfnisse eingeht als auch Gruppensettings nutzt, ermöglicht es, präventiv gegen beruflichen Stress und gesundheitliche Belastungen tätig zu werden.
 
 ---

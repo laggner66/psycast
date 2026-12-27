@@ -39,58 +39,60 @@ Z-Diagnosen sind sogenannte Zusatzdiagnosen, die im ICD-10 (International Statis
 
 Hier eine Übersicht über einige relevante Z-Diagnosen:
 
-#### **Beispiele von Z-Diagnosen im ICD-10:**
+#### **Beispiele von Z-Codes in der ICD-10:**
+
+**Gut zu wissen:** Z-Codes beschreiben Umstände, keine Krankheiten. Die Gruppe Z55 bis Z65 wird in Österreich nicht für die Diagnosenmeldung verwendet, höchstens für die interne Dokumentation. Lebens- und Sozialberaterinnen und -berater stellen keine Diagnosen. Die Codes helfen hier nur, Themen einzuordnen.
 
 1. **Z55 - Probleme im Zusammenhang mit der Ausbildung und Alphabetisierung:**
 
-- Z55.0: Probleme im Zusammenhang mit der Alphabetisierung.
-- Z55.3: Lernprobleme im schulischen Umfeld.
+- Z55.0: Analphabetentum oder geringes Niveau des Lese-Schreib-Vermögens.
+- Z55.3: Unzulängliche schulische Leistungen.
 1. **Z56 - Probleme im Zusammenhang mit der beruflichen Tätigkeit:**
 
-- Z56.3: Arbeitsplatzverlust.
-- Z56.4: Arbeitsunsicherheit und -stress.
-- Z56.5: Probleme im Zusammenhang mit unangemessenen Arbeitsbedingungen.
+- Z56.2: Drohender Arbeitsplatzverlust.
+- Z56.4: Unstimmigkeit mit Vorgesetzten oder Arbeitskollegen.
+- Z56.5: Nicht zusagende Arbeit.
 1. **Z59 - Probleme im Zusammenhang mit dem Wohnungs- und Wirtschaftsstatus:**
 
 - Z59.0: Obdachlosigkeit.
-- Z59.1: Ungenügende Wohnverhältnisse.
-- Z59.5: Armut.
+- Z59.1: Inadäquate Unterkunft.
+- Z59.5: Äußerste Armut.
 1. **Z60 - Probleme im Zusammenhang mit dem sozialen Umfeld:**
 
-- Z60.0: Anpassungsprobleme an das Leben in einer neuen Umgebung.
-- Z60.2: Probleme aufgrund unzureichender sozialer Unterstützung.
-- Z60.4: Probleme im Zusammenhang mit sozialem Ausschluss und Isolation.
-1. **Z63 - Probleme im Zusammenhang mit dem Bezugssystem (Familie, Freunde):**
+- Z60.0: Anpassungsprobleme bei Übergangsphasen im Lebenszyklus.
+- Z60.2: Alleinlebende Person.
+- Z60.4: Soziale Ausgrenzung oder Ablehnung.
+1. **Z63 - Probleme mit Bezug auf den engeren Familienkreis:**
 
-- Z63.0: Probleme in der Beziehung zu Partnern.
-- Z63.5: Zerbrochene Beziehungen, zum Beispiel Trennung oder Scheidung der Eltern.
-- Z63.6: Probleme im Zusammenhang mit der Pflege einer kranken Person.
+- Z63.0: Probleme in der Beziehung zum Ehepartner oder Partner.
+- Z63.5: Familienzerrüttung durch Trennung oder Scheidung.
+- Z63.6: Unselbständiger Verwandter mit Betreuungsbedarf.
 1. **Z64 - Probleme im Zusammenhang mit bestimmten psychosozialen Umständen:**
 
-- Z64.0: Probleme im Zusammenhang mit Schwangerschaft.
-- Z64.1: Probleme im Zusammenhang mit multiplen Rollenkonflikten.
+- Z64.0: Probleme mit einer unerwünschten Schwangerschaft.
+- Z64.1: Probleme mit Multiparität (viele Geburten). Sozialer Rollenkonflikt steht unter Z73.5.
 1. **Z65 - Probleme im Zusammenhang mit anderen psychosozialen Umständen:**
 
-- Z65.0: Verurteilung durch die Justiz.
-- Z65.3: Probleme im Zusammenhang mit persönlichen Risiken, z.B. gefährliches Verhalten.
-- Z65.5: Probleme im Zusammenhang mit der sozialen Umgebung.
-1. **Z70 - Beratung im Zusammenhang mit psychologischen, sozialen oder medizinischen Problemen:**
+- Z65.0: Verurteilung ohne Freiheitsstrafe.
+- Z65.3: Probleme mit anderen Rechtsumständen.
+- Z65.5: Betroffensein von Katastrophe, Krieg oder Feindseligkeiten.
+1. **Z70 - Beratung zu Sexualeinstellung, -verhalten oder -orientierung:**
 
-- Z70.0: Beratung wegen sexueller Haltung oder Orientierung.
-- Z70.3: Beratung in anderen, nicht näher bezeichneten sozialen Situationen.
+- Z70.0: Beratung zur Einstellung zur Sexualität.
+- Z70.3: Beratung wegen kombinierter Probleme mit Sexualeinstellung, -verhalten oder -orientierung.
 1. **Z73 - Probleme, die Schwierigkeiten in der Lebensbewältigung betreffen:**
 
-- Z73.0: Burnout (Zustand der totalen Erschöpfung).
-- Z73.1: Mangel an Entspannungs- und Freizeitmöglichkeiten.
-- Z73.3: Stress, nicht anderweitig klassifiziert.
+- Z73.0: Ausgebranntsein (Burnout).
+- Z73.2: Mangel an Entspannung oder Freizeit.
+- Z73.3: Stress, anderenorts nicht klassifiziert.
 1. **Z91 - Risikofaktoren in der eigenen Krankengeschichte:**
 
-- Z91.4: Nichtbeachtung ärztlichen Rates.
+- Z91.4: Psychisches Trauma in der Eigenanamnese, anderenorts nicht klassifiziert.
 - Z91.8: Sonstige Risikofaktoren in der eigenen Krankengeschichte.
-1. **Z99 - Abhängigkeit von Unterstützungseinrichtungen:**
+1. **Z99 - Abhängigkeit von unterstützenden Apparaten, medizinischen Geräten oder Hilfsmitteln:**
 
-- Z99.0: Abhängigkeit von Dialyse.
-- Z99.8: Sonstige Abhängigkeit von Unterstützungseinrichtungen.
+- Z99.2: Abhängigkeit von Dialyse bei Niereninsuffizienz.
+- Z99.8: Abhängigkeit von sonstigen unterstützenden Apparaten, medizinischen Geräten oder Hilfsmitteln.
 
 #### **Anwendungsbereiche der Z-Diagnosen:**
 
@@ -101,3 +103,5 @@ Hier eine Übersicht über einige relevante Z-Diagnosen:
 Z-Diagnosen sind daher eine wichtige Ergänzung zu den klassischen Diagnosen, da sie die psychosozialen Umstände der Patienten berücksichtigen, die erheblichen Einfluss auf deren Wohlbefinden und die Therapie haben können. Sie unterstützen Berater
 
 und Therapeut dabei, ein umfassenderes Bild der Lebenssituation eines Klienten zu bekommen, was eine gezieltere Intervention ermöglicht.
+
+*Z-Codes am 27. Dezember 2026 nach dem amtlichen Verzeichnis berichtigt (ICD-10 BMSGPK 2025, Kapitel XXI).*

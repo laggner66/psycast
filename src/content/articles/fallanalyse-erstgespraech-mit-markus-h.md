@@ -81,7 +81,7 @@ Mögliche Diagnosen für Markus könnten sein:
 
 - **F40.1 Soziale Phobie:** Markus berichtet über ausgeprägte Angst in sozialen Situationen, insbesondere mit Autoritätspersonen.
 - **F43.2 Anpassungsstörung:** Der berufliche Wechsel und die neuen Anforderungen könnten als Auslöser betrachtet werden.
-- **Z73.0 Probleme bei der Bewältigung von Anforderungen:** Ergänzend, um den Kontext der beruflichen Belastung zu betonen.
+- **Z56.6 Körperliche oder psychische Belastung durch die Arbeit:** Ergänzend, um den Kontext der beruflichen Belastung zu betonen.
 
 #### **4. Interventionen für Beratung und Therapie**
 

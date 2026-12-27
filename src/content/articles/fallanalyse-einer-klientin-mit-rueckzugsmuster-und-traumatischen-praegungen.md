@@ -90,7 +90,7 @@ Durch die Betrachtung der Beziehungsgeschichte konnte Sabine verstehen, wie Leop
 
 - F43.1: Posttraumatische Belastungsstörung
 - F34.1: Dysthymie
-- Z63.8: Partnerschaftsprobleme
+- Z63.0: Partnerschaftsprobleme
 
 #### **Mikroskopische Analyse**
 

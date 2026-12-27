@@ -41,9 +41,9 @@ Die Herausforderungen der Klientin lassen sich durch folgende diagnostische Kate
 
 **Z-Diagnosen (Faktoren, die das Wohlbefinden beeinflussen):**
 
-- **Z63.4 – Auffällige psychosoziale Umstände innerhalb der Familie:** Konflikte mit der Mutter und Ungleichbehandlung der Geschwister.
-- **Z62.3 – Vernachlässigung und Misshandlung in der Kindheit:** Dokumentierte emotionale und körperliche Vernachlässigung sowie Misshandlung durch die Mutter.
-- **Z60.4 – Probleme der sozialen Isolation:** Chronisches Gefühl der Einsamkeit und Schwierigkeiten, stabile Beziehungen zu knüpfen.
+- **Z63.1 – Probleme in der Beziehung zu den Eltern:** Konflikte mit der Mutter und Ungleichbehandlung der Geschwister.
+- **Z62.4 und Z62.5 – Emotionale und andere Vernachlässigung in der Kindheit:** Dokumentierte emotionale und körperliche Vernachlässigung durch die Mutter. Die ebenfalls dokumentierte Misshandlung zählt in der ICD-10 nicht zu Z62 (Verweis auf T74).
+- **Z60.8 – Probleme der sozialen Isolation:** Chronisches Gefühl der Einsamkeit und Schwierigkeiten, stabile Beziehungen zu knüpfen.
 - **Z73.1 – Perfektionismus und übermäßiger Ehrgeiz:** Stark ausgeprägte Selbstkritik und ein hoher Anspruch an die eigene Leistungsfähigkeit.
 
 #### **Therapeutischer Ansatz: Erste Schritte im Erstgespräch**

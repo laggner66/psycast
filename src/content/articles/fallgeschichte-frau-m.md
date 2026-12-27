@@ -30,4 +30,4 @@ Basierend auf den beschriebenen Symptomen könnten folgende ICD-10 Diagnosen fü
 
 1. **F32.1 Mittelgradige depressive Episode**: Frau M. zeigt Symptome wie Antriebslosigkeit, Schlafstörungen und Überforderung, die auf eine depressive Episode hindeuten. Die Dauer von sechs Monaten und die Beeinträchtigung im Alltag sprechen für eine mittlere Ausprägung.
 1. **F43.21 Anpassungsstörung mit depressiver Reaktion**: Die Trennung von ihrem Ehemann stellt einen bedeutsamen Stressfaktor dar, der in Zusammenhang mit den aktuellen Symptomen steht. Die wiederkehrenden Gefühle von Trauer und Hilflosigkeit könnten auf eine Anpassungsstörung hinweisen.
-1. **Z63.0 Probleme in der Beziehung zu Partner oder Eltern**: Die Trennung vom Partner und die familiären Konflikte stellen einen weiteren bedeutenden psychosozialen Stressfaktor dar, der bei der Diagnosestellung zu berücksichtigen ist.
+1. **Z63.5 Familienzerrüttung durch Trennung oder Scheidung**: Die Trennung vom Partner und die familiären Konflikte stellen einen weiteren bedeutenden psychosozialen Stressfaktor dar, der bei der Diagnosestellung zu berücksichtigen ist.
