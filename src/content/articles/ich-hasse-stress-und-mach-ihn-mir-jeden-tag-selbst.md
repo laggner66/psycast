@@ -92,7 +92,7 @@ Lena ist eine reflektierte, engagierte Mutter mit hoher Selbstverantwortung. Doc
 - **Z63.5**: Belastung durch Scheidung
 - **Z62.8**: Überfürsorgliches Elternverhalten
 - **F32.0**: Leichte depressive Episode
-- **Z61.4**: Störungen der primären Bindung
+- **Z61.8**: Sonstige negative Kindheitserlebnisse (belastete frühe Bindung)
 
 ### Ausblick: Vom Funktionieren zum Leben
 
