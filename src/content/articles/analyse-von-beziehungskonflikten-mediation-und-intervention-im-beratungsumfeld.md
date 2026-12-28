@@ -51,13 +51,13 @@ publishDate: "2024-11-09T16:34:36.307Z"
 - Langfristige Maßnahmen
 1. **ICD-10 Diagnosenanalyse der beteiligten Personen**
 1. Potenzielle Diagnosen der Klientin
-1. Potenzielle Diagnosen des Ex-Partners (Markus)
-1. Potenzielle Diagnosen des neuen Partners (Alexander)
-1. Potenzielle Diagnosen der Tochter (Sophia)
+1. Potenzielle Diagnosen des Ex-Partners (Robert)
+1. Potenzielle Diagnosen des neuen Partners (Daniel)
+1. Potenzielle Diagnosen der Tochter (Lena)
 1. Potenzielle Diagnosen der Klientin
-1. Potenzielle Diagnosen des Ex-Partners (Markus)
-1. Potenzielle Diagnosen des neuen Partners (Alexander)
-1. Potenzielle Diagnosen der Tochter (Sophia)
+1. Potenzielle Diagnosen des Ex-Partners (Robert)
+1. Potenzielle Diagnosen des neuen Partners (Daniel)
+1. Potenzielle Diagnosen der Tochter (Lena)
 
 #### **Einleitung**
 
@@ -65,7 +65,7 @@ Dieses Lehrskriptum bietet eine Fallanalyse einer komplexen Beziehungskonfliktsi
 
 #### **1. Fallbeschreibung**
 
-Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), die durch wiederkehrende Manipulationen, Vorwürfe und emotionale Verletzungen gekennzeichnet ist. Trotz der Trennung übt Thomas immer noch erheblichen Einfluss auf die Klientin aus, was sie stark emotional belastet. Zusätzlich befindet sie sich in einer neuen Partnerschaft mit Alexander, die jedoch durch die Altlasten der vorherigen Beziehung beeinträchtigt wird. Die Klientin möchte ihre Tochter Sophia vor den Spannungen schützen, hat aber Schwierigkeiten, klare Grenzen zu ziehen.
+Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Robert), die durch wiederkehrende Manipulationen, Vorwürfe und emotionale Verletzungen gekennzeichnet ist. Trotz der Trennung übt Robert immer noch erheblichen Einfluss auf die Klientin aus, was sie stark emotional belastet. Zusätzlich befindet sie sich in einer neuen Partnerschaft mit Daniel, die jedoch durch die Altlasten der vorherigen Beziehung beeinträchtigt wird. Die Klientin möchte ihre Tochter Lena vor den Spannungen schützen, hat aber Schwierigkeiten, klare Grenzen zu ziehen.
 
 **Hauptthemen des Gesprächs**:
 
@@ -77,13 +77,13 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 1. **Neue Partnerschaft und deren Herausforderungen**:
 
 - Belastungen durch die Altlasten der vorherigen Beziehung
-- Schutz des neuen Partners Lukas vor negativen Einflüssen
+- Schutz des neuen Partners Daniel vor negativen Einflüssen
 - Konflikte und emotionale Spannungen
-1. **Elternrolle und Auswirkungen auf die Tochter Mia**:
+1. **Elternrolle und Auswirkungen auf die Tochter Lena**:
 
 - Schwierigkeiten bei der Koordination der Betreuung
-- Emotionale Belastung für Mia durch die konfliktreiche Situation
-- Wunsch der Kundin, Mia vor Spannungen zu schützen
+- Emotionale Belastung für Lena durch die konfliktreiche Situation
+- Wunsch der Kundin, Lena vor Spannungen zu schützen
 1. **Emotionale Überforderung**:
 
 - Kontinuierliche psychische Belastung
@@ -94,8 +94,8 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 
 ##### **Sicht eines Psychologenteams**
 
-1. **Bindungsproblematik und emotionale Manipulation**: Jürgen zeigt Verhaltensweisen, die als emotional manipulierend interpretiert werden können. Die Klientin befindet sich in einer emotionalen Abhängigkeit, die durch Vorwürfe verstärkt wird.
-1. **Elternschaft nach der Trennung**: Das Wechselmodell für die Betreuung von Hanna ist nicht klar strukturiert, was zu Unklarheiten und Konflikten führt. Dies könnte Emma stark belasten.
+1. **Bindungsproblematik und emotionale Manipulation**: Robert zeigt Verhaltensweisen, die als emotional manipulierend interpretiert werden können. Die Klientin befindet sich in einer emotionalen Abhängigkeit, die durch Vorwürfe verstärkt wird.
+1. **Elternschaft nach der Trennung**: Das Wechselmodell für die Betreuung von Lena ist nicht klar strukturiert, was zu Unklarheiten und Konflikten führt. Dies könnte Lena stark belasten.
 1. **Emotionale Überlastung und Trauma**: Die Klientin scheint unter einer anhaltenden Belastungsreaktion zu leiden, was sich in Überforderung, Weinen und dem Gefühl des Zerbrechens äußert.
 
 #### **3. Sicht der verschiedenen psychotherapeutischen Richtungen**
@@ -117,7 +117,7 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 
 ##### **Systemische Therapie**
 
-- **Betrachtung der Beziehungsdynamik**: Die Konflikte zwischen der Klientin und Jürgen sollten im Zusammenhang mit den anderen Beteiligten betrachtet werden (Kind, neuer Partner).
+- **Betrachtung der Beziehungsdynamik**: Die Konflikte zwischen der Klientin und Robert sollten im Zusammenhang mit den anderen Beteiligten betrachtet werden (Kind, neuer Partner).
 - **Empfohlene Intervention**: Familienaufstellung, um die Rollen und Beziehungen visuell darzustellen.
 
 ##### **Tiefenpsychologisch fundierte Therapie**
@@ -129,9 +129,9 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 
 ##### **Konfliktanalyse**
 
-1. **Macht und Kontrolle**: Jürgen versucht, Kontrolle auszuüben, indem er die Klientin emotional manipuliert. Dies führt zu einer Verstärkung der Spannungen.
+1. **Macht und Kontrolle**: Robert versucht, Kontrolle auszuüben, indem er die Klientin emotional manipuliert. Dies führt zu einer Verstärkung der Spannungen.
 1. **Elternrolle und Verantwortlichkeit**: Beide Elternteile haben Schwierigkeiten, das Wohl des Kindes in den Vordergrund zu stellen und eine klare Rolle zu definieren.
-1. **Ungleichgewicht der Verantwortung**: Die Klientin übernimmt immer wieder Verantwortung, wenn Jürgen nicht erreichbar ist, was zur emotionalen Überforderung führt.
+1. **Ungleichgewicht der Verantwortung**: Die Klientin übernimmt immer wieder Verantwortung, wenn Robert nicht erreichbar ist, was zur emotionalen Überforderung führt.
 
 ##### **Mediationsstrategien**
 
@@ -139,7 +139,7 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 1. **Kommunikationsregeln etablieren**: Sachliche Kommunikation ohne Vorwürfe, Fokus auf Themen rund um das Wohl der Tochter. Dies hilft dabei, Eskalationen zu vermeiden und sicherzustellen, dass der Austausch konstruktiv bleibt. Zum Beispiel könnten beide Elternteile vereinbaren, in Konfliktsituationen eine "Stopp"-Pause einzulegen, bevor weiter diskutiert wird.
 1. **Perspektivwechsel fördern**: Durch geführte Interventionen soll gegenseitiges Verständnis gestärkt werden. Zum Beispiel könnte der Mediator Rollenspiele einsetzen, in denen die Eltern die Perspektive des jeweils anderen einnehmen, um mehr Empathie zu entwickeln und Missverständnisse zu vermeiden.
 
-**Beispiel für Perspektivwechsel**: Während eines Rollenspiels könnte Stefan aufgefordert werden, die Perspektive der Kundin einzunehmen und zu schildern, wie sich ihre täglichen Herausforderungen und Sorgen anfühlen. Diese Übung soll die Empathie für die jeweils andere Seite fördern und eine bessere Basis für die Lösung von Konflikten schaffen.
+**Beispiel für Perspektivwechsel**: Während eines Rollenspiels könnte Robert aufgefordert werden, die Perspektive der Kundin einzunehmen und zu schildern, wie sich ihre täglichen Herausforderungen und Sorgen anfühlen. Diese Übung soll die Empathie für die jeweils andere Seite fördern und eine bessere Basis für die Lösung von Konflikten schaffen.
 
 #### **5. Sicht der Beratungswissenschaften**
 
@@ -174,7 +174,7 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 ##### **1. Zieldefinition**
 
 - **Hauptziel**: Reduktion der emotionalen Belastung der Klientin durch klare Strukturen und verbesserte Kommunikation mit dem Ex-Partner.
-- **Nebenziel**: Stabilisierung der neuen Beziehung und Schutz von Emma vor weiteren emotionalen Belastungen.
+- **Nebenziel**: Stabilisierung der neuen Beziehung und Schutz von Lena vor weiteren emotionalen Belastungen.
 
 ##### **2. Kurzfristige Maßnahmen**
 
@@ -192,7 +192,7 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 
 - **Stärkung der emotionalen Autonomie**: Reduzierung der Abhängigkeit von der Meinung des Ex-Partners.
 - **Beziehungsstärkung mit NLP**: Techniken wie Ankern und Future Pacing zur Stabilisierung der neuen Partnerschaft.
-- **Unterstützung für Emma**: therapeutische Ansätze zur Unterstützung durch spielerische Methoden zur Unterstützung des Kindes in der Verarbeitung der Trennung.
+- **Unterstützung für Lena**: therapeutische Ansätze zur Unterstützung durch spielerische Methoden zur Unterstützung des Kindes in der Verarbeitung der Trennung.
 
 #### **8. Techniken zur Paarbeziehungsförderung durch NLP**
 
@@ -210,15 +210,15 @@ Die Kundin berichtet von ihrer belastenden Beziehung zum Ex-Partner (Markus), di
 - **F32.0 - Leichte depressive Episode**: Gefühle von Traurigkeit und Überforderung könnten auf eine leichte depressive Episode hinweisen.
 - **Z63.5 - Probleme in Verbindung mit der Trennung oder Scheidung**: Die belastende Situation rund um die Trennung und die damit verbundenen Konflikte.
 
-##### **2. Potenzielle Diagnosen des Ex-Partners (Markus)**
+##### **2. Potenzielle Diagnosen des Ex-Partners (Robert)**
 
 - **F60.3 - Emotional instabile Persönlichkeitsstörung, impulsiver Typ**: Impulsives und manipulierendes Verhalten, das zu einer Verstärkung der Spannungen führt.
 - **Z73.4 - Unzulängliche soziale Fähigkeiten**: Schwierigkeiten im Umgang mit sozialen Beziehungen, insbesondere in der gemeinsamen Elternschaft.
 
-##### **3. Potenzielle Diagnosen des neuen Partners (Alexander)**
+##### **3. Potenzielle Diagnosen des neuen Partners (Daniel)**
 
 - **Z63.8 - Sonstige spezifizierte Probleme in Verbindung mit Bezugspersonen**: Die Konfliktsituation der Klientin mit ihrem Ex-Partner führt zu emotionaler Belastung in der neuen Partnerschaft.
 - **Z73.3 - Stress im Zusammenhang mit einer Lebensveränderung**: Die neue Lebenssituation durch die Partnerschaft und die Konflikte mit dem Ex-Partner führen zu Stress.
-- **F41.1 - Generalisierte Angststörung**: Alexander zeigt Anzeichen von Sorgen und Nervosität, die auf die instabile Situation mit der Klientin zurückzuführen sind, insbesondere wenn er unsicher ist, wie er mit den Konflikten umgehen soll.- **Z73.3 - Stress im Zusammenhang mit einer Lebensveränderung**: Die neue Lebenssituation durch die Partnerschaft und die Konflikte mit dem Ex-Partner führen zu Stress.
+- **F41.1 - Generalisierte Angststörung**: Daniel zeigt Anzeichen von Sorgen und Nervosität, die auf die instabile Situation mit der Klientin zurückzuführen sind, insbesondere wenn er unsicher ist, wie er mit den Konflikten umgehen soll.- **Z73.3 - Stress im Zusammenhang mit einer Lebensveränderung**: Die neue Lebenssituation durch die Partnerschaft und die Konflikte mit dem Ex-Partner führen zu Stress.
 - **F60.3 - Emotional instabile Persönlichkeitsstörung, impulsiver Typ**: Impulsives und manipulierendes Verhalten, das zu einer Verstärkung der Spannungen führt.
 - **Z73.4 - Unzulängliche soziale Fähigkeiten**: Schwierigkeiten im Umgang mit sozialen Beziehungen, insbesondere in der gemeinsamen Elternschaft.
