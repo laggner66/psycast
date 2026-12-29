@@ -63,5 +63,3 @@ Als Lebensberater ist es hilfreich, dieses Modell in jeder Phase deiner Beratung
 #### **Fazit**
 
 Das bio-psycho-soziale Modell bietet Lebensberatern eine wertvolle Orientierung, um Klienten ganzheitlich zu betrachten und zu unterstützen. In deiner Ausbildung als Lebensberater wirst du lernen, wie diese drei Dimensionen miteinander verbunden sind und wie du sie in deinen Beratungen berücksichtigen kannst. Indem du verstehst, dass körperliche, psychische und soziale Faktoren stets zusammenspielen, kannst du Menschen dabei helfen, umfassendere Lösungen für ihre Probleme zu finden und langfristige Veränderungen in ihrem Leben zu erreichen.
-
-#Lebensberatung #BioPsychoSozial #GanzheitlicheBeratung #BeratungAusbildung #KlientenUnterstützung #PsychosozialeGesundheit

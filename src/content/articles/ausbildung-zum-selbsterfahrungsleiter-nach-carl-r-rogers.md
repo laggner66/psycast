@@ -59,5 +59,3 @@ Die Ausbildung zum Selbsterfahrungsleiter ist eine intensive und bereichernde Er
 Diese Ausbildung richtet sich an all jene, die ihre Fähigkeiten zur Begleitung von Selbsterfahrungsprozessen vertiefen und erweitern möchten. Du ermöglichst den Teilnehmern, sich selbst besser zu verstehen, ihre emotionalen und psychischen Prozesse zu reflektieren und neue Wege der Selbsterkenntnis zu entdecken.
 
 Wenn du mehr über die Ausbildung erfahren möchtest oder dich anmelden willst, freue ich mich auf deine Kontaktaufnahme!
-
-#Selbsterfahrung #CarlRRogers #PersonzentrierteTherapie #Ausbildung #Psychotherapie #Selbstreflexion #Gesprächstherapie #Rollenspiele #Achtsamkeit #PersönlicheEntwicklung

@@ -68,5 +68,3 @@ Für Lebensberater bietet das Memorandum eine wertvolle Grundlage, um die eigene
 Das Memorandum trägt zur **Stärkung des Berufsbildes** der Lebens- und Sozialberater bei, indem es ihre Bedeutung im Bereich der psychologischen Beratung und der Gesundheitsförderung betont. Es unterstreicht, dass ihre Arbeit wertvoll und notwendig ist, vor allem im Bereich der **Beratung und Betreuung psychisch gesunder Menschen**. Dies kann dazu beitragen, das Ansehen des Berufs zu verbessern und zu verdeutlichen, dass Lebens- und Sozialberatung einen wichtigen Beitrag zur Gesundheitsförderung leistet.
 
 Das Dokument liefert eine detaillierte rechtliche Analyse und stärkt die Position der Lebens- und Sozialberater, insbesondere in Bezug auf ihre Beratungsbefugnisse und die klare Trennung von klinischen Tätigkeiten.
-
-#Lebensberatung #Sozialberatung #Österreich #Kompetenzen #Grenzen #Berufsbild #PsychosozialeBeratung #RechtlicheBestimmungen #Beratung
