@@ -87,5 +87,3 @@ Der von Rogers beschriebene Prozess zeigt, dass ein Verhaltenskodex als Leitlini
 - Rogers, Carl R. **Encounter Groups**. Harper & Row, 1970.
 
 - Rogers, Carl R. **On Becoming a Person**. Houghton Mifflin, 1961.
-
-#CarlRogers #PersonzentriertePsychotherapie #Gruppendynamik #EncounterGroups #Empathie #Authentizität #Gruppentherapie #Selbstverantwortung #Psychotherapie #PersönlichesWachstum
