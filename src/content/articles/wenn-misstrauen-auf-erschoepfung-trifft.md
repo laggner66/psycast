@@ -187,7 +187,7 @@ Dieser Fall zeigt exemplarisch:
 - Paare reden selten über das, worüber sie streiten.
 - Gefühle und Trigger sind oft asymmetrisch verteilt.
 - Misstrauen ist oft ein Ausdruck von Angst. Kontrolle rechtfertigt es nicht.
-- Rückzug ist immer ein Schutz, nie ein Angriff.
+- Rückzug ist oft ein Schutz. Er kann den anderen trotzdem verletzen.
 - Ohne Verlangsamung gibt es keine Verbindung.
 - Ohne Verbindung gibt es keine Lösung.
 
