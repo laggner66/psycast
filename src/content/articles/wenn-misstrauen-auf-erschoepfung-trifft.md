@@ -186,7 +186,7 @@ Dieser Fall zeigt exemplarisch:
 
 - Paare reden selten über das, worüber sie streiten.
 - Gefühle und Trigger sind oft asymmetrisch verteilt.
-- Misstrauen ist immer ein Ausdruck von Angst, nie von Bosheit.
+- Misstrauen ist oft ein Ausdruck von Angst. Kontrolle rechtfertigt es nicht.
 - Rückzug ist immer ein Schutz, nie ein Angriff.
 - Ohne Verlangsamung gibt es keine Verbindung.
 - Ohne Verbindung gibt es keine Lösung.
