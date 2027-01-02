@@ -90,8 +90,33 @@ const RULES = [
 
 const FALLBACK = "Gesellschaft, Philosophie & Sonstiges";
 
+// Beiträge mit konkretem Fallmaterial, deren Blog-Kategorie anders lautet.
+// Sie gehören zu den Fallgeschichten und damit in Band 1: Der ist (Vorgabe
+// Thomas, 2.1.2027) nur für Seminarteilnehmende, Band 2 und 3 sind frei.
+// Vergleich über Titelanfang ohne Emojis, Kleinschreibung.
+const CASE_TITLES = [
+  "fallbeispiel: tobias",
+  "falldarstellung (beispiel)",
+  "falldarstellung: sarah",
+  "fallgeschichte und supervisionsansatz",
+  "lebensberater-ausbildung: arbeitsmaterial zur fallgeschichte",
+  "wenn anpassung zur falle wird",
+  "wenn das verstehen scheitert",
+  "selbstmitgefühl als ressource bei trauma",
+  "theorieinput iii: selbstmitgefühl",
+  "selbstmitgefühl: der schlüssel zu innerer stärke",
+  "input & übung: ressourcenaufbau statt reparatur",
+  "inquiry als methode",
+  "timeline-therapie: vergangenheit lösen",
+  "normopathie",
+  "die suche veredelt die antwort",
+];
+const plainTitle = (title) => String(title ?? "").toLowerCase().replace(/^[^a-zäöü0-9]+/, "");
+
 /** Ordnet einen Artikel anhand von Kategorie und Titel einem Teil zu. */
 export function classifyPart(category, title) {
+  const plain = plainTitle(title);
+  if (CASE_TITLES.some((start) => plain.startsWith(start))) return "Fallgeschichten aus der Praxis";
   if (CAT_PART[category]) return CAT_PART[category];
   const haystack = String(title ?? "").toLowerCase();
   for (const [part, keywords] of RULES) {
