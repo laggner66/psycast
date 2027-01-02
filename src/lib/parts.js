@@ -104,6 +104,7 @@ const CASE_TITLES = [
   "wenn das verstehen scheitert",
   "selbstmitgefühl als ressource bei trauma",
   "theorieinput iii: selbstmitgefühl",
+  "selbstmitgefühl: der schlüssel zu innerer stärke",
   "input & übung: ressourcenaufbau statt reparatur",
   "inquiry als methode",
   "timeline-therapie: vergangenheit lösen",
